@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-11-28",
- "genere": "2026-11-28T16:27:03",
+ "genere": "2026-11-28T19:51:38",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-11-28T16:27:29",
+   "genere": "2026-11-28T19:52:00",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.3,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech pour votre rendez-vous quotidien. Voici 10 informations tech et télécoms qui ont marqué l'actualité."
+    "duree": 7.8,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Voici 10 informations pour rester connecté à l'actualité tech et télécoms."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 7.0,
-    "texte": "C'était votre flash info tech sur Algeria Tech. Retrouvez-nous demain pour une nouvelle série d'actualités."
+    "duree": 6.3,
+    "texte": "C'était l'essentiel de l'actualité tech. Merci de nous avoir suivis sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Lutte contre la criminalité organisée",
-     "texte": "Les services de sécurité ont réussi à démanteler un important réseau criminel impliqué dans le trafic de drogues et de substances psychotropes. Cette opération s'est étendue à travers plusieurs wilayas du pays, marquant une victoire contre la criminalité.",
+     "titre": "Réseau criminel démantelé",
+     "texte": "Les services de sécurité ont réussi à démanteler un important réseau criminel spécialisé dans le trafic de drogues et de substances psychotropes. L'opération s'est étendue à plusieurs wilayas du pays.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.5,
+     "duree": 11.0,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "APS"
     },
     {
-     "titre": "Renforcement de la connectivité régionale",
-     "texte": "L'Algérie continue d'investir dans des projets structurants essentiels pour améliorer la connectivité régionale. Ces initiatives s'inscrivent dans les directives présidentielles visant à renforcer les infrastructures de communication et d'échanges.",
+     "titre": "Apple Watch et CarPlay",
+     "texte": "Une fonctionnalité de l'Apple Watch fonctionne parfaitement avec Apple CarPlay. Si vous utilisez l'écosystème Apple, cette option pourrait bien vous être utile dans votre véhicule.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.8,
+     "duree": 10.1,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "ChatGPT: les questions à éviter",
-     "texte": "L'intelligence artificielle comme ChatGPT peut être un outil puissant, mais il faut faire attention à ne pas aborder certains sujets sensibles. Il est important de connaître les limites et les risques potentiels de ces technologies.",
+     "titre": "Élections locales à Tizi Ouzou",
+     "texte": "Les élections municipales se déroulent dans le calme à Tizi Ouzou. La récolte des olives est en cours, et certains partis misent sur une mobilisation plus tardive dans la journée.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Vol Toulouse-Alger fait demi-tour",
-     "texte": "Un avion de la compagnie Transavia reliant Toulouse à Alger a dû faire demi-tour peu après son décollage. L'appareil a émis un signal d'urgence pour des raisons encore inconnues, provoquant le retour de l'avion à l'aéroport.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "WhatsApp teste les autocollants sonores",
-     "texte": "L'application de messagerie WhatsApp déploie une nouvelle fonctionnalité amusante en version bêta. Les utilisateurs pourront bientôt envoyer des autocollants sonores, ajoutant une dimension interactive et ludique aux conversations.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Violences numériques et femmes",
-     "texte": "Une étude révèle que cinquante-cinq pour cent des femmes redoutent les agressions physiques liées aux violences numériques. L'omniprésence du digital crée de nouvelles formes de harcèlement et de surveillance.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.5,
-     "pays": "DZ",
-     "source": "Algérie360 Tech"
-    },
-    {
-     "titre": "Scrutin décisif en Espagne",
-     "texte": "La gauche espagnole mise sur une forte mobilisation des femmes pour les élections à venir. L'enjeu est de taille, car ce scrutin pourrait avoir des répercussions bien au-delà des frontières espagnoles.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.8,
+     "duree": 9.7,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Nouveaux organismes pour la numérisation",
-     "texte": "Trois nouveaux organismes nationaux sont désormais placés sous la tutelle du Haut-commissariat à la numérisation. Leur création vise à consolider un système numérique intégré et à promouvoir l'économie numérique.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.3,
+     "titre": "Disques optiques vs durs",
+     "texte": "Comprendre la technologie passe par la distinction des termes. Quelle est la différence concrète entre un disque optique et un disque dur ? Cela va bien au-delà de l'orthographe.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 10.2,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Nouvelle destination européenne Air Algérie",
-     "texte": "La compagnie nationale Air Algérie s'apprête à élargir son réseau européen. Une nouvelle liaison aérienne devrait bientôt relier Alger à une ville importante située en Pologne.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 9.5,
+     "titre": "Questions à éviter avec ChatGPT",
+     "texte": "Si ChatGPT est un outil puissant, il faut savoir quoi ne pas lui demander. Évitez les sujets sensibles pour ne pas créer de problèmes inutiles.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 8.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Avion Transavia vers Alger",
+     "texte": "Un avion de la compagnie Transavia reliant Toulouse à Alger a dû faire demi-tour peu après son décollage. Un signal d'urgence a été émis pour des raisons non précisées.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 9.4,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "WhatsApp : autocollants sonores",
+     "texte": "WhatsApp teste une nouvelle fonctionnalité amusante : les autocollants sonores. Cette option, disponible en bêta publique, pourrait dynamiser vos conversations sur l'application de messagerie.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Violences numériques contre femmes",
+     "texte": "Les violences numériques prennent de l'ampleur. Selon Kaspersky, 55% des femmes craignent désormais des agressions physiques suite à des cyberharcèlements ou surveillances abusives.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 10.4,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Cyberattaque sur l'US Air Force",
-     "texte": "Une importante infiltration pirate a ciblé Cloud One, la plateforme cloud de l'US Air Force. Des données sensibles et des systèmes militaires ont été compromis lors de cette intrusion détectée récemment.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.3,
+     "titre": "Espagne : les femmes et la gauche",
+     "texte": "En Espagne, la gauche mise sur une mobilisation des femmes pour le prochain scrutin. L'objectif est de déjouer les pronostics face à la progression de certains partis.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 9.6,
      "pays": "DZ",
-     "source": "Algeria Tech"
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Centres de données sous tutelle",
+     "texte": "Trois nouveaux organismes dédiés aux centres de données et systèmes d'information sont désormais sous la tutelle du Haut-commissariat à la numérisation.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 7.3,
+     "pays": "DZ",
+     "source": "Algérie Éco"
     }
    ]
   },
