@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-11-27",
- "genere": "2026-11-27T20:53:53",
+ "date": "2026-11-28",
+ "genere": "2026-11-28T16:27:03",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-11-27T20:54:13",
+   "genere": "2026-11-28T16:27:29",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.9,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et actualités pour votre soirée."
+    "duree": 8.3,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech pour votre rendez-vous quotidien. Voici 10 informations tech et télécoms qui ont marqué l'actualité."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.4,
-    "texte": "C'était l'essentiel de l'actualité sur Algeria Tech. Bonne soirée."
+    "duree": 7.0,
+    "texte": "C'était votre flash info tech sur Algeria Tech. Retrouvez-nous demain pour une nouvelle série d'actualités."
    },
    "items": [
     {
-     "titre": "Réseau criminel démantelé",
-     "texte": "Vendredi dernier, les services de la Gendarmerie nationale ont réussi à démanteler un important réseau criminel. Activant dans le trafic de drogues et de substances psychotropes, il opérait à travers plusieurs wilayas du territoire national.",
+     "titre": "Lutte contre la criminalité organisée",
+     "texte": "Les services de sécurité ont réussi à démanteler un important réseau criminel impliqué dans le trafic de drogues et de substances psychotropes. Cette opération s'est étendue à travers plusieurs wilayas du pays, marquant une victoire contre la criminalité.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "APS"
-    },
-    {
-     "titre": "Renforcement de la connectivité régionale",
-     "texte": "L'Algérie continue d'avancer dans la concrétisation de projets structurants. Ces initiatives visent à renforcer la connectivité régionale, conformément aux directives présidentielles pour le développement du pays.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.5,
+     "duree": 13.5,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Charge USB, même PC éteint",
-     "texte": "Saviez-vous que le port USB de votre ordinateur peut charger votre téléphone, même lorsque le PC est éteint ? Une fonction 'Always On' cachée sur certains ports pourrait bien vous surprendre.",
+     "titre": "Renforcement de la connectivité régionale",
+     "texte": "L'Algérie continue d'investir dans des projets structurants essentiels pour améliorer la connectivité régionale. Ces initiatives s'inscrivent dans les directives présidentielles visant à renforcer les infrastructures de communication et d'échanges.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 12.8,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "ChatGPT: les questions à éviter",
+     "texte": "L'intelligence artificielle comme ChatGPT peut être un outil puissant, mais il faut faire attention à ne pas aborder certains sujets sensibles. Il est important de connaître les limites et les risques potentiels de ces technologies.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.5,
+     "duree": 12.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Trois nouveaux organismes pour la numérisation",
-     "texte": "Dans le cadre de la stratégie de numérisation du pays, l'Algérie se dote de trois nouveaux organismes publics. Leur création a été officialisée par décrets présidentiels, renforçant la tutelle du Haut-Commissariat à la numérisation.",
+     "titre": "Vol Toulouse-Alger fait demi-tour",
+     "texte": "Un avion de la compagnie Transavia reliant Toulouse à Alger a dû faire demi-tour peu après son décollage. L'appareil a émis un signal d'urgence pour des raisons encore inconnues, provoquant le retour de l'avion à l'aéroport.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Mise en garde sur jeux vidéo",
-     "texte": "Le ministère de la Solidarité nationale met en garde les parents contre les contenus violents et sexuels dans les jeux vidéo. Face à la multiplication de ces divertissements, la vigilance est de mise.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.9,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Saisie massive de stupéfiants",
-     "texte": "Un vaste réseau criminel spécialisé dans le trafic de stupéfiants a été démantelé. Les autorités ont saisi 160 kg de cocaïne, un million de pilules et procédé à 31 arrestations.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Hackers ciblent l'Armée de l'Air US",
-     "texte": "Des pirates informatiques auraient réussi à infiltrer les systèmes cloud de l'Armée de l'Air américaine. La faille aurait été découverte lors de récentes opérations de mise à niveau du système.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Lutte contre la criminalité organisée",
-     "texte": "La Gendarmerie nationale a mis un coup d'arrêt à un réseau criminel organisé et armé. Ce dernier était spécialisé dans le trafic de drogues et de substances psychotropes à travers plusieurs wilayas.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Réseau de blanchiment démantelé",
-     "texte": "Les autorités ont démantelé un réseau criminel organisé. Spécialisé dans le blanchiment d'argent et le trafic de drogues, il visait des transferts de devises vers les Émirats arabes unis.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.4,
+     "duree": 12.0,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Opération qualitative contre le trafic",
-     "texte": "Plus de 310 kg de drogue, dont 160 kg de cocaïne, ont été saisis. L'opération a permis l'arrestation de 31 individus et le démantèlement d'un réseau actif dans cinq wilayas.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.6,
+     "titre": "WhatsApp teste les autocollants sonores",
+     "texte": "L'application de messagerie WhatsApp déploie une nouvelle fonctionnalité amusante en version bêta. Les utilisateurs pourront bientôt envoyer des autocollants sonores, ajoutant une dimension interactive et ludique aux conversations.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.2,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Violences numériques et femmes",
+     "texte": "Une étude révèle que cinquante-cinq pour cent des femmes redoutent les agressions physiques liées aux violences numériques. L'omniprésence du digital crée de nouvelles formes de harcèlement et de surveillance.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 10.5,
+     "pays": "DZ",
+     "source": "Algérie360 Tech"
+    },
+    {
+     "titre": "Scrutin décisif en Espagne",
+     "texte": "La gauche espagnole mise sur une forte mobilisation des femmes pour les élections à venir. L'enjeu est de taille, car ce scrutin pourrait avoir des répercussions bien au-delà des frontières espagnoles.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Nouveaux organismes pour la numérisation",
+     "texte": "Trois nouveaux organismes nationaux sont désormais placés sous la tutelle du Haut-commissariat à la numérisation. Leur création vise à consolider un système numérique intégré et à promouvoir l'économie numérique.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Nouvelle destination européenne Air Algérie",
+     "texte": "La compagnie nationale Air Algérie s'apprête à élargir son réseau européen. Une nouvelle liaison aérienne devrait bientôt relier Alger à une ville importante située en Pologne.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 9.5,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Cyberattaque sur l'US Air Force",
+     "texte": "Une importante infiltration pirate a ciblé Cloud One, la plateforme cloud de l'US Air Force. Des données sensibles et des systèmes militaires ont été compromis lors de cette intrusion détectée récemment.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "Algeria Tech"
     }
    ]
   },
