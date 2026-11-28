@@ -258,7 +258,8 @@ def video_cloud_pour(red, jpg, ident):
         if not fond:
             log(f"vidéo cloud non produite ({pol['mode']}) : {pol['raison'][:120]}")
             return ""
-        return VC.fabriquer(ident, red["titre"], red.get("lead") or red.get("extrait", ""), jpg, RACINE, fond)
+        return VC.fabriquer(ident, red["titre"], red.get("lead") or red.get("extrait", ""), jpg, RACINE, fond,
+                            points=red.get("a_retenir") or [], categorie=str(red.get("categorie") or ""))
     except Exception as e:  # noqa: BLE001 — jamais bloquant
         log(f"vidéo cloud ignorée ({type(e).__name__}) : {str(e)[:120]}")
         return ""

@@ -558,7 +558,8 @@ def finaliser(ident, clip, sans_push):
     mode_repli = VC.mode_fond(job.get("video_mode", ""))
     if not avec_video and mode_repli and os.environ.get("VIDEO_REPLI", "1") == "1":
         os.environ["VIDEO_CLOUD"] = "1"
-        if VC.fabriquer(ident, g["titre"], g["lead"], (dossier / "image.jpg").read_bytes(), dossier / "repli", mode_repli):
+        if VC.fabriquer(ident, g["titre"], g["lead"], (dossier / "image.jpg").read_bytes(), dossier / "repli", mode_repli,
+                        points=[x.strip() for x in points_essentiels(g).split("|") if x.strip()], categorie=cat):
             clip = dossier / "repli" / "videos" / "articles" / f"{ident}.mp4"
             avec_video = video_repli = True
             log(f"vidéo de repli produite (mode {mode_repli}) : Flow n'a pas fourni de clip")
