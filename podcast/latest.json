@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-11-28",
- "genere": "2026-11-28T19:51:38",
+ "genere": "2026-11-28T23:08:29",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-11-28T19:52:00",
+   "genere": "2026-11-28T23:08:54",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.8,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Voici 10 informations pour rester connecté à l'actualité tech et télécoms."
+    "duree": 8.1,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici l'essentiel de l'actualité tech et télécoms algérienne avec dix informations clés."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.3,
-    "texte": "C'était l'essentiel de l'actualité tech. Merci de nous avoir suivis sur Algeria Tech."
+    "duree": 6.7,
+    "texte": "C'est tout pour ce soir sur Algeria Tech. Retrouvez-nous demain pour un nouveau résumé de l'actualité."
    },
    "items": [
     {
-     "titre": "Réseau criminel démantelé",
-     "texte": "Les services de sécurité ont réussi à démanteler un important réseau criminel spécialisé dans le trafic de drogues et de substances psychotropes. L'opération s'est étendue à plusieurs wilayas du pays.",
+     "titre": "Lutte contre le trafic de drogues",
+     "texte": "Les forces de sécurité ont réussi à démanteler un réseau criminel spécialisé dans le trafic de drogues et de substances psychotropes. Cette opération a couvert plusieurs wilayas et vise à sécuriser davantage le territoire national.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.0,
+     "duree": 12.6,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Apple Watch et CarPlay",
-     "texte": "Une fonctionnalité de l'Apple Watch fonctionne parfaitement avec Apple CarPlay. Si vous utilisez l'écosystème Apple, cette option pourrait bien vous être utile dans votre véhicule.",
+     "titre": "Scanner les produits par téléphone",
+     "texte": "Votre smartphone peut vous aider à identifier les produits en scannant simplement leur code-barres. Cette fonctionnalité simple offre une mine d'informations sur les articles que vous manipulez au quotidien.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.1,
+     "duree": 10.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Élections locales à Tizi Ouzou",
-     "texte": "Les élections municipales se déroulent dans le calme à Tizi Ouzou. La récolte des olives est en cours, et certains partis misent sur une mobilisation plus tardive dans la journée.",
+     "titre": "Souveraineté numérique renforcée",
+     "texte": "L'Algérie franchit une étape majeure vers sa souveraineté numérique avec la publication de trois décrets. Une autorité nationale de certification électronique et deux agences dédiées voient le jour pour sécuriser les données.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 9.7,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Disques optiques vs durs",
-     "texte": "Comprendre la technologie passe par la distinction des termes. Quelle est la différence concrète entre un disque optique et un disque dur ? Cela va bien au-delà de l'orthographe.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Questions à éviter avec ChatGPT",
-     "texte": "Si ChatGPT est un outil puissant, il faut savoir quoi ne pas lui demander. Évitez les sujets sensibles pour ne pas créer de problèmes inutiles.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 8.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Avion Transavia vers Alger",
-     "texte": "Un avion de la compagnie Transavia reliant Toulouse à Alger a dû faire demi-tour peu après son décollage. Un signal d'urgence a été émis pour des raisons non précisées.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 9.4,
+     "duree": 11.7,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "WhatsApp : autocollants sonores",
-     "texte": "WhatsApp teste une nouvelle fonctionnalité amusante : les autocollants sonores. Cette option, disponible en bêta publique, pourrait dynamiser vos conversations sur l'application de messagerie.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.0,
+     "titre": "Changement espéré à Rouiba",
+     "texte": "À Rouiba, les électeurs expriment une forte volonté de changement axée sur l'amélioration concrète du cadre de vie. Les citoyens, notamment les jeunes, placent leur espoir dans les élus locaux pour transformer leur commune.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.2,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "Violences numériques contre femmes",
-     "texte": "Les violences numériques prennent de l'ampleur. Selon Kaspersky, 55% des femmes craignent désormais des agressions physiques suite à des cyberharcèlements ou surveillances abusives.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Espagne : les femmes et la gauche",
-     "texte": "En Espagne, la gauche mise sur une mobilisation des femmes pour le prochain scrutin. L'objectif est de déjouer les pronostics face à la progression de certains partis.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 9.6,
+     "titre": "Béjaïa: espoir et liens familiaux",
+     "texte": "À Melbou, près de Béjaïa, les élections locales mobilisent les habitants. Au-delà du vote, les retrouvailles et l'importance des liens familiaux marquent ce scrutin, porteur d'attentes pour l'après-Hirak.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.5,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Centres de données sous tutelle",
-     "texte": "Trois nouveaux organismes dédiés aux centres de données et systèmes d'information sont désormais sous la tutelle du Haut-commissariat à la numérisation.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 7.3,
+     "titre": "Apple Watch et CarPlay connectés",
+     "texte": "Une fonctionnalité pratique de l'Apple Watch fonctionne désormais sans souci avec Apple CarPlay. Pour les adeptes de l'écosystème Apple, cette intégration améliore l'expérience de conduite et de navigation.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.4,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Tizi Ouzou : olives et élections",
+     "texte": "À Tizi Ouzou, les élections municipales se déroulent dans le calme, coïncidant avec la récolte des olives. Les partis misent sur une forte participation en fin de journée, malgré des signalements d'irrégularités.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 12.3,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Vote prolongé pour les élections",
+     "texte": "Face à une forte demande, l'Autorité nationale indépendante des élections a décidé de prolonger le vote jusqu'à 20 heures. Cette mesure permet à davantage de citoyens d'accomplir leur devoir civique aujourd'hui.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Free: panne résolue dans les Yvelines",
+     "texte": "Free annonce la résolution imminente de sa panne majeure dans les Yvelines. La fibre et les réseaux mobiles devraient être rétablis avant minuit, suite à un incident lié à un chantier du métro.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 10.4,
+     "pays": "INT",
+     "source": "Clubic"
+    },
+    {
+     "titre": "Oura Ring 5 en promotion",
+     "texte": "Une bonne nouvelle pour les amateurs de technologie : l'Oura Ring 5 est proposé avec une réduction de cent dollars pendant le Black Friday et la Cyber Week. Une occasion rare d'acquérir un nouvel appareil high-tech à prix réduit.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 11.6,
+     "pays": "INT",
+     "source": "Wired"
     }
    ]
   },
