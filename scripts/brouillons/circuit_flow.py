@@ -757,6 +757,40 @@ def deposer(ident, sortie, titre, avec_video, slot=None):
         subprocess.run(["git", "worktree", "prune"], cwd=RACINE, capture_output=True)
 
 
+def suite_apres_rejet(ident_rejete, erreur, essais=3):
+    """Le brouillon choisi est refusé à la finalisation (doublon, hors périmètre, rédaction IA insuffisante) : sans suite, le créneau est
+    perdu (28/11 : « Android 14 Google TV » refusé comme doublon de STREAM, aucun article au créneau du soir). On choisit alors l'info
+    suivante et on finalise sans Flow (vidéo de repli titre + voix off), jusqu'à `essais` fois. True si un brouillon est déposé."""
+    slot = next((x.get("slot") for x in historique() if x.get("ident") == ident_rejete), None)
+    if not slot:
+        return False
+    os.environ["CIRCUIT_SUITE"] = "1"   # pas de récursion
+    log(f"suite automatique du créneau « {slot} » après rejet ({str(erreur)[:110]})")
+    for n in range(essais):
+        try:
+            if choisir(slot) != 0:
+                log("  plus aucune info exploitable pour ce créneau")
+                return False
+        except Exception as e:  # noqa: BLE001
+            log(f"  choix suivant impossible ({type(e).__name__}) : {str(e)[:100]}")
+            return False
+        nouveau = next((x["ident"] for x in reversed(historique()) if x.get("slot") == slot and x.get("etat") == "prepare"), None)
+        if not nouveau:
+            return False
+        try:
+            if finaliser(nouveau, "none", False) == 0:
+                log(f"  suite réussie (essai {n + 1}/{essais}) : {nouveau}")
+                return True
+        except Exception as e:  # noqa: BLE001
+            log(f"  rejet {n + 1}/{essais} : {type(e).__name__} {str(e)[:110]}")
+            h = historique()
+            for x in h:
+                if x.get("ident") == nouveau:
+                    x["etat"] = "echec"
+            sauver_historique(h)
+    return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -784,6 +818,8 @@ def main():
                 x["etat"] = "echec"
         sauver_historique(h)
         if a.cmd == "finaliser" and not getattr(a, "sans_push", False):
+            if not os.environ.get("CIRCUIT_SUITE") and suite_apres_rejet(a.ident, e):
+                return 0
             if str(e).startswith(("doublon", "hors périmètre")):
                 notifier("Circuit : article écarté (rien publié)", str(e)[:230], tags="no_entry_sign", clic=SITE)
             else:
