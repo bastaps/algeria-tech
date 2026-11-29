@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-11-29",
- "genere": "2026-11-29T20:10:08",
+ "genere": "2026-11-29T23:08:40",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-11-29T20:10:31",
+   "genere": "2026-11-29T23:09:07",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.4,
-    "texte": "Bonsoir à tous et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour vous tenir informés."
+    "duree": 7.2,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez tout de suite dix informations brûlantes de l'actualité tech."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.4,
-    "texte": "C'était l'essentiel de l'actualité tech. Restez connectés sur Algeria Tech pour plus d'infos."
+    "duree": 5.2,
+    "texte": "C'était votre bulletin Algeria Tech. Excellente soirée à tous."
    },
    "items": [
     {
-     "titre": "Régularisation fiscale : pas de contrôle jusqu'en 2030",
-     "texte": "La Direction générale des impôts annonce que les contribuables ayant adhéré au dispositif exceptionnel de régularisation fiscale volontaire sont dispensés de contrôles. Cette exemption s'appliquera durant quatre années consécutives, de 2027 à 2030.",
+     "titre": "Lingettes alcoolisées : attention aux écrans",
+     "texte": "Utiliser des lingettes alcoolisées pour nettoyer votre écran d'ordinateur portable peut s'avérer risqué. Les fabricants déconseillent cette pratique qui pourrait endommager les surfaces. Privilégiez un chiffon microfibre propre et sec pour un entretien sûr.",
      "mp3": "/podcast/fr/01.mp3",
      "duree": 14.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "MacBook : gérer les espaces Bureau",
+     "texte": "Vos espaces Bureau sur MacBook se réorganisent sans cesse ? Il est possible de désactiver un paramètre de Mission Control pour stabiliser ces bureaux virtuels. Cela vous aidera à mieux organiser vos applications et fenêtres ouvertes.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 13.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Régularisation fiscale : exemption jusqu'en 2030",
+     "texte": "Les souscripteurs à la régularisation fiscale volontaire bénéficient d'une dispense de contrôle fiscal. Cette exemption s'appliquera de 2027 à 2030, offrant une période de quatre ans sans vérification pour ces contribuables.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 13.1,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Oran fait sa promotion en 45 vidéos",
-     "texte": "La ville d'Oran, surnommée la mariée de la Méditerranée, se dévoile à travers un concours de vidéos promotionnelles. Pas moins de 45 créations ont été déposées, mettant en avant la capitale de l'Ouest algérien.",
-     "mp3": "/podcast/fr/02.mp3",
+     "titre": "Oran : concours vidéo et lauréat",
+     "texte": "Pour promouvoir le tourisme à Oran, quarante-cinq vidéos ont été soumises. Le concours de la meilleure vidéo promotionnelle de la \"mariée de la Méditerranée\" touche à sa fin. Le lauréat sera connu demain.",
+     "mp3": "/podcast/fr/04.mp3",
      "duree": 12.1,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Alternatives à Whoop pour le suivi santé",
-     "texte": "Si l'abonnement Whoop vous semble trop cher, d'autres options existent pour suivre vos données de forme. Plusieurs wearables proposent des suivis santé performants sans le modèle économique de Whoop.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Mobilis offre 6 000 MU sur son application",
-     "texte": "Mobilis encourage la digitalisation de ses services en offrant 6 000 MU aux nouveaux utilisateurs de son application MobilisCare. Une récompense de bienvenue pour encourager le téléchargement et l'utilisation.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.6,
-     "pays": "DZ",
-     "source": "NTIC.dz"
-    },
-    {
-     "titre": "Huawei jugé coupable de vol de secrets commerciaux",
-     "texte": "Un jury américain a déclaré Huawei coupable de fraude bancaire et de complot pour vol de secrets commerciaux. Cette décision pourrait entraîner des amendes se chiffrant en milliards de dollars pour le géant chinois.",
+     "titre": "Alternatives au bracelet Whoop",
+     "texte": "Vous trouvez l'abonnement Whoop trop cher pour suivre votre forme ? Il existe plusieurs alternatives efficaces pour surveiller vos données de santé. Ces options offrent un suivi complet sans le coût mensuel.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.0,
+     "duree": 11.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Cyberattaques par IA dans l'éducation",
-     "texte": "Kaspersky révèle que des cyberattaques sophistiquées, pilotées par intelligence artificielle, ont ciblé des établissements d'enseignement en Amérique latine et en Afrique. L'IA est utilisée pour faciliter les opérations malveillantes.",
+     "titre": "La tech s'invite sur le corps",
+     "texte": "Des startups repoussent les limites de la technologie portable. L'objectif est de rapprocher l'électronique du corps humain, avec des lentilles de contact intelligentes ou des pansements connectés.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.7,
-     "pays": "DZ",
-     "source": "Algérie Éco"
+     "duree": 10.2,
+     "pays": "INT",
+     "source": "TechCrunch"
     },
     {
-     "titre": "Tebboune demande l'application des résolutions ONU",
-     "texte": "Le président Tebboune a interpellé les Nations unies sur le manque d'application des résolutions concernant la Palestine. Il souhaite que le soutien affiché se traduise par une action internationale concrète.",
+     "titre": "Bons plans iPad pour le Black Friday",
+     "texte": "Profitez des dernières offres pour le Black Friday sur les iPad. Jusqu'à cent dollars de réduction sont disponibles, y compris sur le dernier iPad Mini. Ne manquez pas ces promotions.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.9,
-     "pays": "DZ",
-     "source": "Algérie360"
+     "duree": 11.1,
+     "pays": "INT",
+     "source": "Wired"
     },
     {
-     "titre": "Appel à une action internationale pour la Palestine",
-     "texte": "Le président Tebboune a lancé un appel à une action internationale sérieuse pour mettre fin aux souffrances du peuple palestinien. Il demande à l'ONU d'assumer sa responsabilité dans l'application des résolutions.",
+     "titre": "IA et enregistrements secrets : non",
+     "texte": "L'intelligence artificielle ne doit pas être utilisée pour enregistrer secrètement vos rendez-vous amoureux. Un gestionnaire de fonds a été pris dans cette démarche, soulignant les dérives potentielles de la technologie.",
      "mp3": "/podcast/fr/08.mp3",
      "duree": 11.2,
-     "pays": "DZ",
-     "source": "Crésus"
+     "pays": "INT",
+     "source": "TechCrunch"
     },
     {
-     "titre": "Kaspersky détaille les cyberattaques IA",
-     "texte": "Les experts de Kaspersky Threat Research ont révélé le mode opératoire de cyberattaques récentes. Des établissements d'enseignement en Afrique et Amérique latine ont été ciblés, avec une exploitation de l'intelligence artificielle par les attaquants.",
+     "titre": "Samsung : robot humanoïde au CES 2027",
+     "texte": "Samsung dévoilera son premier robot humanoïde au CES 2027, axé sur ses propres usines. Sa main, inspirée des Galaxy Z Fold, pourrait être sa grande innovation face à la concurrence.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "Algeria Tech"
-    },
-    {
-     "titre": "Test du casque audio Technics EAH-A1000",
-     "texte": "Le casque Technics EAH-A1000, à 449 euros, offre une excellente fidélité audio avec des voix naturelles et une autonomie de plus de 45 heures. Il intègre une entrée audio USB-C.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.5,
+     "duree": 12.2,
      "pays": "INT",
      "source": "Frandroid"
+    },
+    {
+     "titre": "Framasoft : « Réensauvager Internet »",
+     "texte": "L'association Framasoft lance un appel pour « réensauvager Internet ». D'ici trois ans, elle proposera des outils pour consulter, publier et relier, incluant une suite logicielle et une application mobile.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 12.5,
+     "pays": "INT",
+     "source": "ZDNet FR"
     }
    ]
   },
