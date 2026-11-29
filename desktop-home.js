@@ -108,7 +108,19 @@
     var c = navigator.connection || {};
     return !(window.matchMedia('(prefers-reduced-motion: reduce)').matches || c.saveData || /(slow-)?2g/.test(c.effectiveType || ''));
   }
-  function lire(v) { v.loop = true; v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  // Vidéo de repli (montage titre + voix off, plus de 15 s, titre déjà dans l'image) : jamais lue en boucle dans une carte, sinon le titre
+  // s'affiche deux fois. Les clips Flow (8 à 10 s) restent lus. On garde l'affiche (photo de l'article) et le bouton lecture.
+  function repliVideo(v) {
+    var ar = document.createElement('span'); ar.className = 'dh-play'; ar.textContent = '▶';
+    v.pause(); v.removeAttribute('autoplay'); v.removeAttribute('data-dhv'); v.loop = false; v.controls = false; v.preload = 'none';
+    if (v.parentNode) v.parentNode.insertBefore(ar, v.nextSibling);
+  }
+  function lire(v) {
+    if (v.dataset.dhlong) return;
+    if (v.readyState < 1) { v.addEventListener('loadedmetadata', function () { lire(v); }, { once: true }); return; }
+    if (v.duration > 15) { v.dataset.dhlong = '1'; repliVideo(v); return; }
+    v.loop = true; v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {});
+  }
   function vids(scope) {
     var list = (scope || document).querySelectorAll('video[data-dhv]');
     if (!list.length || !vidsActives()) return;
