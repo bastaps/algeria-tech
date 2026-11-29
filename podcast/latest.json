@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-11-29",
- "genere": "2026-11-29T16:27:53",
+ "genere": "2026-11-29T20:10:08",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-11-29T16:28:20",
+   "genere": "2026-11-29T20:10:31",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.3,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici dix informations qui ont marqué la semaine."
+    "duree": 7.4,
+    "texte": "Bonsoir à tous et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour vous tenir informés."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.7,
-    "texte": "C'était l'essentiel de l'actualité tech et télécoms. Retrouvez-nous bientôt pour un nouveau tour d'horizon."
+    "duree": 6.4,
+    "texte": "C'était l'essentiel de l'actualité tech. Restez connectés sur Algeria Tech pour plus d'infos."
    },
    "items": [
     {
-     "titre": "Réseau criminel démantelé",
-     "texte": "Un important réseau criminel spécialisé dans le trafic de drogues et de substances psychotropes a été démantelé. Les opérations ont couvert plusieurs wilayas, marquant une victoire pour les forces de sécurité dans la lutte contre ces fléaux.",
+     "titre": "Régularisation fiscale : pas de contrôle jusqu'en 2030",
+     "texte": "La Direction générale des impôts annonce que les contribuables ayant adhéré au dispositif exceptionnel de régularisation fiscale volontaire sont dispensés de contrôles. Cette exemption s'appliquera durant quatre années consécutives, de 2027 à 2030.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "APS"
-    },
-    {
-     "titre": "Huawei reconnu coupable",
-     "texte": "Un jury américain a reconnu le géant technologique Huawei coupable de complot pour vol de secrets commerciaux et de fraude bancaire. Cette décision pourrait entraîner des pénalités financières considérables pour l'entreprise.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Cyberattaques pilotées par IA",
-     "texte": "Kaspersky révèle des cyberattaques ciblées sur des établissements d'enseignement en Afrique et en Amérique latine. Les cybercriminels utiliseraient l'intelligence artificielle pour mener leurs opérations au sein des réseaux compromis.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.9,
+     "duree": 14.3,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Tebboune interpelle l'ONU",
-     "texte": "Le président Tebboune a appelé l'ONU à une action concrète pour la Palestine. Il souhaite que le soutien affiché se traduise par des mesures internationales efficaces, allant au-delà des déclarations.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.0,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Action internationale pour la Palestine",
-     "texte": "Le président de la République, Abdelmadjid Tebboune, a réclamé une action internationale sérieuse pour mettre fin aux souffrances palestiniennes. Il appelle l'ONU à assumer la responsabilité de l'application des résolutions.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.5,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Imane Khelif se confie",
-     "texte": "La boxeuse algérienne Imane Khelif est revenue sur les attaques qu'elle a subies durant et après les Jeux Olympiques de Paris. Elle a exprimé la difficulté de traverser cette période intense.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.1,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Changement Smart Lock Android",
-     "texte": "La fonctionnalité Smart Lock d'Android a récemment changé de nom, suscitant des interrogations chez les utilisateurs. Ce changement intervient alors que de nouvelles mises à jour sont déployées.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Peaux de vache vendues au Maroc",
-     "texte": "Face à la hausse des prix de la viande, des images montrent la vente de peaux de vache dans des boucheries au Maroc. Cette situation traduit les difficultés économiques de certains ménages.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.1,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Souveraineté numérique algérienne",
-     "texte": "L'Algérie renforce sa souveraineté numérique avec la création d'une autorité de certification et deux agences. Ces nouvelles structures visent à développer les capacités nationales et réduire la dépendance technologique.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.8,
+     "titre": "Oran fait sa promotion en 45 vidéos",
+     "texte": "La ville d'Oran, surnommée la mariée de la Méditerranée, se dévoile à travers un concours de vidéos promotionnelles. Pas moins de 45 créations ont été déposées, mettant en avant la capitale de l'Ouest algérien.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 12.1,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Mobilisation contre la drogue",
-     "texte": "Au-delà des saisies record de drogues et psychotropes, l'Algérie souligne l'urgence d'une mobilisation nationale. Les chiffres impressionnants des arrestations et saisies montrent l'ampleur du défi sécuritaire.",
-     "mp3": "/podcast/fr/10.mp3",
+     "titre": "Alternatives à Whoop pour le suivi santé",
+     "texte": "Si l'abonnement Whoop vous semble trop cher, d'autres options existent pour suivre vos données de forme. Plusieurs wearables proposent des suivis santé performants sans le modèle économique de Whoop.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 10.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Mobilis offre 6 000 MU sur son application",
+     "texte": "Mobilis encourage la digitalisation de ses services en offrant 6 000 MU aux nouveaux utilisateurs de son application MobilisCare. Une récompense de bienvenue pour encourager le téléchargement et l'utilisation.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.6,
+     "pays": "DZ",
+     "source": "NTIC.dz"
+    },
+    {
+     "titre": "Huawei jugé coupable de vol de secrets commerciaux",
+     "texte": "Un jury américain a déclaré Huawei coupable de fraude bancaire et de complot pour vol de secrets commerciaux. Cette décision pourrait entraîner des amendes se chiffrant en milliards de dollars pour le géant chinois.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Cyberattaques par IA dans l'éducation",
+     "texte": "Kaspersky révèle que des cyberattaques sophistiquées, pilotées par intelligence artificielle, ont ciblé des établissements d'enseignement en Amérique latine et en Afrique. L'IA est utilisée pour faciliter les opérations malveillantes.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Tebboune demande l'application des résolutions ONU",
+     "texte": "Le président Tebboune a interpellé les Nations unies sur le manque d'application des résolutions concernant la Palestine. Il souhaite que le soutien affiché se traduise par une action internationale concrète.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.9,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Appel à une action internationale pour la Palestine",
+     "texte": "Le président Tebboune a lancé un appel à une action internationale sérieuse pour mettre fin aux souffrances du peuple palestinien. Il demande à l'ONU d'assumer sa responsabilité dans l'application des résolutions.",
+     "mp3": "/podcast/fr/08.mp3",
      "duree": 11.2,
      "pays": "DZ",
      "source": "Crésus"
+    },
+    {
+     "titre": "Kaspersky détaille les cyberattaques IA",
+     "texte": "Les experts de Kaspersky Threat Research ont révélé le mode opératoire de cyberattaques récentes. Des établissements d'enseignement en Afrique et Amérique latine ont été ciblés, avec une exploitation de l'intelligence artificielle par les attaquants.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "Algeria Tech"
+    },
+    {
+     "titre": "Test du casque audio Technics EAH-A1000",
+     "texte": "Le casque Technics EAH-A1000, à 449 euros, offre une excellente fidélité audio avec des voix naturelles et une autonomie de plus de 45 heures. Il intègre une entrée audio USB-C.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 11.5,
+     "pays": "INT",
+     "source": "Frandroid"
     }
    ]
   },
