@@ -5,6 +5,9 @@ v2 (2026-11-28) — rendu motion design, image par image (Pillow) envoyé à ffm
   2. scène principale : photo en travelling lent, titre animé    5. conclusion « Lisez l'article complet sur algeriatechnews.com »
      (bandeau qui glisse), puis chapô sous-titré mot à mot      + bandeau de marque, catégorie, barre de progression, fondus enchaînés.
   3. voix off française gratuite (edge-tts, sinon gTTS), une prise par segment ; sous-titres calés sur les mots (WordBoundary).
+v3 : si HF_TOKEN est défini, le fond n'est plus une photo fixe mais un VRAI clip généré par IA (LTX-Video, espace Hugging Face gratuit,
+image → vidéo avec mouvement de caméra réel ; texte → vidéo sans personne pour les photos de personnes). Repli automatique sur la
+photo en travelling si l'espace est saturé, hors quota ou injoignable.
 Photo de personnes réelles : jamais animée (mode « fond » : décor aux couleurs du site). Actif seulement si VIDEO_CLOUD=1 ;
 toute erreur renvoie "" et le brouillon part sans vidéo. Dépendances : ffmpeg, Pillow, edge-tts ou gTTS. Sortie < 8 Mo (limite Cloudflare 25 Mo).
 """
@@ -17,12 +20,15 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 L, H, FPS = 1280, 720, 25
 VOIX = "fr-FR-DeniseNeural"
+HF_ESPACE = "Lightricks/ltx-video-distilled"
+NEGATIF = "worst quality, inconsistent motion, blurry, jittery, distorted, text, watermark, logo, subtitles, people, faces"
 OV = 0.45            # durée des fondus enchaînés entre scènes (s)
 OR, OR_CLAIR, MARRON, MARRON_SOMBRE = (205, 152, 72), (232, 190, 120), (58, 34, 18), (24, 14, 8)
 GRAS = ("C:/Windows/Fonts/arialbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
@@ -146,6 +152,84 @@ def _couvrir(jpg_bytes):
         nh = int(w / cible)
         im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
     return im.resize((1600, 900), Image.LANCZOS)
+
+
+# ── Clip généré par IA (fond animé) ─────────────────────────────────────────
+def _prompt_scene(titre, lead):
+    """Phrase anglaise décrivant un décor SANS personne illustrant l'article (texte → vidéo). Repli générique si l'IA est indisponible."""
+    defaut = ("Slow cinematic shots of modern digital infrastructure, glowing fiber optic cables, a data center corridor with server racks, "
+              "abstract data visualization on screens, realistic, high quality, no people")
+    try:
+        from redaction import appeler_gemini
+        question = ("Write ONE English sentence (max 35 words) describing a realistic cinematic b-roll video scene that illustrates this "
+                    "news, with absolutely NO people, faces or silhouettes (places, objects, infrastructure, screens, landscapes), "
+                    "including a slow camera movement. News: « " + str(titre)[:200] + " » — " + str(lead)[:300] +
+                    '\nReply ONLY with JSON: {"prompt": "..."}')
+        rep_ia = appeler_gemini(question, temperature=0.5)
+        p = str(rep_ia.get("prompt") or "").strip() if isinstance(rep_ia, dict) else ""
+        return (p + ", realistic, high quality, no people") if len(p) > 20 else defaut
+    except Exception:  # noqa: BLE001
+        return defaut
+
+
+def _jeton_hf():
+    """HF_TOKEN : variable d'environnement (GitHub Actions) ou fichier .env du projet (PC)."""
+    t = os.environ.get("HF_TOKEN", "").strip()
+    if t:
+        return t
+    try:
+        for ligne in (Path(__file__).resolve().parents[2] / ".env").read_text(encoding="utf-8").splitlines():
+            if ligne.startswith("HF_TOKEN="):
+                return ligne.split("=", 1)[1].strip().strip('"').strip("'")
+    except OSError:
+        pass
+    return ""
+
+
+def _clip_ia(mode, jpg_bytes, titre, lead, tmp):
+    """Chemin d'un mp4 (≈ 4 s) généré par LTX-Video sur Hugging Face (gratuit, ZeroGPU), ou None. Jamais bloquant."""
+    token = _jeton_hf()
+    if not token or os.environ.get("VIDEO_IA", "1") != "1":
+        return None
+    try:
+        from gradio_client import Client, handle_file
+    except ImportError:
+        log("gradio_client absent : fond en photo")
+        return None
+    prompt_image = "Slow cinematic camera movement, natural subtle motion, realistic, high quality"
+    for essai in range(2):
+        try:
+            c = Client(HF_ESPACE, token=token, verbose=False)
+            args = dict(negative_prompt=NEGATIF, input_video_filepath=None, height_ui=512, width_ui=704, duration_ui=4, ui_frames_to_use=9,
+                        seed_ui=int.from_bytes(os.urandom(2), "big"), randomize_seed=True, ui_guidance_scale=1, improve_texture_flag=True)
+            if mode == "fond":
+                job = c.submit(prompt=_prompt_scene(titre, lead), input_image_filepath=None, mode="text-to-video",
+                               api_name="/text_to_video", **args)
+            else:
+                (tmp / "ia_entree.jpg").write_bytes(jpg_bytes)
+                job = c.submit(prompt=prompt_image, input_image_filepath=handle_file(str(tmp / "ia_entree.jpg")), mode="image-to-video",
+                               api_name="/image_to_video", **args)
+            res = job.result(timeout=240)
+            v = res[0]["video"] if isinstance(res[0], dict) else res[0]
+            if v and Path(v).exists() and Path(v).stat().st_size > 20000:
+                log(f"clip IA reçu (LTX-Video, {'texte' if mode == 'fond' else 'image'} → vidéo)")
+                return Path(v)
+        except Exception as e:  # noqa: BLE001 — quota, file d'attente, espace endormi…
+            log(f"clip IA indisponible (essai {essai + 1}/2) : {type(e).__name__} {str(e)[:140]}")
+            if essai == 0:
+                time.sleep(20)
+    return None
+
+
+def _images_du_clip(mp4):
+    """Images du clip (recadré 16:9, 1280×720, un peu affûté) : liste de PIL.Image."""
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(mp4), "-vf",
+                        f"fps=24,crop=iw:iw*9/16,scale={L}:{H}:flags=lanczos,unsharp=5:5:0.7", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                       capture_output=True, timeout=120)
+    n = len(r.stdout) // (L * H * 3)
+    if r.returncode or n < 12:
+        raise RuntimeError("clip IA illisible")
+    return [Image.frombytes("RGB", (L, H), r.stdout[i * L * H * 3:(i + 1) * L * H * 3]) for i in range(n)]
 
 
 # ── Voix et sous-titres ─────────────────────────────────────────────────────
@@ -301,8 +385,9 @@ def _construire(titre, lead, points, categorie, mode, jpg_bytes, tmp):
 
 
 class _Rendu:
-    def __init__(self, titre, categorie, mode, jpg_bytes, scenes, total):
+    def __init__(self, titre, categorie, mode, jpg_bytes, scenes, total, clip=None):
         self.titre, self.categorie, self.mode, self.scenes, self.total = titre, categorie, mode, scenes, total
+        self.clip = clip                                   # images du clip IA (fond animé) ou None
         self.fond = _degrade()
         self.grande = _couvrir(jpg_bytes) if mode in ("image", "image_seule") and jpg_bytes else None
         self.flou = None
@@ -353,7 +438,25 @@ class _Rendu:
         d.rectangle([0, H - 7, L, H], fill=(20, 12, 6))
         d.rectangle([0, H - 7, int(L * min(1.0, t_global / self.total)), H], fill=OR)
 
+    def _image_clip(self, t, decalage=0.0):
+        """Image du clip IA au temps t : va-et-vient lent (0,65×) avec fondu entre images voisines (ralenti fluide)."""
+        n = len(self.clip)
+        pos = (t * 24 * 0.65 + decalage * n) % (2 * (n - 1))
+        if pos >= n - 1:
+            pos = 2 * (n - 1) - pos
+        i = int(pos)
+        a, b = self.clip[i], self.clip[min(i + 1, n - 1)]
+        return a if pos - i < 0.05 else Image.blend(a, b, pos - i)
+
     def _arriere_plan(self, t, duree, flou=False, sens=1, depart=(0.5, 0.5)):
+        if self.clip is not None:
+            img = self._image_clip(t, 0.0 if not flou else (0.35 if sens > 0 else 0.7))
+            if flou:
+                img = Image.blend(img.resize((320, 180), Image.BILINEAR).filter(ImageFilter.GaussianBlur(3)).resize((L, H), Image.BILINEAR),
+                                  Image.new("RGB", (L, H), MARRON_SOMBRE), 0.5)
+            elif self.mode == "fond":                    # titre posé directement sur le clip : on assombrit pour la lisibilité
+                img = Image.blend(img, Image.new("RGB", (L, H), MARRON_SOMBRE), 0.38)
+            return img
         if self.grande is None:
             return _decor_marque(self.fond, t)
         return _photo_kb(self.flou if flou else self.grande, t, duree, sens, depart)
@@ -476,7 +579,15 @@ def fabriquer(ident, titre, lead, jpg_bytes, racine, mode="image", points=None, 
             if not 12 <= total <= 110:
                 log(f"durée inattendue ({total:.0f} s) : pas de vidéo")
                 return ""
-            rendu = _Rendu(titre, categorie, mode, jpg_bytes, scenes, total)
+            clip = None
+            if mode != "image_seule":                       # photo qui porte déjà du texte : jamais animée par l'IA (texte déformé)
+                mp4 = _clip_ia(mode, jpg_bytes, titre, lead, t)
+                if mp4:
+                    try:
+                        clip = _images_du_clip(mp4)
+                    except Exception as e:  # noqa: BLE001
+                        log(f"clip IA inutilisable ({type(e).__name__}) : fond en photo")
+            rendu = _Rendu(titre, categorie, mode, jpg_bytes, scenes, total, clip)
             sortie = racine / "videos" / "articles" / f"{ident}.mp4"
             sortie.parent.mkdir(parents=True, exist_ok=True)
             n = int(total * FPS)
@@ -496,7 +607,8 @@ def fabriquer(ident, titre, lead, jpg_bytes, racine, mode="image", points=None, 
                 log(f"vidéo trop lourde ({sortie.stat().st_size / 1e6:.1f} Mo) : écartée")
                 sortie.unlink(missing_ok=True)
                 return ""
-            log(f"vidéo prête : {sortie.name} — {sortie.stat().st_size / 1e6:.1f} Mo, {total:.0f} s, {len(scenes)} scènes")
+            log(f"vidéo prête : {sortie.name} — {sortie.stat().st_size / 1e6:.1f} Mo, {total:.0f} s, {len(scenes)} scènes, "
+                f"fond {'IA animé' if clip else 'photo'}")
             return f"/videos/articles/{ident}.mp4"
     except Exception as e:  # noqa: BLE001 — jamais bloquant pour le circuit
         log(f"vidéo cloud impossible ({type(e).__name__}) : {str(e)[:160]}")
