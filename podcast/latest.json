@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-11-28",
- "genere": "2026-11-28T23:08:29",
+ "date": "2026-11-29",
+ "genere": "2026-11-29T16:27:53",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-11-28T23:08:54",
+   "genere": "2026-11-29T16:28:20",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.1,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici l'essentiel de l'actualité tech et télécoms algérienne avec dix informations clés."
+    "duree": 6.3,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici dix informations qui ont marqué la semaine."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
     "duree": 6.7,
-    "texte": "C'est tout pour ce soir sur Algeria Tech. Retrouvez-nous demain pour un nouveau résumé de l'actualité."
+    "texte": "C'était l'essentiel de l'actualité tech et télécoms. Retrouvez-nous bientôt pour un nouveau tour d'horizon."
    },
    "items": [
     {
-     "titre": "Lutte contre le trafic de drogues",
-     "texte": "Les forces de sécurité ont réussi à démanteler un réseau criminel spécialisé dans le trafic de drogues et de substances psychotropes. Cette opération a couvert plusieurs wilayas et vise à sécuriser davantage le territoire national.",
+     "titre": "Réseau criminel démantelé",
+     "texte": "Un important réseau criminel spécialisé dans le trafic de drogues et de substances psychotropes a été démantelé. Les opérations ont couvert plusieurs wilayas, marquant une victoire pour les forces de sécurité dans la lutte contre ces fléaux.",
      "mp3": "/podcast/fr/01.mp3",
      "duree": 12.6,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Scanner les produits par téléphone",
-     "texte": "Votre smartphone peut vous aider à identifier les produits en scannant simplement leur code-barres. Cette fonctionnalité simple offre une mine d'informations sur les articles que vous manipulez au quotidien.",
+     "titre": "Huawei reconnu coupable",
+     "texte": "Un jury américain a reconnu le géant technologique Huawei coupable de complot pour vol de secrets commerciaux et de fraude bancaire. Cette décision pourrait entraîner des pénalités financières considérables pour l'entreprise.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.4,
+     "duree": 12.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Souveraineté numérique renforcée",
-     "texte": "L'Algérie franchit une étape majeure vers sa souveraineté numérique avec la publication de trois décrets. Une autorité nationale de certification électronique et deux agences dédiées voient le jour pour sécuriser les données.",
+     "titre": "Cyberattaques pilotées par IA",
+     "texte": "Kaspersky révèle des cyberattaques ciblées sur des établissements d'enseignement en Afrique et en Amérique latine. Les cybercriminels utiliseraient l'intelligence artificielle pour mener leurs opérations au sein des réseaux compromis.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.7,
+     "duree": 11.9,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Tebboune interpelle l'ONU",
+     "texte": "Le président Tebboune a appelé l'ONU à une action concrète pour la Palestine. Il souhaite que le soutien affiché se traduise par des mesures internationales efficaces, allant au-delà des déclarations.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.0,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Action internationale pour la Palestine",
+     "texte": "Le président de la République, Abdelmadjid Tebboune, a réclamé une action internationale sérieuse pour mettre fin aux souffrances palestiniennes. Il appelle l'ONU à assumer la responsabilité de l'application des résolutions.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.5,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Imane Khelif se confie",
+     "texte": "La boxeuse algérienne Imane Khelif est revenue sur les attaques qu'elle a subies durant et après les Jeux Olympiques de Paris. Elle a exprimé la difficulté de traverser cette période intense.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 10.1,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Changement espéré à Rouiba",
-     "texte": "À Rouiba, les électeurs expriment une forte volonté de changement axée sur l'amélioration concrète du cadre de vie. Les citoyens, notamment les jeunes, placent leur espoir dans les élus locaux pour transformer leur commune.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.2,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Béjaïa: espoir et liens familiaux",
-     "texte": "À Melbou, près de Béjaïa, les élections locales mobilisent les habitants. Au-delà du vote, les retrouvailles et l'importance des liens familiaux marquent ce scrutin, porteur d'attentes pour l'après-Hirak.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Apple Watch et CarPlay connectés",
-     "texte": "Une fonctionnalité pratique de l'Apple Watch fonctionne désormais sans souci avec Apple CarPlay. Pour les adeptes de l'écosystème Apple, cette intégration améliore l'expérience de conduite et de navigation.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.4,
+     "titre": "Changement Smart Lock Android",
+     "texte": "La fonctionnalité Smart Lock d'Android a récemment changé de nom, suscitant des interrogations chez les utilisateurs. Ce changement intervient alors que de nouvelles mises à jour sont déployées.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Tizi Ouzou : olives et élections",
-     "texte": "À Tizi Ouzou, les élections municipales se déroulent dans le calme, coïncidant avec la récolte des olives. Les partis misent sur une forte participation en fin de journée, malgré des signalements d'irrégularités.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.3,
+     "titre": "Peaux de vache vendues au Maroc",
+     "texte": "Face à la hausse des prix de la viande, des images montrent la vente de peaux de vache dans des boucheries au Maroc. Cette situation traduit les difficultés économiques de certains ménages.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 10.1,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Souveraineté numérique algérienne",
+     "texte": "L'Algérie renforce sa souveraineté numérique avec la création d'une autorité de certification et deux agences. Ces nouvelles structures visent à développer les capacités nationales et réduire la dépendance technologique.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 11.8,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Vote prolongé pour les élections",
-     "texte": "Face à une forte demande, l'Autorité nationale indépendante des élections a décidé de prolonger le vote jusqu'à 20 heures. Cette mesure permet à davantage de citoyens d'accomplir leur devoir civique aujourd'hui.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.8,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Free: panne résolue dans les Yvelines",
-     "texte": "Free annonce la résolution imminente de sa panne majeure dans les Yvelines. La fibre et les réseaux mobiles devraient être rétablis avant minuit, suite à un incident lié à un chantier du métro.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.4,
-     "pays": "INT",
-     "source": "Clubic"
-    },
-    {
-     "titre": "Oura Ring 5 en promotion",
-     "texte": "Une bonne nouvelle pour les amateurs de technologie : l'Oura Ring 5 est proposé avec une réduction de cent dollars pendant le Black Friday et la Cyber Week. Une occasion rare d'acquérir un nouvel appareil high-tech à prix réduit.",
+     "titre": "Mobilisation contre la drogue",
+     "texte": "Au-delà des saisies record de drogues et psychotropes, l'Algérie souligne l'urgence d'une mobilisation nationale. Les chiffres impressionnants des arrestations et saisies montrent l'ampleur du défi sécuritaire.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.6,
-     "pays": "INT",
-     "source": "Wired"
+     "duree": 11.2,
+     "pays": "DZ",
+     "source": "Crésus"
     }
    ]
   },
