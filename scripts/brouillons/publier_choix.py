@@ -27,7 +27,7 @@ RACINE = Path(os.environ.get("PUBLIER_RACINE") or Path(__file__).resolve().paren
 SITE = "https://algeria-tech.pages.dev"
 NTFY = os.environ.get("NTFY_BASE", "https://ntfy.sh")
 DELAI_MIN = int(os.environ.get("DELAI_MIN", "0"))
-INTERNES = ("image_suggeree", "brouillon", "circuit", "cree", "choix_canal", "defaut", "delai_min", "promo", "hors_une")
+INTERNES = ("image_suggeree", "brouillon", "circuit", "cree", "choix_canal", "defaut", "delai_min", "promo", "hors_une", "autoriser_doublon")
 CHOIX = ("une", "seconde", "breve", "entreprise", "normal", "rejeter")
 LIBELLE = {"une": "à la Une", "seconde": "en 2e position", "breve": "en brève", "entreprise": "dans Entreprises & Marques", "normal": "en rubrique spéciale (hors Une)"}
 
@@ -154,7 +154,8 @@ def main():
             choix, origine = "entreprise", "offre / promotion : jamais en Une, rubrique Entreprises & Marques"
         # Garde-fou anti-doublon : un autre article publié depuis (autre circuit, saisie manuelle, brouillon plus ancien du même
         # créneau) peut déjà couvrir ce fait. On compare aux articles PUBLIÉS (y compris ceux publiés plus haut dans cette boucle).
-        if choix != "rejeter":
+        # « autoriser_doublon: true » = dérogation explicite de l'éditeur (ex. article tiré du Journal officiel sur un sujet déjà traité en brève)
+        if choix != "rejeter" and champ(md, "autoriser_doublon") != "true":
             publies = [x for x in D.contexte_local(RACINE, 7) if x["origine"] == "publié"]
             doublon, pourquoi, ref = D.trouver_doublon(titre, champ(md, "source"), champ(md, "extrait"), publies, ignorer_id=ident, arbitre=arbitre)
             if doublon:

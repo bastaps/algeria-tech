@@ -6,7 +6,7 @@ interactive**. Le résultat est déposé sur GitHub ; le téléphone reçoit une
 après 90 min sans choix. **Ne rien publier toi-même.** Dossier : `E:\algeria-tech`.
 
 ## Règles
-- Compte Flow : **bastaps2024@gmail.com uniquement** (décision de l'utilisateur du 2026-11-24 ; dans son Chrome il apparaît sous `https://flow.google.com/u/3/`, vérifier l'e-mail dans le menu du compte). Jamais bastaps@gmail.com (l'utilisateur en a besoin ailleurs).
+- Comptes Flow : **bastaps2024@gmail.com d'abord** (dans son Chrome : `https://flow.google.com/u/3/`, vérifier l'e-mail dans le menu du compte). **Si ses crédits sont épuisés (< 15) ou si Flow y est expiré / refuse : REPLI sur bastaps@gmail.com (compte Pro)** — décision de l'utilisateur du 2026-11-30 — via « Changer de compte » (déjà connecté, jamais de mot de passe ; il apparaît sous `/u/0/`). Aucun autre compte. Les accords permanents (droits d'image, « Toujours approuver dans le projet », 15 crédits max par génération) valent pour les deux.
 - Ne **jamais** saisir de mot de passe ni de code. Si Google demande une connexion : arrêt + alerte (voir « Échec »).
 - Budget : 1 génération par créneau, **15 crédits maximum** (une vidéo de 10 s coûte 15 crédits). Si Flow annonce plus de 15 crédits : **refuser**.
 - Accepter sans demander : dialogue « Droits d'utilisation de cette image » (J'accepte), « Toujours approuver dans le projet » (consigne
@@ -39,9 +39,9 @@ après 90 min sans choix. **Ne rien publier toi-même.** Dossier : `E:\algeria-t
      Après génération, **vérifier avec ffprobe qu'il y a bien une piste audio** pour `image_texte` et `sans_personnes` (la voix off) ; si la vidéo est muette ou
      sans le texte, relancer UNE fois (même prompt) si les crédits le permettent, sinon `none`. Jamais d'autre prompt avec des personnes.
 2. Chrome : `tabs_context_mcp`, `tabs_create_mcp`, aller sur `https://flow.google.com/u/1/`. Ouvrir le menu du compte (avatar en haut à droite) :
-   l'e-mail doit être bastaps2024@gmail.com ; **lire le solde** (« N crédits Google Flow »). Si l'e-mail est autre : « Changer de compte » →
+   l'e-mail doit être bastaps2024@gmail.com (sauf repli décrit ci-dessus) ; **lire le solde** (« N crédits Google Flow »). Si l'e-mail est autre : « Changer de compte » →
    choisir bastaps2024 dans la liste (déjà connecté), sans mot de passe.
-   **Si N < 15 : pas de vidéo** → passer directement à l'étape 9 avec `none` à la place du clip.
+   **Si N < 15 sur bastaps2024 : changer de compte → bastaps@gmail.com (Pro)** et lire son solde ; si lui aussi < 15 : pas de vidéo → étape 9 avec `none`.
 3. « Nouveau projet ». Les réglages de l'agent sont déjà : vidéo 16:9, ×1, Veo 3.1 Lite (à vérifier via l'icône réglages du panneau de droite).
 4. Importer l'image (le sélecteur de fichiers natif est inaccessible) : dans l'onglet Flow, `javascript_tool` :
    `fetch(image_weserv)` → `blob` → `new File([blob],'image.jpg',{type:'image/jpeg'})` → `DataTransfer` → `dispatchEvent(new DragEvent('drop',{dataTransfer}))`
@@ -81,3 +81,9 @@ Ne pas recommencer plus d'une fois.
 - Ordre des sources : (1) scoops trouvés par l'IA sur sites/pages officiels (scoops.py), (2) communiqués officiels connus (officiels.py), (3) presse.
   Les publications Facebook illisibles sont signalées par ntfy comme « pistes » (elles ne sont jamais inventées).
 - Les liens externes d'un article (Sources…) s'ouvrent dans un nouvel onglet.
+
+## Vidéo Flow : règles du 2026-11-30 (voix de Flow, 10 s, titre incrusté)
+- La SEULE voix des vidéos est celle de Google Flow : le prompt (`prompt_flow`, déjà prêt) met le titre entre guillemets, dit par une voix off française, « dans les 10 secondes ». Aucune voix de synthèse ajoutée par nous ; la vidéo de repli sans Flow (`video_cloud.py`) a de la MUSIQUE (tapis du site), pas de voix.
+- Durée 10 s : choisir le modèle **Omni 1.1 Flash** (paramètres de l'agent → vidéos) = 15 crédits. Omni 1.2 Flash demande 30 crédits (refuser) ; Veo 3.1 Lite fait 8 s. Omni 1.1 Flash est retiré le 5 déc. 2026 : à revoir à cette date.
+- Flow ne doit écrire AUCUN texte à l'écran (il écrit mal le français accentué) : le titre est incrusté ensuite par `habillage_flow.py` (automatique dans `finaliser`).
+- Test sans rien publier : `finaliser <ident> <clip> --sans-push` avec `CIRCUIT_SUITE=1` (sinon un rejet déclenche la suite automatique du créneau).

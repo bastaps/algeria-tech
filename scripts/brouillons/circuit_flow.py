@@ -30,6 +30,7 @@ import requests
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import habillage_flow as H  # noqa: E402  (titre incrusté proprement sur les clips Flow)
 import video_cloud as VC  # noqa: E402  (vidéo de repli titre + voix off sans Flow)
 import redaction as R  # noqa: E402  (format éditorial commun : À retenir, tableau, sources officielles, vidéo pertinente)
 import dedup as D  # noqa: E402  (anti-doublons : même fait déjà publié, en brouillon, ou produit par l'autre circuit)
@@ -417,7 +418,10 @@ def choisir(slot):
                 html_page = requests.get(c["url"], timeout=25, headers=R.UA).text
             except requests.RequestException:
                 html_page = ""
-            pol = R.politique_video(jpg, f.get("title") or c["titre"], texte[:500], html_page)
+            titre_video = f.get("title") or c["titre"]
+            if re.search(r"(\.\.\.|…)\s*$", titre_video.strip()) or len(titre_video) < len(c["titre"]) * 0.6:   # titre de page tronqué : on lit le titre complet
+                titre_video = c["titre"]
+            pol = R.politique_video(jpg, titre_video, texte[:500], html_page)
             video_ok, raison_video = pol["mode"] in R.VIDEO_MODES, pol["raison"]
             log(f"  vidéo « {pol['mode']} » : {raison_video}")
             job = {"ident": ident, "slot": slot, "article": {**{k: c[k] for k in ("titre", "url", "source", "pays", "origine", "score")},
@@ -540,13 +544,20 @@ def finaliser(ident, clip, sans_push):
     # (cloud) ou une saisie manuelle ont pu publier le même fait pendant la génération de la vidéo
     doublon, pourquoi, _ = D.trouver_doublon(g["titre"], job["article"]["url"], g["lead"], contexte_dedup(
         [x for x in historique() if x.get("ident") != ident]), arbitre=arbitre_ia)
+    if doublon and job.get("autoriser_doublon"):
+        # dérogation explicite de l'éditeur, posée à la main dans job.json (ex. article tiré du Journal officiel sur un sujet déjà
+        # traité en brève : angle « texte officiel » demandé par l'utilisateur le 2026-11-30) : jamais posée par le circuit lui-même
+        log(f"doublon ignoré sur demande de l'éditeur : {pourquoi}")
+        doublon = False
     if doublon:
         raise RuntimeError("doublon : " + pourquoi)
     hp, pourquoi = P.hors_perimetre(g["titre"], g["lead"], job["article"]["url"])
     if hp and job["article"].get("origine") not in ("officiel", "scoop"):
         raise RuntimeError("hors périmètre : " + pourquoi)
     if job["article"].get("origine") not in ("officiel", "scoop"):
-        hs, pourquoi = P.hors_sujet(g["titre"], g["lead"])
+        # même base que le choix (début du texte, pas seulement le chapô de 2 phrases) : sinon un article accepté au choix, dont la vidéo
+        # Flow est déjà payée en crédits, est refusé ici (LG Algérie, 2026-11-30)
+        hs, pourquoi = P.hors_sujet(g["titre"], f"{g['lead']} {g['contenu']}")
         if hs:
             raise RuntimeError("hors périmètre : " + pourquoi)
     g["contenu"] = str(g["contenu"]).strip() + "\n\n## Sources\n\n" + "\n".join(
@@ -591,7 +602,17 @@ def finaliser(ident, clip, sans_push):
     for sous in ("brouillons", "videos/articles", "images", "interactifs"):
         (sortie / sous).mkdir(parents=True, exist_ok=True)
     if avec_video:
-        shutil.copy(clip, sortie / "videos" / "articles" / f"{ident}.mp4")
+        dest_video = sortie / "videos" / "articles" / f"{ident}.mp4"
+        if not video_repli and job.get("video_mode") in ("image_texte", "sans_personnes", "image_anime"):
+            # Flow écrit mal le français accentué : le clip est généré SANS texte (voix off seule), le titre est incrusté ici, proprement
+            try:
+                H.habiller(clip, dest_video, g["titre"], cat)
+                log("titre incrusté sur le clip Flow (bandeau Or & Marron)")
+            except Exception as e:  # noqa: BLE001
+                log(f"habillage du clip impossible ({type(e).__name__}) : clip Flow brut conservé")
+                shutil.copy(clip, dest_video)
+        else:
+            shutil.copy(clip, dest_video)
     shutil.copy(dossier / "image.jpg", sortie / "images" / f"{ident}.jpg")
     (sortie / "interactifs" / f"{ident}.html").write_text(rendu["html"], encoding="utf-8")
     now = maintenant_alger()
@@ -618,7 +639,7 @@ mediaPriority: {"video" if video_url else "image"}
 circuit: true
 cree: "{datetime.datetime.utcnow():%Y-%m-%dT%H:%M:%SZ}"
 choix_canal: "{canal_choix}"
----
+{"autoriser_doublon: true" + chr(10) if job.get("autoriser_doublon") else ""}---
 
 {R.corps_pro(g['lead'], g['contenu'])}
 """

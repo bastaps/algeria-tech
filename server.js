@@ -1,6 +1,6 @@
 try { require('dotenv').config(); } catch (e) {}
 const express = require('express');
-const { checkJoradp, backfillJoradp, loadData: loadJoradpData } = require('./joradp');
+const { checkJoradp, backfillJoradp, loadData: loadJoradpData, setLLM: setJoradpLLM } = require('./joradp');
 const { checkArpce,  backfillArpce,  loadData: loadArpceData  } = require('./arpce');
 const { subscribe, unsubscribe, getSubscribers, sendAlerts, sendTestEmail } = require('./email_alert');
 const multer = require('multer');
@@ -2171,6 +2171,7 @@ app.get('/api/subscribers', (req, res) => {
 });
 
 /* Wrapper checkJoradp avec alerte email automatique */
+// Veille JORADP : moteur IA = veille_llm.js (FreeLLMAPI quand le PC est allumé, puis clé Gemini dédiée) — ni Mistral (402) ni le quota du site.
 async function checkJoradpWithAlert() {
     const data    = loadJoradpData();
     const before  = (data.textes || []).map(t => t.id);

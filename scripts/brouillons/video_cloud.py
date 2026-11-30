@@ -4,7 +4,7 @@ v2 (2026-11-28) — rendu motion design, image par image (Pillow) envoyé à ffm
   1. intro de marque (2 s)                                     4. une carte animée par point « À retenir » (voix + texte)
   2. scène principale : photo en travelling lent, titre animé    5. conclusion « Lisez l'article complet sur algeriatechnews.com »
      (bandeau qui glisse), puis chapô sous-titré mot à mot      + bandeau de marque, catégorie, barre de progression, fondus enchaînés.
-  3. voix off française gratuite (edge-tts, sinon gTTS), une prise par segment ; sous-titres calés sur les mots (WordBoundary).
+  3. MUSIQUE (tapis du site) à la place de la voix de synthèse (supprimée le 2026-11-30) ; sous-titres au rythme de lecture.
 v3 : si HF_TOKEN est défini, le fond n'est plus une photo fixe mais un VRAI clip généré par IA (LTX-Video, espace Hugging Face gratuit,
 image → vidéo avec mouvement de caméra réel ; texte → vidéo sans personne pour les photos de personnes). Repli automatique sur la
 photo en travelling si l'espace est saturé, hors quota ou injoignable.
@@ -282,6 +282,21 @@ def _voix(texte, mp3):
         return False, []
 
 
+MUSIQUE = Path(__file__).resolve().parents[2] / "assets" / "express" / "tapis_info.mp3"   # tapis musical du site (sans voix)
+S_PAR_MOT = 0.36   # rythme de lecture des sous-titres (≈ 2,8 mots/s)
+
+
+def _prise_muette(texte):
+    """Remplace la voix de synthèse (supprimée le 2026-11-30 : la voix française de Google Flow est la seule voix) : durée et minutage
+    des mots estimés au rythme de lecture, pour caler sous-titres et cartes. (durée, mots[(début, durée, mot)])"""
+    mots, t = [], 0.0
+    for m in str(texte).split():
+        d = S_PAR_MOT * (1 + min(len(m), 14) / 14) / 1.5
+        mots.append((t, d, m))
+        t += d
+    return t + 0.5, mots
+
+
 def _duree(fichier):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(fichier)],
                        capture_output=True, text=True)
@@ -319,7 +334,7 @@ def _sous_titres(texte, mots, duree):
 
 # ── Montage ─────────────────────────────────────────────────────────────────
 def _construire(titre, lead, points, categorie, mode, jpg_bytes, tmp):
-    """(scènes, durée totale, fichier audio). Une prise de voix par segment ; les durées pilotent la timeline."""
+    """(scènes, durée totale, fichier audio = musique). Durées de lecture estimées par segment ; elles pilotent la timeline."""
     segs = [("titre", _nettoyer_voix(titre).rstrip("."))]
     lead_txt = _couper(_nettoyer_voix(lead), 55)
     if lead_txt:
@@ -330,11 +345,8 @@ def _construire(titre, lead, points, categorie, mode, jpg_bytes, tmp):
             segs.append(("point", p))
     prises = []
     for i, (kind, texte) in enumerate(segs):
-        mp3 = tmp / f"v{i}.mp3"
-        ok, mots = _voix(texte, mp3)
-        if not ok:
-            return None
-        prises.append({"kind": kind, "texte": texte, "mp3": mp3, "duree": _duree(mp3), "mots": mots})
+        duree, mots = _prise_muette(texte)
+        prises.append({"kind": kind, "texte": texte, "mp3": None, "duree": duree, "mots": mots})
     intro, outro, pause = 2.3, 3.0, 0.35
     t = intro
     scenes = [{"type": "intro", "debut": 0.0, "fin": intro}]
@@ -368,18 +380,14 @@ def _construire(titre, lead, points, categorie, mode, jpg_bytes, tmp):
         scenes.append({"type": "point", "debut": debut, "fin": t, "texte": pr["texte"], "num": k, "sur": n_points})
     scenes.append({"type": "outro", "debut": t, "fin": t + outro})
     total = t + outro
-    # mixage des prises à leur position
-    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-    for _, f in audio:
-        cmd += ["-i", str(f)]
-    filtre = "".join(f"[{i}:a]adelay={int(d * 1000)}|{int(d * 1000)}[a{i}];" for i, (d, _) in enumerate(audio))
-    filtre += "".join(f"[a{i}]" for i in range(len(audio))) + f"amix=inputs={len(audio)}:duration=longest:normalize=0,apad,atrim=0:{total:.2f}," \
-                                                           "loudnorm=I=-16:TP=-1.5:LRA=11[m]"
+    # bande-son : tapis musical du site (sans voix), en boucle, fondu d'entrée et de sortie
     sortie = tmp / "mix.m4a"
-    r = subprocess.run(cmd + ["-filter_complex", filtre, "-map", "[m]", "-c:a", "aac", "-b:a", "128k", str(sortie)],
-                       capture_output=True, text=True, timeout=300)
-    if r.returncode:
-        log(f"mixage audio impossible : {(r.stderr or '')[-200:]}")
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(MUSIQUE), "-t", f"{total:.2f}", "-af",
+           f"afade=t=in:st=0:d=1.2,afade=t=out:st={max(total - 1.8, 0):.2f}:d=1.8,loudnorm=I=-18:TP=-1.5:LRA=9",
+           "-c:a", "aac", "-b:a", "128k", str(sortie)]
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+    if r.returncode or not sortie.exists():
+        log(f"musique impossible : {(r.stderr or '')[-200:]}")
         return None
     return scenes, total, sortie
 

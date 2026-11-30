@@ -97,20 +97,22 @@ d'écran avec texte, bandeau, inscriptions). false si c'est une photo ou une ill
 
 # Consigne Flow « image + texte » : la recette de l'éditeur — coller l'image puis demander une vidéo 16/9 « illustrant le texte
 # suivant : « … » » ; l'IA reste fidèle à l'image, affiche le texte et le lit à voix haute. Le prompt INSISTE sur le texte et la voix.
-PROMPT_FLOW_TEXTE = ("Génère une vidéo en 16/9 illustrant le texte suivant : « {phrase} ». Reste fidèle à l'image fournie "
-                     "(mêmes éléments, même décor). IMPORTANT : le texte « {phrase} » doit apparaître à l'écran, bien lisible, en "
-                     "sous-titre incrusté, ET être lu à voix haute en français par une voix off claire et posée, du début à la "
-                     "fin de la vidéo. Mouvements lents et discrets, aucune autre inscription, aucun logo ajouté.")
+PROMPT_FLOW_TEXTE = ("Génère une vidéo de 10 secondes en 16/9 à partir de l'image fournie (mêmes éléments, même décor ; mouvements de caméra "
+                     "lents et discrets). Une voix off française claire et posée dit exactement, en entier et sans rien changer, "
+                     "dans les 10 secondes : « {phrase} ». Aucun texte, aucune lettre ni sous-titre ajoutés à l'image (le titre est "
+                     "incrusté ensuite en post-production), aucun logo ajouté, aucune musique forte.")
 # Image qui contient déjà du texte : on l'anime seulement (pas de texte ajouté, pas de voix off)
-PROMPT_FLOW_ANIMER = ("Anime cette image en une vidéo de 8 secondes au format 16:9. Mouvements naturels et discrets, léger travelling "
-                      "avant. Conserve exactement le texte déjà présent dans l'image, sans rien ajouter ni modifier. "
-                      "Ambiance sonore naturelle et discrète, sans voix off.")
+PROMPT_FLOW_ANIMER = ("Anime cette image en une vidéo de 10 secondes au format 16:9. Mouvements naturels et discrets, léger travelling "
+                      "avant. Conserve exactement le texte déjà présent dans l'image, sans rien ajouter ni modifier. Une voix off française "
+                      "claire et posée dit exactement, en entier et sans rien changer, dans les 10 secondes : « {phrase} ». "
+                      "Aucun autre texte ajouté, aucune musique forte.")
 # Vidéo SANS personnage : on ne montre ni responsable ni visage ; texte du titre affiché et lu en voix off, décor décrit par {scene}
-PROMPT_FLOW_SANS_PERSONNES = ("Génère une vidéo en 16/9, sans importer d'image, illustrant le texte suivant : « {phrase} ». Décor : {scene}. "
-                              "RÈGLES ABSOLUES : AUCUNE personne, aucun visage, aucune silhouette, aucune foule, aucune main ; que des lieux, "
-                              "des objets, des infrastructures, des écrans de données et de la lumière. Le texte « {phrase} » doit apparaître "
-                              "à l'écran, bien lisible, en sous-titre incrusté, ET être lu à voix haute en français par une voix off claire "
-                              "et posée, du début à la fin. Mouvements de caméra lents, aucune autre inscription, aucun logo.")
+PROMPT_FLOW_SANS_PERSONNES = ("Génère une vidéo de 10 secondes en 16/9, sans importer d'image. Décor : {scene}. RÈGLES ABSOLUES : AUCUNE personne, "
+                              "aucun visage, aucune silhouette, aucune foule, aucune main ; que des lieux, des objets, des infrastructures et de la "
+                              "lumière. Une voix off française claire et posée dit exactement, en entier et sans rien changer, dans les 10 secondes : "
+                              "« {phrase} ». AUCUN texte, aucune lettre, aucun chiffre lisible ni sous-titre à l'écran, y compris sur les écrans et "
+                              "les panneaux (visuels abstraits seulement) : le titre est incrusté ensuite en post-production. Mouvements de caméra "
+                              "lents, aucun logo, aucune musique forte.")
 SENSIBLE = re.compile(r"décès|mort\b|morts\b|meurt|accident|attentat|guerre|conflit|armée|\bANP\b|militaire|défense nationale|élection|scrutin|"
                       r"parti politique|opposition|tribunal|justice|procès|arrest|corruption|détourn|grève|manifestation|émeute|incendie|"
                       r"séisme|inondation|noyade|suicide|agression|viol|drogue|santé publique|épidémie|"
@@ -137,16 +139,21 @@ def scene_sans_personnes(titre, resume=""):
 
 
 def phrase_video(titre):
-    """Texte lu et affiché dans la vidéo : le titre de l'article (8 s de voix ≈ 20 mots), coupé proprement, sans guillemets."""
+    """Texte lu et affiché dans la vidéo : le titre de l'article (10 s de voix ≈ 25 mots max), coupé proprement, sans guillemets."""
     t = re.sub(r"\s+", " ", str(titre or "")).strip().replace("«", "").replace("»", "").replace('"', "")
     t = re.sub(r"\s[|–—]\s[^|–—]{2,40}$", "", t)   # suffixe « | Nom du site » des titres de page
+    t = re.sub(r"\s-\s(?:[\w.’']+\s?){1,3}$", "", t) if re.search(r"\s-\s[^-]{2,28}$", t) else t   # « … - Algerie360 » : jamais le nom du média dans la vidéo
     t = re.sub(r"\s+", " ", t).strip()
     if t.isupper():   # titres tout en majuscules des sites officiels : casse normale (noms propres en majuscule initiale)
         petits = {"de", "du", "des", "la", "le", "les", "et", "en", "au", "aux", "pour", "par", "sur", "dans", "un", "une", "d", "l", "à"}
         mots = t.lower().split(" ")
         t = " ".join(m if (m in petits and i) else m[:1].upper() + m[1:] for i, m in enumerate(mots))
     if len(t) > 115:
-        t = t[:115].rsplit(" ", 1)[0].rstrip(" ,;:-–—")
+        coupe = t[:115]
+        # coupe sur une virgule / un deux-points plutôt qu'au milieu d'une proposition (la voix off ne doit pas s'arrêter sur « …via un »)
+        nette = max(coupe.rfind(", "), coupe.rfind(" : "), coupe.rfind(" ; "))
+        t = coupe[:nette] if nette >= 45 else coupe.rsplit(" ", 1)[0]
+        t = t.rstrip(" ,;:-–—")
     return t
 
 
@@ -366,14 +373,20 @@ ENTITES_FIXES = [
 ]
 
 
-def _entites_fixes(texte):
-    return [dict(e) for rx, e in ENTITES_FIXES if re.search(rx, texte, re.I)]
+def _entites_fixes(texte, titre=""):
+    """Entités de l'annuaire citées dans l'article : dans le TITRE, ou au moins 2 fois dans le texte (une seule mention perdue dans le
+    bruit d'une page — menu, article lié, bandeau — ne suffit pas : « Mobilis » cité comme source d'un article sur les puces Amazon)."""
+    res = []
+    for rx, e in ENTITES_FIXES:
+        if re.search(rx, titre or "", re.I) or len(re.findall(rx, texte, re.I)) >= 2:
+            res.append(dict(e))
+    return res
 
 
 def sources_officielles(titre, corps, url_source, max_entites=3, rapide=False):
     """Cherche sur le SITE OFFICIEL des acteurs de l'article une page qui parle du même fait.
     Renvoie [{nom, url, extrait}] vérifiés (page réellement lue, au moins 3 éléments distinctifs retrouvés)."""
-    entites = _entites_fixes(f"{titre}\n{corps[:3000]}")   # annuaire d'abord : fonctionne même sans IA
+    entites = _entites_fixes(f"{titre}\n{corps[:3000]}", titre)   # annuaire d'abord : fonctionne même sans IA
     if not entites and not rapide:
         for essai in range(2):   # IA parfois saturée : une 2e tentative évite de citer le média faute d'avoir identifié l'entreprise
             rep = appeler_gemini(PROMPT_ENTITES.format(titre=titre, corps=corps[:3000]), temperature=0)
@@ -453,6 +466,10 @@ def sources_officielles(titre, corps, url_source, max_entites=3, rapide=False):
         o = _via_recherche(nom, titre, corps, url_source, jetons)
         if o:
             trouves.append(o)
+    # Repli « site officiel cité » (2026-11-27) seulement pour l'entité qui OUVRE le titre (l'auteur de l'information) : une entité
+    # simplement citée plus loin est un concurrent ou un sujet connexe (Nvidia dans « Amazon veut défier Nvidia », 2026-11-30) → Admin.
+    debut_titre = " ".join(str(titre).split()[:4]).lower()
+    confirmees = [c for c in confirmees if c["nom"].split()[0].lower() in debut_titre]
     if not trouves and confirmees:
         # RÈGLE (2026-11-27) : on cite l'entreprise / l'institution à la place du média. Page exacte du communiqué introuvable :
         # on cite son site officiel (page réellement lue, nom vérifié sur sa page d'accueil), le média restant « relayé par ».
@@ -745,7 +762,7 @@ def politique_video(jpg_bytes, titre, resume, html_page=""):
                 "video_url": "", "prompt": PROMPT_FLOW_SANS_PERSONNES.format(phrase=phrase_video(titre), scene=scene)}
     if rep.get("texte_visible") is True:
         return {"mode": "image_anime", "raison": "l'image contient déjà du texte : animation seule. " + raison, "video_url": "",
-                "prompt": PROMPT_FLOW_ANIMER}
+                "prompt": PROMPT_FLOW_ANIMER.format(phrase=phrase_video(titre))}
     return {"mode": "image_texte", "raison": "image sans texte : vidéo qui illustre le titre (texte affiché + voix off). " + raison,
             "video_url": "", "prompt": PROMPT_FLOW_TEXTE.format(phrase=phrase_video(titre))}
 
