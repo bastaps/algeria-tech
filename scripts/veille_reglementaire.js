@@ -20,6 +20,7 @@ const { execFileSync } = require('child_process');
 const RACINE = path.join(__dirname, '..');
 try { require('dotenv').config({ path: path.join(RACINE, '.env'), quiet: true }); } catch (e) { /* variables déjà présentes (CI) */ }
 const J = require('../joradp');
+const { ask } = require('../veille_llm');
 const A = require('../arpce');
 
 const args = process.argv.slice(2);
@@ -109,6 +110,16 @@ async function publier() {
   }
   log(`début (${CI ? 'GitHub Actions' : PUSH ? 'PC, avec publication' : 'PC, local'})`);
 
+  // Test du moteur IA dès le début (1 appel minimal) : le passage ne doit jamais « réussir » en silence sans pouvoir analyser un JO.
+  let moteurOk = true;
+  try {
+    const r = await ask(JSON.stringify({ messages: [{ role: 'user', content: 'Réponds uniquement {"ok":true} en JSON' }], response_format: { type: 'json_object' }, max_tokens: 20 }), { timeout: 40000 });
+    log('moteur IA OK : ' + (JSON.parse(r).moteur || '?'));
+  } catch (e) {
+    moteurOk = false;
+    log('moteur IA INDISPONIBLE : ' + e.message);
+  }
+
   // 1) Journal officiel : nouveaux numéros de la page d'accueil
   let ajoutes = 0;
   try { ajoutes += await J.checkJoradp(''); } catch (e) { log('JORADP (nouveaux numéros) : ' + e.message); }
@@ -140,6 +151,9 @@ async function publier() {
   J.saveData(joradp);
   exporterStatiques(joradp, arpce, RACINE);
   log(`terminé : ${ajoutes} texte(s) JORADP ajouté(s) ; base = ${joradp.textes.length} textes JORADP, ${arpce.items.length} publications ARPCE`);
+
+  // En ligne : un moteur IA absent (secret manquant ou clé refusée) doit se voir — passage rouge, e-mail GitHub — sans bloquer la publication ci-dessus
+  if (CI && !moteurOk) { log('ÉCHEC VOLONTAIRE : aucun moteur IA (secret GEMINI_API_KEY_VEILLE absent ou refusé ?)'); process.exitCode = 1; }
 
   if (PUSH) { try { await publier(); } catch (e) { log('publication impossible : ' + e.message); process.exitCode = 1; } }
 })().catch(e => { log('ERREUR : ' + e.message); process.exit(1); });

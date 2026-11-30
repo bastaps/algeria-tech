@@ -36,6 +36,7 @@ jobs:
           VEILLE_LOG: ${{ runner.temp }}/veille.log
         run: node scripts/veille_reglementaire.js --ci --force
       - name: Publier si nouveau
+        if: always()   # les données (dates de contrôle, ARPCE) sont publiées même si le moteur IA était indisponible
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
