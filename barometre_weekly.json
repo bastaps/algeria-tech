@@ -1,135 +1,135 @@
 {
-  "generated": "2026-11-23T17:50:52.377Z",
+  "generated": "2026-11-30T18:53:49.433Z",
   "mode": "weekly",
-  "period": "2026-W48",
-  "period_label": "Semaine du 23 au 29 Novembre 2026",
+  "period": "2026-W49",
+  "period_label": "Semaine du 30 Novembre au 6 Décembre 2026",
   "stats": {
-    "articles_total": 359,
+    "articles_total": 365,
     "veille_articles": 150,
-    "social_posts": 197,
+    "social_posts": 203,
     "presse_articles": 12,
-    "sources_count": 26
+    "sources_count": 28
   },
   "top_topics": [
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 86,
-      "prev_count": 85,
-      "trend": 1,
-      "trend_pct": 1
+      "count": 78,
+      "prev_count": 86,
+      "trend": -8,
+      "trend_pct": -9
     },
     {
-      "key": "Cloud & Data Center",
-      "emoji": "☁️",
+      "key": "Cybersecurite",
+      "emoji": "🔒",
+      "count": 27,
+      "prev_count": 17,
+      "trend": 10,
+      "trend_pct": 59
+    },
+    {
+      "key": "5G & Reseaux Mobiles",
+      "emoji": "📡",
       "count": 18,
       "prev_count": 15,
       "trend": 3,
       "trend_pct": 20
     },
     {
-      "key": "Cybersecurite",
-      "emoji": "🔒",
-      "count": 17,
-      "prev_count": 24,
-      "trend": -7,
-      "trend_pct": -29
-    },
-    {
-      "key": "5G & Reseaux Mobiles",
-      "emoji": "📡",
-      "count": 15,
-      "prev_count": 11,
-      "trend": 4,
-      "trend_pct": 36
-    },
-    {
-      "key": "Operateurs & Telecom",
-      "emoji": "📶",
-      "count": 14,
-      "prev_count": 7,
-      "trend": 7,
-      "trend_pct": 100
-    },
-    {
       "key": "Startups & Innovation",
       "emoji": "🚀",
-      "count": 13,
-      "prev_count": 14,
-      "trend": -1,
-      "trend_pct": -7
+      "count": 17,
+      "prev_count": 13,
+      "trend": 4,
+      "trend_pct": 31
+    },
+    {
+      "key": "Cloud & Data Center",
+      "emoji": "☁️",
+      "count": 14,
+      "prev_count": 18,
+      "trend": -4,
+      "trend_pct": -22
     },
     {
       "key": "Formation & Emploi TIC",
       "emoji": "🎓",
       "count": 13,
-      "prev_count": 6,
-      "trend": 7,
-      "trend_pct": 117
+      "prev_count": 13,
+      "trend": 0,
+      "trend_pct": 0
     },
     {
       "key": "E-commerce & Paiement",
       "emoji": "🛒",
-      "count": 6,
-      "prev_count": 5,
-      "trend": 1,
-      "trend_pct": 20
+      "count": 8,
+      "prev_count": 6,
+      "trend": 2,
+      "trend_pct": 33
+    },
+    {
+      "key": "Operateurs & Telecom",
+      "emoji": "📶",
+      "count": 7,
+      "prev_count": 14,
+      "trend": -7,
+      "trend_pct": -50
     },
     {
       "key": "Regulation & Politique",
       "emoji": "⚖️",
-      "count": 5,
-      "prev_count": 1,
-      "trend": 4,
-      "trend_pct": 400
+      "count": 7,
+      "prev_count": 5,
+      "trend": 2,
+      "trend_pct": 40
     },
     {
-      "key": "Fibre Optique",
-      "emoji": "🔌",
+      "key": "Satellite & Spatial",
+      "emoji": "🛰️",
       "count": 2,
-      "prev_count": 2,
-      "trend": 0,
-      "trend_pct": 0
+      "prev_count": null,
+      "trend": null,
+      "trend_pct": null
     }
   ],
   "sentiment": {
-    "positive": 88,
-    "negative": 28,
-    "neutral": 243,
+    "positive": 91,
+    "negative": 32,
+    "neutral": 242,
     "positive_pct": 25,
-    "negative_pct": 8,
-    "neutral_pct": 68
+    "negative_pct": 9,
+    "neutral_pct": 66
   },
   "top_sources": [
     {
       "source": "Wired",
-      "count": 57
-    },
-    {
-      "source": "TechCrunch",
-      "count": 49
+      "count": 95
     },
     {
       "source": "Algérie Éco",
-      "count": 42
+      "count": 39
     },
     {
-      "source": "ZDNet France",
+      "source": "TechCrunch",
       "count": 37
     },
     {
-      "source": "ZDNet FR",
+      "source": "ZDNet France",
       "count": 36
+    },
+    {
+      "source": "Le Monde Informatique",
+      "count": 33
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant cette semaine avec 86 occurrences dans les publications.",
-    "\"Cloud & Data Center\" en forte hausse : +20% par rapport a la semaine precedente.",
-    "\"Cybersecurite\" en recul : -29% par rapport a la semaine precedente.",
-    "Sentiment equilibre cette semaine : 25% positif, 8% negatif sur 359 publications."
+    "\"Intelligence Artificielle\" est le sujet dominant cette semaine avec 78 occurrences dans les publications.",
+    "\"Cybersecurite\" en forte hausse : +59% par rapport a la semaine precedente.",
+    "\"Cloud & Data Center\" en recul : -22% par rapport a la semaine precedente.",
+    "Sentiment equilibre cette semaine : 25% positif, 9% negatif sur 365 publications."
   ],
   "previous_period": {
-    "period": "2026-W47",
-    "period_label": "Semaine du 16 au 22 Novembre 2026"
+    "period": "2026-W48",
+    "period_label": "Semaine du 23 au 29 Novembre 2026"
   }
 }
