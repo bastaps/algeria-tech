@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-11-29",
- "genere": "2026-11-29T23:08:40",
+ "date": "2026-11-30",
+ "genere": "2026-11-30T20:00:43",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-11-29T23:09:07",
+   "genere": "2026-11-30T20:01:06",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.2,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez tout de suite dix informations brûlantes de l'actualité tech."
+    "duree": 6.1,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech, voici les 10 infos tech et télécoms à ne pas manquer ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.2,
-    "texte": "C'était votre bulletin Algeria Tech. Excellente soirée à tous."
+    "duree": 5.8,
+    "texte": "C'était votre dose d'actualités tech. Restez connectés sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Lingettes alcoolisées : attention aux écrans",
-     "texte": "Utiliser des lingettes alcoolisées pour nettoyer votre écran d'ordinateur portable peut s'avérer risqué. Les fabricants déconseillent cette pratique qui pourrait endommager les surfaces. Privilégiez un chiffon microfibre propre et sec pour un entretien sûr.",
+     "titre": "Le MBR monte sur le podium",
+     "texte": "En Ligue 1 Mobilis, le MC Oran, alias le MBR, s'empare de la troisième place du classement. Pendant ce temps, la JSEB continue sur sa lancée en enchaînant les bonnes performances et s'affirme comme un sérieux prétendant.",
      "mp3": "/podcast/fr/01.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Bloquer les pubs sur Android",
+     "texte": "Il est possible de réduire considérablement les publicités sur vos applications Android sans installer de logiciel supplémentaire. Une simple modification des paramètres DNS privés de votre téléphone peut limiter le pistage et les interruptions publicitaires intrusives.",
+     "mp3": "/podcast/fr/02.mp3",
      "duree": 14.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "MacBook : gérer les espaces Bureau",
-     "texte": "Vos espaces Bureau sur MacBook se réorganisent sans cesse ? Il est possible de désactiver un paramètre de Mission Control pour stabiliser ces bureaux virtuels. Cela vous aidera à mieux organiser vos applications et fenêtres ouvertes.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Régularisation fiscale : exemption jusqu'en 2030",
-     "texte": "Les souscripteurs à la régularisation fiscale volontaire bénéficient d'une dispense de contrôle fiscal. Cette exemption s'appliquera de 2027 à 2030, offrant une période de quatre ans sans vérification pour ces contribuables.",
+     "titre": "Arnaque immobilière démantelée",
+     "texte": "Un réseau d'escroquerie opérant à Tizi Ouzou a été démantelé. Ce réseau utilisait de faux actes de propriété pour vendre des logements qui n'existent pas, escroquant ainsi de nombreux acquéreurs crédules.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.1,
+     "duree": 11.2,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "Algérie360"
     },
     {
-     "titre": "Oran : concours vidéo et lauréat",
-     "texte": "Pour promouvoir le tourisme à Oran, quarante-cinq vidéos ont été soumises. Le concours de la meilleure vidéo promotionnelle de la \"mariée de la Méditerranée\" touche à sa fin. Le lauréat sera connu demain.",
+     "titre": "Lutte contre l'extrémisme en ligne",
+     "texte": "Le ministre des Affaires religieuses, Youcef Belmehdi, a réuni influenceurs et imams pour lutter contre l'extrémisme et les discours de haine sur les réseaux sociaux. Une rencontre nationale a été organisée à Alger.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.1,
+     "duree": 11.9,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Appel à l'unité de la gauche",
+     "texte": "Face à la montée du Rassemblement National pour la présidentielle française de 2027, Sabrina Sebaihi appelle à l'union de la gauche autour de Jean-Luc Mélenchon afin de contrer la progression du parti d'extrême droite.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Jeep arrive au Maroc",
+     "texte": "La marque Jeep lance son imposant SUV Grand Wagoneer au Maroc. Ce modèle haut de gamme est proposé à un prix de départ de 1,3 million de dirhams, marquant le 85ème anniversaire de Jeep.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.3,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Alternatives au bracelet Whoop",
-     "texte": "Vous trouvez l'abonnement Whoop trop cher pour suivre votre forme ? Il existe plusieurs alternatives efficaces pour surveiller vos données de santé. Ces options offrent un suivi complet sans le coût mensuel.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.8,
+     "titre": "Réparer Windows avec DISM",
+     "texte": "Pour maintenir votre système Windows en bonne santé, il existe trois commandes DISM essentielles. Elles permettent de vérifier et de réparer les fichiers système potentiellement endommagés pour assurer le bon fonctionnement de votre PC.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 12.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "La tech s'invite sur le corps",
-     "texte": "Des startups repoussent les limites de la technologie portable. L'objectif est de rapprocher l'électronique du corps humain, avec des lentilles de contact intelligentes ou des pansements connectés.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.2,
-     "pays": "INT",
-     "source": "TechCrunch"
-    },
-    {
-     "titre": "Bons plans iPad pour le Black Friday",
-     "texte": "Profitez des dernières offres pour le Black Friday sur les iPad. Jusqu'à cent dollars de réduction sont disponibles, y compris sur le dernier iPad Mini. Ne manquez pas ces promotions.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.1,
-     "pays": "INT",
-     "source": "Wired"
-    },
-    {
-     "titre": "IA et enregistrements secrets : non",
-     "texte": "L'intelligence artificielle ne doit pas être utilisée pour enregistrer secrètement vos rendez-vous amoureux. Un gestionnaire de fonds a été pris dans cette démarche, soulignant les dérives potentielles de la technologie.",
+     "titre": "Paiement en ligne pour l'eau",
+     "texte": "L'État algérien accélère la numérisation du secteur de l'eau et de l'assainissement. L'objectif est de faciliter le paiement en ligne des factures et d'améliorer le suivi de la consommation pour les usagers.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.2,
-     "pays": "INT",
-     "source": "TechCrunch"
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "Algérie360"
     },
     {
-     "titre": "Samsung : robot humanoïde au CES 2027",
-     "texte": "Samsung dévoilera son premier robot humanoïde au CES 2027, axé sur ses propres usines. Sa main, inspirée des Galaxy Z Fold, pourrait être sa grande innovation face à la concurrence.",
+     "titre": "L'Iran revendique la saisie",
+     "texte": "L'Iran qualifie de \"butin légitime\" les appareils Starlink saisis par ses autorités. Cette déclaration intervient suite à des accusations concernant l'utilisation de cette technologie par Téhéran dans le conflit au Moyen-Orient.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.2,
-     "pays": "INT",
-     "source": "Frandroid"
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Framasoft : « Réensauvager Internet »",
-     "texte": "L'association Framasoft lance un appel pour « réensauvager Internet ». D'ici trois ans, elle proposera des outils pour consulter, publier et relier, incluant une suite logicielle et une application mobile.",
+     "titre": "Protection sociale des travailleurs",
+     "texte": "La protection sociale des travailleurs des plateformes numériques reste un défi majeur au Maghreb. Une étude tunisienne révèle que près de 98% de ces travailleurs sont privés de couverture sociale.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.5,
-     "pays": "INT",
-     "source": "ZDNet FR"
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
     }
    ]
   },
