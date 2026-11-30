@@ -1,0 +1,49 @@
+name: Veille réglementaire (JORADP + ARPCE)
+
+# Passage quotidien EN LIGNE (PC éteint) : alimente la rubrique /reglementaire.
+# Quand le PC est allumé, la tâche Windows « AlgeriaTech-Veille-Reglementaire » fait le même travail avec FreeLLMAPI ; les deux
+# fusionnent leurs bases dans le dépôt (union par identifiant), donc rien ne se perd.
+# Moteur IA ici : clé Gemini DÉDIÉE (secret GEMINI_API_KEY_VEILLE, compte bastaps@) — jamais Mistral, jamais le quota du site.
+# Un numéro dont l'analyse échoue n'est pas marqué traité : il est retenté le lendemain.
+on:
+  schedule:
+    - cron: '40 6 * * *'     # 07:40 heure d'Alger, après le passage de 07:16 des crédits et avant la revue de presse du matin
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille-reglementaire
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    # Dépôt privé = minutes Actions comptées : on ne tourne que si le dépôt est public (comme circuit-cloud)
+    if: github.repository_visibility == 'public' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Dépendances
+        run: npm ci --omit=dev --no-audit --no-fund
+      - name: Veille JORADP + ARPCE
+        env:
+          GEMINI_API_KEY_VEILLE: ${{ secrets.GEMINI_API_KEY_VEILLE }}
+          VEILLE_LOG: ${{ runner.temp }}/veille.log
+        run: node scripts/veille_reglementaire.js --ci --force
+      - name: Publier si nouveau
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add joradp_veille.json arpce_veille.json joradp_static.json arpce_static.json
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            git commit -m "Veille réglementaire : mise à jour quotidienne (cloud)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

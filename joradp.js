@@ -300,6 +300,16 @@ function hasTicContent(text) {
 /* ═══════════════════════════════════════════════════════════════
    ANALYSE MISTRAL — extraction structurée du sommaire
 ═══════════════════════════════════════════════════════════════ */
+/* Moteur IA de la veille : veille_llm.js (FreeLLMAPI puis Gemini dédié). setLLM() permet d'en injecter un autre (tests). */
+let _llm = require('./veille_llm').ask;   // FreeLLMAPI (PC allumé) puis clé Gemini dédiée ; jamais Mistral ni le quota du site
+function setLLM(fn) { _llm = typeof fn === 'function' ? fn : null; }
+
+function parseTextes(content) {
+  const m = String(content || '').match(/\{[\s\S]*\}/);
+  const p = JSON.parse(m ? m[0] : content);
+  return Array.isArray(p.textes) ? p.textes : [];
+}
+
 function analyzeSommaire(sommaire, iss, apiKey) {
   const prompt =
 `Tu es un expert juridique spécialisé dans la réglementation TIC en Algérie.
@@ -346,6 +356,14 @@ ${sommaire.substring(0, 5500)}`;
     temperature:     0.05,
     max_tokens:      1200,
   });
+
+  if (_llm) {
+    return _llm(payload, { timeout: 60000 }).then(raw => {
+      const r = JSON.parse(raw);
+      if (r.error || !r.choices) throw new Error((r.error && r.error.message) || r.message || 'Réponse IA invalide');
+      return parseTextes(r.choices[0].message.content);
+    });
+  }
 
   return new Promise((resolve, reject) => {
     const opts = {
@@ -436,7 +454,8 @@ async function processIssue(iss, data, apiKey) {
       console.log(`[JORADP]   Aucun texte TIC extrait.`);
     }
   } catch (e) {
-    console.error(`[JORADP] ❌ JO n°${iss.numero} : ${e.message}`);
+    console.error(`[JORADP] ❌ JO n°${iss.numero} : ${e.message} — sera retenté au prochain passage`);
+    data.analyzed = (data.analyzed || []).filter(x => x !== iss.id);
   }
   return added;
 }
@@ -575,4 +594,4 @@ async function backfillJoradp(year, apiKey, delayMs = 3000, maxNum = null) {
 /* ═══════════════════════════════════════════════════════════════
    EXPORTS
 ═══════════════════════════════════════════════════════════════ */
-module.exports = { checkJoradp, backfillJoradp, loadData, saveData };
+module.exports = { checkJoradp, backfillJoradp, loadData, saveData, setLLM, processIssue, parseAccueil, buildIssue };
