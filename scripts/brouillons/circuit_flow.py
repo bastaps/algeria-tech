@@ -484,6 +484,13 @@ def points_essentiels(g):
     return R.champ_aretenir([p.strip() for p in phrases if 60 <= len(p) <= 230][:3])
 
 
+def url_source_affichee(corps):
+    """Adresse mise en avant dans la carte interactive (« Voir plus », partage) : la source OFFICIELLE de la section « Sources »,
+    sinon le média cité à titre exceptionnel (APS, interview / exclusivité) ; « Source : Admin » → aucune. Jamais le site relais."""
+    m = re.search(r"^- Source(?: officielle)? : \[[^\]]*\]\((https?://[^)\s]+)\)", str(corps), re.M)
+    return m.group(1) if m else ""
+
+
 def finaliser(ident, clip, sans_push):
     dossier = WORK / ident
     job = lire(dossier / "job.json", None)
@@ -543,7 +550,8 @@ def finaliser(ident, clip, sans_push):
         if hs:
             raise RuntimeError("hors périmètre : " + pourquoi)
     g["contenu"] = str(g["contenu"]).strip() + "\n\n## Sources\n\n" + "\n".join(
-        R.lignes_sources(officiels, src["nom"], src["url"], src["admin"], direct)) + "\n"
+        R.lignes_sources(officiels, src["nom"], src["url"], src["admin"], direct,
+                         f"{job['titre_page']} {job['texte']}")) + "\n"
     cat = g.get("categorie") if g.get("categorie") in CATEGORIES else ("Algérie" if job["article"]["pays"] == "DZ" else "Monde")
     # offre / service / promotion : jamais en Une → « Entreprises & Marques » (type communique_entreprise, hors flux de l'accueil)
     promo = P.est_promo(g["titre"], g["lead"])
@@ -572,7 +580,7 @@ def finaliser(ident, clip, sans_push):
     medias = {"video": {"url": video_url, "caption": g["titre"][:120]}} if video_url else {}
     gen = requests.post(f"{AI}/api/generate", timeout=300, json={
         "text": corps, "mode": "real", "primary_color": "#0d3b24", "accent_color": "#d21034", "dark_mode": False,
-        "source_url": job["article"]["url"], "gallery": [], "widgets": {}, "medias": medias}).json()
+        "source_url": url_source_affichee(corps), "gallery": [], "widgets": {}, "medias": medias}).json()
     if gen.get("error"):
         raise RuntimeError("carte interactive : " + str(gen["error"]))
     rendu = requests.post(f"{AI}/api/render", json=gen, timeout=120).json()
@@ -666,7 +674,7 @@ def completer_carte(racine_clone, md_path):
     texte = f"# {get('titre')}\n\n{get('extrait')}\n\n{corps}"
     gen = requests.post(f"{AI}/api/generate", timeout=300, json={
         "text": texte, "mode": "real", "primary_color": "#0d3b24", "accent_color": "#d21034", "dark_mode": False,
-        "source_url": get("source"), "gallery": [], "widgets": {}, "medias": {}}).json()
+        "source_url": url_source_affichee(corps), "gallery": [], "widgets": {}, "medias": {}}).json()
     if gen.get("error"):
         log(f"carte interactive impossible ({ident}) : {gen['error']}")
         return False

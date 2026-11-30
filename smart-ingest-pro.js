@@ -339,6 +339,7 @@ async function generateProArticle() {
         try {
             const data = redactionHeuristique(source, selectedStyle);
             window._lastAI = data;
+            window._lastAISource = source;
             document.getElementById('previewContent').value =
                 `# ${data.titre}\n\n${data.lead}\n\n${data.contenu}`;
             document.getElementById('previewZone').classList.remove('hidden');
@@ -346,12 +347,13 @@ async function generateProArticle() {
             document.querySelector('.si-preview-head span').innerHTML =
                 `<i class="fas fa-eye"></i> REDACTION ${libelles[selectedStyle] || 'APS'} — HEURISTIQUE (APERCU)`;
             setStatus('genBtn', 'success');
+            return true;
         } catch (e) {
             console.error(e);
             alert('Moteur heuristique : ' + e.message);
             setStatus('genBtn', 'error');
+            return false;
         }
-        return;
     }
 
     try {
@@ -367,6 +369,7 @@ async function generateProArticle() {
 
         // On stocke le résultat globalement pour le bouton "Remplir"
         window._lastAI = data;
+        window._lastAISource = source;
 
         document.getElementById('previewContent').value = `# ${data.titre}\n\n${data.lead}\n\n${data.contenu}`;
         document.getElementById('previewZone').classList.remove('hidden');
@@ -374,6 +377,7 @@ async function generateProArticle() {
         document.querySelector('.si-preview-head span').innerHTML = `<i class="fas fa-eye"></i> RÉDACTION ${styleLabels[selectedStyle] || 'APS'} (APERÇU)`;
         
         setStatus('genBtn', 'success');
+        return true;
     } catch (e) {
         console.error("Erreur Ingest:", e);
         // Laisser l'apercu vide etait le vrai piege : le bouton « Remplir »
@@ -385,6 +389,7 @@ async function generateProArticle() {
             if (!/(401|402|403|429|quota|cr[ée]dit|expir|unauthorized|billing|api key|cl[ée] )/i.test(String(e.message))) { throw e; }
             const secours = redactionHeuristique(source, selectedStyle);
             window._lastAI = secours;
+            window._lastAISource = source;
             document.getElementById('previewContent').value =
                 `# ${secours.titre}\n\n${secours.lead}\n\n${secours.contenu}`;
             document.getElementById('previewZone').classList.remove('hidden');
@@ -397,12 +402,26 @@ async function generateProArticle() {
             alert("Erreur Moteur : " + e.message);
         }
         setStatus('genBtn', 'error');
+        return false;
     }
 }
 
 // 3. REMPLIR LE FORMULAIRE DE DÉPLOIEMENT
-function fillHub() {
+async function fillHub() {
     setStatus('fillHubBtn', 'loading');
+
+    // Règle : jamais de texte brut déversé dans le formulaire. Si aucun article n'a été rédigé pour CETTE source
+    // (jamais généré, ou source changée depuis), on rédige d'abord avec le moteur choisi (IA par défaut).
+    const brut = document.getElementById('smartBox').value.trim();
+    const perime = window._lastAI && window._lastAISource && window._lastAISource !== brut;
+    if (brut && (!window._lastAI || perime)) {
+        window._lastAI = null;
+        const ok = await generateProArticle();
+        if (!ok || !window._lastAI) {
+            setStatus('fillHubBtn', 'error');
+            return;
+        }
+    }
 
     if (window._lastAI) {
         fillFromAI(window._lastAI);
@@ -3267,6 +3286,7 @@ function duelAdopter() {
     // On passe par le chemin d'origine de Smart Ingest : dateline, catégorie,
     // « À retenir ». Rien n'est court-circuité.
     window._lastAI = article;
+    window._lastAISource = document.getElementById('smartBox').value.trim();
     document.getElementById('previewContent').value =
         '# ' + article.titre + '\n\n' + article.lead + '\n\n' + article.contenu;
     document.getElementById('previewZone').classList.remove('hidden');
@@ -3876,6 +3896,7 @@ function primeurVersFormulaire() {
     document.querySelector('.si-preview-head span').innerHTML =
         '<i class="fas fa-crown"></i> ARTICLE PRIMEUR (APERÇU)';
 
+    window._lastAISource = document.getElementById('smartBox').value.trim();
     window._lastAI = {
         titre: titre, lead: lead, contenu: md,
         tags: base.tags || [], categorie: base.categorie || '', video: base.video || ''

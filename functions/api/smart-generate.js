@@ -201,10 +201,7 @@ async function generer(req, res) {
 
     const todayFR = new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 
-    const articlesComplementaires = effectiveStyle === 'pro' ? await getArticlesComplementairesDuJour(text, 5, { url: source_url }) : [];
-    const complementBlock = articlesComplementaires.length
-        ? articlesComplementaires.map((a, i) => `${i + 1}. [${a.source}] ${a.titre}${a.resume ? ' — ' + a.resume : ''} (${a.url})`).join('\n')
-        : null;
+    // Règle éditoriale (2026-11-30) : plus aucune section « Pour rappel » ni promotion croisée d'autres médias dans les articles.
 
     const PROMPT_BREVE = `Tu es un rédacteur senior de l'Algérie Presse Service (APS), spécialiste du secteur TIC algérien, avec 20 ans d'expérience.
 
@@ -318,7 +315,7 @@ SOURCE OFFICIELLE : si le texte contient un bloc « SOURCE OFFICIELLE », ses fa
 ## À retenir
 [3 à 5 points clés en liste à puces — uniquement des faits présents dans la source]
 
-Ne rédige AUCUNE section "Pour rappel", "Contexte", "Analyse et enjeux" ou "Perspectives" toi-même : un système séparé s'en charge à partir de vraies sources déjà vérifiées. Produis UNIQUEMENT les deux sections ci-dessus.
+Ne rédige AUCUNE section "Pour rappel", "Contexte", "Analyse et enjeux" ou "Perspectives" toi-même. Produis UNIQUEMENT les deux sections ci-dessus.
 
 ══════════════════════════════════════════════
 RÈGLES DE STYLE
@@ -426,15 +423,8 @@ ${text.substring(0, 4000)}`;
             maxTokens: effectiveStyle === 'pro' ? 4500 : 3500,
             minMots,
         });
-
-        // Section "Pour rappel" construite par code à partir de vrais articles du jour —
-        // jamais par le LLM, pour garantir zéro invention (voir getArticlesComplementairesDuJour).
-        if (effectiveStyle === 'pro' && articlesComplementaires.length && article.contenu) {
-            const rappels = articlesComplementaires
-                .map(a => `Pour rappel, **${a.source}** rapportait : « ${a.titre} »${a.resume ? ' — ' + a.resume : ''}. ([lire](${a.url}))`)
-                .join('\n\n');
-            article.contenu += `\n\n## Pour rappel\n\n${rappels}`;
-        }
+        // Garde-fou : jamais de « Pour rappel » ni de paragraphe « X rapportait » (promotion d'un autre média), même si le modèle en écrit un
+        if (article.contenu) article.contenu = String(article.contenu).replace(/\n#{1,3}\s*Pour rappel[^\n]*\n[\s\S]*?(?=\n#{1,3}\s|$)/gi, '').replace(/\n+Pour rappel,[^\n]*/gi, '');
 
         res.json(article);
     } catch (e) { res.status(500).json({ error: "Erreur IA: " + e.message }); }

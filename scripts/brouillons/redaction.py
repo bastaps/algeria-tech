@@ -234,25 +234,37 @@ def corps_pro(lead, contenu):
     return (tete + "\n\n" + str(contenu).strip()).strip()
 
 
-def assembler(contenu, points, nom_media, url_media, officiels=(), lead="", source_admin=False, direct=False):
+def assembler(contenu, points, nom_media, url_media, officiels=(), lead="", source_admin=False, direct=False, texte=""):
     """Corps final : dateline + chapô + article, « À retenir » en bas, « Sources » (officielle d'abord).
     source_admin : aucune source d'origine identifiable parmi plusieurs sites → « Source : Admin » (pas de média cité)."""
     out = [corps_pro(lead, contenu), "## À retenir", "\n".join(f"- {p}" for p in points)]
-    out += ["## Sources", "\n".join(lignes_sources(officiels, nom_media, url_media, source_admin, direct))]
+    out += ["## Sources", "\n".join(lignes_sources(officiels, nom_media, url_media, source_admin, direct, texte or f"{lead} {contenu}"))]
     return "\n\n".join(out) + "\n"
 
 
-def lignes_sources(officiels, nom_media, url_media, admin=False, direct=False):
-    """Puces de la section « Sources » : origine officielle d'abord ; « Source : Admin » si l'origine est introuvable parmi plusieurs
-    sites ; direct=True quand la page lue EST la publication officielle (communiqué, scoop) ; sinon le média cité."""
-    if admin and not officiels:
-        return ["- Source : Admin"]
+_EXCLUSIF = re.compile(r"\b(interview|entretien|exclusivit|exclusif|exclusive|au micro de|confi[ée] (?:à|au|aux)|a r[ée]pondu aux questions|propos recueillis)", re.I)
+
+
+def est_exclusif(texte):
+    """True si le texte annonce une interview / un entretien / une exclusivité du média qui le rapporte (alors seulement on le cite)."""
+    return bool(_EXCLUSIF.search(str(texte or "")[:4000]))
+
+
+def lignes_sources(officiels, nom_media, url_media, admin=False, direct=False, texte=""):
+    """Puces de la section « Sources » (règle de l'éditeur, 2026-11-30) :
+    - source officielle trouvée → UNIQUEMENT elle, jamais le média qui l'a relayée ;
+    - direct=True : la page lue EST la publication officielle (communiqué, scoop) ;
+    - sinon : APS (source crédible) ou média cité seulement s'il s'agit d'une interview / entretien / exclusivité de ce média ;
+      dans tous les autres cas « Source : Admin »."""
     if direct:
         return [f"- Source officielle : [{nom_media}]({url_media})"]
-    lignes = [f"- Source officielle : [{o['nom']}]({o['url']})" for o in officiels]
-    # sans source officielle distincte, le média cité EST la source ; « relayé par » seulement s'il y en a une
-    lignes.append(f"- {'Article relayé par' if officiels else 'Source'} : [{nom_media}]({url_media})")
-    return lignes
+    if officiels:
+        return [f"- Source officielle : [{o['nom']}]({o['url']})" for o in officiels]
+    if admin:
+        return ["- Source : Admin"]
+    if re.match(r"\s*(APS\b|Alg[ée]rie Presse Service)", str(nom_media or ""), re.I) or est_exclusif(texte):
+        return [f"- Source : [{nom_media}]({url_media})"]
+    return ["- Source : Admin"]
 
 
 # ── Sources officielles ───────────────────────────────────────────────────
