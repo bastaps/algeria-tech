@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-30T16:35:29.618Z",
+  "lastChecked": "2026-11-30T16:59:08.240Z",
   "analyzed": [
     "2026-040",
     "2026-039",
@@ -171,9 +171,25 @@
     "2026-066",
     "2026-061",
     "2026-060",
-    "2026-051"
+    "2026-051",
+    "2026-083"
   ],
   "textes": [
+    {
+      "id": "jo2026-083-26379",
+      "jo_numero": 83,
+      "jo_numStr": "083",
+      "jo_date": "2026-11-29",
+      "jo_date_fr": "29 Novembre 2026",
+      "jo_url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026083.pdf",
+      "type": "Décret exécutif",
+      "numero": "26-379",
+      "date_texte": "6 Joumada Ethania 1448 correspondant au 16 novembre 2026",
+      "titre": "portant classement et déclassement de certains tronçons de voies de communications",
+      "page_jo": null,
+      "pertinence": "Ce texte concerne les infrastructures de communication, qui sont essentielles pour le déploiement des réseaux de télécommunications et numériques.",
+      "detected_at": "2026-11-30T16:59:08.240Z"
+    },
     {
       "id": "jo2026-081-26359",
       "jo_numero": 81,
@@ -910,5 +926,5 @@
       "detected_at": "2026-06-10T07:48:14.376Z"
     }
   ],
-  "veilleQuotidienne": "2026-11-30T16:35:38.981Z"
+  "veilleQuotidienne": "2026-11-30T16:59:16.353Z"
 }
