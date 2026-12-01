@@ -14,6 +14,18 @@ après 90 min sans choix. **Ne rien publier toi-même.** Dossier : `E:\algeria-t
 - Navigateur : extension **Claude in Chrome** (`mcp__claude-in-chrome__*`, charger via ToolSearch). Ouvrir un nouvel onglet, le fermer à la fin.
 - Console : toujours `PYTHONUTF8=1 python ...`.
 
+## Consignes de l'utilisateur du 2026-12-01 (permanentes)
+- **Comptes Flow : bastaps2024@gmail.com d'abord ; si son quota/crédits sont épuisés (< 15), ou si Flow l'a expiré ou refusé, bastaps@gmail.com (compte Pro).**
+  Aucun autre compte, jamais de mot de passe.
+- **Prompt Flow = TOUJOURS `job.prompt_flow` tel quel**, qui commence par : « Génère une vidéo 16/9 illustrant l'idée suivante : « … » ».
+  Flow LIT le texte entre guillemets : on y met soit le titre de l'article, soit son thème / son idée générale, soit le texte écrit sur l'image
+  (image qui contient déjà du texte). `redaction.politique_video` choisit déjà ce texte ; ne rien retirer ni reformuler.
+- **Coût** : Flow peut proposer « Omni 1.2 Flash » à **30 crédits** (constaté le 2026-12-01) → **Refuser**, puis écrire dans le chat de Flow :
+  « Relance avec le modèle Omni 1.1 Flash en 720p, 15 crédits maximum » (il propose alors 15 crédits) ; approuver à 15 crédits.
+- Avec la nouvelle interface : après « Approuver », la vidéo apparaît dans l'onglet « Vidéos » (compter 3 à 6 min) ; ouvrir la tuile →
+  icône de téléchargement (en haut à droite) → **720p**.
+- Les vidéos de repli sans Flow (montage titre + voix off, fond IA) sont **désactivées** (demande du 2026-12-01) : sans clip Flow, article sans vidéo.
+
 ## Étapes
 1. `PYTHONUTF8=1 python scripts/brouillons/circuit_flow.py choisir --slot <matin|midi|soir>`
    (matin = revue de presse ; midi/soir = flux RSS + réseaux sociaux)
@@ -27,7 +39,7 @@ après 90 min sans choix. **Ne rien publier toi-même.** Dossier : `E:\algeria-t
      - `aucune` ou `source` → **ne pas ouvrir Flow** : aller directement à l'étape 9 avec `none` (`source` : la vidéo YouTube du média
        qui accompagne l'article est reprise automatiquement ; `raison_video` explique le choix) ;
      - `image_texte` (image sans texte, sans personne) → vidéo « image + texte » : **importer l'image** (étapes 4-5) et taper `prompt_flow`
-       TEL QUEL. C'est la recette de l'éditeur : « Génère une vidéo en 16/9 illustrant le texte suivant : « <titre> » ». Le prompt exige que le
+       TEL QUEL. Recette de l'éditeur (2026-12-01) : « Génère une vidéo 16/9 illustrant l'idée suivante : « <titre, thème ou texte de l'image> » ». Le prompt exige que le
        texte soit **affiché à l'écran ET lu à voix haute** par une voix off. Ne rien retirer ni raccourcir de ce prompt ;
      - `image_anime` (l'image contient déjà du texte) → **importer l'image** et taper `prompt_flow` TEL QUEL (animation seule, texte de l'image
        conservé, pas de voix off).

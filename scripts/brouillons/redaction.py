@@ -89,7 +89,7 @@ L'une d'elles rapporte-t-elle LE MÊME fait précis (même annonce, même évén
 Réponds UNIQUEMENT par un JSON : {{"index": <numéro de la publication ou -1 si aucune>}}"""
 
 PROMPT_IMAGE = """Cette image illustre un article de presse intitulé : « {titre} ».
-Réponds UNIQUEMENT par un JSON : {{"personnes": true|false, "texte_visible": true|false, "raison": "une phrase"}}
+Réponds UNIQUEMENT par un JSON : {{"personnes": true|false, "texte_visible": true|false, "texte": "texte principal lisible sur l'image (20 mots max), vide s'il n'y en a pas", "raison": "une phrase"}}
 personnes = true si l'image montre une ou plusieurs PERSONNES RÉELLES (visages, responsables, ministre, président, dirigeants,
 foule, conférence, cérémonie), même de dos ou en petit.
 texte_visible = true si l'image contient DÉJÀ du texte lisible et important (titre, slogan, affiche, infographie, capture
@@ -97,22 +97,19 @@ d'écran avec texte, bandeau, inscriptions). false si c'est une photo ou une ill
 
 # Consigne Flow « image + texte » : la recette de l'éditeur — coller l'image puis demander une vidéo 16/9 « illustrant le texte
 # suivant : « … » » ; l'IA reste fidèle à l'image, affiche le texte et le lit à voix haute. Le prompt INSISTE sur le texte et la voix.
-PROMPT_FLOW_TEXTE = ("Génère une vidéo de 10 secondes en 16/9 à partir de l'image fournie (mêmes éléments, même décor ; mouvements de caméra "
-                     "lents et discrets). Une voix off française claire et posée dit exactement, en entier et sans rien changer, "
-                     "dans les 10 secondes : « {phrase} ». Aucun texte, aucune lettre ni sous-titre ajoutés à l'image (le titre est "
-                     "incrusté ensuite en post-production), aucun logo ajouté, aucune musique forte.")
-# Image qui contient déjà du texte : on l'anime seulement (pas de texte ajouté, pas de voix off)
-PROMPT_FLOW_ANIMER = ("Anime cette image en une vidéo de 10 secondes au format 16:9. Mouvements naturels et discrets, léger travelling "
-                      "avant. Conserve exactement le texte déjà présent dans l'image, sans rien ajouter ni modifier. Une voix off française "
-                      "claire et posée dit exactement, en entier et sans rien changer, dans les 10 secondes : « {phrase} ». "
-                      "Aucun autre texte ajouté, aucune musique forte.")
-# Vidéo SANS personnage : on ne montre ni responsable ni visage ; texte du titre affiché et lu en voix off, décor décrit par {scene}
-PROMPT_FLOW_SANS_PERSONNES = ("Génère une vidéo de 10 secondes en 16/9, sans importer d'image. Décor : {scene}. RÈGLES ABSOLUES : AUCUNE personne, "
-                              "aucun visage, aucune silhouette, aucune foule, aucune main ; que des lieux, des objets, des infrastructures et de la "
-                              "lumière. Une voix off française claire et posée dit exactement, en entier et sans rien changer, dans les 10 secondes : "
-                              "« {phrase} ». AUCUN texte, aucune lettre, aucun chiffre lisible ni sous-titre à l'écran, y compris sur les écrans et "
-                              "les panneaux (visuels abstraits seulement) : le titre est incrusté ensuite en post-production. Mouvements de caméra "
-                              "lents, aucun logo, aucune musique forte.")
+PROMPT_FLOW_TEXTE = ("Génère une vidéo 16/9 illustrant l'idée suivante : « {phrase} ». Pars de l'image fournie (mêmes éléments, même "
+                     "décor ; mouvements de caméra lents et discrets). Aucun autre texte, aucune lettre ni sous-titre ajoutés à l'image, "
+                     "aucun logo ajouté, aucune musique forte.")
+# Image qui contient déjà du texte : on l'anime ; l'idée = le texte écrit sur l'image (à défaut le titre)
+PROMPT_FLOW_ANIMER = ("Génère une vidéo 16/9 illustrant l'idée suivante : « {phrase} ». Anime l'image fournie : mouvements naturels et "
+                      "discrets, léger travelling avant. Conserve exactement le texte déjà présent dans l'image, sans rien ajouter ni "
+                      "modifier. Aucun autre texte ajouté, aucune musique forte.")
+# Vidéo SANS personnage : on ne montre ni responsable ni visage ; l'idée générale est lue par Flow, décor décrit par {scene}
+PROMPT_FLOW_SANS_PERSONNES = ("Génère une vidéo 16/9 illustrant l'idée suivante : « {phrase} ». Sans importer d'image. Décor : {scene}. "
+                              "RÈGLES ABSOLUES : AUCUNE personne, aucun visage, aucune silhouette, aucune foule, aucune main ; que des "
+                              "lieux, des objets, des infrastructures et de la lumière. AUCUN texte, aucune lettre, aucun chiffre lisible "
+                              "ni sous-titre à l'écran, y compris sur les écrans et les panneaux (visuels abstraits seulement). Mouvements "
+                              "de caméra lents, aucun logo, aucune musique forte.")
 SENSIBLE = re.compile(r"décès|mort\b|morts\b|meurt|accident|attentat|guerre|conflit|armée|\bANP\b|militaire|défense nationale|élection|scrutin|"
                       r"parti politique|opposition|tribunal|justice|procès|arrest|corruption|détourn|grève|manifestation|émeute|incendie|"
                       r"séisme|inondation|noyade|suicide|agression|viol|drogue|santé publique|épidémie|"
@@ -762,7 +759,8 @@ def politique_video(jpg_bytes, titre, resume, html_page=""):
                 "video_url": "", "prompt": PROMPT_FLOW_SANS_PERSONNES.format(phrase=phrase_video(titre), scene=scene)}
     if rep.get("texte_visible") is True:
         return {"mode": "image_anime", "raison": "l'image contient déjà du texte : animation seule. " + raison, "video_url": "",
-                "prompt": PROMPT_FLOW_ANIMER.format(phrase=phrase_video(titre))}
+                "prompt": PROMPT_FLOW_ANIMER.format(phrase=(phrase_video(str(rep.get("texte") or "").strip()) if len(str(rep.get("texte") or "").strip()) >= 6
+                                                            else phrase_video(titre)))}
     return {"mode": "image_texte", "raison": "image sans texte : vidéo qui illustre le titre (texte affiché + voix off). " + raison,
             "video_url": "", "prompt": PROMPT_FLOW_TEXTE.format(phrase=phrase_video(titre))}
 
