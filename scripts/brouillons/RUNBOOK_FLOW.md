@@ -26,6 +26,16 @@ après 90 min sans choix. **Ne rien publier toi-même.** Dossier : `E:\algeria-t
   icône de téléchargement (en haut à droite) → **720p**.
 - Les vidéos de repli sans Flow (montage titre + voix off, fond IA) sont **désactivées** (demande du 2026-12-01) : sans clip Flow, article sans vidéo.
 
+## Étape 0 (AVANT `choisir`) — file d'attente des vidéos des articles issus de mails (règle du 2026-12-01)
+Les articles publiés depuis les mails des opérateurs / partenaires (Mobilis, Ooredoo, Djezzy, Huawei… via `mail-watcher`) n'ont PAS de vidéo
+à la publication. Ils sont inscrits dans `E:\MonStudioIA\circuit-flow\videos_a_faire.json` ([{id, titre, ajoute}]).
+**Chaque session lit ce fichier en premier** et, pour chaque entrée (2 au maximum par session, 15 crédits max par vidéo, plus anciennes d'abord) :
+1. ouvrir un nouveau projet Flow, taper `Génère une vidéo 16/9 illustrant l'idée suivante : « <titre de l'article> »` (rien après les guillemets) ;
+2. approuver à 15 crédits maximum (voir « Coût ») ; télécharger le clip en 720p ;
+3. `PYTHONUTF8=1 python scripts/brouillons/circuit_flow.py ajouter-video "<id ou titre exact>" "<clip.mp4>"` : ajoute la vidéo à l'article en ligne
+   (dépôt GitHub) et retire l'entrée de la file.
+Seulement ensuite : étape 1 (`choisir`). Si Flow est indisponible (crédits des deux comptes épuisés…), laisser les entrées dans la file.
+
 ## Étapes
 1. `PYTHONUTF8=1 python scripts/brouillons/circuit_flow.py choisir --slot <matin|midi|soir>`
    (matin = revue de presse ; midi/soir = flux RSS + réseaux sociaux)

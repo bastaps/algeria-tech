@@ -821,6 +821,64 @@ def suite_apres_rejet(ident_rejete, erreur, essais=3):
     return False
 
 
+FILE_VIDEOS = Path(r"E:\MonStudioIA\circuit-flow\videos_a_faire.json")
+
+
+def ajouter_video(cible, clip):
+    """Ajoute un clip Flow à un article DÉJÀ publié (article issu d'un mail, etc.). `cible` = identifiant de l'article ou début de son titre.
+    Copie le clip en videos/articles/<id>.mp4, renseigne `video:` et `mediaPriority: video`, pousse sur GitHub, retire l'entrée de la file."""
+    clip = Path(clip)
+    sonde = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type:format=duration", "-of", "json", str(clip)],
+                           capture_output=True, text=True)
+    info = json.loads(sonde.stdout or "{}")
+    if not any(x.get("codec_type") == "video" for x in info.get("streams", [])) or float(info.get("format", {}).get("duration", 0)) < 3:
+        raise RuntimeError("clip invalide (pas de vidéo ou trop court)")
+    git("fetch", "-q", "origin", cwd=RACINE)
+    ident = cible if re.fullmatch(r"\d{10,}", str(cible)) else None
+    if not ident:
+        sortie = subprocess.run(["git", "grep", "-l", "-F", f'titre: "{cible}', "origin/main", "--", "articles"], cwd=RACINE,
+                                capture_output=True, text=True, encoding="utf-8", errors="replace").stdout.split()
+        ids = [Path(x).stem for x in sortie if Path(x).stem.isdigit()]
+        if len(ids) != 1:
+            raise RuntimeError(f"article introuvable ou ambigu pour « {cible} » : {ids}")
+        ident = ids[0]
+    tmp = Path(r"E:\algeria-tech-push-circuit")
+    nettoyer_dossier_temp(tmp)
+    git("worktree", "add", "-q", "--detach", str(tmp), "origin/main", cwd=RACINE)
+    try:
+        md_path = tmp / "articles" / f"{ident}.md"
+        md = md_path.read_text(encoding="utf-8")
+        md = re.sub(r'^video:.*$', f'video: "/videos/articles/{ident}.mp4"', md, count=1, flags=re.M)
+        md = re.sub(r'^mediaPriority:.*$', 'mediaPriority: video', md, count=1, flags=re.M) if re.search(r'^mediaPriority:', md, re.M) \
+            else re.sub(r'^(video:.*)$', r'\1\nmediaPriority: video', md, count=1, flags=re.M)
+        md_path.write_text(md, encoding="utf-8")
+        (tmp / "videos" / "articles").mkdir(parents=True, exist_ok=True)
+        shutil.copy(clip, tmp / "videos" / "articles" / f"{ident}.mp4")
+        git("add", "-f", f"videos/articles/{ident}.mp4", f"articles/{ident}.md", cwd=tmp)
+        git("-c", "user.name=circuit-flow", "-c", "user.email=circuit-flow@local", "commit", "-q", "-m",
+            f"Vidéo Flow ajoutée à l'article {ident}", cwd=tmp)
+        for essai in range(4):
+            try:
+                git("push", "-q", "origin", "HEAD:main", cwd=tmp)
+                break
+            except RuntimeError:
+                if essai == 3:
+                    raise
+                git("fetch", "-q", "origin", cwd=tmp)
+                git("rebase", "-q", "origin/main", cwd=tmp)
+    finally:
+        subprocess.run(["git", "worktree", "remove", "--force", "--force", str(tmp)], cwd=RACINE, capture_output=True)
+        subprocess.run(["git", "worktree", "prune"], cwd=RACINE, capture_output=True)
+    try:   # retire l'entrée de la file d'attente
+        q = json.loads(FILE_VIDEOS.read_text(encoding="utf-8"))
+        q = [x for x in q if x.get("id") != ident and not str(cible).startswith(str(x.get("titre", ""))[:40]) and x.get("titre") != cible]
+        FILE_VIDEOS.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+    except (OSError, ValueError):
+        pass
+    log(f"vidéo ajoutée à l'article {ident}")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -828,6 +886,9 @@ def main():
     c.add_argument("--slot", choices=SLOTS, default="matin")
     al = sp.add_parser("alerte")
     al.add_argument("message")
+    av = sp.add_parser("ajouter-video")
+    av.add_argument("cible", help="identifiant de l'article, ou son titre exact")
+    av.add_argument("clip", help="chemin du clip mp4 Flow")
     f = sp.add_parser("finaliser")
     f.add_argument("ident")
     f.add_argument("clip", help="chemin du clip mp4, ou « none » (brouillon sans vidéo)")
@@ -839,6 +900,8 @@ def main():
             return 0
         if a.cmd == "choisir":
             return choisir(a.slot)
+        if a.cmd == "ajouter-video":
+            return ajouter_video(a.cible, a.clip)
         return finaliser(a.ident, a.clip, a.sans_push)
     except Exception as e:
         log(f"ÉCHEC : {type(e).__name__} {e}")
