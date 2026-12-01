@@ -70,7 +70,7 @@ jobs:
           SLOT_SAISI: ${{ inputs.slot }}
           PLANIF: ${{ github.event.schedule }}
           TZ: Africa/Algiers
-          VIDEO_CLOUD: "1"
+          VIDEO_CLOUD: "0"   # désactivé le 2026-12-01 (rendu jugé insuffisant) ; remettre "1" pour réactiver
           HF_TOKEN: ${{ secrets.HF_TOKEN }}   # secret facultatif : sans lui, fond en photo (travelling) au lieu du clip IA
         run: |
           set +e

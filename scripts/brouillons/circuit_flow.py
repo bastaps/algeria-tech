@@ -575,7 +575,7 @@ def finaliser(ident, clip, sans_push):
     # Flow indisponible (Chrome déconnecté, approbation sans réponse, crédits…) : vidéo de repli « titre + voix off » fabriquée en local
     video_repli = False
     mode_repli = VC.mode_fond(job.get("video_mode", ""))
-    if not avec_video and mode_repli and os.environ.get("VIDEO_REPLI", "1") == "1":
+    if not avec_video and mode_repli and os.environ.get("VIDEO_REPLI", "0") == "1":
         os.environ["VIDEO_CLOUD"] = "1"
         if VC.fabriquer(ident, g["titre"], g["lead"], (dossier / "image.jpg").read_bytes(), dossier / "repli", mode_repli,
                         points=[x.strip() for x in points_essentiels(g).split("|") if x.strip()], categorie=cat):
