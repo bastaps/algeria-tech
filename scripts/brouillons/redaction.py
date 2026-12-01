@@ -97,19 +97,11 @@ d'écran avec texte, bandeau, inscriptions). false si c'est une photo ou une ill
 
 # Consigne Flow « image + texte » : la recette de l'éditeur — coller l'image puis demander une vidéo 16/9 « illustrant le texte
 # suivant : « … » » ; l'IA reste fidèle à l'image, affiche le texte et le lit à voix haute. Le prompt INSISTE sur le texte et la voix.
-PROMPT_FLOW_TEXTE = ("Génère une vidéo 16/9 illustrant l'idée suivante : « {phrase} ». Pars de l'image fournie (mêmes éléments, même "
-                     "décor ; mouvements de caméra lents et discrets). Aucun autre texte, aucune lettre ni sous-titre ajoutés à l'image, "
-                     "aucun logo ajouté, aucune musique forte.")
-# Image qui contient déjà du texte : on l'anime ; l'idée = le texte écrit sur l'image (à défaut le titre)
-PROMPT_FLOW_ANIMER = ("Génère une vidéo 16/9 illustrant l'idée suivante : « {phrase} ». Anime l'image fournie : mouvements naturels et "
-                      "discrets, léger travelling avant. Conserve exactement le texte déjà présent dans l'image, sans rien ajouter ni "
-                      "modifier. Aucun autre texte ajouté, aucune musique forte.")
-# Vidéo SANS personnage : on ne montre ni responsable ni visage ; l'idée générale est lue par Flow, décor décrit par {scene}
-PROMPT_FLOW_SANS_PERSONNES = ("Génère une vidéo 16/9 illustrant l'idée suivante : « {phrase} ». Sans importer d'image. Décor : {scene}. "
-                              "RÈGLES ABSOLUES : AUCUNE personne, aucun visage, aucune silhouette, aucune foule, aucune main ; que des "
-                              "lieux, des objets, des infrastructures et de la lumière. AUCUN texte, aucune lettre, aucun chiffre lisible "
-                              "ni sous-titre à l'écran, y compris sur les écrans et les panneaux (visuels abstraits seulement). Mouvements "
-                              "de caméra lents, aucun logo, aucune musique forte.")
+# Prompt Flow (décision de l'utilisateur, 2026-12-01) : UNIQUEMENT « Génère une vidéo 16/9 illustrant l'idée suivante : « … » », AUCUNE consigne après
+# les guillemets. Flow lit le texte entre guillemets : titre, thème / idée générale, ou texte écrit sur l'image. L'image (si besoin) est jointe à part.
+PROMPT_FLOW_TEXTE = "Génère une vidéo 16/9 illustrant l'idée suivante : « {phrase} »"
+PROMPT_FLOW_ANIMER = PROMPT_FLOW_TEXTE          # image qui porte déjà du texte : {phrase} = ce texte (à défaut le titre)
+PROMPT_FLOW_SANS_PERSONNES = PROMPT_FLOW_TEXTE  # photo de personnes : pas d'image jointe, {phrase} = titre / idée générale ({scene} ignoré)
 SENSIBLE = re.compile(r"décès|mort\b|morts\b|meurt|accident|attentat|guerre|conflit|armée|\bANP\b|militaire|défense nationale|élection|scrutin|"
                       r"parti politique|opposition|tribunal|justice|procès|arrest|corruption|détourn|grève|manifestation|émeute|incendie|"
                       r"séisme|inondation|noyade|suicide|agression|viol|drogue|santé publique|épidémie|"

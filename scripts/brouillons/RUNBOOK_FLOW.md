@@ -17,7 +17,7 @@ après 90 min sans choix. **Ne rien publier toi-même.** Dossier : `E:\algeria-t
 ## Consignes de l'utilisateur du 2026-12-01 (permanentes)
 - **Comptes Flow : bastaps2024@gmail.com d'abord ; si son quota/crédits sont épuisés (< 15), ou si Flow l'a expiré ou refusé, bastaps@gmail.com (compte Pro).**
   Aucun autre compte, jamais de mot de passe.
-- **Prompt Flow = TOUJOURS `job.prompt_flow` tel quel**, qui commence par : « Génère une vidéo 16/9 illustrant l'idée suivante : « … » ».
+- **Prompt Flow = TOUJOURS `job.prompt_flow` tel quel**, qui est UNIQUEMENT : « Génère une vidéo 16/9 illustrant l'idée suivante : « … » » (aucune consigne après les guillemets).
   Flow LIT le texte entre guillemets : on y met soit le titre de l'article, soit son thème / son idée générale, soit le texte écrit sur l'image
   (image qui contient déjà du texte). `redaction.politique_video` choisit déjà ce texte ; ne rien retirer ni reformuler.
 - **Coût** : Flow peut proposer « Omni 1.2 Flash » à **30 crédits** (constaté le 2026-12-01) → **Refuser**, puis écrire dans le chat de Flow :
