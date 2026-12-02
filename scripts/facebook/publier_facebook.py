@@ -46,8 +46,10 @@ def graph(methode, chemin, **params):
 
 
 def en_ligne(url):
+    # Cloudflare refuse la signature par défaut de Python (403) : on se présente comme un navigateur
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=25) as r:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=25) as r:
             return r.status == 200
     except Exception:
         return False
