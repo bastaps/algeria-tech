@@ -144,9 +144,21 @@ def main():
         print("Supprimée :", graph("DELETE", args.supprimer, access_token=jeton))
         return
     if args.verifier:
-        r = graph("GET", args.verifier, fields="published,status,length,created_time,description,permalink_url",
-                  access_token=jeton)
-        r["description"] = (r.get("description") or "")[:120]
+        def lire(champs):
+            try:
+                return graph("GET", args.verifier, fields=champs, access_token=jeton)
+            except SystemExit:
+                return None
+        r = lire("published,status,length,created_time,description,permalink_url") or lire("is_published,created_time,message,permalink_url")
+        if r is None:
+            # Photo : pas de champ « published ». Preuve par absence : une photo non publique n'est pas dans les photos publiées de la Page.
+            r = lire("id,created_time,name,link")
+            if r is None:
+                print("Publication introuvable (supprimée ou identifiant incorrect).")
+                sys.exit(1)
+            fil = graph("GET", f"{page}/photos", type="uploaded", fields="id", limit=100, access_token=jeton)
+            r["dans_les_photos_publiees_de_la_page"] = any(x.get("id") == args.verifier for x in fil.get("data", []))
+        r["description"] = (r.get("description") or r.get("name") or r.get("message") or "")[:120]
         print("Vérification :", json.dumps(r, ensure_ascii=False))
         return
 
