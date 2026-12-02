@@ -195,7 +195,8 @@ def main():
         lien = f"{SITE}/?{utm(args.type)}"
         nom = "Flash Info" if args.type == "flash" else "L'info en 30 s"
         src = f" (source : {e['source']})" if e.get("source") else ""
-        legende = (f"🎬 {nom} — {titre.strip()}{src}\n\n👉 Toute l'actualité tech sur {lien}\n\n"
+        court = re.sub(r"^Flash Info\s*[·—-]\s*", "", titre.strip())
+        legende = (f"🎬 {nom} — {court}{src}\n\n👉 Toute l'actualité tech sur {lien}\n\n"
                    "#AlgeriaTech #FlashInfo #Tech")
 
     extra = {"published": "false"} if args.brouillon else {}
