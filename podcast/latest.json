@@ -1,296 +1,296 @@
 {
- "creneau": "soir",
- "date": "2026-11-30",
- "genere": "2026-11-30T20:00:43",
+ "creneau": "matin",
+ "date": "2026-12-02",
+ "genere": "2026-12-02T09:51:07",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-11-30T20:01:06",
+   "creneau": "matin",
+   "genere": "2026-12-02T09:52:27",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.1,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech, voici les 10 infos tech et télécoms à ne pas manquer ce soir."
+    "duree": 8.7,
+    "texte": "Bonjour à toutes et à tous, bienvenue sur Algeria Tech. Voici dix informations essentielles pour bien démarrer votre journée numérique."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.8,
-    "texte": "C'était votre dose d'actualités tech. Restez connectés sur Algeria Tech."
+    "duree": 4.9,
+    "texte": "C'était tout pour ce matin, restez connectés sur Algeria Tech pour la suite."
    },
    "items": [
     {
-     "titre": "Le MBR monte sur le podium",
-     "texte": "En Ligue 1 Mobilis, le MC Oran, alias le MBR, s'empare de la troisième place du classement. Pendant ce temps, la JSEB continue sur sa lancée en enchaînant les bonnes performances et s'affirme comme un sérieux prétendant.",
+     "titre": "L'APS lance sa plateforme E-paiement",
+     "texte": "L'agence Algérie Presse Service innove ce mardi premier décembre 2026. Elle lance officiellement sa nouvelle plateforme de paiement électronique dédiée à la distribution internationale de sa production photographique. Une avancée technologique qui facilite désormais l'accès aux archives et aux images d'actualité pour ses clients et partenaires à travers le monde.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.2,
+     "duree": 19.5,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "APS"
     },
     {
-     "titre": "Bloquer les pubs sur Android",
-     "texte": "Il est possible de réduire considérablement les publicités sur vos applications Android sans installer de logiciel supplémentaire. Une simple modification des paramètres DNS privés de votre téléphone peut limiter le pistage et les interruptions publicitaires intrusives.",
+     "titre": "Actualisation du répertoire des métiers",
+     "texte": "Le ministère du Travail lance une vaste opération pour actualiser le répertoire des métiers en Algérie. Depuis Relizane, le ministre a souligné la nécessité d'intégrer les nouvelles spécialités liées au numérique et à l'intelligence artificielle pour mieux refléter les mutations technologiques actuelles au sein du marché de l'emploi national.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 14.3,
+     "duree": 17.6,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Nouvelle vie pour vos vieux téléphones",
+     "texte": "Ne laissez pas vos anciens téléphones dormir dans un tiroir. Même sans carte SIM, ces appareils conservent une grande utilité domestique. Transformez-les en caméras de surveillance, en télécommandes multimédias ou en lecteurs de musique dédiés. Une astuce simple pour recycler vos gadgets obsolètes tout en leur offrant une seconde jeunesse numérique.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 20.1,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Arnaque immobilière démantelée",
-     "texte": "Un réseau d'escroquerie opérant à Tizi Ouzou a été démantelé. Ce réseau utilisait de faux actes de propriété pour vendre des logements qui n'existent pas, escroquant ainsi de nombreux acquéreurs crédules.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.2,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Lutte contre l'extrémisme en ligne",
-     "texte": "Le ministre des Affaires religieuses, Youcef Belmehdi, a réuni influenceurs et imams pour lutter contre l'extrémisme et les discours de haine sur les réseaux sociaux. Une rencontre nationale a été organisée à Alger.",
+     "titre": "Recycler un écran d'ordinateur portable",
+     "texte": "Votre vieux ordinateur portable peut encore servir. En récupérant son écran LCD ou LED et en y ajoutant une carte de contrôle HDMI, vous pouvez fabriquer un moniteur sur mesure pour votre Raspberry Pi. C'est une solution économique et écologique pour concevoir un affichage dédié à vos projets informatiques personnels.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.9,
+     "duree": 18.4,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Appel à l'unité de la gauche",
-     "texte": "Face à la montée du Rassemblement National pour la présidentielle française de 2027, Sabrina Sebaihi appelle à l'union de la gauche autour de Jean-Luc Mélenchon afin de contrer la progression du parti d'extrême droite.",
+     "titre": "Apple accuse OpenAI de vol",
+     "texte": "Le conflit juridique s'intensifie entre Apple et OpenAI. Dans un récent dépôt judiciaire, la firme à la pomme accuse son concurrent d'avoir dérobé plus de quatre cents secrets commerciaux. Ces allégations concernent notamment le recrutement d'anciens cadres d'Apple. L'affaire est désormais entre les mains de la justice américaine pour examen.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.3,
+     "duree": 19.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Waze face à Google Maps",
+     "texte": "Bien qu'appartenant toutes deux à Google, les applications Waze et Google Maps proposent des approches distinctes pour vos trajets. Waze mise sur la communauté pour signaler les incidents en temps réel, tandis que Google Maps se concentre sur une cartographie globale précise. Le choix dépendra surtout de vos besoins de navigation.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 18.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Utilité d'une batterie externe puissante",
+     "texte": "Une batterie externe de dix mille milliampères est devenue indispensable. Grâce aux nouveaux standards de charge comme le USB-C, ce type d'accessoire peut alimenter bien plus que votre simple smartphone. Vous pouvez désormais recharger vos tablettes ou même certains ordinateurs portables lors de vos déplacements ou en cas d'urgence énergétique.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 18.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Nvidia et les centres IA spatiaux",
+     "texte": "Le projet de centres de données spatiaux porté par SpaceX avance rapidement. Nvidia vient de dévoiler son système Kyber Galaxy, intégrant soixante-douze GPU spécialisés. Cette technologie de pointe, récemment autorisée par les autorités américaines, sera déployée en orbite pour soutenir les capacités de calcul liées à l'intelligence artificielle dans l'espace.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 21.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Révision de la nomenclature des métiers",
+     "texte": "Le ministère du Travail engage une révision profonde de la nomenclature des métiers en Algérie. Ce chantier vise à adapter les qualifications professionnelles aux réalités technologiques actuelles. En modernisant la cartographie du marché du travail, l'État souhaite mieux aligner les compétences des travailleurs avec les exigences des entreprises de demain.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 19.0,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Nouveautés pour la Fiat Grande Panda",
+     "texte": "La Fiat Grande Panda, assemblée localement, rencontre un franc succès. Après l'ouverture des commandes pour les modèles actuels, le constructeur prévoit déjà l'arrivée prochaine de nouvelles versions. Cette voiture, qui marque une étape importante avec vingt pour cent d'intégration nationale, continuera d'étoffer sa gamme dans les prochains mois sur le marché.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 19.7,
      "pays": "DZ",
      "source": "TSA Algérie"
-    },
-    {
-     "titre": "Jeep arrive au Maroc",
-     "texte": "La marque Jeep lance son imposant SUV Grand Wagoneer au Maroc. Ce modèle haut de gamme est proposé à un prix de départ de 1,3 million de dirhams, marquant le 85ème anniversaire de Jeep.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.3,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Réparer Windows avec DISM",
-     "texte": "Pour maintenir votre système Windows en bonne santé, il existe trois commandes DISM essentielles. Elles permettent de vérifier et de réparer les fichiers système potentiellement endommagés pour assurer le bon fonctionnement de votre PC.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Paiement en ligne pour l'eau",
-     "texte": "L'État algérien accélère la numérisation du secteur de l'eau et de l'assainissement. L'objectif est de faciliter le paiement en ligne des factures et d'améliorer le suivi de la consommation pour les usagers.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.8,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "L'Iran revendique la saisie",
-     "texte": "L'Iran qualifie de \"butin légitime\" les appareils Starlink saisis par ses autorités. Cette déclaration intervient suite à des accusations concernant l'utilisation de cette technologie par Téhéran dans le conflit au Moyen-Orient.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Protection sociale des travailleurs",
-     "texte": "La protection sociale des travailleurs des plateformes numériques reste un défi majeur au Maghreb. Une étude tunisienne révèle que près de 98% de ces travailleurs sont privés de couverture sociale.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.3,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
     }
    ]
   },
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-11-27T00:49:24",
+   "genere": "2026-12-02T09:53:13",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 8.1,
-    "texte": "صباح الخير، إليكم آخر أخبار Algeria Tech، إليكم عشرة عناوين مهمة لهذا الصباح."
+    "duree": 11.1,
+    "texte": "صباح الخير مستمعينا الكرام، أهلاً بكم في نشرتكم الصباحية من الجزائر تيك. لدينا اليوم عشر أخبار تكنولوجية هامة."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 6.0,
-    "texte": "شكراً لمتابعتكم، نلقاكم في موجز أخبار Algeria Tech القادم."
+    "duree": 9.2,
+    "texte": "كانت هذه أبرز الأخبار من الجزائر تيك. تابعونا للمزيد من التحديثات. إلى اللقاء."
    },
    "items": [
     {
-     "titre": "الجزائر تعزز الربط الإقليمي",
-     "texte": "تواصل الجزائر جهودها لتحقيق مشاريع هيكلية هامة بهدف تعزيز الربط الإقليمي. تأتي هذه الخطوات تنفيذاً لقرارات رئيس الجمهورية الهادفة إلى تطوير البنية التحتية للاتصالات عبر البلاد.",
+     "titre": "وكالة الأنباء الجزائرية تطلق منصة دفع إلكتروني",
+     "texte": "أطلقت وكالة الأنباء الجزائرية يوم الثلاثاء الأول من ديسمبر 2026 منصة جديدة للدفع الإلكتروني. هذه المنصة ستتيح التوزيع الدولي للإنتاج الفوتوغرافي للوكالة، مما يسهل وصول أعمالها إلى جمهور عالمي.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 16.0,
+     "duree": 18.6,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "تحذير: لا تستخدم المكنسة الكهربائية في حاسوبك",
-     "texte": "ينصح الخبراء بتجنب شفط غبار الكمبيوتر بالمكنسة الكهربائية العادية. هناك مخاطر عديدة قد تلحق بمكونات الجهاز الحساسة. يفضل استخدام أدوات متخصصة مثل علب الهواء المضغوط.",
+     "titre": "تحديث تصنيف المهن في الجزائر",
+     "texte": "أطلق وزير العمل من ولاية غليزان عملية تحديث شامل لتصنيف المهن وخريطة التوظيف في الجزائر. يهدف هذا الإجراء إلى مواكبة التطورات التكنولوجية والرقمية، بما في ذلك الذكاء الاصطناعي والتخصصات التقنية الحديثة.",
      "mp3": "/podcast/ar/02.mp3",
-     "duree": 16.7,
+     "duree": 17.9,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "استخدامات قديمة للهواتف بدون شريحة",
+     "texte": "لا تتخلصوا من هواتفكم القديمة. يمكن لهذه الأجهزة، حتى بدون شريحة اتصال، أن تجد استخدامات جديدة ومفيدة في حياتكم اليومية. قد يكون هاتفكم القديم مفيدًا كجهاز تخزين أو للتحكم بالأجهزة الأخرى.",
+     "mp3": "/podcast/ar/03.mp3",
+     "duree": 19.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "حركة المسافرين بين فرنسا والجزائر",
-     "texte": "سجلت حركة المسافرين بين فرنسا والجزائر حوالي 4.9 مليون مسافر خلال الأشهر العشرة الأولى من عام 2026. تؤكد هذه الأرقام الأهمية الكبيرة لهذه الرحلات الجوية في العلاقات الثنائية.",
-     "mp3": "/podcast/ar/03.mp3",
-     "duree": 17.5,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "سونلغاز تصدر معدات لكوت ديفوار",
-     "texte": "أصدرت شركة سونلغاز الدولية مؤخراً توربينات ومعدات كهربائية من ميناء الجزائر. هذه الشحنة موجهة لإنشاء محطة كهرباء وتعزيز شبكة التوزيع في كوت ديفوار، ضمن عقود تعاون استراتيجية.",
+     "titre": "تحويل شاشات الحواسيب القديمة لشاشات Raspberry Pi",
+     "texte": "يمكن إعادة استخدام شاشات الحواسيب المحمولة القديمة. باستخدام لوحة تحكم HDMI، يمكن تحويل هذه الشاشات إلى شاشات مخصصة لأجهزة Raspberry Pi، مما يمنحها حياة جديدة ويقلل من النفايات الإلكترونية.",
      "mp3": "/podcast/ar/04.mp3",
-     "duree": 16.7,
+     "duree": 18.3,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "مقارنة بين iPad Air و iPad Pro",
-     "texte": "عند اختيار جهاز آيباد، يطرح السؤال حول الفرق الحقيقي بين موديل Air و Pro. تبرز الاختلافات في القوة والميزات المتقدمة، حيث يكلف طراز Pro مبلغاً إضافياً يقدر بـ 450 دولاراً.",
+     "titre": "آبل تتهم OpenAI بسرقة أسرار تجارية",
+     "texte": "قدمت شركة آبل شكوى قضائية ضد OpenAI، متهمة إياها بسرقة 481 سرًا تجاريًا. تركز هذه الاتهامات بشكل خاص على موظف سابق في آبل انتقل للعمل لدى OpenAI.",
      "mp3": "/podcast/ar/05.mp3",
      "duree": 16.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "ضبط كمية كبيرة من الكوكايين بتيبازة",
-     "texte": "تمكنت شرطة تيبازة من تفكيك شبكة إجرامية وضبطت حوالي 29 كيلوغراماً من الكوكايين. كما تم العثور على آلاف الأقراص المخدرة خلال العملية الأمنية.",
+     "titre": "أداء Waze و Google Maps حسب الموقع",
+     "texte": "تختلف تطبيقات الملاحة Waze وGoogle Maps في طريقة توجيه السائقين. رغم أن كلاهما مملوك لشركة جوجل، إلا أن أدائهما وموثوقيتهما قد تختلفان تبعًا لمنطقتك الجغرافية.",
      "mp3": "/podcast/ar/06.mp3",
-     "duree": 13.5,
+     "duree": 15.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "أجهزة تعمل ببطارية 10000 مللي أمبير",
+     "texte": "البطاريات الخارجية بسعة 10000 مللي أمبير ليست مفيدة لهاتفك فقط. بفضل تقنيات الشحن الحديثة، يمكن لهذه البطاريات تشغيل أجهزة أخرى مثل الحواسيب المحمولة والأجهزة اللوحية، وهي مثالية للطوارئ.",
+     "mp3": "/podcast/ar/07.mp3",
+     "duree": 18.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "معالجات NVIDIA لمراكز بيانات الفضاء",
+     "texte": "كشفت NVIDIA عن تقنيات معالجة الرسوميات Kyber Galaxy، الموجهة لمراكز البيانات الخاصة بالذكاء الاصطناعي في الفضاء. هذه التقنية ستُستخدم في مشروع SpaceX الخاص بإنشاء مراكز بيانات مدارية.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 16.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "مراجعة تصنيف المهن في سوق العمل",
+     "texte": "يعمل قطاع العمل في الجزائر على مراجعة قائمة المهن. أطلقت وزارة العمل هذا المشروع لتحديث تصنيف المهن ومواءمة المؤهلات المهنية مع التطورات التكنولوجية الحديثة.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 14.4,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "وصول سيارات فيات جراند باندا للجزائر",
+     "texte": "وصلت سيارة فيات جراند باندا الجديدة إلى الجزائر، وهي أول سيارة مجمعة محليًا بنسبة إدماج 20%. تتوقع الشركة وصول نسخ أخرى من هذه السيارة قريبًا للسوق الجزائري.",
+     "mp3": "/podcast/ar/10.mp3",
+     "duree": 15.9,
      "pays": "DZ",
      "source": "TSA Algérie"
-    },
-    {
-     "titre": "آفاق LG Electronics في الجزائر 2027",
-     "texte": "كشفت LG Electronics الجزائر عن رؤيتها الاستراتيجية لعام 2027. تهدف الشركة إلى تعزيز الابتكار والشراكات مع موزعيها عبر الوطن تحت شعار \"لنصنع المستقبل معاً\".",
-     "mp3": "/podcast/ar/07.mp3",
-     "duree": 15.6,
-     "pays": "DZ",
-     "source": "NTIC.dz"
-    },
-    {
-     "titre": "رقمنة المصانع: نصائح قبل الاستثمار",
-     "texte": "خلال معرض ALGEST، تم التنبيه بأن رقمنة مصنع غير منظم يؤدي إلى أتمتة الأخطاء. يجب على المصانع الجزائرية تحسين طرق عملها قبل الاستثمار في برامج باهظة الثمن.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 15.0,
-     "pays": "DZ",
-     "source": "ITMAG"
-    },
-    {
-     "titre": "حظر ألعاب الدردشة الآلية للأطفال بنيويورك",
-     "texte": "منعت ولاية نيويورك بيع الألعاب التي تعتمد على تقنيات الذكاء الاصطناعي والروبوتات التفاعلية للأطفال. يهدف هذا الحظر إلى حماية الأطفال من المخاطر المحتملة لهذه التقنيات.",
-     "mp3": "/podcast/ar/09.mp3",
-     "duree": 14.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "خدمات جوجل التي توقفت عام 2026",
-     "texte": "أوقفت جوجل عن تقديم ست خدمات ومنتجات خلال عام 2026. غالباً ما تتخذ الشركة هذا القرار عندما ترى أن هذه الخدمات لم تعد تحقق الأهداف المرجوة منها.",
-     "mp3": "/podcast/ar/10.mp3",
-     "duree": 14.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
     }
    ]
   },
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-11-27T00:52:13",
+   "genere": "2026-12-02T09:56:05",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
-    "duree": 5.6,
-    "texte": "Good morning and welcome to Algeria Tech! Here are ten key updates to start your day."
+    "duree": 7.9,
+    "texte": "Good morning and welcome to Algeria Tech, your daily dose of tech news. Here are the top 10 stories to kickstart your day."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 5.8,
-    "texte": "That's all for today's tech news. Join us tomorrow for more updates from Algeria and the world."
+    "duree": 4.3,
+    "texte": "That's all for today's Algeria Tech briefing. Join us tomorrow for more news."
    },
    "items": [
     {
-     "titre": "Algeria Boosts Regional Connectivity",
-     "texte": "Algeria is actively pursuing significant projects aimed at enhancing regional connectivity. These initiatives align with directives from the President, focusing on strengthening infrastructure and improving communication links across the region.",
+     "titre": "APS Launches E-payment Platform",
+     "texte": "The Algerian Press Service, APS, has introduced a new international e-payment platform. This service aims to facilitate the distribution of its photographic productions globally, marking a step towards modernizing its operations and reaching a wider audience.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 15.2,
+     "duree": 17.0,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Avoid Vacuuming Your PC",
-     "texte": "Never use a standard vacuum cleaner inside your computer. The risks of static discharge are too high. Specialized compressed air cans or electric dusters designed for electronics are much safer alternatives to prevent damage.",
+     "titre": "Algeria Updates Job Directory",
+     "texte": "Algeria's Ministry of Labour has initiated an update to the national directory of professions. This crucial update will incorporate new fields like digital technology and artificial intelligence, reflecting the evolving demands of the job market.",
      "mp3": "/podcast/en/02.mp3",
-     "duree": 14.4,
+     "duree": 15.3,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie360"
     },
     {
-     "titre": "France-Algeria Air Traffic Soars",
-     "texte": "Between January and October, nearly 4.9 million passengers traveled between France and Algeria. This significant figure highlights the strong demand and importance of this air route in the bilateral exchanges between the two nations.",
+     "titre": "Old Phones Get New Life",
+     "texte": "Don't discard your old smartphones. Even without a SIM card, these devices can still serve various purposes. From basic smart functionalities to dedicated uses, your outdated phone might hold more value than you think.",
      "mp3": "/podcast/en/03.mp3",
-     "duree": 15.0,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Sonelgaz Exports Power Plant Equipment",
-     "texte": "Sonelgaz International has begun exporting turbines and equipment from Algiers port to Côte d'Ivoire. This shipment is destined for the construction of a new power plant and the reinforcement of the local electricity distribution network.",
-     "mp3": "/podcast/en/04.mp3",
-     "duree": 14.5,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "iPad Air vs. iPad Pro Costs",
-     "texte": "Choosing between the iPad Air and iPad Pro involves understanding what justifies the significant price difference. While the Pro offers more power, carefully assess if its advanced features are necessary for your specific usage needs.",
-     "mp3": "/podcast/en/05.mp3",
-     "duree": 14.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Cocaine Seized in Tipaza",
-     "texte": "Algerian police in Tipaza have dismantled an organized drug trafficking network. During the operation, nearly 29 kilograms of cocaine and thousands of prescription pills were confiscated, showcasing a major law enforcement success.",
-     "mp3": "/podcast/en/06.mp3",
-     "duree": 16.2,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "LG Algeria Outlines 2027 Vision",
-     "texte": "LG Electronics Algeria has presented its strategic outlook for 2027 to its distributors nationwide. Under the theme 'Let's Shape the Future Together,' the company emphasized innovation and partnership for future growth.",
-     "mp3": "/podcast/en/07.mp3",
-     "duree": 14.6,
-     "pays": "DZ",
-     "source": "NTIC.dz"
-    },
-    {
-     "titre": "Digitalization Needs Factory Cleanup",
-     "texte": "At the ALGEST exhibition, experts warned that digitizing a poorly organized factory only automates existing errors. They stressed the importance of optimizing internal processes before investing heavily in new digital technologies.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 15.9,
-     "pays": "DZ",
-     "source": "ITMAG"
-    },
-    {
-     "titre": "NY Bans AI Chatbot Toys",
-     "texte": "New York State has enacted a five-year ban on AI chatbot toys for children. This legislation prohibits the sale of internet-connected toys that converse with kids, citing privacy and safety concerns.",
-     "mp3": "/podcast/en/09.mp3",
-     "duree": 13.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Google Axes Six Services in 2026",
-     "texte": "Google continues its trend of discontinuing products and services. This year saw the closure of six more offerings, as the tech giant focuses its resources on initiatives deemed more data-driven and strategically aligned.",
-     "mp3": "/podcast/en/10.mp3",
      "duree": 13.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Laptop Screens for Raspberry Pi",
+     "texte": "Repurpose your old laptop screens. With a simple HDMI control board, you can transform an old laptop's LCD screen into a dedicated display for your Raspberry Pi projects, giving it a second life.",
+     "mp3": "/podcast/en/04.mp3",
+     "duree": 13.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Apple Accuses OpenAI of Theft",
+     "texte": "Apple has filed a legal complaint, alleging that OpenAI stole 481 trade secrets. The lawsuit focuses on former Apple executive Tang Tan, who joined OpenAI, claiming a significant breach of proprietary information.",
+     "mp3": "/podcast/en/05.mp3",
+     "duree": 14.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Waze and Google Maps Compared",
+     "texte": "While both owned by Google, Waze and Google Maps offer distinct navigation experiences. Their reliability can vary depending on your location, prompting many drivers to choose between the two based on their needs.",
+     "mp3": "/podcast/en/06.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Power Banks Beyond Your Phone",
+     "texte": "A 10,000 mAh power bank can do more than just charge your phone. Thanks to modern standards like USB-C PD, these portable batteries can now power laptops and other devices, offering greater versatility.",
+     "mp3": "/podcast/en/07.mp3",
+     "duree": 14.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "NVIDIA GPUs for SpaceX Data Centers",
+     "texte": "NVIDIA's Kyber Galaxy GPUs are set to power SpaceX's orbital AI data centers. Despite skepticism, the project received FCC approval, with NVIDIA providing the advanced technology for this ambitious space-based initiative.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 16.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Algeria Revises Job Nomenclature",
+     "texte": "Algeria's labor market is undergoing a significant revision of its job nomenclature. The Ministry of Labour is updating the list of professions and the job market map to align qualifications with technological advancements.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 14.2,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Fiat Grande Panda Expands",
+     "texte": "Following its recent launch, Fiat Algeria is planning to introduce more versions of the Grande Panda. This move comes after the successful introduction of their first CKD-assembled car in Algeria.",
+     "mp3": "/podcast/en/10.mp3",
+     "duree": 12.4,
+     "pays": "DZ",
+     "source": "TSA Algérie"
     }
    ]
   }
