@@ -1,102 +1,102 @@
 {
- "creneau": "matin",
+ "creneau": "midi",
  "date": "2026-12-02",
- "genere": "2026-12-02T09:51:07",
+ "genere": "2026-12-02T14:05:10",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "matin",
-   "genere": "2026-12-02T09:52:27",
+   "creneau": "midi",
+   "genere": "2026-12-02T14:05:53",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.7,
-    "texte": "Bonjour à toutes et à tous, bienvenue sur Algeria Tech. Voici dix informations essentielles pour bien démarrer votre journée numérique."
+    "duree": 7.4,
+    "texte": "Bon après-midi et bienvenue sur Algeria Tech. Voici votre mise à jour de l'actualité avec dix informations clés."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 4.9,
-    "texte": "C'était tout pour ce matin, restez connectés sur Algeria Tech pour la suite."
+    "duree": 6.8,
+    "texte": "C'était votre bulletin Algeria Tech. Retrouvez-nous bientôt pour plus d'actualités tech et télécoms."
    },
    "items": [
     {
-     "titre": "L'APS lance sa plateforme E-paiement",
-     "texte": "L'agence Algérie Presse Service innove ce mardi premier décembre 2026. Elle lance officiellement sa nouvelle plateforme de paiement électronique dédiée à la distribution internationale de sa production photographique. Une avancée technologique qui facilite désormais l'accès aux archives et aux images d'actualité pour ses clients et partenaires à travers le monde.",
+     "titre": "APS lance l'e-paiement photo",
+     "texte": "L'Agence de Presse Algérienne lance une nouvelle plateforme numérique. Elle permettra désormais le paiement électronique pour la distribution internationale de ses productions photographiques dès le début décembre 2026.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 19.5,
+     "duree": 12.0,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Actualisation du répertoire des métiers",
-     "texte": "Le ministère du Travail lance une vaste opération pour actualiser le répertoire des métiers en Algérie. Depuis Relizane, le ministre a souligné la nécessité d'intégrer les nouvelles spécialités liées au numérique et à l'intelligence artificielle pour mieux refléter les mutations technologiques actuelles au sein du marché de l'emploi national.",
+     "titre": "Vignette auto : hausse en 2027",
+     "texte": "Attention, le projet de loi de finances pour 2027 prévoit une augmentation significative de la vignette automobile. Les propriétaires de véhicules de forte cylindrée pourraient devoir s'acquitter d'une taxe atteignant jusqu'à 40 000 dinars.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 17.6,
+     "duree": 13.5,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Nouvelle vie pour vos vieux téléphones",
-     "texte": "Ne laissez pas vos anciens téléphones dormir dans un tiroir. Même sans carte SIM, ces appareils conservent une grande utilité domestique. Transformez-les en caméras de surveillance, en télécommandes multimédias ou en lecteurs de musique dédiés. Une astuce simple pour recycler vos gadgets obsolètes tout en leur offrant une seconde jeunesse numérique.",
+     "titre": "Apple TV 4K : lumière blanche",
+     "texte": "Une lumière blanche clignotante sur votre Apple TV 4K ne doit pas forcément inquiéter. Ce signal peut indiquer plusieurs choses, et avant de paniquer, il est bon de comprendre sa signification technique sur l'appareil.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 20.1,
+     "duree": 12.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Recycler un écran d'ordinateur portable",
-     "texte": "Votre vieux ordinateur portable peut encore servir. En récupérant son écran LCD ou LED et en y ajoutant une carte de contrôle HDMI, vous pouvez fabriquer un moniteur sur mesure pour votre Raspberry Pi. C'est une solution économique et écologique pour concevoir un affichage dédié à vos projets informatiques personnels.",
+     "titre": "Vignette 2027 : jusqu'à 40 000 DA",
+     "texte": "Le tarif de la vignette automobile pourrait grimper jusqu'à 40 000 dinars en 2027. Le projet de loi de finances cible les véhicules d'une puissance de 10 chevaux fiscaux et plus, y compris les utilitaires.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 18.4,
+     "duree": 12.2,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "Apple accuse OpenAI de vol",
-     "texte": "Le conflit juridique s'intensifie entre Apple et OpenAI. Dans un récent dépôt judiciaire, la firme à la pomme accuse son concurrent d'avoir dérobé plus de quatre cents secrets commerciaux. Ces allégations concernent notamment le recrutement d'anciens cadres d'Apple. L'affaire est désormais entre les mains de la justice américaine pour examen.",
+     "titre": "69 périmètres agricoles bientôt octroyés",
+     "texte": "La dernière ligne droite pour l'attribution de 69 périmètres agricoles. L'Office national des terres agricoles maintient sa plateforme numérique ouverte aux investisseurs intéressés jusqu'au 15 décembre prochain pour soumettre leurs candidatures.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 19.2,
+     "duree": 13.4,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Waze face à Google Maps",
-     "texte": "Bien qu'appartenant toutes deux à Google, les applications Waze et Google Maps proposent des approches distinctes pour vos trajets. Waze mise sur la communauté pour signaler les incidents en temps réel, tandis que Google Maps se concentre sur une cartographie globale précise. Le choix dépendra surtout de vos besoins de navigation.",
+     "titre": "Samsung promet 7 ans de mises à jour",
+     "texte": "Samsung étend considérablement son support logiciel. Certains smartphones Galaxy, notamment la série S24, bénéficieront de mises à jour pendant sept ans, assurant une longévité logicielle jusqu'en 2033.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 18.4,
+     "duree": 13.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Utilité d'une batterie externe puissante",
-     "texte": "Une batterie externe de dix mille milliampères est devenue indispensable. Grâce aux nouveaux standards de charge comme le USB-C, ce type d'accessoire peut alimenter bien plus que votre simple smartphone. Vous pouvez désormais recharger vos tablettes ou même certains ordinateurs portables lors de vos déplacements ou en cas d'urgence énergétique.",
+     "titre": "Setram ajoute 6 services en ligne",
+     "texte": "Bonne nouvelle pour les usagers du tramway. Dzair Digital Services, en collaboration avec le Haut-Commissariat à la numérisation, enrichit son offre avec six nouvelles prestations en ligne pour faciliter vos démarches.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 18.5,
+     "duree": 12.3,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie360"
     },
     {
-     "titre": "Nvidia et les centres IA spatiaux",
-     "texte": "Le projet de centres de données spatiaux porté par SpaceX avance rapidement. Nvidia vient de dévoiler son système Kyber Galaxy, intégrant soixante-douze GPU spécialisés. Cette technologie de pointe, récemment autorisée par les autorités américaines, sera déployée en orbite pour soutenir les capacités de calcul liées à l'intelligence artificielle dans l'espace.",
+     "titre": "Fiat Grande Panda : illustration du retard",
+     "texte": "Le lancement de la Fiat Grande Panda met en lumière les difficultés de l'industrie automobile algérienne. Les quotas de production limités et les longs délais de livraison témoignent d'un décalage face à la demande.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 21.1,
+     "duree": 11.2,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "Révision de la nomenclature des métiers",
-     "texte": "Le ministère du Travail engage une révision profonde de la nomenclature des métiers en Algérie. Ce chantier vise à adapter les qualifications professionnelles aux réalités technologiques actuelles. En modernisant la cartographie du marché du travail, l'État souhaite mieux aligner les compétences des travailleurs avec les exigences des entreprises de demain.",
+     "titre": "Mobilis lance le Prix ATHAR",
+     "texte": "Mobilis soutient la presse algérienne avec le lancement du Prix ATHAR. Ce concours offre jusqu'à un million de dinars pour récompenser les meilleurs travaux journalistiques. Les détails de participation sont disponibles.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 19.0,
+     "duree": 12.6,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "Algérie360"
     },
     {
-     "titre": "Nouveautés pour la Fiat Grande Panda",
-     "texte": "La Fiat Grande Panda, assemblée localement, rencontre un franc succès. Après l'ouverture des commandes pour les modèles actuels, le constructeur prévoit déjà l'arrivée prochaine de nouvelles versions. Cette voiture, qui marque une étape importante avec vingt pour cent d'intégration nationale, continuera d'étoffer sa gamme dans les prochains mois sur le marché.",
+     "titre": "Prix ATHAR 2026 pour journalistes",
+     "texte": "Mobilis récompense l'excellence médiatique avec le Prix ATHAR 2026. Le concours est ouvert aux travaux publiés en décembre 2026, couvrant quatre catégories pour valoriser le journalisme algérien.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 19.7,
+     "duree": 12.4,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "NTIC.dz"
     }
    ]
   },
