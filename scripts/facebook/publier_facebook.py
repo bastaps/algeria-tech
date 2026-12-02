@@ -133,6 +133,7 @@ def main():
     ap.add_argument("--creneau", type=int, default=8)
     ap.add_argument("--brouillon", action="store_true")
     ap.add_argument("--supprimer")
+    ap.add_argument("--verifier")
     args = ap.parse_args()
 
     jeton, page = os.environ.get("FB_PAGE_TOKEN"), os.environ.get("FB_PAGE_ID")
@@ -141,6 +142,12 @@ def main():
         sys.exit(1)
     if args.supprimer:
         print("Supprimée :", graph("DELETE", args.supprimer, access_token=jeton))
+        return
+    if args.verifier:
+        r = graph("GET", args.verifier, fields="published,status,length,created_time,description,permalink_url",
+                  access_token=jeton)
+        r["description"] = (r.get("description") or "")[:120]
+        print("Vérification :", json.dumps(r, ensure_ascii=False))
         return
 
     try:
