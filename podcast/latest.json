@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-03",
- "genere": "2026-12-03T14:17:13",
+ "genere": "2026-12-03T18:15:21",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-03T14:17:58",
+   "creneau": "soir",
+   "genere": "2026-12-03T18:16:15",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.7,
-    "texte": "Bon après-midi et bienvenue sur Algeria Tech, voici les actualités tech et télécoms de la région, avec dix infos à découvrir."
+    "duree": 6.5,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations à ne pas manquer ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.6,
-    "texte": "C'était l'essentiel de l'actu tech pour Algeria Tech. À très bientôt pour de nouvelles informations."
+    "duree": 4.5,
+    "texte": "C'était Algeria Tech. Excellente soirée à tous."
    },
    "items": [
     {
-     "titre": "Emploi : 89 millions de postes créés",
-     "texte": "Le Forum économique mondial anticipe la création de 89 millions d'emplois nets d'ici 2032. L'intelligence artificielle jouera un rôle clé, créant et transformant près d'un poste sur quatre. Les métiers de bureau sont concernés, tandis que les secteurs physiques et de soin devraient voir le plus de créations.",
+     "titre": "Réductions pour retraités",
+     "texte": "La Caisse nationale des retraites signe deux nouvelles conventions avec l'ENIE et l'ENIEM. Les retraités bénéficieront de réductions sur l'électroménager et de facilités de paiement. Une bonne nouvelle pour le pouvoir d'achat des retraités algériens.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 18.0,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Sauvegarde iPhone sur clé USB",
-     "texte": "Libérez de l'espace sur votre iPhone ou iPad et évitez les abonnements cloud. Transférez directement vos photos et documents vers une clé USB. Une méthode simple et physique pour sauvegarder vos fichiers essentiels en toute sécurité, sans frais mensuels.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 14.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Importations : nouvelle plateforme en 2027",
-     "texte": "Le ministère du Commerce extérieur lance en 2027 une plateforme numérique dédiée aux programmes prévisionnels d'importation. Ce changement concerne directement les opérateurs. Il vise à moderniser et fluidifier les procédures pour le commerce extérieur et la promotion des exportations en Algérie.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 16.8,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "GPT-6.2 améliore l'IA conversationnelle",
-     "texte": "OpenAI continue de faire évoluer son intelligence artificielle. Depuis le 23 novembre 2026, GPT-6.2 est disponible dans ChatGPT pour les abonnés Plus et supérieurs. Cette nouvelle version promet une intelligence conversationnelle encore plus performante et avancée.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 17.1,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "BEA augmente les plafonds CIB",
-     "texte": "La Banque Extérieure d'Algérie revoit à la hausse les plafonds de paiement pour ses cartes interbancaires CIB. Ses clients pourront désormais dépenser davantage avec leur carte sans atteindre aussi rapidement leurs limites autorisées, facilitant les transactions quotidiennes.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 14.0,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Agents IA OpenAI pour abonnés Plus",
-     "texte": "OpenAI étend l'accès à ses agents IA proactifs, Dots, aux abonnés du plan Plus. Ces assistants personnels, dévoilés en septembre, sont désormais disponibles pour tous les utilisateurs ayant un abonnement actif de vingt dollars par mois.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Incident métro d'Alger",
-     "texte": "Un incident technique a perturbé le métro d'Alger le 3 décembre 2026, réduisant la circulation à deux tronçons. Les équipes techniques sont intervenues pour résoudre le problème, et le trafic a ensuite repris normalement sur l'ensemble du réseau.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 14.3,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "iPhone 5c séduit la Génération Z",
-     "texte": "La tendance rétro touche aussi les smartphones. L'iPhone 5c, modèle coloré d'Apple datant de 2013, connaît un regain d'intérêt auprès de la Génération Z. Ce phénomène s'inscrit dans la vague de nostalgie pour les appareils photo compacts d'antan.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 15.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Perturbations métro d'Alger",
-     "texte": "Le 3 décembre 2026, un incident technique a causé des perturbations sur plusieurs tronçons du métro d'Alger. La société d'exploitation a mis en place un service partiel le temps des réparations, informant les voyageurs de la situation.",
-     "mp3": "/podcast/fr/09.mp3",
      "duree": 13.9,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Paramètres Google Photos à ajuster",
-     "texte": "Explorez et ajustez trois paramètres clés de Google Photos. À l'ère du numérique, où les photos s'accumulent facilement, optimiser les réglages de votre application peut améliorer votre expérience de stockage et de gestion de vos souvenirs.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 13.1,
+     "titre": "Paramètres Googlebook à vérifier",
+     "texte": "Après la configuration de votre nouveau Googlebook, pensez à vérifier certains paramètres. Bien que l'utilisation soit généralement simple, ajuster ces options peut améliorer votre expérience. Découvrez les onze réglages essentiels à modifier.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 14.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Démantèlement d'un réseau à Oran",
+     "texte": "Le Service central de lutte contre la fraude a réussi un coup de filet important à Oran. Trente-neuf individus ont été arrêtés dans le cadre du démantèlement d'un réseau transnational. L'opération vise à lutter contre la hausse des prix.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "La Russie interpelle la Libye",
+     "texte": "Moscou demande à Tripoli de cesser sa coopération militaire avec Kiev. La Russie accuse l'Ukraine d'avoir utilisé des militaires présents en Libye pour attaquer des navires russes. Une crise diplomatique prend de l'ampleur.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Nouveaux rendez-vous visa France",
+     "texte": "Capago annonce une modification des règles pour les rendez-vous visa France. À partir du 3 décembre, le prépaiement en ligne des frais de service sera de nouveau obligatoire pour confirmer votre demande.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.6,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Visa France: prépaiement réactivé",
+     "texte": "Bonne nouvelle pour les demandeurs de visa pour la France. Capago Algérie a réactivé le paiement en ligne des frais de service. Cette étape est à nouveau nécessaire pour valider votre rendez-vous dès le 3 décembre.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.9,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Plateforme programmes prévisionnels ouverte",
+     "texte": "Le ministère du Commerce extérieur a ouvert une nouvelle plateforme numérique. Elle est dédiée au dépôt des programmes prévisionnels d'importation pour l'année 2027. Les opérateurs économiques peuvent désormais soumettre leurs dossiers en ligne.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 13.8,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Le Maroc s'équipe en drones",
+     "texte": "Le Maroc s'arme avec une start-up française produisant 55 000 drones par an. Harmattan AI, fondée par trois entrepreneurs français dont un Marocain, va s'implanter industriellement dans le royaume.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Muse Charm de Meta en vente",
+     "texte": "Meta lance son nouvel appareil IA, le Muse Charm, au prix de 299 dollars. Ce gadget ressemble à un Tamagotchi et inclut un an de service cellulaire gratuit. Il est disponible dès aujourd'hui.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "L'emploi face à l'IA",
+     "texte": "Le Forum économique mondial prévoit un solde net positif d'emplois d'ici 2032. Cependant, un poste sur quatre pourrait disparaître ou apparaître. L'IA transforme le marché du travail, avec des impacts variables selon les secteurs.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 15.0,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
     }
    ]
   },
