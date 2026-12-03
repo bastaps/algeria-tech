@@ -1,102 +1,102 @@
 {
  "creneau": "midi",
- "date": "2026-12-02",
- "genere": "2026-12-02T14:05:10",
+ "date": "2026-12-03",
+ "genere": "2026-12-03T14:17:13",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "midi",
-   "genere": "2026-12-02T14:05:53",
+   "genere": "2026-12-03T14:17:58",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.4,
-    "texte": "Bon après-midi et bienvenue sur Algeria Tech. Voici votre mise à jour de l'actualité avec dix informations clés."
+    "duree": 7.7,
+    "texte": "Bon après-midi et bienvenue sur Algeria Tech, voici les actualités tech et télécoms de la région, avec dix infos à découvrir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.8,
-    "texte": "C'était votre bulletin Algeria Tech. Retrouvez-nous bientôt pour plus d'actualités tech et télécoms."
+    "duree": 6.6,
+    "texte": "C'était l'essentiel de l'actu tech pour Algeria Tech. À très bientôt pour de nouvelles informations."
    },
    "items": [
     {
-     "titre": "APS lance l'e-paiement photo",
-     "texte": "L'Agence de Presse Algérienne lance une nouvelle plateforme numérique. Elle permettra désormais le paiement électronique pour la distribution internationale de ses productions photographiques dès le début décembre 2026.",
+     "titre": "Emploi : 89 millions de postes créés",
+     "texte": "Le Forum économique mondial anticipe la création de 89 millions d'emplois nets d'ici 2032. L'intelligence artificielle jouera un rôle clé, créant et transformant près d'un poste sur quatre. Les métiers de bureau sont concernés, tandis que les secteurs physiques et de soin devraient voir le plus de créations.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "APS"
-    },
-    {
-     "titre": "Vignette auto : hausse en 2027",
-     "texte": "Attention, le projet de loi de finances pour 2027 prévoit une augmentation significative de la vignette automobile. Les propriétaires de véhicules de forte cylindrée pourraient devoir s'acquitter d'une taxe atteignant jusqu'à 40 000 dinars.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.5,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Apple TV 4K : lumière blanche",
-     "texte": "Une lumière blanche clignotante sur votre Apple TV 4K ne doit pas forcément inquiéter. Ce signal peut indiquer plusieurs choses, et avant de paniquer, il est bon de comprendre sa signification technique sur l'appareil.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Vignette 2027 : jusqu'à 40 000 DA",
-     "texte": "Le tarif de la vignette automobile pourrait grimper jusqu'à 40 000 dinars en 2027. Le projet de loi de finances cible les véhicules d'une puissance de 10 chevaux fiscaux et plus, y compris les utilitaires.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.2,
+     "duree": 18.0,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "69 périmètres agricoles bientôt octroyés",
-     "texte": "La dernière ligne droite pour l'attribution de 69 périmètres agricoles. L'Office national des terres agricoles maintient sa plateforme numérique ouverte aux investisseurs intéressés jusqu'au 15 décembre prochain pour soumettre leurs candidatures.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 13.4,
+     "titre": "Sauvegarde iPhone sur clé USB",
+     "texte": "Libérez de l'espace sur votre iPhone ou iPad et évitez les abonnements cloud. Transférez directement vos photos et documents vers une clé USB. Une méthode simple et physique pour sauvegarder vos fichiers essentiels en toute sécurité, sans frais mensuels.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 14.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Importations : nouvelle plateforme en 2027",
+     "texte": "Le ministère du Commerce extérieur lance en 2027 une plateforme numérique dédiée aux programmes prévisionnels d'importation. Ce changement concerne directement les opérateurs. Il vise à moderniser et fluidifier les procédures pour le commerce extérieur et la promotion des exportations en Algérie.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 16.8,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "GPT-6.2 améliore l'IA conversationnelle",
+     "texte": "OpenAI continue de faire évoluer son intelligence artificielle. Depuis le 23 novembre 2026, GPT-6.2 est disponible dans ChatGPT pour les abonnés Plus et supérieurs. Cette nouvelle version promet une intelligence conversationnelle encore plus performante et avancée.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 17.1,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Samsung promet 7 ans de mises à jour",
-     "texte": "Samsung étend considérablement son support logiciel. Certains smartphones Galaxy, notamment la série S24, bénéficieront de mises à jour pendant sept ans, assurant une longévité logicielle jusqu'en 2033.",
+     "titre": "BEA augmente les plafonds CIB",
+     "texte": "La Banque Extérieure d'Algérie revoit à la hausse les plafonds de paiement pour ses cartes interbancaires CIB. Ses clients pourront désormais dépenser davantage avec leur carte sans atteindre aussi rapidement leurs limites autorisées, facilitant les transactions quotidiennes.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 14.0,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Agents IA OpenAI pour abonnés Plus",
+     "texte": "OpenAI étend l'accès à ses agents IA proactifs, Dots, aux abonnés du plan Plus. Ces assistants personnels, dévoilés en septembre, sont désormais disponibles pour tous les utilisateurs ayant un abonnement actif de vingt dollars par mois.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.3,
+     "duree": 13.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Setram ajoute 6 services en ligne",
-     "texte": "Bonne nouvelle pour les usagers du tramway. Dzair Digital Services, en collaboration avec le Haut-Commissariat à la numérisation, enrichit son offre avec six nouvelles prestations en ligne pour faciliter vos démarches.",
+     "titre": "Incident métro d'Alger",
+     "texte": "Un incident technique a perturbé le métro d'Alger le 3 décembre 2026, réduisant la circulation à deux tronçons. Les équipes techniques sont intervenues pour résoudre le problème, et le trafic a ensuite repris normalement sur l'ensemble du réseau.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.3,
+     "duree": 14.3,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Fiat Grande Panda : illustration du retard",
-     "texte": "Le lancement de la Fiat Grande Panda met en lumière les difficultés de l'industrie automobile algérienne. Les quotas de production limités et les longs délais de livraison témoignent d'un décalage face à la demande.",
+     "titre": "iPhone 5c séduit la Génération Z",
+     "texte": "La tendance rétro touche aussi les smartphones. L'iPhone 5c, modèle coloré d'Apple datant de 2013, connaît un regain d'intérêt auprès de la Génération Z. Ce phénomène s'inscrit dans la vague de nostalgie pour les appareils photo compacts d'antan.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.2,
+     "duree": 15.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Perturbations métro d'Alger",
+     "texte": "Le 3 décembre 2026, un incident technique a causé des perturbations sur plusieurs tronçons du métro d'Alger. La société d'exploitation a mis en place un service partiel le temps des réparations, informant les voyageurs de la situation.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 13.9,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Mobilis lance le Prix ATHAR",
-     "texte": "Mobilis soutient la presse algérienne avec le lancement du Prix ATHAR. Ce concours offre jusqu'à un million de dinars pour récompenser les meilleurs travaux journalistiques. Les détails de participation sont disponibles.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Prix ATHAR 2026 pour journalistes",
-     "texte": "Mobilis récompense l'excellence médiatique avec le Prix ATHAR 2026. Le concours est ouvert aux travaux publiés en décembre 2026, couvrant quatre catégories pour valoriser le journalisme algérien.",
+     "titre": "Paramètres Google Photos à ajuster",
+     "texte": "Explorez et ajustez trois paramètres clés de Google Photos. À l'ère du numérique, où les photos s'accumulent facilement, optimiser les réglages de votre application peut améliorer votre expérience de stockage et de gestion de vos souvenirs.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.4,
+     "duree": 13.1,
      "pays": "DZ",
-     "source": "NTIC.dz"
+     "source": "GeekyAlgeria"
     }
    ]
   },
