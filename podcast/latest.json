@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-04",
- "genere": "2026-12-04T15:42:22",
+ "genere": "2026-12-04T20:42:22",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-04T15:43:19",
+   "genere": "2026-12-04T20:43:15",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.7,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations technologiques de votre soirée."
+    "duree": 7.5,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez sans plus tarder nos 10 actualités tech et télécoms du jour."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.8,
-    "texte": "C'était votre dose d'actualités tech. Retrouvez-nous demain pour un nouveau résumé."
+    "duree": 6.8,
+    "texte": "C'est tout pour ce soir sur Algeria Tech. Retrouvez-nous demain pour une nouvelle sélection d'actualités."
    },
    "items": [
     {
-     "titre": "IA : un Français d'origine algérienne à l'Élysée",
-     "texte": "Face au retard européen en intelligence artificielle, une nouvelle génération d'entrepreneurs veut jouer un rôle majeur. Neil Zeghidour, chercheur français d'origine algérienne et cofondateur de Gradium, incarne cette riposte européenne. Il était récemment invité à l'Élysée pour discuter de ces enjeux cruciaux.",
+     "titre": "Baisse des cours du pétrole",
+     "texte": "Les marchés pétroliers ont connu une nouvelle baisse vendredi dernier. Cette diminution des cours est attribuée à la publication de données révélant une augmentation des stocks de pétrole, affectant ainsi les estimations futures et la dynamique des prix.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 18.0,
+     "duree": 12.9,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Présidentielle française : ralliement écologiste",
+     "texte": "En France, face à la montée de l'extrême droite, les écologistes s'unissent. Après des mois de désaccords, le sénateur Akli Mellouli rejoint la coalition formée par Mélenchon et Tondelier, marquant un tournant vers une union face au Rassemblement National.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 14.7,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Le rôle des RSSI en 2030",
-     "texte": "Comment les responsables de la cybersécurité évolueront-ils d'ici 2030 ? Quinze experts français ont partagé leurs visions dans un rapport du Campus Cyber. L'étude suggère une évolution vers moins de remparts traditionnels et une prise de décision plus stratégique et arbitrée.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 15.7,
-     "pays": "INT",
-     "source": "Silicon.fr"
-    },
-    {
-     "titre": "IA et présidentielle 2027 : les programmes",
-     "texte": "L'intelligence artificielle s'invite dans le débat politique pour la présidentielle 2027. Marine Le Pen propose de l'utiliser pour rendre les fonctionnaires plus efficaces, tandis que Bruno Retailleau évoque la suppression de 150 000 postes. Gabriel Attal et d'autres étaient réunis pour en discuter.",
+     "titre": "Visa France : prépaiement rétabli",
+     "texte": "Les demandeurs de visa pour la France en Algérie doivent à nouveau effectuer un prépaiement en ligne pour leurs rendez-vous. Capago Algérie a réintroduit cette mesure depuis le 3 décembre, avec un délai de 72 heures pour confirmer la réservation.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 17.4,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 13.4,
+     "pays": "DZ",
+     "source": "Algérie Éco"
     },
     {
-     "titre": "Next publie sa charte sur l'IA générative",
-     "texte": "Le média Next a adopté une charte encadrant l'usage de l'intelligence artificielle générative. Cette décision formalise son engagement à ne pas utiliser d'outils d'IA pour la création d'articles ou d'illustrations, soulignant l'impact de cette technologie sur le secteur.",
+     "titre": "Threads mise sur les communautés",
+     "texte": "L'application Threads de Meta développe sa fonctionnalité de communautés. Les utilisateurs peuvent désormais proposer des sujets d'intérêt spécifiques, même très pointus, pour obtenir leur propre espace dédié sur la plateforme, favorisant ainsi les interactions ciblées.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 14.6,
-     "pays": "INT",
-     "source": "Next"
+     "duree": 15.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Jensen Huang de Nvidia sous pression",
-     "texte": "Jensen Huang, le PDG de Nvidia, a été de nouveau entendu par le Congrès américain. Il est accusé d'avoir permis à la Chine d'accéder à ses puces IA, potentiellement avec la complicité d'une espionne qui aurait été sa maîtresse, alimentant les tensions géopolitiques.",
+     "titre": "Nouveaux data centers au Texas",
+     "texte": "La société Coravel prévoit de construire deux nouveaux bâtiments pour son campus de data centers à Fort Worth, Texas. Ce projet fait partie d'un campus total de cinq bâtiments, destiné à un hyperscaler client dont l'identité n'a pas été révélée.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 15.2,
+     "duree": 14.5,
+     "pays": "INT",
+     "source": "Data Center Dynamics"
+    },
+    {
+     "titre": "Vélo électrique Nakamura en promo",
+     "texte": "Même après le Black Friday, Intersport continue de proposer des offres intéressantes. Le vélo électrique Nakamura Crossover E, assemblé en France, est disponible sous les mille euros, avec la livraison offerte et un paiement sans frais.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 13.4,
      "pays": "INT",
      "source": "BFM Tech"
     },
     {
-     "titre": "L'IA menace-t-elle le Bitcoin ?",
-     "texte": "Les avancées de l'intelligence artificielle dans le domaine du chiffrement suscitent des inquiétudes pour l'avenir des cryptomonnaies. Certains experts craignent que ces progrès ne représentent une menace existentielle pour des actifs comme le Bitcoin, surnommé l'or numérique.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 14.2,
-     "pays": "INT",
-     "source": "Clubic"
-    },
-    {
-     "titre": "La NSA demande à OpenAI de stopper ses recherches",
-     "texte": "La NSA a demandé à OpenAI et Anthropic de suspendre leurs recherches en cryptographie, jugées potentiellement dangereuses. L'agence de sécurité américaine souhaite que ces travaux soient menés par une équipe restreinte en étroite collaboration avec elle.",
+     "titre": "Nouveaux data centers au Texas",
+     "texte": "Fluidstack a déposé une demande pour la construction de deux bâtiments de data centers à Cameron County, Texas. Le projet est spécifiquement localisé dans la ville de Harlingen, renforçant l'infrastructure de ce type dans la région.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 13.8,
+     "duree": 13.3,
      "pays": "INT",
-     "source": "Numerama"
+     "source": "Data Center Dynamics"
     },
     {
-     "titre": "Victoire pour les développeurs de Call of Duty",
-     "texte": "Les testeurs de Call of Duty ont obtenu une victoire significative face à Microsoft. Plus de 260 employés ont ratifié leur premier contrat collectif après plus de deux ans de négociations, suivant l'exemple d'autres studios du groupe.",
+     "titre": "Réseaux mobiles et fibre au Brésil",
+     "texte": "Au Brésil, la BNDES a approuvé un prêt de plus de 19 millions de reais pour Zamix. Ces fonds serviront à développer les réseaux mobiles et fibre optique dans six municipalités de l'État de Rio de Janeiro, incluant des tours rurales.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.5,
+     "duree": 13.6,
+     "pays": "INT",
+     "source": "Data Center Dynamics"
+    },
+    {
+     "titre": "Data center Inde : Microsoft et Adani",
+     "texte": "Microsoft s'associe au groupe Adani pour la création d'un data center en Inde, spécifiquement à Dholera. Les détails précis de ce partenariat et du projet n'ont pas encore été communiqués officiellement par les deux entreprises.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.6,
+     "pays": "INT",
+     "source": "Data Center Dynamics"
+    },
+    {
+     "titre": "Prix des smartphones en Europe",
+     "texte": "Les prix des smartphones haut de gamme en Europe ont connu une forte augmentation. Un graphique révèle une fourchette de prix allant de 800 à 3 900 euros, avec seulement deux marques se partageant la majorité des ventes.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 12.0,
      "pays": "INT",
      "source": "Frandroid"
-    },
-    {
-     "titre": "L'Europe et les pièces de voitures électriques",
-     "texte": "Les vingt-sept pays de l'UE peinent à s'accorder sur la définition des pièces d'origine européenne pour les voitures électriques éligibles aux aides. L'Irlande, présidant le Conseil, espère un accord d'ici le 9 décembre pour clarifier ces règles d'origine.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 14.0,
-     "pays": "INT",
-     "source": "Numerama"
-    },
-    {
-     "titre": "La publicité de Noël d'Intermarché bientôt dévoilée",
-     "texte": "Intermarché s'apprête à dévoiler la suite de sa célèbre publicité de Noël. Intitulée \"Le Mal-Aimé 2\", cette nouvelle campagne sera révélée ce samedi 5 décembre 2026. Les détails de diffusion ont été communiqués par l'enseigne.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 14.6,
-     "pays": "INT",
-     "source": "Numerama"
     }
    ]
   },
