@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-04",
- "genere": "2026-12-04T20:42:22",
+ "genere": "2026-12-04T23:28:53",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-04T20:43:15",
+   "genere": "2026-12-04T23:29:36",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.5,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez sans plus tarder nos 10 actualités tech et télécoms du jour."
+    "duree": 7.9,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech, votre rendez-vous actu tech et télécoms. Voici les 10 infos de votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.8,
-    "texte": "C'est tout pour ce soir sur Algeria Tech. Retrouvez-nous demain pour une nouvelle sélection d'actualités."
+    "duree": 6.1,
+    "texte": "C'était votre dose d'actualité tech. Retrouvez-nous demain pour de nouvelles informations."
    },
    "items": [
     {
-     "titre": "Baisse des cours du pétrole",
-     "texte": "Les marchés pétroliers ont connu une nouvelle baisse vendredi dernier. Cette diminution des cours est attribuée à la publication de données révélant une augmentation des stocks de pétrole, affectant ainsi les estimations futures et la dynamique des prix.",
+     "titre": "Améliorer votre carte graphique",
+     "texte": "Envie de booster les performances de votre PC ? GeekyAlgeria explique comment mettre à niveau votre carte graphique. Il faut d'abord évaluer votre matériel actuel pour éviter les futurs goulets d'étranglement.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.9,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Présidentielle française : ralliement écologiste",
-     "texte": "En France, face à la montée de l'extrême droite, les écologistes s'unissent. Après des mois de désaccords, le sénateur Akli Mellouli rejoint la coalition formée par Mélenchon et Tondelier, marquant un tournant vers une union face au Rassemblement National.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 14.7,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Visa France : prépaiement rétabli",
-     "texte": "Les demandeurs de visa pour la France en Algérie doivent à nouveau effectuer un prépaiement en ligne pour leurs rendez-vous. Capago Algérie a réintroduit cette mesure depuis le 3 décembre, avec un délai de 72 heures pour confirmer la réservation.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.4,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Threads mise sur les communautés",
-     "texte": "L'application Threads de Meta développe sa fonctionnalité de communautés. Les utilisateurs peuvent désormais proposer des sujets d'intérêt spécifiques, même très pointus, pour obtenir leur propre espace dédié sur la plateforme, favorisant ainsi les interactions ciblées.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 15.0,
+     "duree": 12.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Nouveaux data centers au Texas",
-     "texte": "La société Coravel prévoit de construire deux nouveaux bâtiments pour son campus de data centers à Fort Worth, Texas. Ce projet fait partie d'un campus total de cinq bâtiments, destiné à un hyperscaler client dont l'identité n'a pas été révélée.",
+     "titre": "Fuite de données chez DoorDash",
+     "texte": "DoorDash confirme une fuite de données utilisateurs. Des informations comme les numéros de téléphone et adresses ont été compromises par une IA. L'entreprise assure cependant que les données de cartes bancaires n'ont pas été volées.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 13.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Baisse des prix du pétrole",
+     "texte": "Les marchés pétroliers ont connu une nouvelle baisse ce vendredi. Cette chute est consécutive à la publication de données indiquant une augmentation des stocks de pétrole. Les cours restent sous pression.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Zellidje algérien patrimoine UNESCO",
+     "texte": "Le zellidje algérien est désormais inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO. Le directeur de l'Agence nationale d'archéologie salue une reconnaissance qui consacre cet art millénaire.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Union politique en France",
+     "texte": "Face à la montée du Rassemblement National, le sénateur Akli Mellouli rejoint la coalition Mélenchon-Tondelier. Cette union vise à contrer l'extrême droite dans le paysage politique français.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 14.5,
-     "pays": "INT",
-     "source": "Data Center Dynamics"
+     "duree": 10.9,
+     "pays": "DZ",
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Vélo électrique Nakamura en promo",
-     "texte": "Même après le Black Friday, Intersport continue de proposer des offres intéressantes. Le vélo électrique Nakamura Crossover E, assemblé en France, est disponible sous les mille euros, avec la livraison offerte et un paiement sans frais.",
+     "titre": "L'application Yo fait son retour",
+     "texte": "Yo, l'application de messagerie qui ne communiquait qu'avec un seul mot, fait son grand retour. La nouvelle version intègre le chiffrement de bout en bout et des widgets pour plus de fonctionnalités.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.4,
+     "duree": 11.3,
      "pays": "INT",
-     "source": "BFM Tech"
+     "source": "TechCrunch"
     },
     {
-     "titre": "Nouveaux data centers au Texas",
-     "texte": "Fluidstack a déposé une demande pour la construction de deux bâtiments de data centers à Cameron County, Texas. Le projet est spécifiquement localisé dans la ville de Harlingen, renforçant l'infrastructure de ce type dans la région.",
+     "titre": "TSMC investit massivement en Arizona",
+     "texte": "TSMC injecte cent milliards de dollars supplémentaires dans son usine d'Arizona. Cette décision répond à la forte demande mondiale de puces électroniques, cruciales pour de nombreux secteurs.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 13.3,
+     "duree": 10.9,
      "pays": "INT",
-     "source": "Data Center Dynamics"
+     "source": "TechCrunch"
     },
     {
-     "titre": "Réseaux mobiles et fibre au Brésil",
-     "texte": "Au Brésil, la BNDES a approuvé un prêt de plus de 19 millions de reais pour Zamix. Ces fonds serviront à développer les réseaux mobiles et fibre optique dans six municipalités de l'État de Rio de Janeiro, incluant des tours rurales.",
+     "titre": "Malware sur le site G.SKILL",
+     "texte": "Le site officiel du fabricant G.SKILL a été piraté. Des liens de téléchargement de logiciels ont été modifiés pour distribuer des malwares, créant une porte dérobée sur les ordinateurs Windows.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.6,
+     "duree": 11.6,
      "pays": "INT",
-     "source": "Data Center Dynamics"
+     "source": "BleepingComputer"
     },
     {
-     "titre": "Data center Inde : Microsoft et Adani",
-     "texte": "Microsoft s'associe au groupe Adani pour la création d'un data center en Inde, spécifiquement à Dholera. Les détails précis de ce partenariat et du projet n'ont pas encore été communiqués officiellement par les deux entreprises.",
+     "titre": "Chine : suppression de romances IA",
+     "texte": "Près de 500 000 romances créées par intelligence artificielle ont été retirées des réseaux sociaux en Chine. Les autorités les jugent vulgaires et nuisibles, allant à l'encontre des idéaux du régime.",
      "mp3": "/podcast/fr/09.mp3",
+     "duree": 11.2,
+     "pays": "INT",
+     "source": "Le Figaro Tech"
+    },
+    {
+     "titre": "iPhone 17 à prix réduit",
+     "texte": "Une excellente affaire pour les amateurs de smartphones ! L'iPhone 17 reconditionné est proposé à un prix exceptionnel chez Pixmania. Un code promotionnel permet de réduire encore davantage le coût.",
+     "mp3": "/podcast/fr/10.mp3",
      "duree": 12.6,
      "pays": "INT",
-     "source": "Data Center Dynamics"
-    },
-    {
-     "titre": "Prix des smartphones en Europe",
-     "texte": "Les prix des smartphones haut de gamme en Europe ont connu une forte augmentation. Un graphique révèle une fourchette de prix allant de 800 à 3 900 euros, avec seulement deux marques se partageant la majorité des ventes.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.0,
-     "pays": "INT",
-     "source": "Frandroid"
+     "source": "BFM Tech"
     }
    ]
   },
