@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-12-03",
- "genere": "2026-12-03T18:15:21",
+ "date": "2026-12-04",
+ "genere": "2026-12-04T15:42:22",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-03T18:16:15",
+   "genere": "2026-12-04T15:43:19",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.5,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations à ne pas manquer ce soir."
+    "duree": 6.7,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations technologiques de votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 4.5,
-    "texte": "C'était Algeria Tech. Excellente soirée à tous."
+    "duree": 5.8,
+    "texte": "C'était votre dose d'actualités tech. Retrouvez-nous demain pour un nouveau résumé."
    },
    "items": [
     {
-     "titre": "Réductions pour retraités",
-     "texte": "La Caisse nationale des retraites signe deux nouvelles conventions avec l'ENIE et l'ENIEM. Les retraités bénéficieront de réductions sur l'électroménager et de facilités de paiement. Une bonne nouvelle pour le pouvoir d'achat des retraités algériens.",
+     "titre": "IA : un Français d'origine algérienne à l'Élysée",
+     "texte": "Face au retard européen en intelligence artificielle, une nouvelle génération d'entrepreneurs veut jouer un rôle majeur. Neil Zeghidour, chercheur français d'origine algérienne et cofondateur de Gradium, incarne cette riposte européenne. Il était récemment invité à l'Élysée pour discuter de ces enjeux cruciaux.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.9,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Paramètres Googlebook à vérifier",
-     "texte": "Après la configuration de votre nouveau Googlebook, pensez à vérifier certains paramètres. Bien que l'utilisation soit généralement simple, ajuster ces options peut améliorer votre expérience. Découvrez les onze réglages essentiels à modifier.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 14.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Démantèlement d'un réseau à Oran",
-     "texte": "Le Service central de lutte contre la fraude a réussi un coup de filet important à Oran. Trente-neuf individus ont été arrêtés dans le cadre du démantèlement d'un réseau transnational. L'opération vise à lutter contre la hausse des prix.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "La Russie interpelle la Libye",
-     "texte": "Moscou demande à Tripoli de cesser sa coopération militaire avec Kiev. La Russie accuse l'Ukraine d'avoir utilisé des militaires présents en Libye pour attaquer des navires russes. Une crise diplomatique prend de l'ampleur.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Nouveaux rendez-vous visa France",
-     "texte": "Capago annonce une modification des règles pour les rendez-vous visa France. À partir du 3 décembre, le prépaiement en ligne des frais de service sera de nouveau obligatoire pour confirmer votre demande.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.6,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Visa France: prépaiement réactivé",
-     "texte": "Bonne nouvelle pour les demandeurs de visa pour la France. Capago Algérie a réactivé le paiement en ligne des frais de service. Cette étape est à nouveau nécessaire pour valider votre rendez-vous dès le 3 décembre.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.9,
+     "duree": 18.0,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Plateforme programmes prévisionnels ouverte",
-     "texte": "Le ministère du Commerce extérieur a ouvert une nouvelle plateforme numérique. Elle est dédiée au dépôt des programmes prévisionnels d'importation pour l'année 2027. Les opérateurs économiques peuvent désormais soumettre leurs dossiers en ligne.",
+     "titre": "Le rôle des RSSI en 2030",
+     "texte": "Comment les responsables de la cybersécurité évolueront-ils d'ici 2030 ? Quinze experts français ont partagé leurs visions dans un rapport du Campus Cyber. L'étude suggère une évolution vers moins de remparts traditionnels et une prise de décision plus stratégique et arbitrée.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 15.7,
+     "pays": "INT",
+     "source": "Silicon.fr"
+    },
+    {
+     "titre": "IA et présidentielle 2027 : les programmes",
+     "texte": "L'intelligence artificielle s'invite dans le débat politique pour la présidentielle 2027. Marine Le Pen propose de l'utiliser pour rendre les fonctionnaires plus efficaces, tandis que Bruno Retailleau évoque la suppression de 150 000 postes. Gabriel Attal et d'autres étaient réunis pour en discuter.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 17.4,
+     "pays": "INT",
+     "source": "BFM Tech"
+    },
+    {
+     "titre": "Next publie sa charte sur l'IA générative",
+     "texte": "Le média Next a adopté une charte encadrant l'usage de l'intelligence artificielle générative. Cette décision formalise son engagement à ne pas utiliser d'outils d'IA pour la création d'articles ou d'illustrations, soulignant l'impact de cette technologie sur le secteur.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 14.6,
+     "pays": "INT",
+     "source": "Next"
+    },
+    {
+     "titre": "Jensen Huang de Nvidia sous pression",
+     "texte": "Jensen Huang, le PDG de Nvidia, a été de nouveau entendu par le Congrès américain. Il est accusé d'avoir permis à la Chine d'accéder à ses puces IA, potentiellement avec la complicité d'une espionne qui aurait été sa maîtresse, alimentant les tensions géopolitiques.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 15.2,
+     "pays": "INT",
+     "source": "BFM Tech"
+    },
+    {
+     "titre": "L'IA menace-t-elle le Bitcoin ?",
+     "texte": "Les avancées de l'intelligence artificielle dans le domaine du chiffrement suscitent des inquiétudes pour l'avenir des cryptomonnaies. Certains experts craignent que ces progrès ne représentent une menace existentielle pour des actifs comme le Bitcoin, surnommé l'or numérique.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 14.2,
+     "pays": "INT",
+     "source": "Clubic"
+    },
+    {
+     "titre": "La NSA demande à OpenAI de stopper ses recherches",
+     "texte": "La NSA a demandé à OpenAI et Anthropic de suspendre leurs recherches en cryptographie, jugées potentiellement dangereuses. L'agence de sécurité américaine souhaite que ces travaux soient menés par une équipe restreinte en étroite collaboration avec elle.",
      "mp3": "/podcast/fr/07.mp3",
      "duree": 13.8,
-     "pays": "DZ",
-     "source": "Crésus"
+     "pays": "INT",
+     "source": "Numerama"
     },
     {
-     "titre": "Le Maroc s'équipe en drones",
-     "texte": "Le Maroc s'arme avec une start-up française produisant 55 000 drones par an. Harmattan AI, fondée par trois entrepreneurs français dont un Marocain, va s'implanter industriellement dans le royaume.",
+     "titre": "Victoire pour les développeurs de Call of Duty",
+     "texte": "Les testeurs de Call of Duty ont obtenu une victoire significative face à Microsoft. Plus de 260 employés ont ratifié leur premier contrat collectif après plus de deux ans de négociations, suivant l'exemple d'autres studios du groupe.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.8,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
+     "duree": 13.5,
+     "pays": "INT",
+     "source": "Frandroid"
     },
     {
-     "titre": "Muse Charm de Meta en vente",
-     "texte": "Meta lance son nouvel appareil IA, le Muse Charm, au prix de 299 dollars. Ce gadget ressemble à un Tamagotchi et inclut un an de service cellulaire gratuit. Il est disponible dès aujourd'hui.",
+     "titre": "L'Europe et les pièces de voitures électriques",
+     "texte": "Les vingt-sept pays de l'UE peinent à s'accorder sur la définition des pièces d'origine européenne pour les voitures électriques éligibles aux aides. L'Irlande, présidant le Conseil, espère un accord d'ici le 9 décembre pour clarifier ces règles d'origine.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "duree": 14.0,
+     "pays": "INT",
+     "source": "Numerama"
     },
     {
-     "titre": "L'emploi face à l'IA",
-     "texte": "Le Forum économique mondial prévoit un solde net positif d'emplois d'ici 2032. Cependant, un poste sur quatre pourrait disparaître ou apparaître. L'IA transforme le marché du travail, avec des impacts variables selon les secteurs.",
+     "titre": "La publicité de Noël d'Intermarché bientôt dévoilée",
+     "texte": "Intermarché s'apprête à dévoiler la suite de sa célèbre publicité de Noël. Intitulée \"Le Mal-Aimé 2\", cette nouvelle campagne sera révélée ce samedi 5 décembre 2026. Les détails de diffusion ont été communiqués par l'enseigne.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 15.0,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
+     "duree": 14.6,
+     "pays": "INT",
+     "source": "Numerama"
     }
    ]
   },
