@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "id": "14b3bf0f8b5d1c9b",
+      "source_name": "Ministère de la Poste et des TIC",
+      "source_short": "MPT",
+      "source_color": "#006233",
+      "category": "Ministère",
+      "category_icon": "🏛️",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oNmxWZ2NHUmUtS0ZlNF9ZdWxGTC14ejkzRDBRaUJyTGNYQk1PdThBdFpjWXh4ZnBSUllBNzVscThFbkFueFZsRks0RXJuRzY2bTd1RlR3?oc=5",
+      "image": "",
+      "date": "Thu, 03 Dec 2026 09:19:32 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Le ministre des Finances met en avant le développement continu des indicateurs du e-paiement en Algérie - الإذاعة الجزائرية | — Le ministre des Finances met en avant le développement continu des indicateurs du e-paiement en Algérie الإذاعة الجزائرية |",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
       "id": "988cd8b4d5b715ef",
       "source_name": "Ministère de l'Enseignement Supérieur et de la Recherche",
       "source_short": "MESRS",
@@ -343,22 +361,22 @@
       "source_type": "rss"
     },
     {
-      "id": "fb0f9ae8b9c0e2fb",
-      "source_name": "APS — Algérie Presse Service",
-      "source_short": "APS",
-      "source_color": "#006233",
-      "category": "Ministère",
-      "category_icon": "📡",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MYnNCNU5UemU4NWJRTVpOdWxJU3g5ZDJWVjVLOUdxQlJhdHFfVXdsWWdlZ3p2b0stVzRIMTJNazM4QVc4eXdXU0RJM3JYQldiRzJV?oc=5",
+      "id": "55eb6a8d7833acad",
+      "source_name": "Mobilis",
+      "source_short": "MB",
+      "source_color": "#00A651",
+      "category": "Opérateurs",
+      "category_icon": "📱",
+      "url": "https://www.youtube.com/watch?v=UklfxxrWdiM",
       "image": "",
-      "date": "Mon, 05 Oct 2026 20:40:44 GMT",
-      "lang_source": "fr",
+      "date": "2026-12-01T16:57:36+00:00",
+      "lang_source": "ar",
       "text": {
-        "fr": "L'APS et Djezzy lancent le service «Daily Brief» via «SMS» et multi-canaux numériques - الإذاعة الجزائرية | — L'APS et Djezzy lancent le service «Daily Brief» via «SMS» et multi-canaux numériques الإذاعة الجزائرية |",
-        "ar": "",
+        "ar": "موبيليس يطلق \"جائزة أثر للإبداع الإعلامي\" | لجنة التحكيم برئاسة الإعلامي لخضر بريش",
+        "fr": "",
         "en": ""
       },
-      "source_type": "rss"
+      "source_type": "youtube"
     },
     {
       "id": "5ba5fa1970885ed1",
@@ -697,24 +715,6 @@
       "lang_source": "fr",
       "text": {
         "fr": "Djezzy : Un chiffre d'affaires en hausse - El Moudjahid — Djezzy : Un chiffre d'affaires en hausse El Moudjahid",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "bd63ee34040ff6ee",
-      "source_name": "Mobilis",
-      "source_short": "MB",
-      "source_color": "#00A651",
-      "category": "Opérateurs",
-      "category_icon": "📱",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZWW1ySEp1YWNBVm9rZ1hFNFJfMXAtbW5uTl9veUlYY3JhSnBCTndBUUJPcjBWMXlfM3pTTGdDR012YnRvLUlwOHpYNFM1V1g0eTk0TGFDZ1NOUQ?oc=5",
-      "image": "",
-      "date": "Wed, 04 Nov 2026 19:03:21 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "MCA-MCO : à quelle heure et sur quelles chaines voir le match - Just-InfoDZ — MCA-MCO : à quelle heure et sur quelles chaines voir le match Just-InfoDZ",
         "ar": "",
         "en": ""
       },
@@ -1081,6 +1081,60 @@
       "source_type": "rss"
     },
     {
+      "id": "8ab94753ba54b3f8",
+      "source_name": "Stream System",
+      "source_short": "SS",
+      "source_color": "#37474F",
+      "category": "Équipementiers",
+      "category_icon": "💻",
+      "url": "https://www.streamsystem.com/google-tv/",
+      "image": "",
+      "date": "2026-12-05T16:13:28.328815+00:00",
+      "lang_source": "fr",
+      "text": {
+        "fr": "An Interface Tailored For Your Needs",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "web"
+    },
+    {
+      "id": "35f544b0186a7ad8",
+      "source_name": "Stream System",
+      "source_short": "SS",
+      "source_color": "#37474F",
+      "category": "Équipementiers",
+      "category_icon": "💻",
+      "url": "https://www.streamsystem.com/mini-led/",
+      "image": "",
+      "date": "2026-12-05T16:13:28.328688+00:00",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Our Best Work",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "web"
+    },
+    {
+      "id": "27b1f9be25e4c652",
+      "source_name": "Stream System",
+      "source_short": "SS",
+      "source_color": "#37474F",
+      "category": "Équipementiers",
+      "category_icon": "💻",
+      "url": "https://www.streamsystem.com/products/wstru4326tex-001/",
+      "image": "",
+      "date": "2026-12-05T16:13:28.328504+00:00",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Our latest products",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "web"
+    },
+    {
       "id": "52fcd3c4363548f4",
       "source_name": "Stream System",
       "source_short": "SS",
@@ -1387,58 +1441,436 @@
       "source_type": "rss"
     },
     {
-      "id": "9bb2fe53ca355269",
-      "source_name": "Stream System",
-      "source_short": "SS",
-      "source_color": "#37474F",
-      "category": "Équipementiers",
-      "category_icon": "💻",
-      "url": "https://www.streamsystem.com/led-tv/",
+      "id": "a04df5b6f282b646",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/05/huile-dolive-une-production-previsionnelle-de-pres-de-8-millions-de-litres-a-tizi-ouzou/",
       "image": "",
-      "date": "2026-11-10T23:52:04.455462+00:00",
+      "date": "Sat, 05 Dec 2026 16:03:17 +0000",
       "lang_source": "fr",
       "text": {
-        "fr": "Join the useful with the enjoyable with STREAM's Normal TV",
+        "fr": "Huile d’olive : une production prévisionnelle de près de 8 millions de litres à Tizi-Ouzou — La campagne oléicole 2026-2027 a été officiellement lancée à Tizi-Ouzou. Après une saison précédente marquée par une production de plus de 12,5 millions de litres d’huile d’olive, la wilaya s’attend cette année à un volume moins important, mais les prévisions restent encourageantes avec près de 8 mi",
         "ar": "",
         "en": ""
       },
-      "source_type": "web"
+      "source_type": "rss"
     },
     {
-      "id": "8c4a2c99b939d270",
-      "source_name": "Stream System",
-      "source_short": "SS",
-      "source_color": "#37474F",
-      "category": "Équipementiers",
-      "category_icon": "💻",
-      "url": "https://www.streamsystem.com/dongle-google-tv/",
+      "id": "bfafd3e72f970203",
+      "source_name": "NTIC-DZ",
+      "source_short": "NTC",
+      "source_color": "#01579B",
+      "category": "Médias TIC",
+      "category_icon": "🌐",
+      "url": "https://www.ntic-dz.com/une-start-up-algerienne-reussit-une-levee-de-fonds-de-plus-dun-million-de-dollars/?utm_source=rss&utm_medium=rss&utm_campaign=une-start-up-algerienne-reussit-une-levee-de-fonds-de-plus-dun-million-de-dollars",
       "image": "",
-      "date": "2026-11-10T23:52:04.455322+00:00",
+      "date": "Sat, 05 Dec 2026 14:55:29 +0000",
       "lang_source": "fr",
       "text": {
-        "fr": "Engineered for Excellence. Designed for You.",
+        "fr": "Une start-up algérienne réussit une levée de fonds de plus d’un million de dollars — feed La start-up algérienne Talenteo vient de bénéficier d’un nouveau financement d’amorçage à six chiffres en dollars, portant le montant total de ses fonds levés à plus d’un million de dollars, rapporte le site arageek. Cette nouvelle levée de fonds vise notamment à intégrer l’intelligence artific",
         "ar": "",
         "en": ""
       },
-      "source_type": "web"
+      "source_type": "rss"
     },
     {
-      "id": "96dffdbb854e1c45",
-      "source_name": "Stream System",
-      "source_short": "SS",
-      "source_color": "#37474F",
-      "category": "Équipementiers",
-      "category_icon": "💻",
-      "url": "https://www.streamsystem.com/webos-hub/",
+      "id": "a22dbe21f057de29",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/05/produits-laitiers-lalgerie-a-importe-pour-733-millions-de-dollars-en-huit-mois-en-baisse-de-21/",
       "image": "",
-      "date": "2026-11-10T15:19:47.146299+00:00",
+      "date": "Sat, 05 Dec 2026 14:53:07 +0000",
       "lang_source": "fr",
       "text": {
-        "fr": "Magical Experience",
+        "fr": "Produits laitiers : l’Algérie a importé pour 733 millions de dollars en huit mois, en baisse de 21 % — Les importations algériennes de produits laitiers ont enregistré un recul de 21 % en valeur durant les huit premiers mois de 2026, selon les statistiques publiées en octobre par l’Institut national du lait de l’Uruguay (INALE). La facture s’est établie à 733 millions de dollars entre janvier et août",
         "ar": "",
         "en": ""
       },
-      "source_type": "web"
+      "source_type": "rss"
+    },
+    {
+      "id": "376895c57f82cdd2",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/05/algerie-etats-unis-les-technologies-satellitaires-et-la-superintelligence-au-coeur-des-echanges/",
+      "image": "",
+      "date": "Sat, 05 Dec 2026 13:17:35 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Algérie – États-Unis : les technologies satellitaires et la superintelligence au cœur des échanges — L’Algérie et les États-Unis envisagent de renforcer leur coopération dans le domaine des nouvelles technologies. Les infrastructures numériques, les communications par satellites et la superintelligence artificielle ont notamment été abordées lors d’une rencontre entre des responsables des deux pays",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "79996be7a0d6ab4e",
+      "source_name": "ItMag DZ",
+      "source_short": "ITM",
+      "source_color": "#00695C",
+      "category": "Médias TIC",
+      "category_icon": "💡",
+      "url": "https://www.itmag.dz/2026/12/05/souverainete-numerique-siin-technology-lance-a-alger-un-gestionnaire-de-documents/",
+      "image": "",
+      "date": "Sat, 05 Dec 2026 11:55:39 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Souveraineté numérique : Siin Technology lance à Alger un gestionnaire de documents — 94 millisecondes pour ouvrir un dossier de 20 000 pièces. C'est la promesse chiffrée posée sur la table par Samy Ouanes, cofondateur et directeur technique de Siin Technology, le 2 décembre à Alger. Avec le lancement officiel de Siin ECM, la jeune pousse algérienne veut prouver que le logiciel criti",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "ff2f8b7df8c0e033",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/guide-achat/test-motorola-signature-27-landroid-le-plus-ambitieux-que-jaie-teste-mais-a-un-prix-eleve-509339.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Sat, 05 Dec 2026 11:41:07 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Test Motorola Signature 27 : l'Android le plus ambitieux que j'aie testé, mais à un prix élevé — Le smartphone phare de Motorola présente des caractéristiques techniques dont rêvent les utilisateurs avertis, mais il ne s'agira pas d'un achat impulsif pour la plupart d'entre eux.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "bf4f5318654a1cec",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/guide-achat/test-ugreen-magflow-air-ma-batterie-externe-preferee-pour-les-longues-journees-de-voyage-voici-pourquoi-509336.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Sat, 05 Dec 2026 10:26:18 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Test Ugreen MagFlow Air : ma batterie externe préférée pour les longues journées de voyage, voici pourquoi — L'Ugreen MagFlow Air est une batterie externe Qi2 fine de 10 000 mAh dotée d'un câble intégré qui fournit toute la puissance dont j'ai besoin pour recharger trois appareils à la fois.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "82f33ec769eb43a0",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/pratique/les-10-parametres-par-defaut-de-windows-11-que-je-modifie-a-chaque-nouvelle-installation-509230.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Sat, 05 Dec 2026 08:03:07 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "10 réglages par défaut de Windows 11 que je modifie à chaque nouvelle installation, et pourquoi — Certains de ces réglages visent à améliorer les performances ou la facilité d'utilisation, tandis que d'autres relèvent de préférences personnelles.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "6fe36d49105836a6",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "image": "",
+      "date": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues — Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "17f3daa48d3c0884",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "image": "",
+      "date": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "OpenAI’s annualized revenue reportedly hovers at $50B — Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "d819e23b5d9cf19b",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 22:22:13 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "Yo is back to remind us of a time when the internet was fun — Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "990c81d4706a0734",
+      "source_name": "ItMag DZ",
+      "source_short": "ITM",
+      "source_color": "#00695C",
+      "category": "Médias TIC",
+      "category_icon": "💡",
+      "url": "https://www.itmag.dz/2026/12/04/cybersecurite-netbeopen-et-commvault-reunissent-les-professionnels-autour-de-la-resilience-des-donnees/",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 21:42:03 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Cybersécurité : NetBeOpen et Commvault réunissent les professionnels autour de la résilience des données — Le 2 décembre, NetBeOpen et Commvault ont organisé une rencontre consacrée à une question que toutes les entreprises se posent : comment anticiper les cybermenaces, protéger les données et maintenir l'activité quand un incident survient.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "10d59bcbdd76a00f",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 18:04:33 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique — Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins les organisations à donner la priorité à la transition post-qua",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "06afddb4c04b3bc9",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 16:31:15 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Cyberattaques en série, les systèmes IT sous pression — Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus essentiels, alors que l'IA accélère déjà",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "412d29ea8d9ad478",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 16:17:56 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet — La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des découvertes réalisées par des entreprises spécialisées dans l'IA, susceptibles de fragil",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "37c15e2c23542fa0",
+      "source_name": "Silicon.fr",
+      "source_short": "SI",
+      "source_color": "#558B2F",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.silicon.fr/cloud-1370/nutanix-element-230885",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 15:58:11 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Virtualisation : Nutanix donne à son tour une impulsion en entrée de gamme — Nutanix prévoit pour début 2027 une offre fonctionnellement plus riche que NCI Starter, mais plafonnée à 200 cœurs et 4 nœuds physiques. The post Virtualisation : Nutanix donne à son tour une impulsion en entrée de gamme appeared first on Silicon.fr .",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "6f60c0011ebffa7a",
+      "source_name": "Silicon.fr",
+      "source_short": "SI",
+      "source_color": "#558B2F",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-letat-mise-200-millions-sur-lia-et-la-filiere-230893",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 15:45:21 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique — L'État précise l'usage de 200 millions € supplémentaires issus de France 2030. L'IA appliquée à la cyberdéfense en capte 130 millions, avec en ligne de mire une offre souveraine déployée dans les administrations. The post Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique a",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "f623c3184fb0fb38",
+      "source_name": "Silicon.fr",
+      "source_short": "SI",
+      "source_color": "#558B2F",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.silicon.fr/emploi-formation-1373/l-ecole-polytechnique-et-bank-of-america-lancent-une-chaire-230890",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 15:28:56 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "L’École polytechnique et Bank of America lancent une chaire d’IA en finance — La chaire AIDA-F doit générer, par l'IA générative, des scénarios de marché jamais observés pour mieux tester la résistance des portefeuilles. Bank of America partagera des données de marché. The post L’École polytechnique et Bank of America lancent une chaire d’IA en finance appeared first on Silic",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "a661bebe9bfd8aab",
+      "source_name": "Algérie 360",
+      "source_short": "A360",
+      "source_color": "#1565C0",
+      "category": "Médias TIC",
+      "category_icon": "📰",
+      "url": "https://www.algerie360.com/kaspersky-cyberattaques-ia-reseaux-educatifs/",
+      "image": "",
+      "date": "Thu, 03 Dec 2026 21:50:42 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Cyberattaques pilotées par l’IA : Kaspersky révèle comment des hackers infiltrent des réseaux éducatifs — L’intelligence artificielle devient un nouvel outil dans l’arsenal des cybercriminels. Des chercheurs de Kaspersky Threat Research ont identifié plusieurs cyberattaques visant des établissements d’enseignement en […] L’article Cyberattaques pilotées par l’IA : Kaspersky révèle comment des hackers in",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "80d5a2d9acd159cf",
+      "source_name": "ItMag DZ",
+      "source_short": "ITM",
+      "source_color": "#00695C",
+      "category": "Médias TIC",
+      "category_icon": "💡",
+      "url": "https://www.itmag.dz/2026/12/03/pekin-durcit-les-exportations-de-robots-humanoides-et-mobiles-de-pointe/",
+      "image": "",
+      "date": "Thu, 03 Dec 2026 19:27:02 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Pékin durcit les exportations de robots humanoïdes et mobiles de pointe — Pékin ferme le robinet. Dès le 29 décembre, la Chine soumet à contrôle strict l’exportation de ses robots à pattes et à roues, ainsi que …",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "7543192c921c4a26",
+      "source_name": "Algérie 360",
+      "source_short": "A360",
+      "source_color": "#1565C0",
+      "category": "Médias TIC",
+      "category_icon": "📰",
+      "url": "https://www.algerie360.com/roaming-france-ooredoo-mobilis-djezzy-prix/",
+      "image": "",
+      "date": "Thu, 03 Dec 2026 05:30:35 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Roaming en France : ce que facturent Ooredoo, Mobilis et Djezzy pour 7 jours d’appels et d’internet — Vous partez en France pour les fêtes avec votre puce algérienne ? Ooredoo, Mobilis et Djezzy proposent tous des forfaits roaming dès 1 000 DA. […] L’article Roaming en France : ce que facturent Ooredoo, Mobilis et Djezzy pour 7 jours d’appels et d’internet est apparu en premier sur .",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "a8c0996c5917a326",
+      "source_name": "NTIC-DZ",
+      "source_short": "NTC",
+      "source_color": "#01579B",
+      "category": "Médias TIC",
+      "category_icon": "🌐",
+      "url": "https://www.ntic-dz.com/six-nouveaux-services-lies-au-transport-integres-au-dzair-digital-services/?utm_source=rss&utm_medium=rss&utm_campaign=six-nouveaux-services-lies-au-transport-integres-au-dzair-digital-services",
+      "image": "",
+      "date": "Wed, 02 Dec 2026 19:03:47 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Six nouveaux services liés au transport intégrés au Dzair Digital Services — feed Six nouveaux services liés au transport par tramway ont été intégrés au Portail national des services numériques gouvernementaux, a indiqué, ce mercredi, un communiqué du Haut commissariat à la numérisation (HCN). « Conformément aux hautes instructions du président de la République, M. Abdelmad",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "580c81a0d428f0de",
+      "source_name": "NTIC-DZ",
+      "source_short": "NTC",
+      "source_color": "#01579B",
+      "category": "Médias TIC",
+      "category_icon": "🌐",
+      "url": "https://www.ntic-dz.com/ride-gagne-du-terrain-en-algerie-et-represente-8-des-courses-indrive-a-oran-trois-mois-apres-son-lancement/?utm_source=rss&utm_medium=rss&utm_campaign=ride-gagne-du-terrain-en-algerie-et-represente-8-des-courses-indrive-a-oran-trois-mois-apres-son-lancement",
+      "image": "",
+      "date": "Wed, 02 Dec 2026 11:27:59 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Ride+ gagne du terrain en Algérie et représente 8 % des courses inDrive à Oran trois mois après son lancement — feed inDrive, plateforme mondiale de mobilité et de livraison, enregistre une forte croissance de sa catégorie Ride+ en Algérie, témoignant d’un intérêt croissant pour des solutions de mobilité alliant davantage de confort, qualité des véhicules et tarifs abordables. Trois mois après son lancement e",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "15c2c5eccb0290aa",
+      "source_name": "Algérie 360",
+      "source_short": "A360",
+      "source_color": "#1565C0",
+      "category": "Médias TIC",
+      "category_icon": "📰",
+      "url": "https://www.algerie360.com/lg-electronics-algerie-realise-sa-premiere-exportation-de-refrigerateurs-vers-la-tunisie/",
+      "image": "",
+      "date": "Mon, 30 Nov 2026 18:25:17 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "LG Electronics Algérie réalise sa première exportation de réfrigérateurs vers la Tunisie — LG Electronics Algérie franchit une nouvelle étape dans son développement industriel en réalisant sa toute première opération d’exportation, en partenariat avec Raylan. Au total, 200 […] L’article LG Electronics Algérie réalise sa première exportation de réfrigérateurs vers la Tunisie est apparu en",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
     },
     {
       "id": "84c409f3f85d362f",
@@ -4967,448 +5399,16 @@
         "en": ""
       },
       "source_type": "rss"
-    },
-    {
-      "id": "844a17ec90d040ae",
-      "source_name": "Le Monde Informatique",
-      "source_short": "LMI",
-      "source_color": "#1565C0",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/comment-la-poste-axa-et-keolis-integrent-l-ia-dans-leurs-organisations",
-      "image": "",
-      "date": "Mon, 23 Nov 2026 08:58:21 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Comment La Poste, AXA et Keolis intègrent l’IA dans leurs organisations — Lors du Tech Show, Fatiha Gas (La Poste), Sandrine Girszyn (AXA) et Myriem Remal (Keolis) ont partagé leurs expériences sur l’intégration de l’IA en entreprise. Pour elles, l’enjeu est de faire évoluer les métiers sans remplacer l’humain ni oublier la responsabilité sociale des entreprises.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "8a3b649c88e76e76",
-      "source_name": "ItMag DZ",
-      "source_short": "ITM",
-      "source_color": "#00695C",
-      "category": "Médias TIC",
-      "category_icon": "💡",
-      "url": "https://www.itmag.dz/2026/11/23/linnovation-au-coeur-de-lagenda-continental-tebboune-fixe-le-cap-de-la-conference-africaine-des-start-up/",
-      "image": "",
-      "date": "Mon, 23 Nov 2026 07:29:00 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "L’innovation au cœur de l’agenda continental : Tebboune fixe le cap de la Conférence africaine des start-up — Pas question de faire moins bien que la Foire commerciale intra-africaine (IATF). Réuni en Conseil des ministres, le président de la République Abdelmadjid Tebboune fixe une exigence claire pour la prochaine Conférence africaine des start-up à savoir égaler, voire dépasser, le niveau atteint lors de",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "1f0e95647ce94437",
-      "source_name": "ItMag DZ",
-      "source_short": "ITM",
-      "source_color": "#00695C",
-      "category": "Médias TIC",
-      "category_icon": "💡",
-      "url": "https://www.itmag.dz/2026/11/23/ddr6-bande-passante-en-hausse-de-50-mais-pas-de-calendrier/",
-      "image": "",
-      "date": "Mon, 23 Nov 2026 06:55:07 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "DDR6 : Bande passante en hausse de 50%, mais pas de calendrier — Le JEDEC (Joint Electron Device Engineering Council) a dévoilé les contours de la DDR6, six ans après les premières révélations sur la DDR5. L'annonce tombe en pleine crise du secteur. La nouvelle norme mise sur une architecture repensée pour gagner en bande passante, en capacité, en efficacité éner",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "591cffa1433f50ba",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/11/22/conference-africaine-des-start-up-ligne-ferroviaire-miniere-est-climat-les-instructions-du-president-tebboune/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 21:27:17 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Conférence africaine des start-up, ligne ferroviaire minière Est, climat : les instructions du président Tebboune — Le président de la République, Abdelmadjid Tebboune, a présidé, ce dimanche 22 novembre, une réunion du Conseil des ministres au cours de laquelle plusieurs dossiers ont été examinés. Les travaux ont notamment porté sur les préparatifs de la Conférence africaine des start-up, l’élaboration de la car",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "772a602107cad2ee",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 21:14:07 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "OpenAI’s chief scientist has thoughts on how to limit AI development — To establish a speed limit on AI development, you need to agree on how to measure speed.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "23c920a053e06029",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/11/22/algerie-tassili-travail-aerien-lance-son-academie-de-formation-de-pilotes/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 20:46:36 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Algérie : Tassili Travail Aérien lance son académie de formation de pilotes — Une nouvelle structure de formation dans le secteur aéronautique fait son apparition en Algérie. Tassili Travail Aérien (TTA), filiale du groupe Sonatrach, a officialisé, ce dimanche 22 novembre, le lancement de son académie de formation de pilotes, baptisée TTA Flight Academy. Les premières session",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "ca5dbea2a9185865",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/11/22/hydrocarbures-arkab-recoit-le-president-de-la-societe-chinoise-jereh-energy-services-corporation/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 18:37:16 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Hydrocarbures : Arkab reçoit le président de la société chinoise Jereh Energy Services Corporation — Le ministre d’Etat, ministre des Hydrocarbures, Mohamed Arkab, a reçu, dimanche à Alger, le président de la société chinoise « Jereh Energy Services Corporation », Andy Zhao, avec lequel il a examiné les moyens d’élargir la coopération dans le domaine des services aux champs pétroliers et gaziers, i",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "9d8fa306d2196715",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 18:08:43 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "Why data centers are at the center of the Big Tech backlash — Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "290d35fa760c5c17",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 17:06:00 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "TechCrunch Mobility: A/B testing robots vs. humans — Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "34e85cdb5e975eb5",
-      "source_name": "NTIC-DZ",
-      "source_short": "NTC",
-      "source_color": "#01579B",
-      "category": "Médias TIC",
-      "category_icon": "🌐",
-      "url": "https://www.ntic-dz.com/indrive-met-des-motos-en-jeu-a-loccasion-dun-concours-dedie-aux-conducteurs-de-moto-a-oran/?utm_source=rss&utm_medium=rss&utm_campaign=indrive-met-des-motos-en-jeu-a-loccasion-dun-concours-dedie-aux-conducteurs-de-moto-a-oran",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 15:51:47 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "inDrive met des motos en jeu à l’occasion d’un concours dédié aux conducteurs de moto à Oran — feed inDrive, plateforme mondiale de mobilité et de livraison, annonce le lancement du Moto Team Contest à Oran, une compétition de six semaines destinée à récompenser l’engagement et les performances des conducteurs de moto utilisant la plateforme. Organisée du 16 novembre au 27 décembre 2026, cett",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "0f840055c1f6cea7",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/11/22/cnr-nouvelle-mesure-pour-faciliter-la-justification-de-la-situation-sociale-des-ayants-droit-de-sexe-feminin/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 14:52:04 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "CNR : nouvelle mesure pour faciliter la justification de la situation sociale des ayants droit de sexe féminin — La Caisse nationale des retraites (CNR) a annoncé, ce dimanche dans un communiqué, l’adoption d’une nouvelle mesure visant à faciliter la justification de la situation sociale des ayants droit de sexe féminin concernées par le bénéfice d’une pension de réversion. Conformément à cette nouvelle procéd",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "61fc63465c00cf4d",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/11/22/hydrocarbures-arkab-examine-les-voies-de-renforcer-la-cooperation-entre-sonatrach-et-les-societes-polonaises/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 14:34:33 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Hydrocarbures : Arkab examine les voies de renforcer la coopération entre Sonatrach et les sociétés polonaises — Le ministre d’Etat, ministre des Hydrocarbures, Mohamed Arkab, a reçu, dimanche à Alger, le vice-ministre polonais des Actifs de l’Etat, Grzegorz Wrona, avec lequel il a examiné les opportunités de coopération, de partenariat et d’investissement entre le groupe Sonatrach et les sociétés polonaises,",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "f24b02f5e2221053",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/11/22/dix-entreprises-espagnoles-explorent-de-nouvelles-opportunites-dinvestissement-en-algerie/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 14:28:53 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Dix entreprises espagnoles explorent de nouvelles opportunités d’investissement en Algérie — L’ambassade d’Algérie à Madrid a réuni dix entreprises espagnoles autour des perspectives de développement des relations économiques entre les deux pays. Cette rencontre, organisée à la résidence de la représentation diplomatique, avait pour objectif d’examiner les possibilités de nouveaux investiss",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "fc95cfb02ce62252",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/guide-achat/quels-sont-les-meilleurs-ordinateurs-portables-haut-de-gamme-a-petit-prix-de-2026-le-choix-se-resume-a-ces-3-modeles-508371.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 13:58:26 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Quels sont les meilleurs ordinateurs portables « haut de gamme à petit prix » de 2026 ? Le choix se résume à ces 3 modèles — Le MacBook Neo a démontré qu'il était possible de trouver des ordinateurs portables haut de gamme à moins de 1 000 euros en faisant des compromis judicieux. Voici mes trois coups de cœur.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "4572708631f9e665",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/pratique/jeux-retro-3-facons-dy-rejouer-sans-sortir-la-vieille-console-du-placard-508249.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 13:01:05 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Jeux rétro : 3 façons d’y rejouer sans sortir la vieille console du placard — Jouer sur le matériel d’origine est moins accessible qu’avant. Heureusement, il existe de bonnes solutions numériques.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "1abf6bab3bad05dc",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/guide-achat/mon-top-3-des-lanceurs-android-minimalistes-et-pourquoi-ils-sont-meilleurs-que-celui-par-defaut-508363.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 09:38:51 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Mon top 3 des lanceurs Android minimalistes, et pourquoi ils sont meilleurs que celui par défaut — Pas besoin d'un « téléphone basique » pour remédier à la surcharge numérique. Il suffit d'un lanceur d'écran d'accueil minimaliste. Voici mes préférés.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "6150a67ac2bdafcd",
-      "source_name": "ItMag DZ",
-      "source_short": "ITM",
-      "source_color": "#00695C",
-      "category": "Médias TIC",
-      "category_icon": "💡",
-      "url": "https://www.itmag.dz/2026/11/22/luniversite-de-medea-au-coeur-de-la-transformation-technologique-le-pr-zerhouni-appelle-a-mettre-lia-au-service-du-developpement-national/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 09:01:45 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "L’Université de Médéa au cœur de la transformation technologique : Le Pr Zerhouni appelle à mettre l’IA au service du développement national — Le Pr Elias Zerhouni, coordinateur du Haut Conseil de la communauté scientifique nationale à l'étranger, a animé jeudi dernier une conférence à l'Université Yahia-Farès de Médéa. Devant étudiants et enseignants, il a martelé un message simple à savoir que les avancées technologiques, à commencer par",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "5310d8f5efa3009f",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/guide-achat/jai-regarde-un-film-avec-les-nouvelles-lunettes-de-realite-virtuelle-de-meta-508202.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 08:01:59 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "J'ai regardé un film avec les nouvelles lunettes de réalité virtuelle de Meta — Meta s'inspire du modèle de la télévision 3D avec le lancement de ses lunettes Meta VR. Est-ce que ça va marcher cette fois-ci ?",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "a6a14c0e3192d0ad",
-      "source_name": "Android DZ",
-      "source_short": "ADZ",
-      "source_color": "#33691E",
-      "category": "Médias TIC",
-      "category_icon": "🤖",
-      "url": "https://www.android-dz.com/signal-bloque-les-captures-d-ecran-face-aux-ia-systeme/",
-      "image": "",
-      "date": "2026-11-22T06:30:00.036Z",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Signal bloque les captures d'écran face aux IA système — Signal vient d'activer par défaut une protection contre les captures d'écran réalisées par les assistants IA intégrés aux systèmes d'exploitation. Une mesure ciblée, pas universelle, qui soulève une question plus large sur la vie privée à l'ère des agents IA.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "7e6ecc664a541c64",
-      "source_name": "Android DZ",
-      "source_short": "ADZ",
-      "source_color": "#33691E",
-      "category": "Médias TIC",
-      "category_icon": "🤖",
-      "url": "https://www.android-dz.com/carte-wi-fi-4-problemes-caches-reveles-par-une-cartographie-reseau/",
-      "image": "",
-      "date": "2026-11-22T06:27:00.077Z",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Carte Wi-Fi : 4 problèmes cachés révélés par une cartographie réseau — Vous pensez connaître votre réseau Wi-Fi ? Une simple cartographie locale peut révéler des dysfonctionnements invisibles au quotidien, et certains ont un impact réel sur vos débits.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "d33be8cceedfe271",
-      "source_name": "Algérie 360",
-      "source_short": "A360",
-      "source_color": "#1565C0",
-      "category": "Médias TIC",
-      "category_icon": "📰",
-      "url": "https://www.algerie360.com/gta-6-algerie-classement-afrique/",
-      "image": "",
-      "date": "Sun, 22 Nov 2026 04:33:36 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "GTA 6 : l’Algérie 3e en Afrique pour l’engouement, mais première en nombre de recherches — GTA 6 est sorti le 19 novembre, treize ans après GTA 5. Un classement mondial des recherches Google circule depuis en Algérie, avec une erreur. […] L’article GTA 6 : l’Algérie 3e en Afrique pour l’engouement, mais première en nombre de recherches est apparu en premier sur .",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "f8ce89f0a31be533",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "image": "",
-      "date": "Sat, 21 Nov 2026 21:37:10 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance — Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "3fcd2a63a2035b13",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/11/21/passeport-algerien-les-nouveaux-tarifs-appliques-au-canada-et-aux-etats-unis/",
-      "image": "",
-      "date": "Sat, 21 Nov 2026 21:30:35 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Passeport algérien : les nouveaux tarifs appliqués au Canada et aux États-Unis — Les ressortissants algériens établis au Canada et aux États-Unis peuvent désormais bénéficier de la nouvelle tarification des passeports biométriques. Les consulats d’Algérie dans ces deux pays ont communiqué les montants des droits de timbre applicables à la délivrance et au renouvellement de ce do",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "6572e082b9017ee1",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "image": "",
-      "date": "Sat, 21 Nov 2026 21:07:42 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "A tale of two Nvidias — We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
     }
   ],
-  "lastUpdated": "2026-11-30T00:59:33.014794+00:00",
+  "lastUpdated": "2026-12-05T16:13:45.491159+00:00",
   "stats": {
     "Ministère": 20,
     "Opérateurs": 20,
     "Infrastructure": 20,
     "Équipementiers": 20,
-    "Tech International": 139,
-    "Médias TIC": 81
+    "Médias TIC": 79,
+    "Tech International": 141
   },
   "total": 300
 }
