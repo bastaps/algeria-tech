@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-05",
- "genere": "2026-12-05T20:13:02",
+ "genere": "2026-12-05T23:17:26",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-05T20:13:56",
+   "genere": "2026-12-05T23:18:16",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.3,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech, voici les 10 informations tech et télécoms qui ont marqué la soirée."
+    "duree": 7.6,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici ce soir dix informations tech et telecom pour vous tenir informés."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.2,
-    "texte": "C'est tout pour ce soir, retrouvez-nous demain pour une nouvelle édition d'Algeria Tech."
+    "duree": 5.8,
+    "texte": "C'était Algeria Tech. Rendez-vous demain pour plus d'actualités technologiques."
    },
    "items": [
     {
-     "titre": "iOS 17.3 : nouveautés Calendrier",
-     "texte": "Apple déploie iOS 17.3 avec des améliorations pour l'application Calendrier. Deux nouvelles fonctions notables font leur apparition, simplifiant l'ajout d'événements et enrichissant les capacités de Siri dans la gestion de votre emploi du temps.",
+     "titre": "IA et sécurité du chiffrement",
+     "texte": "OpenAI et Anthropic confirment que leurs modèles ont détecté des faiblesses dans le chiffrement d'Internet. Ces découvertes surviennent après une alerte des agences de sécurité américaines sur les menaces pesant sur nos infrastructures numériques actuelles.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.6,
+     "duree": 13.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Start-up algérienne : plus d'un million USD levés",
-     "texte": "La start-up algérienne Talenteo vient de réaliser une levée de fonds significative, dépassant le million de dollars. Ce financement servira à intégrer l'intelligence artificielle dans ses solutions de gestion des ressources humaines.",
+     "titre": "Google : préserver son historique",
+     "texte": "Google introduit une nouvelle option pour se retirer de ses programmes d'entraînement d'IA. Cela permet aux utilisateurs de conserver leur historique de recherche tout en limitant le partage de leurs données privées avec l'entreprise.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.9,
-     "pays": "DZ",
-     "source": "NTIC.dz"
-    },
-    {
-     "titre": "Sécurité : un avocat arrêté",
-     "texte": "Une vaste opération sécuritaire a conduit à l'arrestation d'un avocat exerçant à Alger. Il est suspecté d'implication dans un réseau de trafic de drogues dures, suite à une enquête approfondie.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.9,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Smartphones : quel appareil photo choisir ?",
-     "texte": "Choisir un smartphone avec une caméra performante peut être complexe. Il est essentiel de considérer des fonctionnalités clés telles que la taille du capteur, le mode nuit et le format RAW.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.3,
+     "duree": 12.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "GIG ALGERIA et l'assurance",
-     "texte": "GIG ALGERIA a organisé une rencontre avec les intermédiaires d'assurance. L'objectif était de discuter des enjeux de performance et d'innovation au sein du secteur, renforçant ainsi les liens du secteur.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.9,
+     "titre": "Recharge mobile via GAB Algérie Poste",
+     "texte": "Algérie Poste propose désormais la recharge mobile gratuite directement depuis ses distributeurs automatiques de billets. Dès 100 dinars, les clients peuvent créditer leur ligne téléphonique sans avoir à se déplacer vers un autre point de service.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 13.5,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Coopération Algérie-USA : technologies",
-     "texte": "L'Algérie et les États-Unis renforcent leur coopération technologique. Les échanges ont porté sur les infrastructures numériques, les communications satellitaires et la superintelligence artificielle entre responsables des deux nations.",
+     "titre": "Ligue 1 : L'Olympique Akbou suit la JSK",
+     "texte": "L'Olympique Akbou s'impose comme un sérieux prétendant au titre. Suite à leur victoire sur l'ASO Chlef, les Akbouis rejoignent la JSK en tête du classement de la Ligue 1 Mobilis.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 10.4,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Automobile : Tunisie inquiète par l'Europe",
+     "texte": "Après le Maroc, la Tunisie exprime son inquiétude face à la nouvelle stratégie industrielle européenne. Des organisations craignent l'exclusion de l'industrie tunisienne des équipements automobiles, pourtant bien intégrée aux chaînes de valeur européennes.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 13.8,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Réseau national de jeunes bénévoles",
+     "texte": "Un nouveau programme national de promotion du volontariat est lancé. Il vise à créer des équipes de jeunes bénévoles dans les communes, les former et les préparer aux interventions, notamment en cas d'urgence.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.6,
+     "duree": 11.7,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "Matériau quantique et lecture de spin",
-     "texte": "Une nouvelle démonstration montre la lecture optique de spin dans un matériau quantique poreux. Cette avancée ouvre des perspectives intéressantes pour les futures applications de détection chimique.",
+     "titre": "Détection optique de spin quantique",
+     "texte": "Une nouvelle méthode de lecture optique du spin a été démontrée grâce à un matériau quantique poreux. Cette avancée pourrait ouvrir la voie à des applications concrètes dans la détection chimique et le stockage d'informations.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.8,
-     "pays": "DZ",
-     "source": "AlgeriaTech.news"
-    },
-    {
-     "titre": "Clusters photoniques et fibre optique",
-     "texte": "Des clusters photoniques ont été expérimentés dans des fibres optiques partiellement déployées à Hanovre. L'encodage et la lecture des données, ainsi que les limites du laboratoire, sont des points cruciaux.",
-     "mp3": "/podcast/fr/08.mp3",
      "duree": 11.5,
      "pays": "DZ",
      "source": "AlgeriaTech.news"
     },
     {
-     "titre": "Talenteo dépasse le million USD",
-     "texte": "La start-up algérienne Talenteo franchit une étape majeure en levant plus d'un million de dollars. Ce financement soutiendra son expansion en Afrique francophone et l'intégration de l'IA.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.7,
+     "titre": "Expérience fibre à des limites claires",
+     "texte": "Des clusters photoniques ont traversé une fibre optique partiellement déployée à Hanovre. L'expérience montre les limites de ce type de transmission, soulignant l'importance de l'encodage et de la lecture des données.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.8,
      "pays": "DZ",
-     "source": "Algeria Tech"
+     "source": "AlgeriaTech.news"
     },
     {
-     "titre": "Huawei Digital Classroom en Algérie",
-     "texte": "Huawei propose sa solution Digital Classroom pour transformer l'expérience éducative. Cette technologie vise à moderniser les salles de classe et à enrichir les méthodes d'apprentissage.",
+     "titre": "Redmagic 12 Pro : le smartphone gaming",
+     "texte": "Le gaming sur mobile repousse ses limites avec le Redmagic 12 Pro. Ce smartphone gaming performant offre une expérience immersive, permettant de jouer confortablement où que vous soyez, en déplacement comme à la maison.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.4,
+     "pays": "INT",
+     "source": "BFM Tech"
+    },
+    {
+     "titre": "Crosscall Stellar M-6 : le coup de cœur",
+     "texte": "Le smartphone Crosscall Stellar M-6 séduit déjà de nombreux Français. Connu pour sa robustesse, cet appareil allie performance, endurance et praticité, le rendant idéal pour les professionnels et les amateurs d'activités intenses.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.7,
-     "pays": "DZ",
-     "source": "Algeria Tech"
+     "duree": 13.6,
+     "pays": "INT",
+     "source": "BFM Tech"
     }
    ]
   },
