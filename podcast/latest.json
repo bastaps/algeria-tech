@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-12-04",
- "genere": "2026-12-04T23:28:53",
+ "date": "2026-12-05",
+ "genere": "2026-12-05T16:30:51",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-04T23:29:36",
+   "genere": "2026-12-05T16:31:30",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.9,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech, votre rendez-vous actu tech et télécoms. Voici les 10 infos de votre soirée."
+    "duree": 7.5,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez ce soir dix informations clés du secteur tech et télécoms."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.1,
-    "texte": "C'était votre dose d'actualité tech. Retrouvez-nous demain pour de nouvelles informations."
+    "duree": 6.0,
+    "texte": "C'est tout pour ce soir. Restez connectés sur Algeria Tech pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Améliorer votre carte graphique",
-     "texte": "Envie de booster les performances de votre PC ? GeekyAlgeria explique comment mettre à niveau votre carte graphique. Il faut d'abord évaluer votre matériel actuel pour éviter les futurs goulets d'étranglement.",
+     "titre": "Start-up algérienne lève un million de dollars",
+     "texte": "La jeune pousse algérienne Talenteo a réussi une nouvelle levée de fonds de plusieurs centaines de milliers de dollars. Ce financement porte son total à plus d'un million de dollars pour intégrer l'intelligence artificielle dans ses solutions de gestion des ressources humaines.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.6,
+     "duree": 14.0,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "NTIC.dz"
     },
     {
-     "titre": "Fuite de données chez DoorDash",
-     "texte": "DoorDash confirme une fuite de données utilisateurs. Des informations comme les numéros de téléphone et adresses ont été compromises par une IA. L'entreprise assure cependant que les données de cartes bancaires n'ont pas été volées.",
+     "titre": "Avocat arrêté dans une affaire de drogues",
+     "texte": "Une vaste opération sécuritaire à Alger a mené à l'arrestation d'un avocat. Il est soupçonné d'implication dans un réseau de trafic de drogues dures. L'enquête est toujours en cours suite à cette interpellation significative.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.1,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Baisse des prix du pétrole",
-     "texte": "Les marchés pétroliers ont connu une nouvelle baisse ce vendredi. Cette chute est consécutive à la publication de données indiquant une augmentation des stocks de pétrole. Les cours restent sous pression.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.5,
+     "duree": 12.9,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Zellidje algérien patrimoine UNESCO",
-     "texte": "Le zellidje algérien est désormais inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO. Le directeur de l'Agence nationale d'archéologie salue une reconnaissance qui consacre cet art millénaire.",
+     "titre": "Ooredoo soutient un colloque sur les catastrophes",
+     "texte": "Ooredoo Algérie a apporté son soutien à un colloque traitant du rôle de la société civile face aux catastrophes naturelles. Cette initiative s'inscrit dans le cadre de son engagement pour la promotion du bénévolat et de la responsabilité sociétale.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 13.3,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Choisir un smartphone : caméras et fonctionnalités",
+     "texte": "La sélection d'un smartphone peut être complexe, surtout concernant la caméra. Il est essentiel de considérer des fonctionnalités clés comme la taille du capteur ou le mode nuit pour capturer des images exceptionnelles.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.8,
+     "duree": 12.1,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Union politique en France",
-     "texte": "Face à la montée du Rassemblement National, le sénateur Akli Mellouli rejoint la coalition Mélenchon-Tondelier. Cette union vise à contrer l'extrême droite dans le paysage politique français.",
+     "titre": "GIG Algérie et les assureurs discutent innovation",
+     "texte": "GIG Algérie a réuni les intermédiaires d'assurance pour aborder les enjeux de performance et d'innovation dans le secteur. L'objectif est de renforcer les relations avec les acteurs et de promouvoir de nouvelles stratégies.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.9,
+     "duree": 12.0,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Algérie360"
     },
     {
-     "titre": "L'application Yo fait son retour",
-     "texte": "Yo, l'application de messagerie qui ne communiquait qu'avec un seul mot, fait son grand retour. La nouvelle version intègre le chiffrement de bout en bout et des widgets pour plus de fonctionnalités.",
+     "titre": "Algérie-USA : coopération tech et satellite",
+     "texte": "L'Algérie et les États-Unis envisagent de renforcer leur coopération dans les nouvelles technologies. Les discussions ont porté sur les infrastructures numériques, les communications satellitaires et la superintelligence artificielle.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.3,
-     "pays": "INT",
-     "source": "TechCrunch"
+     "duree": 12.4,
+     "pays": "DZ",
+     "source": "Algérie Éco"
     },
     {
-     "titre": "TSMC investit massivement en Arizona",
-     "texte": "TSMC injecte cent milliards de dollars supplémentaires dans son usine d'Arizona. Cette décision répond à la forte demande mondiale de puces électroniques, cruciales pour de nombreux secteurs.",
+     "titre": "Siin Technology lance un gestionnaire de documents",
+     "texte": "Siin Technology a lancé à Alger son nouveau gestionnaire de documents. Cette solution locale promet rapidité et souveraineté numérique, démontrant que des logiciels critiques d'entreprise peuvent être développés en Algérie.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.9,
-     "pays": "INT",
-     "source": "TechCrunch"
+     "duree": 12.3,
+     "pays": "DZ",
+     "source": "ITMAG"
     },
     {
-     "titre": "Malware sur le site G.SKILL",
-     "texte": "Le site officiel du fabricant G.SKILL a été piraté. Des liens de téléchargement de logiciels ont été modifiés pour distribuer des malwares, créant une porte dérobée sur les ordinateurs Windows.",
+     "titre": "Pharma algérienne : le défi de l'export",
+     "texte": "Après avoir développé ses capacités de production, l'industrie pharmaceutique algérienne se fixe désormais l'objectif de conquérir les marchés étrangers. L'exportation devient le nouveau défi majeur du secteur.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.6,
-     "pays": "INT",
-     "source": "BleepingComputer"
+     "duree": 12.3,
+     "pays": "DZ",
+     "source": "Crésus"
     },
     {
-     "titre": "Chine : suppression de romances IA",
-     "texte": "Près de 500 000 romances créées par intelligence artificielle ont été retirées des réseaux sociaux en Chine. Les autorités les jugent vulgaires et nuisibles, allant à l'encontre des idéaux du régime.",
+     "titre": "YouTube démonétise la musique IA",
+     "texte": "YouTube a annoncé la fin des revenus d'abonnement pour la musique générée par l'intelligence artificielle sur ses plateformes. Les artistes pourront aussi signaler les clones IA de leurs voix.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.2,
-     "pays": "INT",
-     "source": "Le Figaro Tech"
+     "duree": 10.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "iPhone 17 à prix réduit",
-     "texte": "Une excellente affaire pour les amateurs de smartphones ! L'iPhone 17 reconditionné est proposé à un prix exceptionnel chez Pixmania. Un code promotionnel permet de réduire encore davantage le coût.",
+     "titre": "Bitcoin sous 50 000 dollars, inquiétudes IA",
+     "texte": "Le Bitcoin a chuté sous les 50 000 dollars, atteignant son plus bas niveau depuis août. Les inquiétudes concernant l'intelligence artificielle et l'informatique quantique pèsent sur la sécurité des cryptomonnaies.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.6,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 11.6,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
     }
    ]
   },
