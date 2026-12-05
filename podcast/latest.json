@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-05",
- "genere": "2026-12-05T16:30:51",
+ "genere": "2026-12-05T20:13:02",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-05T16:31:30",
+   "genere": "2026-12-05T20:13:56",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.5,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez ce soir dix informations clés du secteur tech et télécoms."
+    "duree": 6.3,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech, voici les 10 informations tech et télécoms qui ont marqué la soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.0,
-    "texte": "C'est tout pour ce soir. Restez connectés sur Algeria Tech pour plus d'actualités."
+    "duree": 5.2,
+    "texte": "C'est tout pour ce soir, retrouvez-nous demain pour une nouvelle édition d'Algeria Tech."
    },
    "items": [
     {
-     "titre": "Start-up algérienne lève un million de dollars",
-     "texte": "La jeune pousse algérienne Talenteo a réussi une nouvelle levée de fonds de plusieurs centaines de milliers de dollars. Ce financement porte son total à plus d'un million de dollars pour intégrer l'intelligence artificielle dans ses solutions de gestion des ressources humaines.",
+     "titre": "iOS 17.3 : nouveautés Calendrier",
+     "texte": "Apple déploie iOS 17.3 avec des améliorations pour l'application Calendrier. Deux nouvelles fonctions notables font leur apparition, simplifiant l'ajout d'événements et enrichissant les capacités de Siri dans la gestion de votre emploi du temps.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.0,
+     "duree": 13.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Start-up algérienne : plus d'un million USD levés",
+     "texte": "La start-up algérienne Talenteo vient de réaliser une levée de fonds significative, dépassant le million de dollars. Ce financement servira à intégrer l'intelligence artificielle dans ses solutions de gestion des ressources humaines.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 12.9,
      "pays": "DZ",
      "source": "NTIC.dz"
     },
     {
-     "titre": "Avocat arrêté dans une affaire de drogues",
-     "texte": "Une vaste opération sécuritaire à Alger a mené à l'arrestation d'un avocat. Il est soupçonné d'implication dans un réseau de trafic de drogues dures. L'enquête est toujours en cours suite à cette interpellation significative.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.9,
+     "titre": "Sécurité : un avocat arrêté",
+     "texte": "Une vaste opération sécuritaire a conduit à l'arrestation d'un avocat exerçant à Alger. Il est suspecté d'implication dans un réseau de trafic de drogues dures, suite à une enquête approfondie.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 10.9,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Ooredoo soutient un colloque sur les catastrophes",
-     "texte": "Ooredoo Algérie a apporté son soutien à un colloque traitant du rôle de la société civile face aux catastrophes naturelles. Cette initiative s'inscrit dans le cadre de son engagement pour la promotion du bénévolat et de la responsabilité sociétale.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.3,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Choisir un smartphone : caméras et fonctionnalités",
-     "texte": "La sélection d'un smartphone peut être complexe, surtout concernant la caméra. Il est essentiel de considérer des fonctionnalités clés comme la taille du capteur ou le mode nuit pour capturer des images exceptionnelles.",
+     "titre": "Smartphones : quel appareil photo choisir ?",
+     "texte": "Choisir un smartphone avec une caméra performante peut être complexe. Il est essentiel de considérer des fonctionnalités clés telles que la taille du capteur, le mode nuit et le format RAW.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.1,
+     "duree": 11.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "GIG Algérie et les assureurs discutent innovation",
-     "texte": "GIG Algérie a réuni les intermédiaires d'assurance pour aborder les enjeux de performance et d'innovation dans le secteur. L'objectif est de renforcer les relations avec les acteurs et de promouvoir de nouvelles stratégies.",
+     "titre": "GIG ALGERIA et l'assurance",
+     "texte": "GIG ALGERIA a organisé une rencontre avec les intermédiaires d'assurance. L'objectif était de discuter des enjeux de performance et d'innovation au sein du secteur, renforçant ainsi les liens du secteur.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.0,
+     "duree": 11.9,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Algérie-USA : coopération tech et satellite",
-     "texte": "L'Algérie et les États-Unis envisagent de renforcer leur coopération dans les nouvelles technologies. Les discussions ont porté sur les infrastructures numériques, les communications satellitaires et la superintelligence artificielle.",
+     "titre": "Coopération Algérie-USA : technologies",
+     "texte": "L'Algérie et les États-Unis renforcent leur coopération technologique. Les échanges ont porté sur les infrastructures numériques, les communications satellitaires et la superintelligence artificielle entre responsables des deux nations.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.4,
+     "duree": 12.6,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Siin Technology lance un gestionnaire de documents",
-     "texte": "Siin Technology a lancé à Alger son nouveau gestionnaire de documents. Cette solution locale promet rapidité et souveraineté numérique, démontrant que des logiciels critiques d'entreprise peuvent être développés en Algérie.",
+     "titre": "Matériau quantique et lecture de spin",
+     "texte": "Une nouvelle démonstration montre la lecture optique de spin dans un matériau quantique poreux. Cette avancée ouvre des perspectives intéressantes pour les futures applications de détection chimique.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.3,
+     "duree": 10.8,
      "pays": "DZ",
-     "source": "ITMAG"
+     "source": "AlgeriaTech.news"
     },
     {
-     "titre": "Pharma algérienne : le défi de l'export",
-     "texte": "Après avoir développé ses capacités de production, l'industrie pharmaceutique algérienne se fixe désormais l'objectif de conquérir les marchés étrangers. L'exportation devient le nouveau défi majeur du secteur.",
+     "titre": "Clusters photoniques et fibre optique",
+     "texte": "Des clusters photoniques ont été expérimentés dans des fibres optiques partiellement déployées à Hanovre. L'encodage et la lecture des données, ainsi que les limites du laboratoire, sont des points cruciaux.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.3,
+     "duree": 11.5,
      "pays": "DZ",
-     "source": "Crésus"
+     "source": "AlgeriaTech.news"
     },
     {
-     "titre": "YouTube démonétise la musique IA",
-     "texte": "YouTube a annoncé la fin des revenus d'abonnement pour la musique générée par l'intelligence artificielle sur ses plateformes. Les artistes pourront aussi signaler les clones IA de leurs voix.",
+     "titre": "Talenteo dépasse le million USD",
+     "texte": "La start-up algérienne Talenteo franchit une étape majeure en levant plus d'un million de dollars. Ce financement soutiendra son expansion en Afrique francophone et l'intégration de l'IA.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.2,
+     "duree": 10.7,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algeria Tech"
     },
     {
-     "titre": "Bitcoin sous 50 000 dollars, inquiétudes IA",
-     "texte": "Le Bitcoin a chuté sous les 50 000 dollars, atteignant son plus bas niveau depuis août. Les inquiétudes concernant l'intelligence artificielle et l'informatique quantique pèsent sur la sécurité des cryptomonnaies.",
+     "titre": "Huawei Digital Classroom en Algérie",
+     "texte": "Huawei propose sa solution Digital Classroom pour transformer l'expérience éducative. Cette technologie vise à moderniser les salles de classe et à enrichir les méthodes d'apprentissage.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.6,
+     "duree": 10.7,
      "pays": "DZ",
-     "source": "Maghreb Emergent"
+     "source": "Algeria Tech"
     }
    ]
   },
