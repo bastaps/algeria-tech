@@ -1,100 +1,100 @@
 {
  "creneau": "soir",
  "date": "2026-12-06",
- "genere": "2026-12-06T20:13:47",
+ "genere": "2026-12-06T23:22:09",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-06T20:14:31",
+   "genere": "2026-12-06T23:22:42",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
     "duree": 6.7,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations pour bien démarrer votre soirée."
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici cinq informations pour bien démarrer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.2,
-    "texte": "C'était l'essentiel de l'actualité tech et télécoms sur Algeria Tech. À très bientôt."
+    "duree": 5.6,
+    "texte": "C'était le récap' tech de votre soirée. Restez connectés sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Plafonds CIB relevés",
-     "texte": "Les banques publiques algériennes ont commencé à appliquer le relèvement des plafonds de paiement par carte CIB. Cette mesure vise à encourager l'utilisation des paiements électroniques et à fluidifier les transactions.",
+     "titre": "Paiement CIB : plafonds relevés",
+     "texte": "Les banques publiques algériennes commencent à appliquer le nouveau relèvement des plafonds de paiement par carte CIB. Cette mesure vise à encourager l'usage des paiements électroniques et des transactions scripturales.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.5,
+     "duree": 11.3,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Généralisation du paiement électronique",
-     "texte": "Le président Tebboune a ordonné l'accélération de l'installation et de la généralisation des moyens de paiement électronique. L'objectif est de moderniser davantage le secteur financier du pays.",
+     "titre": "Paiement électronique : accélération demandée",
+     "texte": "Le président Tebboune a ordonné d'accélérer la généralisation du paiement électronique. Cette décision s'inscrit dans un effort de modernisation du secteur financier national.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.8,
+     "duree": 10.2,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Réformes locales et paiements numériques",
+     "texte": "Le président Tebboune a annoncé des réformes pour la gestion locale et a demandé l'accélération de la modernisation des paiements électroniques, lors d'un Conseil des ministres.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 8.9,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Généralisation du paiement électronique",
+     "texte": "Le président Tebboune a ordonné l'accélération de l'installation et de la généralisation des moyens de paiement électronique dans tous les secteurs concernés en Algérie.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 8.3,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Domotique pour l'hiver",
-     "texte": "Trois gadgets domotiques peuvent aider à rendre l'hiver plus agréable. Ils permettent d'améliorer le confort et d'optimiser l'efficacité énergétique à la maison.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 9.2,
+     "titre": "Domotique pour un hiver plus doux",
+     "texte": "Trois gadgets domotiques peuvent rendre votre hiver plus agréable. Ils misent sur l'efficacité énergétique et le contrôle à distance pour atténuer le froid et le manque de lumière.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 9.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Nouveaux plafonds CIB",
-     "texte": "Les banques publiques appliquent désormais de nouveaux plafonds pour les paiements par carte CIB. Cela concerne particuliers, professionnels et entreprises, dans le but de promouvoir les transactions électroniques.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.7,
+     "titre": "Nouveaux plafonds carte CIB",
+     "texte": "Les banques publiques appliquent désormais les nouveaux plafonds pour les paiements par carte CIB. L'objectif est de promouvoir le paiement électronique pour particuliers et entreprises.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 9.6,
      "pays": "DZ",
      "source": "Crésus"
     },
     {
-     "titre": "Accusations contre le Maroc",
-     "texte": "L'Algérie accuse les gardes-frontières marocains de complicité avec les narcotrafiquants. Une vidéo diffusée par le ministère de la Défense nationale soutient ces accusations.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 9.9,
+     "titre": "Accusations de trafic de drogue",
+     "texte": "L'Algérie accuse les gardes-frontières marocains de complicité avec les narcotrafiquants. Ces accusations font suite à la diffusion d'un mini-reportage sur la lutte contre la drogue à la frontière.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.6,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "L'Algérie sur le marché du jeu vidéo",
-     "texte": "L'Algérie souhaite capter une part du marché mondial des jeux vidéo, estimé à plus de 200 milliards de dollars. Le pays voit là une opportunité de diversification économique.",
-     "mp3": "/podcast/fr/06.mp3",
+     "titre": "L'Algérie vise le marché des jeux vidéo",
+     "texte": "L'Algérie ambitionne de conquérir une part du marché mondial des jeux vidéo, estimé à plus de 200 milliards de dollars. Ce secteur représente une nouvelle opportunité économique.",
+     "mp3": "/podcast/fr/08.mp3",
      "duree": 10.6,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Applications de productivité Amazon",
-     "texte": "Amazon lance ses applications de productivité basées sur l'IA : Quick Docs, Quick Sheets et Quick Slides. Elles seront intégrées dans l'espace de travail AWS.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Partage sur Google TV",
-     "texte": "Il est possible de diffuser du contenu multimédia ou de refléter l'écran de n'importe quel appareil sur votre Google TV pour un partage simplifié.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 7.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "L'IA, clé de la transformation numérique",
-     "texte": "L'intelligence artificielle est présentée comme une arme redoutable pour la transformation numérique. Sa maîtrise est un enjeu stratégique pour la modernisation de l'État et la souveraineté.",
+     "titre": "Tebboune impulse les réformes",
+     "texte": "Le président Tebboune a fixé de nouvelles orientations présidentielles concernant la gestion locale, le transport et la modernisation des paiements. L'accélération de la transformation de l'État est en cours.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.5,
+     "duree": 11.6,
      "pays": "DZ",
      "source": "Crésus"
     },
     {
-     "titre": "Comprendre VRM et VRAM",
-     "texte": "La distinction entre VRM et VRAM est importante pour comprendre les composants d'un PC. Ces acronymes, bien que similaires, désignent des éléments techniques cruciaux.",
+     "titre": "Amazon lance ses outils IA",
+     "texte": "Amazon lance ses applications de productivité basées sur l'IA pour l'espace de travail: Quick Docs, Quick Sheets et Quick Slides via AWS. Elles seront disponibles progressivement ce mois-ci et le suivant.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.2,
+     "duree": 12.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
