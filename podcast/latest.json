@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-12-05",
- "genere": "2026-12-05T23:17:26",
+ "date": "2026-12-06",
+ "genere": "2026-12-06T16:34:21",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-05T23:18:16",
+   "genere": "2026-12-06T16:35:02",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.6,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici ce soir dix informations tech et telecom pour vous tenir informés."
+    "duree": 8.8,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez toute l'actualité tech et télécoms algérienne avec 10 informations clés pour votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.8,
-    "texte": "C'était Algeria Tech. Rendez-vous demain pour plus d'actualités technologiques."
+    "duree": 6.1,
+    "texte": "C'était le bulletin Algeria Tech de ce soir. Restez connectés pour plus d'informations."
    },
    "items": [
     {
-     "titre": "IA et sécurité du chiffrement",
-     "texte": "OpenAI et Anthropic confirment que leurs modèles ont détecté des faiblesses dans le chiffrement d'Internet. Ces découvertes surviennent après une alerte des agences de sécurité américaines sur les menaces pesant sur nos infrastructures numériques actuelles.",
+     "titre": "IA et transformation numérique stratégiques",
+     "texte": "La transformation numérique, portée par l'IA, est un levier essentiel pour la modernisation de l'État, la croissance économique et la souveraineté nationale. La maîtrise des données et de l'intelligence artificielle s'impose comme un enjeu stratégique majeur pour l'efficacité et la sécurisation des systèmes.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.2,
+     "duree": 16.8,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Crésus"
     },
     {
-     "titre": "Google : préserver son historique",
-     "texte": "Google introduit une nouvelle option pour se retirer de ses programmes d'entraînement d'IA. Cela permet aux utilisateurs de conserver leur historique de recherche tout en limitant le partage de leurs données privées avec l'entreprise.",
+     "titre": "VRM et VRAM : comprendre la différence",
+     "texte": "Comprendre les acronymes informatiques peut être déroutant. VRM et VRAM sont deux composants importants pour votre PC. Bien qu'ils se ressemblent, ils ont des fonctions distinctes et leur compréhension est cruciale pour bien choisir ou assembler sa machine.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.0,
+     "duree": 14.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Recharge mobile via GAB Algérie Poste",
-     "texte": "Algérie Poste propose désormais la recharge mobile gratuite directement depuis ses distributeurs automatiques de billets. Dès 100 dinars, les clients peuvent créditer leur ligne téléphonique sans avoir à se déplacer vers un autre point de service.",
+     "titre": "Transformation numérique: la méthode avant l'outil",
+     "texte": "La transformation numérique et l'IA en entreprise nécessitent une approche méthodique. Selon Tsoufik Brikh, CEO de Soltic, acheter un outil ne suffit pas. Il faut des processus clairs, des équipes formées et un cadre légal, notamment sur la protection des données.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.5,
+     "duree": 15.8,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "ITMAG"
     },
     {
-     "titre": "Ligue 1 : L'Olympique Akbou suit la JSK",
-     "texte": "L'Olympique Akbou s'impose comme un sérieux prétendant au titre. Suite à leur victoire sur l'ASO Chlef, les Akbouis rejoignent la JSK en tête du classement de la Ligue 1 Mobilis.",
+     "titre": "Concours pour plus de 100 agents au ministère",
+     "texte": "Le ministère de l'Industrie lance un grand concours de recrutement externe sur épreuves. Cent trente-sept postes budgétaires sont à pourvoir dans l'administration centrale, couvrant divers grades et spécialités comme ingénieurs, administrateurs et traducteurs.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.4,
+     "duree": 14.0,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "Automobile : Tunisie inquiète par l'Europe",
-     "texte": "Après le Maroc, la Tunisie exprime son inquiétude face à la nouvelle stratégie industrielle européenne. Des organisations craignent l'exclusion de l'industrie tunisienne des équipements automobiles, pourtant bien intégrée aux chaînes de valeur européennes.",
+     "titre": "Les LLM vieillissent vite, études révélatrices",
+     "texte": "Des chercheurs ont montré que près de la moitié des constats issus d'études sur les modèles linguistiques larges (LLM) deviennent obsolètes en moins d'un an et demi. Leur durée de vie médiane tombe à environ 14,7 mois.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 13.8,
+     "duree": 12.5,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "ITMAG"
     },
     {
-     "titre": "Réseau national de jeunes bénévoles",
-     "texte": "Un nouveau programme national de promotion du volontariat est lancé. Il vise à créer des équipes de jeunes bénévoles dans les communes, les former et les préparer aux interventions, notamment en cas d'urgence.",
+     "titre": "Rabbit Cam: votre smartphone, caméra pro",
+     "texte": "L'application Android Rabbit Cam transforme votre smartphone en caméra professionnelle. Destinée aux passionnés et créateurs de contenu, elle offre de nombreux réglages manuels pour améliorer la qualité des vidéos et exploiter au mieux les capacités des appareils.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.7,
+     "duree": 14.2,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "NTIC.dz"
     },
     {
-     "titre": "Détection optique de spin quantique",
-     "texte": "Une nouvelle méthode de lecture optique du spin a été démontrée grâce à un matériau quantique poreux. Cette avancée pourrait ouvrir la voie à des applications concrètes dans la détection chimique et le stockage d'informations.",
+     "titre": "iOS 27: double caméra pour FaceTime",
+     "texte": "La nouvelle version d'iOS, dénommée iOS 27, intègre une fonctionnalité pratique pour les appels FaceTime. Elle permet désormais d'activer simultanément deux caméras, offrant une flexibilité inédite lors des conversations vidéo.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.5,
+     "duree": 13.9,
      "pays": "DZ",
-     "source": "AlgeriaTech.news"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Expérience fibre à des limites claires",
-     "texte": "Des clusters photoniques ont traversé une fibre optique partiellement déployée à Hanovre. L'expérience montre les limites de ce type de transmission, soulignant l'importance de l'encodage et de la lecture des données.",
+     "titre": "CNAN El Djazair: nouvel ERP maritime",
+     "texte": "La Compagnie Nationale Algérienne de Navigation lance un appel d'offres pour un système de gestion intégré. Ce projet vise à moderniser ses outils avec un ERP spécialisé dans les métiers maritimes pour améliorer l'efficacité opérationnelle.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.8,
+     "duree": 13.3,
      "pays": "DZ",
-     "source": "AlgeriaTech.news"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "Redmagic 12 Pro : le smartphone gaming",
-     "texte": "Le gaming sur mobile repousse ses limites avec le Redmagic 12 Pro. Ce smartphone gaming performant offre une expérience immersive, permettant de jouer confortablement où que vous soyez, en déplacement comme à la maison.",
+     "titre": "Réseaux d'influence : les méthodes du Makhzen",
+     "texte": "Des révélations éclairent les méthodes employées par le Maroc pour défendre ses intérêts. Au-delà de la diplomatie officielle, ces réseaux d'influence s'exercent dans les institutions européennes via des amitiés parlementaires discrètes.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.4,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "Crésus"
     },
     {
-     "titre": "Crosscall Stellar M-6 : le coup de cœur",
-     "texte": "Le smartphone Crosscall Stellar M-6 séduit déjà de nombreux Français. Connu pour sa robustesse, cet appareil allie performance, endurance et praticité, le rendant idéal pour les professionnels et les amateurs d'activités intenses.",
+     "titre": "Ventes d'armes et normalisation israélo-émiratie",
+     "texte": "Six ans après les accords d'Abraham, la coopération militaire et technologique entre Israël et les Émirats arabes unis prend de l'ampleur. Des contrats milliardaires et des investissements croisés marquent ce rapprochement stratégique.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 13.6,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 12.4,
+     "pays": "DZ",
+     "source": "Crésus"
     }
    ]
   },
