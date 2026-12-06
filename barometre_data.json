@@ -1,134 +1,134 @@
 {
-  "generated": "2026-12-05T16:05:39.397Z",
+  "generated": "2026-12-06T16:08:11.009Z",
   "mode": "monthly",
   "period": "2026-12",
   "period_label": "Décembre 2026",
   "stats": {
-    "articles_total": 462,
+    "articles_total": 460,
     "veille_articles": 150,
     "social_posts": 300,
-    "presse_articles": 12,
-    "sources_count": 35
+    "presse_articles": 10,
+    "sources_count": 32
   },
   "top_topics": [
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 115,
-      "prev_count": 92,
-      "trend": 23,
-      "trend_pct": 25
+      "count": 114,
+      "prev_count": 115,
+      "trend": -1,
+      "trend_pct": -1
     },
     {
       "key": "Cybersecurite",
       "emoji": "🔒",
       "count": 38,
-      "prev_count": 30,
-      "trend": 8,
-      "trend_pct": 27
-    },
-    {
-      "key": "Operateurs & Telecom",
-      "emoji": "📶",
-      "count": 32,
-      "prev_count": 32,
+      "prev_count": 38,
       "trend": 0,
       "trend_pct": 0
     },
     {
-      "key": "5G & Reseaux Mobiles",
-      "emoji": "📡",
-      "count": 30,
-      "prev_count": 27,
-      "trend": 3,
-      "trend_pct": 11
+      "key": "Operateurs & Telecom",
+      "emoji": "📶",
+      "count": 33,
+      "prev_count": 32,
+      "trend": 1,
+      "trend_pct": 3
     },
     {
-      "key": "Cloud & Data Center",
-      "emoji": "☁️",
-      "count": 28,
-      "prev_count": 17,
-      "trend": 11,
-      "trend_pct": 65
+      "key": "5G & Reseaux Mobiles",
+      "emoji": "📡",
+      "count": 31,
+      "prev_count": 30,
+      "trend": 1,
+      "trend_pct": 3
     },
     {
       "key": "Startups & Innovation",
       "emoji": "🚀",
-      "count": 25,
-      "prev_count": 22,
+      "count": 28,
+      "prev_count": 25,
       "trend": 3,
-      "trend_pct": 14
+      "trend_pct": 12
+    },
+    {
+      "key": "Cloud & Data Center",
+      "emoji": "☁️",
+      "count": 27,
+      "prev_count": 28,
+      "trend": -1,
+      "trend_pct": -4
     },
     {
       "key": "Formation & Emploi TIC",
       "emoji": "🎓",
-      "count": 16,
-      "prev_count": 17,
-      "trend": -1,
-      "trend_pct": -6
+      "count": 14,
+      "prev_count": 16,
+      "trend": -2,
+      "trend_pct": -12
     },
     {
       "key": "E-commerce & Paiement",
       "emoji": "🛒",
       "count": 9,
-      "prev_count": 10,
-      "trend": -1,
-      "trend_pct": -10
+      "prev_count": 9,
+      "trend": 0,
+      "trend_pct": 0
     },
     {
       "key": "Regulation & Politique",
       "emoji": "⚖️",
-      "count": 8,
+      "count": 7,
       "prev_count": 8,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -1,
+      "trend_pct": -12
     },
     {
       "key": "Satellite & Spatial",
       "emoji": "🛰️",
-      "count": 4,
+      "count": 6,
       "prev_count": 4,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 2,
+      "trend_pct": 50
     }
   ],
   "sentiment": {
-    "positive": 128,
-    "negative": 40,
-    "neutral": 294,
+    "positive": 127,
+    "negative": 41,
+    "neutral": 292,
     "positive_pct": 28,
     "negative_pct": 9,
-    "neutral_pct": 64
+    "neutral_pct": 63
   },
   "top_sources": [
     {
       "source": "TechCrunch",
-      "count": 54
-    },
-    {
-      "source": "Algérie Éco",
       "count": 49
     },
     {
       "source": "Wired",
-      "count": 48
+      "count": 45
+    },
+    {
+      "source": "Algérie Éco",
+      "count": 45
     },
     {
       "source": "ZDNet France",
-      "count": 47
+      "count": 41
     },
     {
-      "source": "Le Monde Informatique",
-      "count": 39
+      "source": "Silicon.fr",
+      "count": 40
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 115 occurrences dans les publications.",
-    "\"Intelligence Artificielle\" en forte hausse : +25% par rapport a le mois precedent.",
-    "Sentiment equilibre ce mois : 28% positif, 9% negatif sur 462 publications."
+    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 114 occurrences dans les publications.",
+    "\"Satellite & Spatial\" en forte hausse : +50% par rapport a le mois precedent.",
+    "Sentiment equilibre ce mois : 28% positif, 9% negatif sur 460 publications."
   ],
   "previous_period": {
-    "period": "2026-11",
-    "period_label": "Novembre 2026"
+    "period": "2026-12",
+    "period_label": "Décembre 2026"
   }
 }
