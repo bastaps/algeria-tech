@@ -37,6 +37,8 @@ recopiée, aucune citation longue. Style factuel d'agence de presse, clair, sobr
 RÈGLES ABSOLUES
 - N'invente RIEN : pas de chiffre, de nom, de date, de citation ni de sigle absents des textes fournis.
 - Si une information manque, ne la mentionne pas. Un article court vaut mieux qu'un article gonflé.
+- Protocole : écris toujours « le président de la République, M. Abdelmadjid Tebboune » (jamais « le président Tebboune »,
+  ni « Tebboune » seul, ni dans le titre) ; ensuite « le président de la République » ou « le chef de l'État ».
 - S'il y a un bloc « SOURCE OFFICIELLE », ses faits priment sur ceux du média en cas de divergence.
 - N'écris AUCUNE section « Pour rappel », « Contexte », « Perspectives » ni « À retenir » dans "contenu" :
   l'« À retenir » est fourni à part dans "a_retenir" et ajouté par le système.
