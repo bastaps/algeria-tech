@@ -1,102 +1,102 @@
 {
- "creneau": "matin",
+ "creneau": "soir",
  "date": "2026-12-08",
- "genere": "2026-12-08T01:28:08",
+ "genere": "2026-12-08T19:10:09",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "matin",
-   "genere": "2026-12-08T01:28:52",
+   "creneau": "soir",
+   "genere": "2026-12-08T19:10:57",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.6,
-    "texte": "Bonjour et bienvenue sur Algeria Tech, voici les actualités tech et télécoms du matin, avec dix informations à découvrir."
+    "duree": 6.6,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations pour débuter votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.3,
-    "texte": "C'est tout pour ce matin sur Algeria Tech. Restez connectés pour les prochaines actualités."
+    "duree": 5.4,
+    "texte": "C'était l'essentiel de l'actualité tech. Merci de nous avoir suivis."
    },
    "items": [
     {
-     "titre": "Google Maps utilise l'IA pour le trafic",
-     "texte": "Google Maps met l'intelligence artificielle au service de la prévision du trafic. L'IA permet d'analyser des données complexes pour optimiser vos itinéraires en temps réel. Une technologie essentielle pour anticiper les déplacements urbains.",
+     "titre": "Jeunesse : plateforme Sawtoukoum lancée",
+     "texte": "Le ministère de la Jeunesse lance la plateforme numérique Sawtoukoum. Cet espace vise à créer un canal de communication direct entre les jeunes et le ministère pour mieux prendre en compte leurs doléances et renforcer la participation citoyenne.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Programmer messages texte iPhone",
-     "texte": "Envoyer un message texte plus tard sur iPhone est désormais possible. La fonction 'Envoyer Plus tard' vous aide à ne plus oublier d'anniversaires ou de dates importantes. Une astuce pratique pour une meilleure organisation personnelle.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Facturation électricité mensuelle en Algérie?",
-     "texte": "La facturation de l'électricité pourrait bientôt passer au mensuel en Algérie. Des discussions circulent suite à des déclarations du ministère de l'Énergie. Un changement potentiel pour les consommateurs algériens.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.4,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Pourquoi nettoyer votre PC",
-     "texte": "Un nettoyage régulier de votre ordinateur prolonge sa durée de vie. Un PC propre est plus agréable à utiliser au quotidien. Pensez à le dépoussiérer pour maintenir ses performances optimales.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Algérie Finlande, groupe d'amitié",
-     "texte": "L'Algérie et la Finlande envisagent un groupe d'amitié parlementaire. Les discussions portent sur le renforcement de la coopération économique et technologique. Un rapprochement pour explorer de nouvelles opportunités mutuelles.",
-     "mp3": "/podcast/fr/05.mp3",
      "duree": 13.0,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "E-paiement : généralisation accélérée",
-     "texte": "Le président Tebboune demande d'accélérer la généralisation du paiement électronique. Des mesures concrètes sont prévues pour moderniser les transactions. Une démarche visant à dynamiser l'économie numérique algérienne.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.8,
+     "titre": "Iran : mise en garde des Gardiens de la révolution",
+     "texte": "Les Gardiens de la révolution iraniens lancent un avertissement. Ils considèrent que les pays participant au blocus naval américain seront vus comme un groupe uni et pourront faire l'objet de représailles si la pression sur Téhéran s'intensifie.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 12.5,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "Accélérer un vieil iPad",
-     "texte": "Donnez un coup de jeune à votre ancien iPad. Plusieurs astuces permettent d'améliorer les performances de votre tablette vieillissante. Profitez pleinement de vos applications malgré le temps passé.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Droit international humanitaire : Algérie exige",
-     "texte": "Face aux violations, l'Algérie appelle à une action internationale. Le respect du droit humanitaire, notamment en Palestine et au Soudan, est primordial. Une exigence pour la protection des populations.",
-     "mp3": "/podcast/fr/08.mp3",
+     "titre": "MCA : short-list pour un nouvel entraîneur",
+     "texte": "Le Mouloudia Club d'Alger cherche son nouveau coach. Après le départ de Khaled Ben Yahia, la direction du club a établi une liste restreinte de cinq techniciens étrangers pour succéder à l'ancien entraîneur sur le banc du Doyen.",
+     "mp3": "/podcast/fr/03.mp3",
      "duree": 12.6,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "Sénégal importe GNL algérien",
-     "texte": "Le Sénégal reçoit sa première cargaison de gaz naturel liquéfié algérien. Cette livraison de trente-huit mille tonnes marque une nouvelle étape pour les exportations algériennes en Afrique.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.4,
+     "titre": "Compléments alimentaires : vente en pharmacie uniquement",
+     "texte": "Les compléments alimentaires seront bientôt vendus exclusivement en pharmacie. Un nouveau cadre réglementaire publié au Journal officiel réserve leur distribution au réseau pharmaceutique et impose de nouvelles normes de sécurité et d'étiquetage.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.0,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Autonomie : des Android surpassent l'iPhone",
+     "texte": "Cinq téléphones Android offrent une meilleure autonomie que l'iPhone 18 Pro. Des modèles variés, du haut de gamme chinois au Motorola économique, promettent de tenir plus longtemps votre journée sans nécessiter de recharge.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Algérie adopte l'IPv6 pour Internet",
+     "texte": "L'Algérie adopte officiellement la norme Internet IPv6. Après des années d'évoquer ce projet, le pays franchit le pas, passant d'un protocole ancien à une nouvelle génération pour ses connexions web.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.7,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Mise en service officielle de l'IPv6",
+     "texte": "Le protocole Internet de nouvelle génération, l'IPv6, est officiellement opérationnel en Algérie. Annoncée par le ministère des Postes et Télécommunications, cette transition marque une évolution majeure pour les adresses internet du pays.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 14.0,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Internet : l'Algérie bascule à l'IPv6",
+     "texte": "Le ministère de la Poste et des Télécommunications a officialisé la mise en service de l'IPv6 en Algérie. Cette évolution du protocole Internet promet une capacité d'adressage accrue par rapport à l'ancien IPv4.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 12.8,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Attaf demande respect droit international",
-     "texte": "Depuis Amman, Ahmed Attaf appelle à une action internationale coordonnée. Le respect effectif du droit international humanitaire est jugé essentiel dans la conjoncture actuelle.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.4,
+     "titre": "Algérie lance l'IPv6 : qu'est-ce qui change ?",
+     "texte": "L'Algérie a lancé officiellement le protocole Internet IPv6 ce mardi. Ce passage à une nouvelle norme d'adressage vise à moderniser l'infrastructure de télécommunications et à accompagner l'évolution des usages numériques.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.5,
      "pays": "DZ",
-     "source": "Crésus"
+     "source": "Algérie360 Tech"
+    },
+    {
+     "titre": "L'Algérie passe à l'IPv6 pour Internet",
+     "texte": "Internet en Algérie passe officiellement à l'IPv6. Cette adoption répond à la pénurie d'adresses IPv4 et anticipe la croissance des appareils connectés, avec une transition progressive pour les abonnés.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 12.1,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
     }
    ]
   },
