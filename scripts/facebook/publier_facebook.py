@@ -134,6 +134,10 @@ def main():
     ap.add_argument("--brouillon", action="store_true")
     ap.add_argument("--supprimer")
     ap.add_argument("--verifier")
+    ap.add_argument("--deja", default="", help="identifiants à ne pas republier (séparés par des virgules)")
+    ap.add_argument("--fixe", action="store_true", help="publie EXACTEMENT --texte-fichier + --media-url (contenu affiché dans la Régie)")
+    ap.add_argument("--ident"); ap.add_argument("--media-url"); ap.add_argument("--genre", choices=["video", "photo"])
+    ap.add_argument("--texte-fichier"); ap.add_argument("--categorie", default="")
     args = ap.parse_args()
 
     jeton, page = os.environ.get("FB_PAGE_TOKEN"), os.environ.get("FB_PAGE_ID")
@@ -167,10 +171,23 @@ def main():
     except Exception:
         hist = []
     maintenant = datetime.now(ALGER)
-    deja = {h["id"] for h in hist if h.get("type") == args.type}
+    deja = {h["id"] for h in hist if h.get("type") == args.type} | {x for x in args.deja.split(",") if x}
     c = []
 
-    if args.type == "article":
+    if args.fixe:
+        legende = open(args.texte_fichier, encoding="utf-8").read().strip()
+        if not (legende and args.media_url and args.ident and args.genre):
+            print("Contenu figé incomplet (texte, média, identifiant, genre).")
+            sys.exit(1)
+        if args.ident in deja and not args.brouillon:
+            print("Déjà publié :", args.ident)
+            sys.exit(2)
+        if not en_ligne(args.media_url):
+            print("Média introuvable en ligne :", args.media_url)
+            sys.exit(1)
+        ident, genre, url_media, titre = args.ident, args.genre, args.media_url, legende.splitlines()[0][:120]
+        c = [args.categorie] if args.categorie else []
+    elif args.type == "article":
         articles = json.load(open("articles-list.json", encoding="utf-8"))
         derniere = next((h.get("categorie") for h in hist if h.get("type") == "article"), None)
         a, m = choisir_article(articles, deja, derniere, args.creneau, maintenant)
