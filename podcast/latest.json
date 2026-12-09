@@ -1,296 +1,296 @@
 {
- "creneau": "soir",
- "date": "2026-12-08",
- "genere": "2026-12-08T23:19:36",
+ "creneau": "matin",
+ "date": "2026-12-09",
+ "genere": "2026-12-09T02:17:55",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-08T23:20:15",
+   "creneau": "matin",
+   "genere": "2026-12-09T02:18:42",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.3,
-    "texte": "Bonsoir et bienvenue dans ce nouveau rendez-vous d'Algeria Tech, voici 10 informations tech et télécoms qui ont marqué l'actualité."
+    "duree": 8.6,
+    "texte": "Bonjour et bienvenue sur Algeria Tech, votre rendez-vous matinal tech et télécoms. Voici 10 informations à ne pas manquer aujourd'hui."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.9,
-    "texte": "C'était l'essentiel de l'actualité tech et télécoms, retrouvez-nous très bientôt sur Algeria Tech."
+    "duree": 6.5,
+    "texte": "C'est tout pour ce point d'actualité. Restez connectés sur Algeria Tech pour plus d'informations."
    },
    "items": [
     {
-     "titre": "Gadgets utiles pour ordinateurs portables",
-     "texte": "Découvrez cinq accessoires pratiques pour accompagner votre ordinateur portable. Ces outils peuvent améliorer votre efficacité sans rendre votre sac trop lourd, combinant performance et portabilité pour une utilisation quotidienne optimale.",
+     "titre": "Astuces Galaxy méconnues",
+     "texte": "Votre Samsung Galaxy regorge de fonctions cachées. Découvrez dix modes et routines pratiques qui automatisent vos tâches répétitives pour vous faire gagner un temps précieux au quotidien. Explorez les paramètres pour optimiser votre usage.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.2,
+     "duree": 13.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "PC Windows rivalisant avec MacBook Pro",
-     "texte": "Pour ceux cherchant la performance maximale sans l'écosystème Apple, des ordinateurs portables Windows offrent une expérience proche du MacBook Pro. Ils combinent puissance et mobilité, rivalisant avec les meilleurs appareils du marché.",
+     "titre": "Gadgets essentiels pour portables",
+     "texte": "Améliorez l'efficacité de votre ordinateur portable sans alourdir votre sac. L'article présente cinq gadgets pratiques, des accessoires conçus pour booster votre productivité en déplacement. Ils sont choisis pour leur utilité et leur compacité.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.2,
+     "duree": 15.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Algeria Venture accueille programme US",
-     "texte": "Le ministre de l'Économie de la connaissance a présidé l'accueil d'un programme américain dédié aux start-up algériennes. Cette initiative vise à soutenir l'innovation et le développement de jeunes entreprises dans le pays.",
+     "titre": "Windows, l'alternative au MacBook",
+     "texte": "Vous cherchez un portable Windows performant et similaire au MacBook Pro ? Cet article explore les options pour ceux qui désirent une puissance maximale sans être liés à l'écosystème Apple. Découvrez les alternatives haut de gamme.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.6,
+     "duree": 13.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Programme US pour start-up",
+     "texte": "Algeria Venture ouvre ses portes à un programme d'accompagnement américain destiné aux start-up. Le ministre Noureddine Ouadah a présidé la cérémonie de lancement, marquant une nouvelle étape pour l'écosystème entrepreneurial algérien.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.6,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Sawtoukoum: plateforme pour les jeunes",
-     "texte": "Le ministère de la Jeunesse lance la plateforme numérique Sawtoukoum. Ce canal direct est conçu pour écouter les jeunes, moderniser le service public et renforcer la participation citoyenne dans le traitement des doléances.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Iran: Gardiens répondent au blocus US",
-     "texte": "Les Gardiens de la révolution iraniens ont averti les pays participant au blocus naval américain. Ils considèrent ces nations comme un réseau unique et préviennent de possibles représailles face à la pression économique.",
+     "titre": "Plateforme 'Sawtoukoum' lancée",
+     "texte": "Le ministère de la Jeunesse met à disposition des jeunes la plateforme numérique 'Sawtoukoum'. Elle offre un canal d'échange direct pour exprimer leurs préoccupations, moderniser le service public et renforcer la participation citoyenne.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.5,
+     "duree": 13.2,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "MCA: short-list pour coach",
-     "texte": "Le Mouloudia Club d'Alger recherche activement un nouvel entraîneur. La direction a établi une courte liste de cinq techniciens étrangers pour succéder à Khaled Ben Yahia, pilotant le club.",
+     "titre": "Iran: Gardiens et blocus US",
+     "texte": "Les Gardiens de la révolution iraniens lancent un avertissement sévère. Ils considèrent tout pays participant au blocus naval américain comme un ennemi et menacent de représailles, dans un contexte de tensions accrues.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.2,
+     "duree": 11.7,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "Compléments alimentaires: vente en pharmacie",
-     "texte": "La vente des compléments alimentaires sera désormais réservée aux pharmacies. Un nouveau décret fixe des règles strictes pour leur classification, leur composition et leur étiquetage, avec un délai d'adaptation pour les opérateurs.",
+     "titre": "MCA: Short-list pour l'entraîneur",
+     "texte": "Le Mouloudia Club d'Alger cherche un nouveau coach. La direction a établi une courte liste de cinq techniciens étrangers pour succéder à Khaled Ben Yahia, suite à son départ. Le club est en phase de recrutement.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.9,
+     "duree": 13.1,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "Android: meilleure autonomie que l'iPhone",
-     "texte": "Certains téléphones Android surpassent l'iPhone 18 Pro en autonomie. Qu'il s'agisse de modèles haut de gamme ou économiques, ces appareils offrent une endurance remarquable pour tenir toute la journée.",
+     "titre": "Compléments alimentaires: Vente limitée",
+     "texte": "La vente des compléments alimentaires sera désormais réservée aux pharmacies. Un nouveau décret encadre leur distribution, leur classification et leur sécurité, donnant six mois aux opérateurs pour se conformer aux nouvelles règles.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.0,
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Android: Meilleure autonomie que l'iPhone",
+     "texte": "Découvrez cinq smartphones Android qui surpassent l'autonomie de l'iPhone 18 Pro. Des modèles chinois haut de gamme à des options plus abordables, ces téléphones garantissent une meilleure endurance de batterie au quotidien.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
      "titre": "Algérie adopte l'IPv6",
-     "texte": "L'Algérie a officiellement mis en service la norme IPv6 pour ses connexions internet. Ce protocole moderne remplace l'ancien IPv4, préparant le terrain pour le déploiement de la 5G et l'extension de la fibre optique.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 13.1,
+     "texte": "L'Algérie franchit une étape majeure en adoptant officiellement la norme IPv6 pour ses connexions internet. Ce passage, progressif, remplacera l'ancien protocole IPv4 et soutiendra le déploiement de la 5G et de la fibre optique.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 14.2,
      "pays": "DZ",
      "source": "TSA Algérie"
-    },
-    {
-     "titre": "Djezzy et Air Algérie: partenariat",
-     "texte": "Djezzy et le Groupe Air Algérie ont signé un accord de partenariat technologique stratégique. Cette collaboration vise à renforcer les capacités numériques des deux entités algériennes dans le secteur des télécoms.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.6,
-     "pays": "DZ",
-     "source": "Algeria Tech"
     }
    ]
   },
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-08T01:29:36",
+   "genere": "2026-12-09T02:19:20",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 13.0,
-    "texte": "صباح الخير، حلقة جديدة من بودكاست ألكجريا تك. اليوم نستعرض لكم 10 أخبار مهمة في عالم التكنولوجيا والأعمال. استمعوا جيداً."
+    "duree": 8.8,
+    "texte": "صباح الخير من ألسيريا تك. نستعرض معكم اليوم أبرز 10 أخبار في عالم التكنولوجيا والأعمال."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 9.8,
-    "texte": "كانت هذه أبرز أخبار ألكجريا تك لهذا الصباح. نلتقي غداً مع مستجدات أخرى. إلى اللقاء."
+    "duree": 6.9,
+    "texte": "كانت هذه أبرز أخبار اليوم من ألسيريا تك. شكراً لحسن متابعتكم."
    },
    "items": [
     {
-     "titre": "جوجل مابس والذكاء الاصطناعي",
-     "texte": "جوجل مابس تستخدم الذكاء الاصطناعي لتحسين توقعات حركة المرور. هذه التقنية تساعد في التعرف على الأنماط المعقدة للبيانات وتقديم حلول مبتكرة للملاحة في الوقت الفعلي.",
+     "titre": "مميزات سامسونج المخفية",
+     "texte": "هواتف سامسونج جالاكسي مليئة بالميزات التلقائية التي توفر الوقت في المهام المتكررة. اكتشفوا عشر طرق مفيدة للاستفادة القصوى من جهازكم دون أن تشعروا بأنكم تستخدمون ميزات غير معروفة.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 14.6,
+     "duree": 15.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "إرسال الرسائل لاحقاً على آيفون",
-     "texte": "يمكن الآن جدولة إرسال الرسائل النصية على أجهزة آيفون باستخدام خاصية 'إرسال لاحقاً'. هذه الميزة تجعل تذكر المناسبات المهمة أسهل، وتساعد على تجنب نسيان التواريخ الهامة.",
+     "titre": "ملحقات مفيدة للحاسوب المحمول",
+     "texte": "إذا كنتم من مستخدمي الحاسوب المحمول، فهناك خمس ملحقات عملية يمكن أن تزيد من كفاءتكم. هذه الأدوات لا تزيد من وزن حقيبتكم وتقدم قيمة مضافة لاستخدامكم اليومي.",
      "mp3": "/podcast/ar/02.mp3",
-     "duree": 15.6,
+     "duree": 15.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "فواتير الكهرباء في الجزائر",
-     "texte": "تتداول أخبار عن انتقال شركة سونلغاز إلى نظام الفوترة الشهرية لاستهلاك الكهرباء بدلاً من الفوترة الربع سنوية. هذا التغيير قد يؤثر على طريقة سداد الفواتير للمواطنين.",
+     "titre": "بدائل ماك بوك برو في ويندوز",
+     "texte": "للباحثين عن أداء قوي وحوسبة محمولة فائقة دون الالتزام بمنتجات آبل. ما هي أجهزة لابتوب ويندوز التي تشبه أداء وتصميم ماك بوك برو؟",
      "mp3": "/podcast/ar/03.mp3",
-     "duree": 14.3,
+     "duree": 12.1,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "تنظيف جهاز الكمبيوتر",
-     "texte": "تنظيف الكمبيوتر بانتظام ضروري لضمان أدائه الجيد وطول عمره. الجهاز المتسخ لا يعمل بنفس الكفاءة ويكون استخدامه اليومي مزعجاً وغير مريح.",
+     "titre": "برنامج أمريكي لدعم شركات ناشئة جزائرية",
+     "texte": "استضافت ألجيريا فنتشر برنامجاً أمريكياً مبتكراً لدعم الشركات الناشئة. هذه المبادرة تعزز النظام البيئي للشركات الناشئة في الجزائر وتوفر فرصاً جديدة للمبتكرين.",
      "mp3": "/podcast/ar/04.mp3",
-     "duree": 12.8,
+     "duree": 14.0,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie360"
     },
     {
-     "titre": "تعاون برلماني بين الجزائر وفنلندا",
-     "texte": "جرى لقاء بين رئيس مجلس الأمة الجزائري والسفيرة الفنلندية لبحث سبل تعزيز التعاون الثنائي. تم التركيز على المجالات الاقتصادية والتكنولوجية، إضافة إلى القضايا السياسية الإقليمية والدولية.",
+     "titre": "منصة 'صوتكم' للشباب والوزارة",
+     "texte": "أطلقت وزارة الشباب منصة رقمية جديدة بعنوان 'صوتكم'. تهدف هذه المنصة إلى فتح قناة اتصال مباشرة بين الشباب والوزارة للاستماع للمقترحات ومعالجة الانشغالات.",
      "mp3": "/podcast/ar/05.mp3",
-     "duree": 16.1,
+     "duree": 15.0,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "تسريع الدفع الإلكتروني",
-     "texte": "وجه الرئيس تبون بتسريع تعميم وسائل الدفع الإلكتروني في البلاد. يأتي هذا في إطار جهود الحكومة لتحديث وتوسيع نطاق استخدام الدفع الرقمي.",
+     "titre": "إيران تحذر الدول المشاركة في الحصار الأمريكي",
+     "texte": "الحرس الثوري الإيراني وجه تحذيراً شديداً للدول التي تشارك في الحصار البحري الأمريكي. أكدت طهران أن هذه الدول ستعتبر جزءاً من شبكة واحدة وتواجه إجراءات انتقامية.",
      "mp3": "/podcast/ar/06.mp3",
-     "duree": 12.2,
+     "duree": 14.7,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "تسريع أداء الآيباد القديم",
-     "texte": "يمكن تحسين أداء أجهزة الآيباد القديمة عبر اتباع بعض الطرق. رغم مرور الوقت، هناك حلول للتخفيف من آثار الشيخوخة التكنولوجية على الجهاز.",
+     "titre": "قائمة مرشحين لتدريب مولودية الجزائر",
+     "texte": "بعد رحيل المدرب خالد بن يحيى، بدأت إدارة مولودية الجزائر البحث عن خليفة له. تم وضع قائمة مختصرة تضم خمسة مدربين أجانب لقيادة الفريق.",
      "mp3": "/podcast/ar/07.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "الجزائر تدعو لاحترام القانون الإنساني",
-     "texte": "تطالب الجزائر بتطبيق صارم للقانون الدولي الإنساني، خاصة في ظل الانتهاكات المتزايدة. الوزير عطاف دعا إلى تحرك دولي منسق لضمان احترام القواعد.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 14.3,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "السنغال تستورد الغاز الجزائري",
-     "texte": "استقبلت السنغال أول شحنة من الغاز الطبيعي المسال الجزائري. هذه الصفقة تفتح أبواباً جديدة لتصدير الغاز الجزائري إلى دول أفريقية أخرى.",
-     "mp3": "/podcast/ar/09.mp3",
-     "duree": 12.5,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "عطاف يؤكد على تطبيق القانون الإنساني",
-     "texte": "من عمّان، شدد الوزير عطاف على ضرورة التحرك الدولي المنسق لتطبيق القانون الدولي الإنساني. أكد على أهمية الالتزام السياسي والمسؤولية الجماعية.",
-     "mp3": "/podcast/ar/10.mp3",
      "duree": 13.1,
      "pays": "DZ",
-     "source": "Crésus"
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "بيع المكملات الغذائية داخل الصيدليات فقط",
+     "texte": "صدر إطار تنظيمي جديد يقصر بيع المكملات الغذائية على الصيدليات. يحدد المرسوم الجديد شروطاً صارمة تتعلق بالسلامة والتصنيف، مع منح مهلة ستة أشهر للتطبيق.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 15.7,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "هواتف أندرويد تتفوق على آيفون في البطارية",
+     "texte": "خمسة هواتف ذكية بنظام أندرويد أثبتت أنها تدوم لفترة أطول من هاتف آيفون 18 برو. تتنوع هذه الهواتف بين الفئة العليا والفئة الاقتصادية.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 13.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "الجزائر تتبنى بروتوكول الإنترنت IPv6",
+     "texte": "بدءاً من اليوم، تتبنى الجزائر رسمياً بروتوكول الإنترنت الجديد IPv6. هذا التحديث ضروري لمواكبة تطورات الاتصالات الحديثة مثل الجيل الخامس والألياف البصرية.",
+     "mp3": "/podcast/ar/10.mp3",
+     "duree": 14.1,
+     "pays": "DZ",
+     "source": "TSA Algérie"
     }
    ]
   },
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-08T01:33:26",
+   "genere": "2026-12-09T02:22:26",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
     "duree": 6.3,
-    "texte": "Hello and welcome to Algeria Tech's morning brief. Here are ten updates to kickstart your day."
+    "texte": "Good morning and welcome to Algeria Tech's morning news roundup, with ten key updates to start your day."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 5.3,
-    "texte": "That's all for this morning's Algeria Tech news. Join us again tomorrow for more updates."
+    "duree": 5.9,
+    "texte": "That's all for today's Algeria Tech morning update. Stay informed and join us again tomorrow!"
    },
    "items": [
     {
-     "titre": "Google Maps uses AI for traffic",
-     "texte": "Discover how Google Maps leverages artificial intelligence to predict traffic conditions. AI's ability to identify complex patterns in data helps us navigate more efficiently, a capability that predates its current prominence and remains crucial for real-time services.",
+     "titre": "Unlock Your Samsung Galaxy's Potential",
+     "texte": "Discover ten hidden Samsung Galaxy modes and routines designed to save you time on repetitive tasks. These often-overlooked settings can significantly streamline your daily phone usage, making your device work smarter for you.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 17.2,
+     "duree": 14.5,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Schedule text messages on iPhone",
-     "texte": "Never forget an important date again. Learn how to schedule text messages on your iPhone using the 'Send Later' feature. This simple trick helps manage reminders for birthdays and other significant events, making life a bit easier.",
+     "titre": "Essential Laptop Accessories",
+     "texte": "Boost your productivity on the go with five practical gadgets for your laptop. These accessories are chosen to enhance your workflow without adding excessive bulk to your bag, ensuring you stay efficient anywhere.",
      "mp3": "/podcast/en/02.mp3",
+     "duree": 12.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Windows Laptops Mirroring MacBook Pro",
+     "texte": "For those seeking top-tier portable performance outside the Apple ecosystem, find out which Windows laptops offer a similar experience to the MacBook Pro. Explore alternatives that combine power with a sleek design.",
+     "mp3": "/podcast/en/03.mp3",
      "duree": 13.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Algeria eyes monthly electricity bills",
-     "texte": "Algeria might be transitioning from quarterly to monthly electricity billing. Online discussions suggest Sonelgaz could adopt this change, following circulation of statements attributed to the Minister of Energy. This potential shift is generating significant online attention.",
-     "mp3": "/podcast/en/03.mp3",
-     "duree": 17.4,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Keep your PC clean and fast",
-     "texte": "Regularly cleaning your personal computer is essential for its longevity and usability. Just like other appliances, a PC accumulates dirt. Neglecting this can lead to reduced performance and a less pleasant user experience over time.",
+     "titre": "US Startup Program for Algeria",
+     "texte": "Algeria Venture is now hosting an American program aimed at supporting startups. This initiative highlights international collaboration to foster innovation and growth within Algeria's burgeoning entrepreneurial landscape.",
      "mp3": "/podcast/en/04.mp3",
-     "duree": 15.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Algeria, Finland foster ties",
-     "texte": "Parliamentary friendship groups are on the horizon between Algeria and Finland. Discussions between Algeria's Speaker of the Council of the Nation and the Finnish Ambassador focused on strengthening bilateral economic and technological cooperation, alongside regional and international political matters.",
-     "mp3": "/podcast/en/05.mp3",
-     "duree": 17.5,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Boost e-payment generalization",
-     "texte": "Algeria is accelerating the modernization and widespread adoption of electronic payments. Following President Tebboune's directives, concrete measures are being implemented to deepen and generalize electronic payment methods across the country.",
-     "mp3": "/podcast/en/06.mp3",
-     "duree": 15.3,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Speed up your old iPad",
-     "texte": "Extend the life of your aging iPad with four practical tips. While older iPads may not match current performance, these methods can help mitigate the effects of time and software updates, enhancing its usability.",
-     "mp3": "/podcast/en/07.mp3",
-     "duree": 14.1,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Algeria demands humanitarian action",
-     "texte": "Algeria is calling for coordinated international action to uphold humanitarian law. Amidst violations in Palestine and Sudan, Foreign Affairs Minister Attaf urged a stronger global commitment to the principles and consistent application of these rules.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 16.5,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Senegal receives Algerian LNG",
-     "texte": "Senegal has received its first shipment of Algerian liquefied natural gas. The 38,000-tonne cargo marks Senegal's entry as a client and is the first Algerian LNG export to Africa since 2017.",
-     "mp3": "/podcast/en/09.mp3",
      "duree": 14.6,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "Algérie360"
     },
     {
-     "titre": "Act on humanitarian law",
-     "texte": "Algeria's Foreign Minister, Ahmed Attaf, stressed the need for coordinated international action. Speaking from Amman, he emphasized increased political engagement and collective responsibility to ensure the effective and equal application of international humanitarian law.",
-     "mp3": "/podcast/en/10.mp3",
-     "duree": 17.0,
+     "titre": "Youth Voice Platform Launched",
+     "texte": "A new digital platform, 'Sawtoukoum,' has been launched by the Ministry of Youth. It serves as a direct channel for young people to voice their concerns and suggestions, enhancing public service and citizen participation.",
+     "mp3": "/podcast/en/05.mp3",
+     "duree": 13.4,
      "pays": "DZ",
-     "source": "Crésus"
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Iran Warns Against US Blockade",
+     "texte": "Iran's Revolutionary Guard has issued a stern warning to nations participating in the US naval blockade. They stated that such countries would be treated as a unified bloc and could face retaliation.",
+     "mp3": "/podcast/en/06.mp3",
+     "duree": 12.4,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "MCA Shortlist for New Coach",
+     "texte": "The Mouloudia Club of Algiers is actively searching for a new head coach. Following the departure of Khaled Ben Yahia, the club has established a shortlist of five foreign technical staff for the position.",
+     "mp3": "/podcast/en/07.mp3",
+     "duree": 12.4,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Supplements Now Pharmacy-Exclusive",
+     "texte": "A new regulation mandates that dietary supplements can now only be sold within pharmacies. This decree sets strict standards for classification, composition, and safety, giving operators six months to comply.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 14.4,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Android Phones Outlast iPhone Battery",
+     "texte": "Explore five Android phones that offer superior battery life compared to the latest iPhone 18 Pro. From high-end Chinese models to budget-friendly options, discover devices that keep going longer.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Algeria Embraces IPv6 for Internet",
+     "texte": "Algeria has officially transitioned to IPv6 for its internet connections, replacing the older IPv4 protocol. This modernization is crucial for supporting future technologies like 5G and expanded fiber optics.",
+     "mp3": "/podcast/en/10.mp3",
+     "duree": 15.1,
+     "pays": "DZ",
+     "source": "TSA Algérie"
     }
    ]
   }
