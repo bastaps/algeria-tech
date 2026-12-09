@@ -1,102 +1,102 @@
 {
- "creneau": "matin",
+ "creneau": "soir",
  "date": "2026-12-09",
- "genere": "2026-12-09T02:17:55",
+ "genere": "2026-12-09T21:44:16",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "matin",
-   "genere": "2026-12-09T02:18:42",
+   "creneau": "soir",
+   "genere": "2026-12-09T21:44:59",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.6,
-    "texte": "Bonjour et bienvenue sur Algeria Tech, votre rendez-vous matinal tech et télécoms. Voici 10 informations à ne pas manquer aujourd'hui."
+    "duree": 6.8,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici dix informations pour bien commencer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.5,
-    "texte": "C'est tout pour ce point d'actualité. Restez connectés sur Algeria Tech pour plus d'informations."
+    "duree": 5.9,
+    "texte": "C'était l'essentiel de l'actualité tech et télécoms. Merci de nous avoir suivis."
    },
    "items": [
     {
-     "titre": "Astuces Galaxy méconnues",
-     "texte": "Votre Samsung Galaxy regorge de fonctions cachées. Découvrez dix modes et routines pratiques qui automatisent vos tâches répétitives pour vous faire gagner un temps précieux au quotidien. Explorez les paramètres pour optimiser votre usage.",
+     "titre": "Claude Duet vs ChatGPT Dots",
+     "texte": "Deux nouveaux agents d'IA personnels, Claude Duet d'Anthropic et ChatGPT Dots d'OpenAI, sont désormais disponibles. Bien que l'un soit plus esthétique, tous deux montrent une capacité prometteuse à aider proactivement dans l'accomplissement de diverses tâches au quotidien.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.6,
+     "duree": 14.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Gadgets essentiels pour portables",
-     "texte": "Améliorez l'efficacité de votre ordinateur portable sans alourdir votre sac. L'article présente cinq gadgets pratiques, des accessoires conçus pour booster votre productivité en déplacement. Ils sont choisis pour leur utilité et leur compacité.",
+     "titre": "Fonctionnalités iOS cachées pour iPhone",
+     "texte": "Explorez onze fonctionnalités iOS méconnues pour optimiser l'usage de votre iPhone. Ces astuces simples peuvent rendre votre appareil, que vous utilisez constamment, encore plus intuitif et performant au quotidien.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 15.0,
+     "duree": 12.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Windows, l'alternative au MacBook",
-     "texte": "Vous cherchez un portable Windows performant et similaire au MacBook Pro ? Cet article explore les options pour ceux qui désirent une puissance maximale sans être liés à l'écosystème Apple. Découvrez les alternatives haut de gamme.",
+     "titre": "Stellantis : production algérienne 2027",
+     "texte": "Trois ans après l'ouverture de son usine Fiat, Stellantis prévoit d'accroître la fabrication locale de pièces automobiles en Algérie dès 2027. L'objectif est d'élargir son réseau de fournisseurs nationaux pour renforcer l'industrie automobile du pays.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Programme US pour start-up",
-     "texte": "Algeria Venture ouvre ses portes à un programme d'accompagnement américain destiné aux start-up. Le ministre Noureddine Ouadah a présidé la cérémonie de lancement, marquant une nouvelle étape pour l'écosystème entrepreneurial algérien.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Plateforme 'Sawtoukoum' lancée",
-     "texte": "Le ministère de la Jeunesse met à disposition des jeunes la plateforme numérique 'Sawtoukoum'. Elle offre un canal d'échange direct pour exprimer leurs préoccupations, moderniser le service public et renforcer la participation citoyenne.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Iran: Gardiens et blocus US",
-     "texte": "Les Gardiens de la révolution iraniens lancent un avertissement sévère. Ils considèrent tout pays participant au blocus naval américain comme un ennemi et menacent de représailles, dans un contexte de tensions accrues.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.7,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "MCA: Short-list pour l'entraîneur",
-     "texte": "Le Mouloudia Club d'Alger cherche un nouveau coach. La direction a établi une courte liste de cinq techniciens étrangers pour succéder à Khaled Ben Yahia, suite à son départ. Le club est en phase de recrutement.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 13.1,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Compléments alimentaires: Vente limitée",
-     "texte": "La vente des compléments alimentaires sera désormais réservée aux pharmacies. Un nouveau décret encadre leur distribution, leur classification et leur sécurité, donnant six mois aux opérateurs pour se conformer aux nouvelles règles.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.7,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Android: Meilleure autonomie que l'iPhone",
-     "texte": "Découvrez cinq smartphones Android qui surpassent l'autonomie de l'iPhone 18 Pro. Des modèles chinois haut de gamme à des options plus abordables, ces téléphones garantissent une meilleure endurance de batterie au quotidien.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Algérie adopte l'IPv6",
-     "texte": "L'Algérie franchit une étape majeure en adoptant officiellement la norme IPv6 pour ses connexions internet. Ce passage, progressif, remplacera l'ancien protocole IPv4 et soutiendra le déploiement de la 5G et de la fibre optique.",
-     "mp3": "/podcast/fr/10.mp3",
      "duree": 14.2,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Mémoire du 11 décembre 1960",
+     "texte": "Les quartiers de Belcourt et Clos-Salembier, berceaux des manifestations du 11 décembre 1960, rappellent le refus ferme du projet de 'troisième voie'. Ces événements ont transformé des zones ouvrières d'Alger en symboles de la lutte pour l'indépendance.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 14.2,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Nouvelles destinations Air Algérie",
+     "texte": "Air Algérie étend son réseau international en proposant de nouvelles liaisons. Dès juin 2027, la compagnie pourrait desservir Mascate en Oman et Séoul en Corée du Sud, via des correspondances à Doha.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Innovations méconnues de Nokia",
+     "texte": "Avant sa période nostalgique, Nokia était un leader mondial des téléphones. L'entreprise a introduit plusieurs innovations marquantes durant sa domination, dont certaines pourraient vous être inconnues, témoignant de son passé de pionnier.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Recettes aériennes bloquées en Algérie",
+     "texte": "Selon l'IATA, 144 millions de dollars de recettes de compagnies aériennes étrangères restaient bloqués en Algérie fin octobre 2026. Ces transporteurs rencontrent toujours des difficultés pour rapatrier leurs fonds vers leurs pays d'origine.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 14.0,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Alger renforce l'axe énergétique",
+     "texte": "Alger consolide sa position énergétique avec Rome et Washington. Les rencontres avec les dirigeants d'Eni et Oxy Petroleum confirment l'attractivité des ressources nationales et accélèrent les investissements stratégiques dans l'exploration et la production.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 13.5,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "DIGITEC Hardware à la Bourse d'Alger",
+     "texte": "Le secteur technologique pourrait bientôt accueillir DIGITEC Hardware à la Bourse d'Alger. L'entreprise envisage d'ouvrir 25 % de son capital au public pour une levée d'un milliard de dinars.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 11.2,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Mises à jour Windows : l'importance",
+     "texte": "Ne retardez plus vos mises à jour Windows. Ignorer les mises à jour peut exposer votre PC à des failles de sécurité connues et causer des problèmes à long terme avec vos applications et pilotes système.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 11.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     }
    ]
   },
