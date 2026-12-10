@@ -1,296 +1,296 @@
 {
- "creneau": "soir",
- "date": "2026-12-09",
- "genere": "2026-12-09T21:44:16",
+ "creneau": "matin",
+ "date": "2026-12-10",
+ "genere": "2026-12-10T02:26:15",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-09T21:44:59",
+   "creneau": "matin",
+   "genere": "2026-12-10T02:26:59",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.8,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici dix informations pour bien commencer votre soirée."
+    "duree": 7.7,
+    "texte": "Bonjour et bienvenue sur Algeria Tech. Voici 10 informations technologiques et économiques pour démarrer votre journée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
     "duree": 5.9,
-    "texte": "C'était l'essentiel de l'actualité tech et télécoms. Merci de nous avoir suivis."
+    "texte": "C'était votre bulletin d'Algeria Tech. Retrouvez-nous demain pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Claude Duet vs ChatGPT Dots",
-     "texte": "Deux nouveaux agents d'IA personnels, Claude Duet d'Anthropic et ChatGPT Dots d'OpenAI, sont désormais disponibles. Bien que l'un soit plus esthétique, tous deux montrent une capacité prometteuse à aider proactivement dans l'accomplissement de diverses tâches au quotidien.",
+     "titre": "Samsung s'offre Modexus Solutions",
+     "texte": "Samsung Electronics s'apprête à acquérir le fabricant américain de systèmes de refroidissement Modexus Solutions pour 14,5 milliards de dollars. Cette opération représente une acquisition record à l'étranger pour le groupe sud-coréen, selon les informations rapportées par Bloomberg.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.4,
+     "duree": 16.1,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Renommer ses appareils Bluetooth sur Apple",
+     "texte": "Vous trouvez le nom de vos appareils Bluetooth peu pratique sur iPhone, iPad ou Mac ? Il est facile de les renommer. Une manipulation simple permet d'éviter les noms de modèles barbares comme MX168542TG.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 13.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Fonctionnalités iOS cachées pour iPhone",
-     "texte": "Explorez onze fonctionnalités iOS méconnues pour optimiser l'usage de votre iPhone. Ces astuces simples peuvent rendre votre appareil, que vous utilisez constamment, encore plus intuitif et performant au quotidien.",
-     "mp3": "/podcast/fr/02.mp3",
+     "titre": "Délai de régularisation fiscale prolongé",
+     "texte": "La Direction générale des impôts a étendu le délai de paiement pour la régularisation fiscale et l'annulation des dettes. Les contribuables concernés ont désormais jusqu'au 2 mai 2027 pour s'acquitter de leurs obligations fiscales.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Stellantis veut produire plus en Algérie",
+     "texte": "Le groupe Stellantis annonce de nouveaux investissements pour l'industrie automobile en Algérie. L'objectif est d'atteindre une capacité de production de 135 000 véhicules par an d'ici 2028, avec une intégration accrue de composants locaux.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.7,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Claude Duet face à ChatGPT Dots",
+     "texte": "Deux agents d'intelligence artificielle personnels, Claude Duet d'Anthropic et ChatGPT Dots d'OpenAI, sont désormais disponibles. Les deux plateformes promettent d'aider les utilisateurs à accomplir leurs tâches de manière proactive.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Mobilis lance un concours journalistique",
+     "texte": "L'opérateur Mobilis récompense les journalistes pour leurs productions sur ses innovations. Le concours Prix Athar offre jusqu'à un million de dinars pour les meilleurs reportages sur les réseaux et services numériques diffusés en décembre.",
+     "mp3": "/podcast/fr/06.mp3",
      "duree": 12.4,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "ITMAG"
     },
     {
-     "titre": "Stellantis : production algérienne 2027",
-     "texte": "Trois ans après l'ouverture de son usine Fiat, Stellantis prévoit d'accroître la fabrication locale de pièces automobiles en Algérie dès 2027. L'objectif est d'élargir son réseau de fournisseurs nationaux pour renforcer l'industrie automobile du pays.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 14.2,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Mémoire du 11 décembre 1960",
-     "texte": "Les quartiers de Belcourt et Clos-Salembier, berceaux des manifestations du 11 décembre 1960, rappellent le refus ferme du projet de 'troisième voie'. Ces événements ont transformé des zones ouvrières d'Alger en symboles de la lutte pour l'indépendance.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 14.2,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Nouvelles destinations Air Algérie",
-     "texte": "Air Algérie étend son réseau international en proposant de nouvelles liaisons. Dès juin 2027, la compagnie pourrait desservir Mascate en Oman et Séoul en Corée du Sud, via des correspondances à Doha.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Innovations méconnues de Nokia",
-     "texte": "Avant sa période nostalgique, Nokia était un leader mondial des téléphones. L'entreprise a introduit plusieurs innovations marquantes durant sa domination, dont certaines pourraient vous être inconnues, témoignant de son passé de pionnier.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Recettes aériennes bloquées en Algérie",
-     "texte": "Selon l'IATA, 144 millions de dollars de recettes de compagnies aériennes étrangères restaient bloqués en Algérie fin octobre 2026. Ces transporteurs rencontrent toujours des difficultés pour rapatrier leurs fonds vers leurs pays d'origine.",
+     "titre": "Optimiser son iPhone avec iOS",
+     "texte": "Découvrez onze fonctionnalités cachées d'iOS pour améliorer votre expérience utilisateur sur iPhone. Ces astuces rendront votre appareil Pommé encore plus intuitif et performant au quotidien.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 14.0,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Alger renforce l'axe énergétique",
-     "texte": "Alger consolide sa position énergétique avec Rome et Washington. Les rencontres avec les dirigeants d'Eni et Oxy Petroleum confirment l'attractivité des ressources nationales et accélèrent les investissements stratégiques dans l'exploration et la production.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.5,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "DIGITEC Hardware à la Bourse d'Alger",
-     "texte": "Le secteur technologique pourrait bientôt accueillir DIGITEC Hardware à la Bourse d'Alger. L'entreprise envisage d'ouvrir 25 % de son capital au public pour une levée d'un milliard de dinars.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.2,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Mises à jour Windows : l'importance",
-     "texte": "Ne retardez plus vos mises à jour Windows. Ignorer les mises à jour peut exposer votre PC à des failles de sécurité connues et causer des problèmes à long terme avec vos applications et pilotes système.",
-     "mp3": "/podcast/fr/10.mp3",
      "duree": 11.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Pièces automobiles fabriquées en Algérie",
+     "texte": "Alors que son usine Fiat à Tafraoui fête ses trois ans, Stellantis prévoit d'augmenter la part des pièces automobiles fabriquées en Algérie. Le groupe cherche à renforcer son réseau de fournisseurs locaux.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Coopération UE-Algérie à Oran",
+     "texte": "Une délégation de l'Union européenne en Algérie a visité l'Université d'Oran pour suivre deux projets de coopération. Les initiatives GREENMEDPORTS et SHARE4MED visent la protection de l'environnement marin et les pratiques portuaires.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Mémoire du 11 décembre 1960",
+     "texte": "Belcourt et Clos-Salembier, quartiers populaires d'Alger, furent des foyers de la mobilisation du 11 décembre 1960. Ces journées ont marqué un rejet du projet de Charles de Gaulle et une affirmation de l'indépendance.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
     }
    ]
   },
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-09T02:19:20",
+   "genere": "2026-12-10T02:27:47",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 8.8,
-    "texte": "صباح الخير من ألسيريا تك. نستعرض معكم اليوم أبرز 10 أخبار في عالم التكنولوجيا والأعمال."
+    "duree": 9.4,
+    "texte": "صباح الخير من ألوية الجزائر تيك، إليكم أبرز الأخبار التقنية لهذا الصباح، نبدأ بعشر مستجدات هامة."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 6.9,
-    "texte": "كانت هذه أبرز أخبار اليوم من ألسيريا تك. شكراً لحسن متابعتكم."
+    "duree": 9.1,
+    "texte": "كانت هذه آخر أخبارنا لليوم. تابعونا للمزيد من المستجدات التقنية. إلى اللقاء."
    },
    "items": [
     {
-     "titre": "مميزات سامسونج المخفية",
-     "texte": "هواتف سامسونج جالاكسي مليئة بالميزات التلقائية التي توفر الوقت في المهام المتكررة. اكتشفوا عشر طرق مفيدة للاستفادة القصوى من جهازكم دون أن تشعروا بأنكم تستخدمون ميزات غير معروفة.",
+     "titre": "سامسونج تستحوذ على موديكسوس",
+     "texte": "أعلنت سامسونج إلكترونيكس عن نيتها الاستحواذ على الشركة الأمريكية موديكسوس سوليوشنز. هذه الصفقة، التي تقدر قيمتها بأربعة عشر فاصلة خمسة مليار دولار، تعد رقماً قياسياً للاستثمار الأجنبي لمجموعة كورية جنوبية.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 15.7,
+     "duree": 18.5,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "تغيير اسم أجهزة بلوتوث آبل",
+     "texte": "يمكنك بسهولة تغيير اسم أجهزة البلوتوث المتصلة بأجهزتك من آبل. إذا كانت أسماء السماعات أو غيرها تبدو معقدة، يمكنك تخصيصها لتسهيل التعرف عليها عبر أيفون، آيباد، وماك.",
+     "mp3": "/podcast/ar/02.mp3",
+     "duree": 16.5,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "ملحقات مفيدة للحاسوب المحمول",
-     "texte": "إذا كنتم من مستخدمي الحاسوب المحمول، فهناك خمس ملحقات عملية يمكن أن تزيد من كفاءتكم. هذه الأدوات لا تزيد من وزن حقيبتكم وتقدم قيمة مضافة لاستخدامكم اليومي.",
-     "mp3": "/podcast/ar/02.mp3",
+     "titre": "تمديد أجل تسوية الديون الضريبية",
+     "texte": "مددت المديرية العامة للضرائب أجل تسديد المستحقات المتعلقة بتسوية الديون والإعفاءات الضريبية. يمكن للمواطنين المعنيين الآن الامتثال لهذه الإجراءات حتى الثاني من ماي عام ألفين وسبعة وعشرين.",
+     "mp3": "/podcast/ar/03.mp3",
+     "duree": 16.2,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "ستيلانتيس تضاعف إنتاجها بالجزائر",
+     "texte": "تخطط مجموعة ستيلانتيس لزيادة استثماراتها في صناعة السيارات بالجزائر. تهدف الشركة إلى الوصول إلى إنتاج مئة وخمسة وثلاثين ألف مركبة سنوياً بحلول عام ألفين وثمانية، مع زيادة المكون المحلي.",
+     "mp3": "/podcast/ar/04.mp3",
+     "duree": 17.4,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "مقارنة بين وكلاء الذكاء الاصطناعي",
+     "texte": "تتنافس شركتا أنثروبيك وأوبن إيه آي في تقديم وكلاء ذكاء اصطناعي شخصيين. يسعى كل من كلود دويت وتشات جي بي تي دوتس لمساعدة المستخدمين بشكل استباقي في إنجاز المهام المختلفة.",
+     "mp3": "/podcast/ar/05.mp3",
      "duree": 15.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "بدائل ماك بوك برو في ويندوز",
-     "texte": "للباحثين عن أداء قوي وحوسبة محمولة فائقة دون الالتزام بمنتجات آبل. ما هي أجهزة لابتوب ويندوز التي تشبه أداء وتصميم ماك بوك برو؟",
-     "mp3": "/podcast/ar/03.mp3",
-     "duree": 12.1,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "برنامج أمريكي لدعم شركات ناشئة جزائرية",
-     "texte": "استضافت ألجيريا فنتشر برنامجاً أمريكياً مبتكراً لدعم الشركات الناشئة. هذه المبادرة تعزز النظام البيئي للشركات الناشئة في الجزائر وتوفر فرصاً جديدة للمبتكرين.",
-     "mp3": "/podcast/ar/04.mp3",
-     "duree": 14.0,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "منصة 'صوتكم' للشباب والوزارة",
-     "texte": "أطلقت وزارة الشباب منصة رقمية جديدة بعنوان 'صوتكم'. تهدف هذه المنصة إلى فتح قناة اتصال مباشرة بين الشباب والوزارة للاستماع للمقترحات ومعالجة الانشغالات.",
-     "mp3": "/podcast/ar/05.mp3",
-     "duree": 15.0,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "إيران تحذر الدول المشاركة في الحصار الأمريكي",
-     "texte": "الحرس الثوري الإيراني وجه تحذيراً شديداً للدول التي تشارك في الحصار البحري الأمريكي. أكدت طهران أن هذه الدول ستعتبر جزءاً من شبكة واحدة وتواجه إجراءات انتقامية.",
+     "titre": "مسابقة موبيليس للإعلاميين",
+     "texte": "أعلن متعامل الهاتف النقال موبيليس عن تنظيم مسابقة \"آثار\" للإعلاميين. تهدف المسابقة إلى مكافأة أفضل الأعمال الصحفية التي تتناول ابتكارات الشركة، بجوائز تصل قيمتها إلى مليون دينار جزائري.",
      "mp3": "/podcast/ar/06.mp3",
-     "duree": 14.7,
+     "duree": 18.1,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "ITMAG"
     },
     {
-     "titre": "قائمة مرشحين لتدريب مولودية الجزائر",
-     "texte": "بعد رحيل المدرب خالد بن يحيى، بدأت إدارة مولودية الجزائر البحث عن خليفة له. تم وضع قائمة مختصرة تضم خمسة مدربين أجانب لقيادة الفريق.",
+     "titre": "استغل مميزات آيفون",
+     "texte": "اكتشف أحد عشر ميزة في نظام التشغيل آي أو إس لتحسين تجربة استخدام هاتفك الآيفون. هذه النصائح تجعل هاتفك أسهل في الاستخدام وتساعدك على الاستفادة القصوى من جهازك.",
      "mp3": "/podcast/ar/07.mp3",
-     "duree": 13.1,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "بيع المكملات الغذائية داخل الصيدليات فقط",
-     "texte": "صدر إطار تنظيمي جديد يقصر بيع المكملات الغذائية على الصيدليات. يحدد المرسوم الجديد شروطاً صارمة تتعلق بالسلامة والتصنيف، مع منح مهلة ستة أشهر للتطبيق.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 15.7,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "هواتف أندرويد تتفوق على آيفون في البطارية",
-     "texte": "خمسة هواتف ذكية بنظام أندرويد أثبتت أنها تدوم لفترة أطول من هاتف آيفون 18 برو. تتنوع هذه الهواتف بين الفئة العليا والفئة الاقتصادية.",
-     "mp3": "/podcast/ar/09.mp3",
-     "duree": 13.4,
+     "duree": 14.5,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "الجزائر تتبنى بروتوكول الإنترنت IPv6",
-     "texte": "بدءاً من اليوم، تتبنى الجزائر رسمياً بروتوكول الإنترنت الجديد IPv6. هذا التحديث ضروري لمواكبة تطورات الاتصالات الحديثة مثل الجيل الخامس والألياف البصرية.",
-     "mp3": "/podcast/ar/10.mp3",
-     "duree": 14.1,
+     "titre": "مكونات جزائرية لسيارات ستيلانتيس",
+     "texte": "تعمل ستيلانتيس على توسيع شبكة مورديها المحليين في الجزائر. تسعى المجموعة لزيادة نسبة المكونات المصنعة محلياً في سياراتها بحلول عام ألفين وسبعة وعشرين، وذلك احتفالاً بمرور ثلاث سنوات على مصنع فيات.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 18.5,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "تعاون جزائري أوروبي في الجامعات",
+     "texte": "استقبلت جامعة وهران للتكنولوجيا وفداً من الاتحاد الأوروبي. ركزت الزيارة على متابعة مشروعين للتعاون البيئي البحري والممارسات المينائية المستدامة، وهما مشروعان يهدفان للحفاظ على البيئة البحرية.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 16.9,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "انتفاضة 11 ديسمبر 1960",
+     "texte": "شكلت أحياء بلوزداد والسيايدية بالجزائر العاصمة مهد انتفاضة 11 ديسمبر 1960. كانت المظاهرات الشعبية رفضاً لمشروع \"الطريق الثالث\" ورمزاً لكفاح من أجل استقلال الجزائر.",
+     "mp3": "/podcast/ar/10.mp3",
+     "duree": 17.2,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
     }
    ]
   },
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-09T02:22:26",
+   "genere": "2026-12-10T02:31:01",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
-    "duree": 6.3,
-    "texte": "Good morning and welcome to Algeria Tech's morning news roundup, with ten key updates to start your day."
+    "duree": 7.4,
+    "texte": "Good morning and welcome to Algeria Tech! Here are your top 10 tech and telecom news updates for this morning."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 5.9,
-    "texte": "That's all for today's Algeria Tech morning update. Stay informed and join us again tomorrow!"
+    "duree": 5.5,
+    "texte": "That's all for today's Algeria Tech briefing. Stay informed, and join us again tomorrow."
    },
    "items": [
     {
-     "titre": "Unlock Your Samsung Galaxy's Potential",
-     "texte": "Discover ten hidden Samsung Galaxy modes and routines designed to save you time on repetitive tasks. These often-overlooked settings can significantly streamline your daily phone usage, making your device work smarter for you.",
+     "titre": "Samsung Acquires Modexus Solutions",
+     "texte": "Samsung Electronics has announced its intention to acquire U.S.-based cooling systems manufacturer Modexus Solutions for 14.5 billion dollars. This landmark deal marks a significant foreign investment for the South Korean conglomerate, according to Bloomberg.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 14.5,
+     "duree": 16.9,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Essential Laptop Accessories",
-     "texte": "Boost your productivity on the go with five practical gadgets for your laptop. These accessories are chosen to enhance your workflow without adding excessive bulk to your bag, ensuring you stay efficient anywhere.",
+     "titre": "Rename Bluetooth Devices on Apple",
+     "texte": "Tired of confusing Bluetooth device names on your iPhone, iPad, or Mac? Learn how to easily rename your headphones and other devices for a clearer, more organized experience on your Apple gadgets.",
      "mp3": "/podcast/en/02.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Windows Laptops Mirroring MacBook Pro",
-     "texte": "For those seeking top-tier portable performance outside the Apple ecosystem, find out which Windows laptops offer a similar experience to the MacBook Pro. Explore alternatives that combine power with a sleek design.",
-     "mp3": "/podcast/en/03.mp3",
-     "duree": 13.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "US Startup Program for Algeria",
-     "texte": "Algeria Venture is now hosting an American program aimed at supporting startups. This initiative highlights international collaboration to foster innovation and growth within Algeria's burgeoning entrepreneurial landscape.",
-     "mp3": "/podcast/en/04.mp3",
-     "duree": 14.6,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Youth Voice Platform Launched",
-     "texte": "A new digital platform, 'Sawtoukoum,' has been launched by the Ministry of Youth. It serves as a direct channel for young people to voice their concerns and suggestions, enhancing public service and citizen participation.",
-     "mp3": "/podcast/en/05.mp3",
-     "duree": 13.4,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Iran Warns Against US Blockade",
-     "texte": "Iran's Revolutionary Guard has issued a stern warning to nations participating in the US naval blockade. They stated that such countries would be treated as a unified bloc and could face retaliation.",
-     "mp3": "/podcast/en/06.mp3",
-     "duree": 12.4,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "MCA Shortlist for New Coach",
-     "texte": "The Mouloudia Club of Algiers is actively searching for a new head coach. Following the departure of Khaled Ben Yahia, the club has established a shortlist of five foreign technical staff for the position.",
-     "mp3": "/podcast/en/07.mp3",
-     "duree": 12.4,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Supplements Now Pharmacy-Exclusive",
-     "texte": "A new regulation mandates that dietary supplements can now only be sold within pharmacies. This decree sets strict standards for classification, composition, and safety, giving operators six months to comply.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 14.4,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Android Phones Outlast iPhone Battery",
-     "texte": "Explore five Android phones that offer superior battery life compared to the latest iPhone 18 Pro. From high-end Chinese models to budget-friendly options, discover devices that keep going longer.",
-     "mp3": "/podcast/en/09.mp3",
      "duree": 12.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Algeria Embraces IPv6 for Internet",
-     "texte": "Algeria has officially transitioned to IPv6 for its internet connections, replacing the older IPv4 protocol. This modernization is crucial for supporting future technologies like 5G and expanded fiber optics.",
-     "mp3": "/podcast/en/10.mp3",
-     "duree": 15.1,
+     "titre": "Tax Regularization Payment Extended",
+     "texte": "Algeria's General Directorate of Taxes has extended the payment deadline for tax regularization and debt cancellation. Taxpayers now have until May 2, 2027, to settle their dues under the revised fiscal provisions.",
+     "mp3": "/podcast/en/03.mp3",
+     "duree": 14.9,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Stellantis Boosts Algerian Production",
+     "texte": "Automaker Stellantis plans new investments in Algeria, aiming for an annual production of 135,000 vehicles by 2028. This expansion includes increased local equipment manufacturing and follows the third anniversary of their Tafraoui Fiat plant.",
+     "mp3": "/podcast/en/04.mp3",
+     "duree": 17.4,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "AI Agents: Claude Duet vs. ChatGPT Dots",
+     "texte": "Explore the capabilities of personal AI agents from Anthropic and OpenAI. Discover how Claude Duet and ChatGPT Dots compare in their proactive task assistance features for users.",
+     "mp3": "/podcast/en/05.mp3",
+     "duree": 12.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Mobilis Media Contest Announced",
+     "texte": "Telecommunications operator Mobilis is launching the 'Athar' media award, offering up to one million Algerian dinars to journalists. The contest rewards journalistic works highlighting Mobilis's innovations and digital services throughout December 2026.",
+     "mp3": "/podcast/en/06.mp3",
+     "duree": 17.0,
+     "pays": "DZ",
+     "source": "ITMAG"
+    },
+    {
+     "titre": "Master Your iPhone with iOS Tips",
+     "texte": "Unlock the full potential of your iPhone with eleven practical iOS features. These handy tips will enhance your daily user experience, making your device even more intuitive and efficient.",
+     "mp3": "/podcast/en/07.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Stellantis's 2027 Algerian Manufacturing Plans",
+     "texte": "Ahead of its Tafraoui plant's anniversary, Stellantis outlined its 2027 plans for Algeria. The focus is on expanding the local supplier network and increasing the use of Algerian-made parts in production.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 13.0,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "EU Delegation Visits Oran University",
+     "texte": "A European Union delegation visited the Mohamed-Boudiaf University of Science and Technology in Oran. The visit focused on monitoring progress for the GREENMEDPORTS and SHARE4MED cooperation projects.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 14.2,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Remembering December 11th Demonstrations",
+     "texte": "Explore the historical significance of the December 11th, 1960, demonstrations in Algiers' Belcourt and Clos-Salembier neighborhoods. These popular uprisings cemented the path towards Algerian independence.",
+     "mp3": "/podcast/en/10.mp3",
+     "duree": 14.7,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
     }
    ]
   }
