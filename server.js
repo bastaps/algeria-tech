@@ -2372,6 +2372,14 @@ ${contenu}
             res.json({ success: true, message: "Enregistré sur GitHub" });
         } else {
             await fs.writeFile(path.join('articles', fileName), frontMatter);
+            // Finition obligatoire (2026-12-11) : illustration si l'article n'a pas d'image (sinon le site affiche le logo), « À retenir » unique.
+            // La carte interactive est lancée ensuite en arrière-plan (plusieurs minutes) puis la liste est régénérée.
+            try {
+                const finition = path.join(__dirname, 'scripts', 'brouillons', 'finition.py');
+                const lancer = (args) => new Promise(ok => _execFile('python', [finition, ...args], { env: { ...process.env, PYTHONUTF8: '1' }, timeout: 900000, windowsHide: true }, (err, so) => { if (err) console.warn('[finition]', String(so || err.message).slice(0, 200)); ok(); }));
+                await lancer([fileName.replace(/\.md$/, ''), '--sans-interactif']);
+                lancer([fileName.replace(/\.md$/, '')]).then(async () => { try { await generateArticlesList(); await regenerateArticlesJson(); } catch (e) { console.warn('[finition] régénération :', e.message); } });
+            } catch (e) { console.warn('[finition]', e.message); }
             await generateArticlesList();
             await regenerateArticlesJson();
             res.json({ success: true, message: "Enregistré localement" });

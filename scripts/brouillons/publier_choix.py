@@ -23,6 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dedup as D  # noqa: E402  (dernier garde-fou : jamais deux articles sur le même fait)
 import perimetre as P  # noqa: E402  (périmètre éditorial)
+import finition as FIN  # noqa: E402  (contrôle qualité : texte pauvre, titre coupé ; illustration si pas d'image)
 RACINE = Path(os.environ.get("PUBLIER_RACINE") or Path(__file__).resolve().parents[2])
 SITE = "https://algeria-tech.pages.dev"
 NTFY = os.environ.get("NTFY_BASE", "https://ntfy.sh")
@@ -180,6 +181,25 @@ def main():
                 log(f"{ident} : vidéo YouTube {m.group(1)} sans rapport avec l'article : retirée")
                 md = re.sub(r'^video:.*$', 'video: ""', md, count=1, flags=re.M)
                 md = re.sub(r'^mediaPriority:.*$', 'mediaPriority: image', md, count=1, flags=re.M)
+        if choix != "rejeter":
+            # Contrôle qualité (2026-12-11) : jamais d'article squelettique ni au titre coupé ; image obligatoire (illustration du titre à défaut)
+            try:
+                entete_q, corps_q = FIN.decouper(md)
+                bloquants, _ = FIN.defauts(entete_q, corps_q)
+                if bloquants and champ(md, "type") != "communique_officiel":
+                    f.unlink()
+                    log(f"{ident} : QUALITÉ insuffisante, écarté ({titre[:60]}) — {' ; '.join(bloquants)}")
+                    notifier("Brouillon écarté (qualité)", f"« {titre[:90]} » : {bloquants[0]}", SITE)
+                    modifie += 1
+                    continue
+                img_q = champ(md, "image")
+                if not img_q or not (RACINE / img_q.lstrip("/")).exists():
+                    rel_q = f"images/{ident}.jpg"
+                    FIN.illustration(titre, champ(md, "categorie"), RACINE / rel_q)
+                    md = re.sub(r'^image:.*$', f'image: "{rel_q}"', md, count=1, flags=re.M)
+                    log(f"{ident} : illustration générée ({rel_q})")
+            except Exception as e:  # noqa: BLE001 — le contrôle ne doit jamais bloquer le circuit sur une erreur technique
+                log(f"{ident} : contrôle qualité indisponible ({type(e).__name__}: {str(e)[:100]})")
         if choix == "rejeter":
             f.unlink()
             log(f"{ident} : rejeté ({titre[:60]})")
