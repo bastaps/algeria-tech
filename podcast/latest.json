@@ -1,98 +1,98 @@
 {
  "creneau": "matin",
- "date": "2026-12-11",
- "genere": "2026-12-11T08:36:06",
+ "date": "2026-12-12",
+ "genere": "2026-12-12T00:18:50",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "matin",
-   "genere": "2026-12-11T08:36:47",
+   "genere": "2026-12-12T00:19:43",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.9,
-    "texte": "Bonjour et bienvenue sur Algeria Tech, votre rendez-vous tech du matin. Voici 10 infos pour bien commencer la journée."
+    "duree": 6.6,
+    "texte": "Bonjour et bienvenue sur Algeria Tech ! Voici les dix informations à ne pas manquer ce matin."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.8,
-    "texte": "C'est tout pour ce matin. Restez connectés à Algeria Tech pour plus d'actualités."
+    "duree": 6.0,
+    "texte": "C'est tout pour ce matin sur Algeria Tech. Restez connectés pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Crédibilité de l'information historique numérique",
-     "texte": "Face aux mutations numériques, il est essentiel de garantir la crédibilité de l'information historique. L'enjeu est de préserver la fiabilité des contenus à l'ère digitale et de lutter contre la désinformation.",
+     "titre": "Stellantis prépare une extension",
+     "texte": "Le groupe Stellantis, déjà présent avec Fiat en Algérie, étudie une deuxième extension de son usine. Le responsable des opérations a rencontré le Premier ministre pour discuter des futures ambitions d'investissement à long terme dans le pays.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "APS"
-    },
-    {
-     "titre": "Avancées dorsale transsaharienne fibre optique",
-     "texte": "Le projet de la dorsale transsaharienne à fibre optique connaît des avancées tangibles. Le ministre des Postes et Télécommunications appelle à accélérer l'interconnexion et la mise en service des infrastructures.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Samsung rachète Modexus Solutions",
-     "texte": "Samsung Electronics s'apprête à acquérir le fabricant américain de systèmes de refroidissement Modexus Solutions pour 14,5 milliards de dollars. Il s'agit d'une opération record pour un groupe sud-coréen à l'étranger.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "NVIDIA suit ses puces IA",
-     "texte": "NVIDIA renforce le suivi de ses puces d'intelligence artificielle. L'entreprise va mieux contrôler leur localisation pour éviter leur détournement vers des marchés non autorisés comme la Chine.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Personnaliser écran verrouillage iPhone",
-     "texte": "Votre écran de verrouillage iPhone sous iOS 27 peut être plus qu'une simple photo. Découvrez trois astuces pour le personnaliser, le rendre plus utile et refléter votre style.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "PC portable gaming, le secret du branchement",
-     "texte": "Brancher votre PC portable améliore les performances de jeu. Deux limites cachées expliquent pourquoi les jeux sont plus lents lorsqu'il est débranché, limitant ainsi le potentiel des composants.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Chargeurs iPhone pas chers : le risque",
-     "texte": "Faut-il se fier aux chargeurs d'iPhone bon marché ? Bien que tentantes, les bonnes affaires peuvent présenter des risques. Il est crucial de vérifier leur fiabilité avant l'achat.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Six pays rejoignent dorsale transsaharienne",
-     "texte": "Six nouveaux pays sont invités à rejoindre le projet de la dorsale transsaharienne à fibre optique. Le ministre des Postes et Télécommunications souligne l'importance de cette connexion continentale.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.0,
+     "duree": 13.8,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Éviter activation Siri par erreur",
-     "texte": "Siri s'active parfois sans raison. Découvrez comment modifier certains paramètres d'accessibilité sur votre iPhone pour éviter les déclenchements accidentels de l'assistant vocal d'Apple.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.7,
+     "titre": "Fiat Algérie vise l'exportation",
+     "texte": "Trois ans après son installation, l'usine Fiat de Stellantis à Tafraoui prépare son passage à l'exportation. Après avoir produit plus de 140 000 véhicules, le groupe souhaite approfondir son intégration locale.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 12.5,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Projet algérien connecte l'Afrique à internet",
-     "texte": "Un projet algérien majeur s'apprête à connecter sept pays africains à internet. Cette initiative renforce la position de l'Algérie dans le développement des infrastructures numériques du continent.",
+     "titre": "Algérie, top 3 main-d'œuvre arabe",
+     "texte": "Selon Global Firepower, l'Algérie se classe troisième parmi les pays arabes pour sa main-d'œuvre disponible en 2026. C'est une reconnaissance de son potentiel humain pour le marché.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Nouveautés sur My Idoom",
+     "texte": "Algérie Télécom enrichit son application mobile My Idoom. De nouveaux services et avantages sont désormais disponibles pour les clients, facilitant l'accès à de nombreuses fonctionnalités sans création de compte.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "NTIC.dz"
+    },
+    {
+     "titre": "L'Afrique connectée à l'honneur",
+     "texte": "Un discours a rappelé la responsabilité de l'Afrique dans l'intégration continentale. Les infrastructures clés comme la route et la dorsale transsaharienne, ainsi que les gazoducs, ont été mises en avant.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Mobilis lance le prix Athar",
+     "texte": "L'opérateur Mobilis lance un nouveau prix journalistique, Athar, pour récompenser l'excellence et l'impact dans la presse algérienne. Les lauréats pourront recevoir jusqu'à un million de dinars.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Régularisation fiscale : délai étendu",
+     "texte": "La Direction générale des impôts prolonge le délai de paiement pour la régularisation fiscale jusqu'en mai 2027. La date limite de souscription reste fixée à fin décembre 2026.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "My Idoom s'enrichit",
+     "texte": "Algérie Télécom met à jour son application My Idoom. Les clients bénéficient désormais d'un ensemble de nouveaux services et avantages directement sur leur smartphone, simplifiant leur expérience.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "La BEA ouvre à Tizi-Ouzou",
+     "texte": "La Banque Extérieure d'Algérie a inauguré sa nouvelle direction régionale à Tizi-Ouzou. Cet événement marque une étape dans le renforcement du réseau de la banque publique sur le territoire national.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Nouvelles méthodes de blanchiment",
+     "texte": "L'intelligence artificielle, les cryptomonnaies et les faux procès sont les nouvelles armes des réseaux criminels en Algérie. Les autorités ont détecté ces diversifications pour dissimuler des fonds.",
      "mp3": "/podcast/fr/10.mp3",
      "duree": 10.9,
      "pays": "DZ",
@@ -103,95 +103,95 @@
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-11T08:37:37",
+   "genere": "2026-12-12T00:20:35",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 9.7,
-    "texte": "صباح الخير، هنا ألكجريا تيك. نستعرض معكم اليوم عشرة أخبار هامة في عالم التكنولوجيا والاتصالات."
+    "duree": 8.2,
+    "texte": "صباح الخير، هنا ألكجريا تك، إليكم أبرز 10 أخبار عن عالم التكنولوجيا والأعمال في الجزائر."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 7.0,
-    "texte": "كانت هذه أبرز أخبار التكنولوجيا لهذا الصباح. تابعونا للمزيد."
+    "duree": 6.9,
+    "texte": "كانت هذه أهم أخبار Algeria Tech لهذا الصباح. تابعونا للمزيد."
    },
    "items": [
     {
-     "titre": "مصداقية المعلومة التاريخية الرقمية",
-     "texte": "شدد السيد طاشريفت على ضرورة الحفاظ على دقة وصحة المعلومات التاريخية. هذا يأتي في ظل التحديات الجديدة التي يفرضها العصر الرقمي وتزايد المحتوى على الإنترنت.",
+     "titre": "ستيلانتس توسع مصنع فيات بالجزائر",
+     "texte": "تدرس مجموعة ستيلانتس توسعة جديدة لمصنع فيات في الجزائر. أكد مسؤول بالشركة خلال لقاء مع الوزير الأول، على الطموحات الاستثمارية طويلة الأمد في البلاد.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 13.6,
-     "pays": "DZ",
-     "source": "APS"
-    },
-    {
-     "titre": "تقدم في مشروع الألياف البصرية العابرة للصحراء",
-     "texte": "يشهد مشروع الألياف البصرية العابرة للصحراء تقدماً ملموساً. دعا وزير البريد والاتصالات إلى تسريع الربط بين شبكات الدول المشاركة وتحويل البنى التحتية إلى خدمات فعالة.",
-     "mp3": "/podcast/ar/02.mp3",
-     "duree": 14.3,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "سامسونج تستحوذ على شركة أمريكية",
-     "texte": "أعلنت سامسونج إلكترونيكس عن نيتها شراء شركة موديكس سوليوشنز الأمريكية. تهدف هذه الصفقة الضخمة لتعزيز قدرات الشركة في مجال أنظمة التبريد.",
-     "mp3": "/podcast/ar/03.mp3",
-     "duree": 12.4,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "إنفيديا تتابع مسار شرائح الذكاء الاصطناعي",
-     "texte": "تعتزم إنفيديا تعديل إجراءاتها لمراقبة أماكن استخدام شرائح الذكاء الاصطناعي. الشركة ستحتفظ بملكية أنظمتها وتتبع مواقعها بدقة لتجنب تحويلها للصين.",
-     "mp3": "/podcast/ar/04.mp3",
-     "duree": 14.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "تخصيص شاشة قفل الآيفون",
-     "texte": "يمكنك جعل شاشة قفل جهاز الآيفون أكثر تخصيصاً وفائدة. هناك طرق سهلة لتغيير الإعدادات الأساسية وتحويلها من مجرد صورة ثابتة إلى واجهة شخصية.",
-     "mp3": "/podcast/ar/05.mp3",
-     "duree": 13.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "شحن الحاسوب المحمول يحسن أداء الألعاب",
-     "texte": "عندما يكون الحاسوب المحمول موصولاً بالشاحن، تتحسن أداء الألعاب بشكل ملحوظ. هذا يعود لسببين يتعلقان بالقيود الخفية التي تؤثر على سرعة المعالجة.",
-     "mp3": "/podcast/ar/06.mp3",
-     "duree": 13.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "سلامة شواحن الآيفون الرخيصة",
-     "texte": "يجب الحذر عند شراء شواحن الآيفون بأسعار منخفضة جداً. قد تبدو صفقة مغرية، لكنها قد لا تكون آمنة لأجهزتك الثمينة على المدى الطويل.",
-     "mp3": "/podcast/ar/07.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "دولتان جديدتان تنضمان لمشروع الألياف",
-     "texte": "ينضم ستة بلدان جديدة لمشروع الألياف البصرية العابرة للصحراء. يهدف المشروع إلى تعزيز الربط الرقمي وتطوير البنى التحتية للاتصالات في المنطقة.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 12.7,
+     "duree": 13.9,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "تجنب تفعيل سيري عن طريق الخطأ",
-     "texte": "يمكنك منع سيري من الاستجابة عن طريق الخطأ. بتعديل بعض إعدادات الوصول، يمكنك التحكم في تفعيل المساعد الصوتي وتجنب إزعاج المستخدم.",
-     "mp3": "/podcast/ar/09.mp3",
-     "duree": 12.6,
+     "titre": "فيات الجزائر تتجه نحو التصدير",
+     "texte": "بعد ثلاث سنوات من إنتاج أكثر من مئة وأربعين ألف سيارة، تستهدف ستيلانتس، علامة فيات، الآن التصدير من مصنعها بالجزائر، مع التركيز على تعزيز الاندماج المحلي.",
+     "mp3": "/podcast/ar/02.mp3",
+     "duree": 14.4,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "مشروع جزائري لربط سبع دول بالإنترنت",
-     "texte": "يعد مشروع جزائري طموح لربط سبع دول أفريقية بالإنترنت. تم استضافة اجتماع وزاري حول هذا المشروع المهم في العاصمة الجزائر.",
+     "titre": "الجزائر في طليعة الدول العربية بقوة العمل",
+     "texte": "يصنف موقع غلوبال فاير باور الجزائر ضمن أفضل ثلاث دول عربية من حيث توافر القوى العاملة بحلول عام 2026، مما يعكس إمكانيات كبيرة في هذا المجال.",
+     "mp3": "/podcast/ar/03.mp3",
+     "duree": 14.0,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "تطبيق My Idoom يقدم خدمات جديدة",
+     "texte": "توفر اتصالات الجزائر خدمات ومزايا إضافية على تطبيقها للهاتف المحمول My Idoom. يمكن للعملاء الآن الاستمتاع بمحتوى محدث يسهل الوصول إليه.",
+     "mp3": "/podcast/ar/04.mp3",
+     "duree": 12.9,
+     "pays": "DZ",
+     "source": "NTIC.dz"
+    },
+    {
+     "titre": "من القضية الصحراوية إلى إفريقيا المتصلة",
+     "texte": "أكد ممثل الجزائر على المسؤولية الأفريقية لدعم استقلال الشعوب، مشيراً إلى مشاريع بنية تحتية كبرى لتعزيز التكامل القاري، مثل الطريق والدعم الليفي العابر للصحراء.",
+     "mp3": "/podcast/ar/05.mp3",
+     "duree": 13.9,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "جائزة أثر من موبيليس للإعلام",
+     "texte": "أطلق اتصالات موبيليس جائزة أثر الصحفية لتكريم الأعمال الإعلامية المتميزة في الجزائر. تهدف الجائزة إلى إبراز الاحترافية في معالجة الأخبار وتقديم محتوى قيم.",
+     "mp3": "/podcast/ar/06.mp3",
+     "duree": 14.0,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "تمديد أجل تسوية الديون الضريبية",
+     "texte": "أعلنت المديرية العامة للضرائب عن تمديد أجل دفع الحقوق المتعلقة بالتسوية الطوعية للديون الضريبية إلى غاية الثاني ماي 2027. يبقى أجل الاكتتاب ساري المفعول حتى نهاية 2026.",
+     "mp3": "/podcast/ar/07.mp3",
+     "duree": 16.8,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "تطبيقات جديدة لـ My Idoom",
+     "texte": "تُثري اتصالات الجزائر تطبيقها للهاتف المحمول My Idoom بمجموعة من الخدمات والمزايا الجديدة. يهدف التحديث إلى تحسين تجربة المستخدم وتقديم قيمة مضافة للعملاء.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 13.8,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "البنك الخارجي الجزائري يفتتح مقره الإقليمي",
+     "texte": "افتتح البنك الخارجي الجزائري مقره الإقليمي الجديد في تيزي وزو. يأتي هذا التوسع لتعزيز شبكة البنك وتقديم خدمات مصرفية أفضل للمواطنين في المنطقة.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 13.3,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "الذكاء الاصطناعي وتبييض الأموال في الجزائر",
+     "texte": "تكشف السلطات الجزائرية عن تقنيات جديدة في تبييض الأموال تشمل الذكاء الاصطناعي والعملات المشفرة. تتنوع طرق الشبكات الإجرامية لإخفاء مصدر أموالها غير المشروعة.",
      "mp3": "/podcast/ar/10.mp3",
-     "duree": 11.9,
+     "duree": 14.2,
      "pays": "DZ",
      "source": "Algérie360"
     }
@@ -200,95 +200,95 @@
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-11T08:40:49",
+   "genere": "2026-12-12T00:24:08",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
     "duree": 6.9,
-    "texte": "Good morning and welcome to Algeria Tech! Here are ten of the latest tech and telecom news updates for you today."
+    "texte": "Good morning and welcome to Algeria Tech! Here are the top 10 tech and telecom news updates for you today."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
     "duree": 5.0,
-    "texte": "That's all for today's Algeria Tech morning briefing. Stay informed and connected!"
+    "texte": "That's all for today's Algeria Tech briefing. Join us again tomorrow for more updates."
    },
    "items": [
     {
-     "titre": "Historical Information Credibility Online",
-     "texte": "In the digital age, ensuring the credibility of historical information is crucial. Tacherift highlighted the importance of maintaining accuracy and reliability in online historical records amidst rapid digital transformations.",
+     "titre": "Stellantis Considers Plant Expansion",
+     "texte": "Automotive giant Stellantis is exploring a second expansion of its Fiat plant in Algeria. Discussions with the Prime Minister covered current operations and long-term investment ambitions, signaling continued growth for the brand within the country.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 15.0,
-     "pays": "DZ",
-     "source": "APS"
-    },
-    {
-     "titre": "Trans-Sahara Fiber Optic Progress",
-     "texte": "Tangible progress is being made on the Trans-Sahara fiber optic backbone project. Minister Sid Ali Zerrouki urged for faster interconnection and operational services from the completed infrastructure.",
-     "mp3": "/podcast/en/02.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Samsung Buys Modexus Solutions",
-     "texte": "Samsung Electronics announced a major acquisition, planning to buy U.S. cooling systems maker Modexus Solutions for 14.5 billion dollars. This marks a significant overseas investment for the South Korean giant.",
-     "mp3": "/podcast/en/03.mp3",
-     "duree": 14.6,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "NVIDIA Addresses Chip Diversion",
-     "texte": "NVIDIA CEO Jensen Huang is explaining to lawmakers how the company plans to prevent AI chips from being diverted to China, including retaining system ownership and enhanced location tracking.",
-     "mp3": "/podcast/en/04.mp3",
-     "duree": 11.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "iPhone Lock Screen Customization Tips",
-     "texte": "Elevate your iPhone's lock screen beyond a static photo. iOS updates offer several ways to personalize your lock screen, making it more useful and unique with simple adjustments.",
-     "mp3": "/podcast/en/05.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Laptop Power Boosts Gaming",
-     "texte": "Gaming performance on laptops significantly improves when plugged in. Hidden limitations cause slower game speeds on battery power, affecting the experience for portable gamers.",
-     "mp3": "/podcast/en/06.mp3",
-     "duree": 10.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Cheap iPhone Charger Risks",
-     "texte": "Be cautious with inexpensive iPhone chargers. While tempting deals exist, using uncertified or extremely cheap chargers might pose risks to your device, making it better to avoid them.",
-     "mp3": "/podcast/en/07.mp3",
-     "duree": 11.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Six Countries Join Fiber Project",
-     "texte": "The Trans-Sahara fiber optic project is expanding, with six new countries invited to join. This initiative aims to enhance internet connectivity across the African continent.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 11.8,
+     "duree": 15.2,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Preventing Accidental Siri Activation",
-     "texte": "Avoid unintentionally triggering Siri on your iPhone. Adjusting specific accessibility settings can prevent the voice assistant from activating unexpectedly, even when phrases sound similar.",
-     "mp3": "/podcast/en/09.mp3",
-     "duree": 11.9,
+     "titre": "Fiat Algeria Eyes Export Market",
+     "texte": "After three years of successful operation, Stellantis is now setting its sights on exporting vehicles from its Fiat plant in Tafraoui. With over 140,000 vehicles produced and job creation, the focus shifts to local integration and international markets.",
+     "mp3": "/podcast/en/02.mp3",
+     "duree": 17.1,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Algerian Project Connects Africa",
-     "texte": "A significant Algerian project is set to connect seven African countries to the internet. This initiative was discussed at a recent ministerial meeting in Algiers.",
+     "titre": "Algeria Ranks High in Workforce",
+     "texte": "Global Firepower data for 2026 places Algeria in the top three Arab countries for available workforce. This ranking highlights the nation's significant human resources potential, a key factor for economic development and industrial growth.",
+     "mp3": "/podcast/en/03.mp3",
+     "duree": 16.6,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "My Idoom App Gains New Features",
+     "texte": "Algeria Télécom has enhanced its 'My Idoom' mobile application with new services and benefits. Customers can now access updated features directly through the app, streamlining their interaction with the telecom provider.",
+     "mp3": "/podcast/en/04.mp3",
+     "duree": 14.5,
+     "pays": "DZ",
+     "source": "NTIC.dz"
+    },
+    {
+     "titre": "Africa Connected Through Infrastructure",
+     "texte": "Discussions at CoSPAL emphasized Africa's role in connectivity, highlighting strategic infrastructure projects. The Trans-Saharan highway, fiber optic backbone, and gas pipeline are key initiatives supporting economic integration across the continent.",
+     "mp3": "/podcast/en/05.mp3",
+     "duree": 16.1,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Mobilis Launches Journalism Award",
+     "texte": "Telecom operator Mobilis has introduced the 'Athar' journalism prize to recognize impactful reporting. This award aims to celebrate excellence and professionalism in the Algerian press, with significant cash prizes for the winners.",
+     "mp3": "/podcast/en/06.mp3",
+     "duree": 15.6,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Tax Regularization Deadline Extended",
+     "texte": "Algeria's tax authority has extended the deadline for paying taxes under voluntary regularization and debt settlement schemes to May 2, 2027. The subscription deadline remains December 31, 2026.",
+     "mp3": "/podcast/en/07.mp3",
+     "duree": 14.9,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "My Idoom App Enhanced",
+     "texte": "Algeria Télécom is enriching its 'My Idoom' mobile application with a suite of new services and advantages. This update aims to provide users with a more comprehensive and user-friendly experience for managing their telecom needs.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 14.7,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "BEA Opens Regional Directorate",
+     "texte": "The Banque Extérieure d’Algérie has inaugurated a new regional directorate in Tizi-Ouzou. This expansion reinforces the bank's network and commitment to strengthening its presence and services across different regions of Algeria.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 14.0,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "New Money Laundering Methods Detected",
+     "texte": "Algerian authorities have identified new methods used for money laundering. Criminal networks are increasingly employing artificial intelligence, cryptocurrencies, and fabricated trials to conceal illicit fund origins.",
      "mp3": "/podcast/en/10.mp3",
-     "duree": 10.9,
+     "duree": 14.7,
      "pays": "DZ",
      "source": "Algérie360"
     }
