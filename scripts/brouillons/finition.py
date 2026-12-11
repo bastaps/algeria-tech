@@ -3,7 +3,7 @@
 Règle éditoriale (2026-12-11) : un article ne reste JAMAIS publié avec
   - un corps squelettique (moins de 3 paragraphes ou 180 mots), un titre coupé, une rubrique « À retenir » dupliquée ou corrompue ;
   - une image absente (le site afficherait alors le logo) : une illustration du titre est fabriquée ;
-  - une carte interactive absente : elle est générée par Article Interactif (:5000) si le serveur répond.
+  - une carte interactive absente : elle est générée par le moteur Article Interactif appelé directement (aucun serveur ni port 5000).
 Usage : python finition.py <identifiant|chemin.md> [--sans-interactif] [--verifier]
   --verifier : ne modifie rien, n'imprime que les défauts ; code retour 3 s'il y en a de BLOQUANTS (texte pauvre, titre coupé).
 Code retour : 0 = rien à signaler / réparé ; 3 = défaut bloquant (texte à refaire) ; 4 = erreur.
@@ -192,11 +192,34 @@ def illustration(titre, categorie, sortie):
 
 
 def carte_interactive(ident, md_path):
-    """Génère interactifs/<id>.html via Article Interactif (:5000) ; False si le serveur ne répond pas."""
+    """Génère interactifs/<id>.html avec le MÊME moteur qu'Article Interactif, appelé directement (client de test Flask, comme
+    scripts/interactif_job.py sur GitHub Actions) : aucun serveur à lancer, pas besoin du port 5000. False en cas d'échec."""
+    import os
     try:
-        sys.path.insert(0, str(Path(__file__).parent))
-        import circuit_flow as CF
-        return bool(CF.completer_carte(RACINE, md_path))
+        os.environ.setdefault("ALGERIA_TECH_ROOT", str(RACINE))
+        sys.path.insert(0, str(RACINE / "article-interactif"))
+        from app import app  # noqa: E402  (article-interactif/app.py ; lit sa clé IA dans article-interactif/.env)
+        md = Path(md_path).read_text(encoding="utf-8")
+        entete, corps = decouper(md)
+        client = app.test_client()
+        texte = f"# {champ(entete, 'titre')}\n\n{champ(entete, 'extrait')}\n\n{corps.strip()}"
+        src = re.search(r"https?://[^\s)\]]+", champ(entete, "source")) or re.search(r"https?://[^\s)\]]+", corps)
+        gen = client.post("/api/generate", json={
+            "text": texte, "mode": "real", "primary_color": "#0d3b24", "accent_color": "#d21034", "dark_mode": False,
+            "source_url": src.group(0) if src else "", "gallery": [], "widgets": {}, "medias": {}}).get_json(silent=True) or {}
+        if gen.get("error"):
+            print("carte interactive : génération refusée —", str(gen["error"])[:200])
+            return False
+        rendu = client.post("/api/render", json=gen).get_json(silent=True) or {}
+        if rendu.get("error") or len(rendu.get("html", "")) < 5000:
+            print("carte interactive : rendu en échec")
+            return False
+        dossier = RACINE / "interactifs"
+        dossier.mkdir(exist_ok=True)
+        (dossier / f"{ident}.html").write_text(rendu["html"], encoding="utf-8")
+        entete2 = regler(entete, "interactif", f"/interactifs/{ident}.html")
+        Path(md_path).write_text(f"---\n{entete2}\n---\n\n{corps.strip()}\n", encoding="utf-8", newline="\n")
+        return True
     except Exception as e:  # noqa: BLE001
         print(f"carte interactive impossible : {type(e).__name__} {str(e)[:160]}")
         return False
@@ -237,7 +260,7 @@ def reparer(chemin, interactif=True):
         if carte_interactive(ident, chemin):
             notes.append("carte interactive générée")
         else:
-            notes.append("carte interactive NON générée (Article Interactif :5000 éteint ?)")
+            notes.append("carte interactive NON générée (voir message ci-dessus)")
     return notes
 
 
