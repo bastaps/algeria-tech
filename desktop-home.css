@@ -35,7 +35,8 @@ html.dh .hero-grid { display: block; height: auto; overflow: visible; }
 .dh-cat:hover { background: var(--secondary); }
 .dh-m { font-size: .72rem; color: var(--text-muted); }
 .dh-play { position: absolute; right: 8px; bottom: 8px; background: rgba(0,0,0,.65); color: #fff; font-size: .68rem; padding: 3px 7px; border-radius: 12px; z-index: 3; }
-.dh-ph { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0d3b24, #1f5d42); }
+.dh-ph { display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center; background: linear-gradient(135deg, #0d3b24, #1f5d42); }
+.dh-ph span { color: #fff; font-weight: 700; font-size: 15px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
 .dh-ph img { width: 42%; max-width: 120px; height: auto !important; position: static !important; object-fit: contain !important; opacity: .85; }
 
 /* ── Colonne principale : 6 cartes, suite de l'actualité, Archives ── */

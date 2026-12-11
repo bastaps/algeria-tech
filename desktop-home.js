@@ -49,22 +49,26 @@
     if (ok) return a.image;
     return m ? 'https://img.youtube.com/vi/' + m[1] + '/hqdefault.jpg' : '';
   }
-  var PH = '<div class="dh-ph"><img src="/images/logo_v2-256.webp" alt=""></div>';
+  // Jamais le logo à la place d'une image ou d'une vidéo (2026-12-11) : si l'image de l'article est introuvable, on affiche d'abord la vignette
+  // de sa vidéo YouTube ; à défaut, une carte-titre aux couleurs du site (le titre de l'article), pas le logo.
+  function ph(t) { return '<div class="dh-ph"><span>' + esc(t || '') + '</span></div>'; }
   window.dhFb = function (el) {
     var p = el.parentNode; if (!p) return;
-    var h = document.createElement('div'); h.innerHTML = PH;
+    var yt = el.getAttribute && el.getAttribute('data-yt');
+    if (yt && !el.getAttribute('data-ytf')) { el.setAttribute('data-ytf', '1'); el.src = 'https://img.youtube.com/vi/' + yt + '/hqdefault.jpg'; return; }
+    var h = document.createElement('div'); h.innerHTML = ph(el.getAttribute && el.getAttribute('data-t'));
     p.replaceChild(h.firstChild, el);
   };
   function media(a) {
     var v = String(a.video || ''), src = imgSrc(a);
     if (v.charAt(0) === '/' && /\.mp4(\?|$)/i.test(v)) {
-      return '<video src="' + esc(v) + '"' + (src ? ' poster="' + esc(src) + '"' : '') +
+      return '<video src="' + esc(v) + '"' + (src ? ' poster="' + esc(src) + '"' : '') + ' data-t="' + esc(a.titre) + '"' +
         ' muted loop playsinline preload="metadata" data-dhv onerror="dhFb(this)"></video>';
     }
     var play = v ? '<span class="dh-play">▶</span>' : '';
-    if (!src) return PH + play;
+    if (!src) return ph(a.titre) + play;
     var ytid = v.match(YT);
-    return '<img src="' + esc(src) + '" alt=""' + (ytid ? ' data-yt="' + ytid[1] + '"' : '') + ' loading="lazy" decoding="async" onerror="dhFb(this)">' + play;
+    return '<img src="' + esc(src) + '" alt="" data-t="' + esc(a.titre) + '"' + (ytid ? ' data-yt="' + ytid[1] + '"' : '') + ' loading="lazy" decoding="async" onerror="dhFb(this)">' + play;
   }
   function open(a) { return 'href="/article/' + esc(a.id) + '" onclick="if(event.ctrlKey||event.metaKey||event.shiftKey)return;openArticle(\'' + esc(a.id) + '\');return false;"'; }
   function catTag(a, cls) {
