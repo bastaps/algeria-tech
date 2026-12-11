@@ -1,296 +1,296 @@
 {
  "creneau": "matin",
  "date": "2026-12-11",
- "genere": "2026-12-11T05:20:12",
+ "genere": "2026-12-11T08:36:06",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "matin",
-   "genere": "2026-12-11T05:20:47",
+   "genere": "2026-12-11T08:36:47",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.8,
-    "texte": "Bonjour et bienvenue sur Algeria Tech, votre rendez-vous matinal. Voici les dix informations tech et télécoms à ne pas manquer aujourd'hui."
+    "duree": 7.9,
+    "texte": "Bonjour et bienvenue sur Algeria Tech, votre rendez-vous tech du matin. Voici 10 infos pour bien commencer la journée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 7.0,
-    "texte": "C'était l'essentiel de l'actualité tech. Retrouvez-nous demain pour un nouveau récap' sur Algeria Tech."
+    "duree": 5.8,
+    "texte": "C'est tout pour ce matin. Restez connectés à Algeria Tech pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Crédibilité de l'information historique",
-     "texte": "Face aux mutations numériques, il est essentiel de garantir la fiabilité et la crédibilité de l'information historique. C'est ce qu'a souligné Tacherift, rappelant l'importance de la vérification des faits.",
+     "titre": "Crédibilité de l'information historique numérique",
+     "texte": "Face aux mutations numériques, il est essentiel de garantir la crédibilité de l'information historique. L'enjeu est de préserver la fiabilité des contenus à l'ère digitale et de lutter contre la désinformation.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.6,
+     "duree": 11.5,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Dorsale transsaharienne fibre optique",
-     "texte": "Le projet de dorsale transsaharienne à fibre optique enregistre des avancées notables. Le ministre a appelé à accélérer l'interconnexion des réseaux et à concrétiser les infrastructures en services opérationnels.",
+     "titre": "Avancées dorsale transsaharienne fibre optique",
+     "texte": "Le projet de la dorsale transsaharienne à fibre optique connaît des avancées tangibles. Le ministre des Postes et Télécommunications appelle à accélérer l'interconnexion et la mise en service des infrastructures.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.6,
+     "duree": 11.4,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
      "titre": "Samsung rachète Modexus Solutions",
-     "texte": "Samsung Electronics s'offre le fabricant américain de systèmes de refroidissement Modexus Solutions pour 14,5 milliards de dollars. C'est une acquisition record pour le groupe sud-coréen à l'étranger.",
+     "texte": "Samsung Electronics s'apprête à acquérir le fabricant américain de systèmes de refroidissement Modexus Solutions pour 14,5 milliards de dollars. Il s'agit d'une opération record pour un groupe sud-coréen à l'étranger.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.9,
+     "duree": 12.8,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "PC portable gamer et performance",
-     "texte": "Brancher votre PC portable gamer peut améliorer ses performances. Des limites cachées font que les jeux tournent plus lentement lorsque l'appareil fonctionne sur batterie.",
+     "titre": "NVIDIA suit ses puces IA",
+     "texte": "NVIDIA renforce le suivi de ses puces d'intelligence artificielle. L'entreprise va mieux contrôler leur localisation pour éviter leur détournement vers des marchés non autorisés comme la Chine.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 9.6,
+     "duree": 10.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Chargeur iPhone : bonne affaire ?",
-     "texte": "Utiliser un chargeur iPhone bon marché peut présenter des risques. Il est important de se méfier des prix trop bas et de privilégier les accessoires certifiés.",
+     "titre": "Personnaliser écran verrouillage iPhone",
+     "texte": "Votre écran de verrouillage iPhone sous iOS 27 peut être plus qu'une simple photo. Découvrez trois astuces pour le personnaliser, le rendre plus utile et refléter votre style.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 9.1,
+     "duree": 10.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Six nouveaux pays pour la fibre",
-     "texte": "La dorsale transsaharienne à fibre optique s'étend. Six nouveaux pays sont invités à rejoindre le projet, renforçant ainsi la connectivité à travers le continent africain.",
+     "titre": "PC portable gaming, le secret du branchement",
+     "texte": "Brancher votre PC portable améliore les performances de jeu. Deux limites cachées expliquent pourquoi les jeux sont plus lents lorsqu'il est débranché, limitant ainsi le potentiel des composants.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.1,
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Chargeurs iPhone pas chers : le risque",
+     "texte": "Faut-il se fier aux chargeurs d'iPhone bon marché ? Bien que tentantes, les bonnes affaires peuvent présenter des risques. Il est crucial de vérifier leur fiabilité avant l'achat.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Six pays rejoignent dorsale transsaharienne",
+     "texte": "Six nouveaux pays sont invités à rejoindre le projet de la dorsale transsaharienne à fibre optique. Le ministre des Postes et Télécommunications souligne l'importance de cette connexion continentale.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.0,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Éviter l'activation Siri",
-     "texte": "Pour éviter que Siri ne s'active par erreur, modifiez certains paramètres d'accessibilité sur votre iPhone. Cela permet de mieux contrôler les déclenchements involontaires.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.1,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Projet algérien connecte l'Afrique",
-     "texte": "Un projet algérien ambitieux vise à connecter sept pays africains à Internet. Cette initiative renforce le rôle de l'Algérie dans le développement numérique du continent.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 9.7,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "YouTube détecte les deepfakes",
-     "texte": "YouTube permet désormais à tous ses utilisateurs d'activer la détection des deepfakes. Cette fonctionnalité est accessible via l'application mobile, renforçant la lutte contre la désinformation.",
+     "titre": "Éviter activation Siri par erreur",
+     "texte": "Siri s'active parfois sans raison. Découvrez comment modifier certains paramètres d'accessibilité sur votre iPhone pour éviter les déclenchements accidentels de l'assistant vocal d'Apple.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Hôtellerie recherche partenaires",
-     "texte": "La Société d'Investissement Hôtelière cherche des partenaires internationaux pour trois hôtels à Alger, Oran et Annaba. L'objectif est de renforcer leur gestion par des enseignes reconnues.",
-     "mp3": "/podcast/fr/10.mp3",
      "duree": 10.7,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Projet algérien connecte l'Afrique à internet",
+     "texte": "Un projet algérien majeur s'apprête à connecter sept pays africains à internet. Cette initiative renforce la position de l'Algérie dans le développement des infrastructures numériques du continent.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 10.9,
+     "pays": "DZ",
+     "source": "Algérie360"
     }
    ]
   },
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-11T05:21:30",
+   "genere": "2026-12-11T08:37:37",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 9.6,
-    "texte": "صباح الخير، هنا نشرة أخبار Algeria Tech، سنتعرف اليوم على 10 مستجدات في عالم التكنولوجيا والاتصالات."
+    "duree": 9.7,
+    "texte": "صباح الخير، هنا ألكجريا تيك. نستعرض معكم اليوم عشرة أخبار هامة في عالم التكنولوجيا والاتصالات."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 7.2,
-    "texte": "كانت هذه أبرز أخبار Algeria Tech لهذا الصباح. نلقاكم في نشرة الغد."
+    "duree": 7.0,
+    "texte": "كانت هذه أبرز أخبار التكنولوجيا لهذا الصباح. تابعونا للمزيد."
    },
    "items": [
     {
-     "titre": "مصداقية المعلومات التاريخية الرقمية",
-     "texte": "تحدث المسؤولون عن ضرورة ضمان مصداقية المعلومات التاريخية في ظل التحولات الرقمية التي نشهدها. هذا يؤكد أهمية التحقق من المصادر ودقة البيانات المعروضة عبر المنصات الحديثة.",
+     "titre": "مصداقية المعلومة التاريخية الرقمية",
+     "texte": "شدد السيد طاشريفت على ضرورة الحفاظ على دقة وصحة المعلومات التاريخية. هذا يأتي في ظل التحديات الجديدة التي يفرضها العصر الرقمي وتزايد المحتوى على الإنترنت.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 15.2,
+     "duree": 13.6,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "تقدم مشروع الألياف البصرية عبر الصحراء",
-     "texte": "يشهد مشروع الألياف البصرية عبر الصحراء تقدمًا ملموسًا. الوزير يدعو لتسريع الربط بين الدول الأعضاء وتحويل البنى التحتية إلى خدمات فعالة لتعزيز الاتصال.",
+     "titre": "تقدم في مشروع الألياف البصرية العابرة للصحراء",
+     "texte": "يشهد مشروع الألياف البصرية العابرة للصحراء تقدماً ملموساً. دعا وزير البريد والاتصالات إلى تسريع الربط بين شبكات الدول المشاركة وتحويل البنى التحتية إلى خدمات فعالة.",
      "mp3": "/podcast/ar/02.mp3",
-     "duree": 13.3,
+     "duree": 14.3,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "سامسونج تستحوذ على Modexus Solutions",
-     "texte": "تعتزم سامسونج إلكترونيكس الاستحواذ على الشركة الأمريكية Modexus Solutions في صفقة ضخمة. هذه العملية تمثل استثمارًا كبيرًا لتعزيز قدراتها في مجال تقنيات التبريد.",
+     "titre": "سامسونج تستحوذ على شركة أمريكية",
+     "texte": "أعلنت سامسونج إلكترونيكس عن نيتها شراء شركة موديكس سوليوشنز الأمريكية. تهدف هذه الصفقة الضخمة لتعزيز قدرات الشركة في مجال أنظمة التبريد.",
      "mp3": "/podcast/ar/03.mp3",
-     "duree": 14.2,
+     "duree": 12.4,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "شحن الحاسوب المحمول يزيد أداء الألعاب",
-     "texte": "اكتشف لماذا تعمل ألعاب الفيديو بشكل أسرع عند توصيل حاسوبك المحمول بالشاحن. يعود السبب لقوة المعالجة والبطاقة الرسومية التي تعمل بكامل طاقتها.",
+     "titre": "إنفيديا تتابع مسار شرائح الذكاء الاصطناعي",
+     "texte": "تعتزم إنفيديا تعديل إجراءاتها لمراقبة أماكن استخدام شرائح الذكاء الاصطناعي. الشركة ستحتفظ بملكية أنظمتها وتتبع مواقعها بدقة لتجنب تحويلها للصين.",
      "mp3": "/podcast/ar/04.mp3",
-     "duree": 13.2,
+     "duree": 14.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "سلامة شواحن الهواتف الرخيصة",
-     "texte": "عند شراء شاحن هاتف بسعر منخفض، فكر مليًا. هل يستحق الأمر المخاطرة؟ يجب الانتباه لجودة الشواحن لضمان سلامة جهازك.",
+     "titre": "تخصيص شاشة قفل الآيفون",
+     "texte": "يمكنك جعل شاشة قفل جهاز الآيفون أكثر تخصيصاً وفائدة. هناك طرق سهلة لتغيير الإعدادات الأساسية وتحويلها من مجرد صورة ثابتة إلى واجهة شخصية.",
      "mp3": "/podcast/ar/05.mp3",
-     "duree": 12.7,
+     "duree": 13.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "ست دول تنضم لمشروع الألياف البصرية",
-     "texte": "مشروع الألياف البصرية عبر الصحراء يحرز تقدمًا ملحوظًا. تم دعوة ست دول للانضمام، بهدف تسريع الربط البيني وتعزيز الخدمات المتكاملة بين الدول المشاركة.",
+     "titre": "شحن الحاسوب المحمول يحسن أداء الألعاب",
+     "texte": "عندما يكون الحاسوب المحمول موصولاً بالشاحن، تتحسن أداء الألعاب بشكل ملحوظ. هذا يعود لسببين يتعلقان بالقيود الخفية التي تؤثر على سرعة المعالجة.",
      "mp3": "/podcast/ar/06.mp3",
      "duree": 13.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "سلامة شواحن الآيفون الرخيصة",
+     "texte": "يجب الحذر عند شراء شواحن الآيفون بأسعار منخفضة جداً. قد تبدو صفقة مغرية، لكنها قد لا تكون آمنة لأجهزتك الثمينة على المدى الطويل.",
+     "mp3": "/podcast/ar/07.mp3",
+     "duree": 12.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "دولتان جديدتان تنضمان لمشروع الألياف",
+     "texte": "ينضم ستة بلدان جديدة لمشروع الألياف البصرية العابرة للصحراء. يهدف المشروع إلى تعزيز الربط الرقمي وتطوير البنى التحتية للاتصالات في المنطقة.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 12.7,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
      "titre": "تجنب تفعيل سيري عن طريق الخطأ",
-     "texte": "هل يفعل سيري نفسه دون قصد؟ يمكنك تعديل إعدادات معينة لضمان عدم تفعيله إلا عند الحاجة، وتجنب أي إزعاج غير مرغوب فيه.",
-     "mp3": "/podcast/ar/07.mp3",
-     "duree": 12.2,
+     "texte": "يمكنك منع سيري من الاستجابة عن طريق الخطأ. بتعديل بعض إعدادات الوصول، يمكنك التحكم في تفعيل المساعد الصوتي وتجنب إزعاج المستخدم.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 12.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "مشروع جزائري يربط سبع دول بالإنترنت",
-     "texte": "يستضيف هذا المشروع الجزائري ربط سبع دول أفريقية بشبكة الإنترنت. يأتي هذا في إطار تعزيز البنية التحتية الرقمية للقارة السمراء.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 12.1,
+     "titre": "مشروع جزائري لربط سبع دول بالإنترنت",
+     "texte": "يعد مشروع جزائري طموح لربط سبع دول أفريقية بالإنترنت. تم استضافة اجتماع وزاري حول هذا المشروع المهم في العاصمة الجزائر.",
+     "mp3": "/podcast/ar/10.mp3",
+     "duree": 11.9,
      "pays": "DZ",
      "source": "Algérie360"
-    },
-    {
-     "titre": "يوتيوب يتيح اكتشاف التزييف العميق",
-     "texte": "يمكن الآن لأي مستخدم يوتيوب تفعيل ميزة كشف المحتوى المزيف بعمق. هذه الخاصية متاحة للتسجيل عبر التطبيق، لتعزيز الثقة في المحتوى.",
-     "mp3": "/podcast/ar/09.mp3",
-     "duree": 12.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "شراكات جديدة لثلاثة فنادق بالجزائر",
-     "texte": "تبحث الشركة الوطنية للاستثمار الفندقي عن شركاء دوليين. الهدف هو تطوير ثلاثة فنادق في الجزائر العاصمة، وهران، وعنابة، لرفع مستوى الخدمات.",
-     "mp3": "/podcast/ar/10.mp3",
-     "duree": 14.0,
-     "pays": "DZ",
-     "source": "Algérie Éco"
     }
    ]
   },
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-11T05:24:48",
+   "genere": "2026-12-11T08:40:49",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
-    "duree": 8.0,
-    "texte": "Good morning and welcome to Algeria Tech, your daily tech and telecom update. Here are today's top ten stories."
+    "duree": 6.9,
+    "texte": "Good morning and welcome to Algeria Tech! Here are ten of the latest tech and telecom news updates for you today."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 5.3,
-    "texte": "That's all for today's Algeria Tech briefing. Join us again tomorrow for more tech news."
+    "duree": 5.0,
+    "texte": "That's all for today's Algeria Tech morning briefing. Stay informed and connected!"
    },
    "items": [
     {
-     "titre": "Information Credibility in Digital Age",
-     "texte": "Tacherift emphasized the critical need to ensure the credibility of historical information amidst the rapid changes brought about by the digital era. This ensures that our understanding of the past remains accurate and reliable for future generations.",
+     "titre": "Historical Information Credibility Online",
+     "texte": "In the digital age, ensuring the credibility of historical information is crucial. Tacherift highlighted the importance of maintaining accuracy and reliability in online historical records amidst rapid digital transformations.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 15.7,
+     "duree": 15.0,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Trans-Saharan Fiber Optic Project Advances",
-     "texte": "The trans-Saharan fiber optic project is showing tangible progress. Minister Sid Ali Zerrouki called for accelerating inter-network connections among member states and operationalizing the completed infrastructure to enhance digital connectivity across Africa.",
+     "titre": "Trans-Sahara Fiber Optic Progress",
+     "texte": "Tangible progress is being made on the Trans-Sahara fiber optic backbone project. Minister Sid Ali Zerrouki urged for faster interconnection and operational services from the completed infrastructure.",
      "mp3": "/podcast/en/02.mp3",
-     "duree": 16.6,
+     "duree": 12.8,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Samsung Acquires Modexus Solutions",
-     "texte": "Samsung Electronics announced a major acquisition, planning to buy American cooling system maker Modexus Solutions for 14.5 billion dollars. This marks a record overseas purchase for a South Korean company.",
+     "titre": "Samsung Buys Modexus Solutions",
+     "texte": "Samsung Electronics announced a major acquisition, planning to buy U.S. cooling systems maker Modexus Solutions for 14.5 billion dollars. This marks a significant overseas investment for the South Korean giant.",
      "mp3": "/podcast/en/03.mp3",
-     "duree": 14.3,
+     "duree": 14.6,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "NVIDIA Addresses Chip Diversion",
+     "texte": "NVIDIA CEO Jensen Huang is explaining to lawmakers how the company plans to prevent AI chips from being diverted to China, including retaining system ownership and enhanced location tracking.",
+     "mp3": "/podcast/en/04.mp3",
+     "duree": 11.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "iPhone Lock Screen Customization Tips",
+     "texte": "Elevate your iPhone's lock screen beyond a static photo. iOS updates offer several ways to personalize your lock screen, making it more useful and unique with simple adjustments.",
+     "mp3": "/podcast/en/05.mp3",
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
      "titre": "Laptop Power Boosts Gaming",
-     "texte": "Connecting your gaming laptop to power significantly improves performance. Two hidden limitations in battery mode cause slower game speeds, as the hardware is designed to prioritize portability over peak output when unplugged.",
-     "mp3": "/podcast/en/04.mp3",
-     "duree": 14.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Cheap iPhone Chargers Risky",
-     "texte": "Be cautious with inexpensive iPhone chargers. While deals seem tempting, using unverified or counterfeit charging accessories can pose risks to your device's battery and overall safety. Stick to reputable brands.",
-     "mp3": "/podcast/en/05.mp3",
-     "duree": 13.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Six New Countries Join Fiber Optic Project",
-     "texte": "The trans-Saharan fiber optic initiative has invited six new countries to join. The project is making tangible advancements, with a focus on expediting network interconnections and transforming infrastructure into operational services.",
+     "texte": "Gaming performance on laptops significantly improves when plugged in. Hidden limitations cause slower game speeds on battery power, affecting the experience for portable gamers.",
      "mp3": "/podcast/en/06.mp3",
-     "duree": 14.8,
+     "duree": 10.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Cheap iPhone Charger Risks",
+     "texte": "Be cautious with inexpensive iPhone chargers. While tempting deals exist, using uncertified or extremely cheap chargers might pose risks to your device, making it better to avoid them.",
+     "mp3": "/podcast/en/07.mp3",
+     "duree": 11.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Six Countries Join Fiber Project",
+     "texte": "The Trans-Sahara fiber optic project is expanding, with six new countries invited to join. This initiative aims to enhance internet connectivity across the African continent.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 11.8,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Avoid Accidental Siri Activation",
-     "texte": "Apple engineers have identified common phrases that can trigger Siri unintentionally. Modifying certain accessibility settings can help prevent your iPhone from activating the voice assistant when you least expect it.",
-     "mp3": "/podcast/en/07.mp3",
-     "duree": 13.0,
+     "titre": "Preventing Accidental Siri Activation",
+     "texte": "Avoid unintentionally triggering Siri on your iPhone. Adjusting specific accessibility settings can prevent the voice assistant from activating unexpectedly, even when phrases sound similar.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 11.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Algerian Project Connects Africa Online",
-     "texte": "A significant Algerian project is set to connect seven African nations to the internet. Hosted in Algiers, this initiative highlights Algeria's commitment to expanding digital access across the continent.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 13.9,
+     "titre": "Algerian Project Connects Africa",
+     "texte": "A significant Algerian project is set to connect seven African countries to the internet. This initiative was discussed at a recent ministerial meeting in Algiers.",
+     "mp3": "/podcast/en/10.mp3",
+     "duree": 10.9,
      "pays": "DZ",
      "source": "Algérie360"
-    },
-    {
-     "titre": "YouTube Deepfake Detection Activated",
-     "texte": "All YouTube users can now enable deepfake detection. This new feature is available through the mobile application, empowering users to identify potentially manipulated video content more easily.",
-     "mp3": "/podcast/en/09.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "SIH Seeks Hotel Partners",
-     "texte": "The Hotel Investment Company is seeking international partners for three hotels in Algiers, Oran, and Annaba. They are looking for groups with global networks and franchise management experience.",
-     "mp3": "/podcast/en/10.mp3",
-     "duree": 12.3,
-     "pays": "DZ",
-     "source": "Algérie Éco"
     }
    ]
   }
