@@ -115,13 +115,18 @@ NON_TIC = re.compile(
     r"diplomat|sahara|minurso|\bonu\b|conseil de s[ée]curit[ée]|guerre|gaza|palestin|isra[ée]l|arm[ée]e|d[ée]fense nationale|militaire|terroris|"
     r"football|handball|championnat|agricult|c[ée]r[ée]ales|bl[ée]\b|p[ée]trole|hydrocarbure|\bgaz\b|logement|tourisme|immobili|assiettes? fonci|"
     r"banque|bancaire|inflation|dinar|bourse|march[ée] financier|douane|saisie|drogue|accident|incendie|m[ée]t[ée]o|culture|cin[ée]ma|"
-    r"commémor|anniversaire|r[ée]volution du|f[êe]te|religieu|ramadan|hadj|omra", re.I)
+    r"commémor|anniversaire|r[ée]volution du|f[êe]te|religieu|ramadan|hadj|omra|pharmac|m[ée]dicament", re.I)
+
+
+PHARMA = re.compile(r"pharmac|m[ée]dicament", re.I)
 
 
 def hors_sujet(titre, resume=""):
     """(True, raison) si l'article n'est pas du domaine TIC / mobile / télécoms / IA / numérique."""
     t, r = titre or "", (resume or "")[:500]
     fort_titre = TIC_FORT.search(t)
+    if PHARMA.search(t) and not re.search(r"num[ée]ri|digital|\bia\b|intelligence artificielle|application|plateforme", t, re.I):
+        return True, "hors sujet TIC (industrie pharmaceutique : « opérateurs » désigne ici des entreprises, pas des télécoms)"
     if NON_TIC.search(t) and not fort_titre:
         return True, f"hors sujet TIC (« {NON_TIC.search(t).group(0)} » dans le titre, aucun mot-clé TIC)"
     if not fort_titre and len(TIC_FORT.findall(r)) < 2:
