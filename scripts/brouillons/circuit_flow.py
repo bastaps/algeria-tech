@@ -575,13 +575,28 @@ def finaliser(ident, clip, sans_push):
     # Flow indisponible (Chrome déconnecté, approbation sans réponse, crédits…) : vidéo de repli « titre + voix off » fabriquée en local
     video_repli = False
     mode_repli = VC.mode_fond(job.get("video_mode", ""))
-    if not avec_video and mode_repli and os.environ.get("VIDEO_REPLI", "0") == "1":
-        os.environ["VIDEO_CLOUD"] = "1"
-        if VC.fabriquer(ident, g["titre"], g["lead"], (dossier / "image.jpg").read_bytes(), dossier / "repli", mode_repli,
-                        points=[x.strip() for x in points_essentiels(g).split("|") if x.strip()], categorie=cat):
-            clip = dossier / "repli" / "videos" / "articles" / f"{ident}.mp4"
-            avec_video = video_repli = True
-            log(f"vidéo de repli produite (mode {mode_repli}) : Flow n'a pas fourni de clip")
+    if not avec_video and mode_repli and os.environ.get("VIDEO_REPLI", "1") == "1":
+        # Google Flow reste PRIORITAIRE ; s'il n'a pas fourni de clip (quota, Chrome, approbation…), le Studio vidéo (10 formats, palette et voix
+        # radiophonique adaptées à l'article) produit la vidéo. Photo de personnes réelles (mode « fond ») : jamais utilisée comme décor.
+        try:
+            import video_studio as VS
+            fiche = VS.fiche_depuis_texte(ident, g["titre"], cat, g["lead"], g["contenu"], points_essentiels(g),
+                                          "" if mode_repli == "fond" else str(dossier / "image.jpg"))
+            fmt = VS.choisir_format(fiche)
+            clip_repli = VS.produire(fiche, fmt, dossier / "repli" / "videos" / "articles", nom_fichier=f"{ident}.mp4")
+            if clip_repli and Path(clip_repli).exists() and Path(clip_repli).stat().st_size < 20_000_000:
+                clip = Path(clip_repli)
+                avec_video = video_repli = True
+                log(f"vidéo Studio produite (format {fmt}, palette {fiche.palette}) : Flow n'a pas fourni de clip")
+        except Exception as e:  # noqa: BLE001 — repli de l'ancien montage si le Studio échoue
+            log(f"Studio vidéo en échec ({type(e).__name__}: {str(e)[:120]}) : ancien montage")
+        if not avec_video:
+            os.environ["VIDEO_CLOUD"] = "1"
+            if VC.fabriquer(ident, g["titre"], g["lead"], (dossier / "image.jpg").read_bytes(), dossier / "repli", mode_repli,
+                            points=[x.strip() for x in points_essentiels(g).split("|") if x.strip()], categorie=cat):
+                clip = dossier / "repli" / "videos" / "articles" / f"{ident}.mp4"
+                avec_video = video_repli = True
+                log(f"vidéo de repli produite (mode {mode_repli}) : Flow n'a pas fourni de clip")
     # vidéo : clip Flow local (image + texte, ou image animée), ou vidéo YouTube du média qui accompagne l'article (reprise telle quelle)
     video_url = (f"/videos/articles/{ident}.mp4" if avec_video
                  else (job.get("video_url", "") if job.get("video_mode") == "source" else ""))

@@ -119,11 +119,17 @@
     v.pause(); v.removeAttribute('autoplay'); v.removeAttribute('data-dhv'); v.loop = false; v.controls = false; v.preload = 'none';
     if (v.parentNode) v.parentNode.insertBefore(ar, v.nextSibling);
   }
+  // Vignette d'abord, animation 2 secondes plus tard (2026-12-12) : la vidéo montre son affiche (image de l'article), puis démarre en boucle,
+  // muette. Plus d'exception pour les vidéos longues : les vidéos « studio » (22 à 26 s) portent déjà leur titre et sont faites pour tourner.
+  var DELAI_ANIM = 2000;
   function lire(v) {
-    if (v.dataset.dhlong) return;
     if (v.readyState < 1) { v.addEventListener('loadedmetadata', function () { lire(v); }, { once: true }); return; }
-    if (v.duration > 15) { v.dataset.dhlong = '1'; repliVideo(v); return; }
-    v.loop = true; v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {});
+    if (v.dataset.dhprog) return;
+    v.dataset.dhprog = '1';
+    setTimeout(function () {
+      delete v.dataset.dhprog;
+      v.loop = true; v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {});
+    }, DELAI_ANIM);
   }
   function vids(scope) {
     var list = (scope || document).querySelectorAll('video[data-dhv]');

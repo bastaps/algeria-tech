@@ -87,14 +87,62 @@ def fondu(c, a):
     return (c[0], c[1], c[2], int(255 * clamp(a)))
 
 
+
+# ── Palettes : la couleur suit le sujet de l'article ──────────────────────────────────────────────────────────────────────────
+PALETTES = {   # nom : (fond haut, fond bas, accent)
+    "doré":            ((22, 16, 8), (74, 48, 12), (255, 202, 84)),
+    "grenat":          ((30, 6, 16), (104, 14, 42), (255, 168, 150)),
+    "rouge brique":    ((28, 12, 8), (116, 40, 24), (255, 172, 122)),
+    "jaune soleil":    ((20, 20, 8), (70, 64, 10), (255, 232, 72)),
+    "mauve":           ((22, 12, 40), (82, 38, 124), (222, 176, 255)),
+    "bleu nuit":       ((8, 18, 46), (22, 62, 134), (124, 194, 255)),
+    "émeraude":        ((6, 30, 24), (12, 90, 66), (112, 238, 184)),
+    "turquoise":       ((8, 30, 44), (14, 70, 86), (90, 214, 204)),
+    "cuivre":          ((30, 16, 10), (108, 60, 30), (240, 164, 102)),
+    "bordeaux & or":   ((34, 10, 22), (100, 20, 54), (255, 208, 112)),
+    "indigo & corail": ((14, 14, 52), (46, 38, 124), (255, 132, 112)),
+    "sauge":           ((16, 24, 14), (60, 80, 42), (204, 228, 124)),
+    "ardoise & cyan":  ((14, 20, 28), (42, 58, 78), (92, 222, 255)),
+    "prune & rose":    ((36, 10, 44), (112, 30, 98), (255, 154, 214)),
+    "pétrole & ambre": ((6, 26, 32), (12, 68, 78), (255, 188, 66)),
+}
+AFFINITES = (   # (mots du sujet, palettes possibles dans l'ordre de préférence)
+    (r"sant[ée]|h[ôo]pita|m[ée]dic|pharma", ["émeraude", "turquoise", "sauge"]),
+    (r"banque|fintech|paiement|bours|dinar|financ|invest", ["doré", "bordeaux & or", "pétrole & ambre"]),
+    (r"automobile|voiture|maserati|constructeur|luxe|v[ée]hicule", ["bordeaux & or", "grenat", "doré"]),
+    (r"[ée]nergie|p[ée]trole|gaz|sonelgaz|solaire|hydrocarbure", ["pétrole & ambre", "cuivre", "jaune soleil"]),
+    (r"intelligence artificielle|ia|algorithme|robot|chatgpt|openai", ["mauve", "indigo & corail", "prune & rose"]),
+    (r"5g|4g|r[ée]seau|d[ée]bit|fibre|t[ée]l[ée]com|mobilis|djezzy|ooredoo|internet|satellite", ["bleu nuit", "turquoise", "indigo & corail"]),
+    (r"jeu|gaming|jeux vid[ée]o|esport", ["prune & rose", "indigo & corail", "mauve"]),
+    (r"minist|pr[ée]sident|gouvernement|d[ée]cret|loi |apn|institution", ["grenat", "bleu nuit", "émeraude"]),
+    (r"startup|innovation|incubateur|entrepreneur", ["jaune soleil", "indigo & corail", "rouge brique"]),
+    (r"cyber|piratage|s[ée]curit[ée]|donn[ée]es", ["ardoise & cyan", "bleu nuit", "mauve"]),
+    (r"agricultur|environnement|climat|eau", ["sauge", "émeraude", "jaune soleil"]),
+)
+
+
+def choisir_palette(titre, cat="", texte=""):
+    import re as _re
+    import zlib
+    sujet = f"{titre} {cat} {texte[:600]}".lower()
+    for rx, noms in AFFINITES:
+        if _re.search(rx, sujet):
+            return noms[zlib.crc32(titre.encode()) % min(2, len(noms))]    # varie entre les deux premières pour ne pas se répéter
+    return list(PALETTES)[zlib.crc32(titre.encode()) % len(PALETTES)]
+
+
+
 class Fiche:
     """Contenu éditorial d'une vidéo : uniquement des faits de l'article."""
 
     def __init__(self, d):
         self.__dict__.update(d)
-        self.accent = tuple(d.get("accent", (255, 196, 70)))
-        self.c1 = tuple(d.get("c1", (10, 22, 48)))
-        self.c2 = tuple(d.get("c2", (34, 20, 80)))
+        nom = d.get("palette") if d.get("palette") in PALETTES else choisir_palette(d.get("titre", ""), d.get("cat", ""), " ".join(d.get("points", [])))
+        self.palette = nom
+        c1, c2, ac = PALETTES[nom]
+        self.accent = tuple(d.get("accent", ac))
+        self.c1 = tuple(d.get("c1", c1))
+        self.c2 = tuple(d.get("c2", c2))
         self.photo = RACINE / d["photo"] if d.get("photo") else None
 
 
@@ -563,40 +611,87 @@ def f_vertical(fiche, W, H):
 
 CONSTRUCTEURS = {"jt": f_jt, "chiffres": f_chiffres, "liens": f_liens, "explainer": f_explainer, "cinetique": f_cinetique,
                  "comparaison": f_comparaison, "frise": f_frise, "declaration": f_declaration, "cine": f_cine, "vertical": f_vertical}
-VOCAUX = {"jt", "explainer", "declaration"}   # formats avec voix off
+VOCAUX = set(FORMATS)   # tous les formats ont une voix off radiophonique (2026-12-12)
+
+# ── Voix : profils radiophoniques ─────────────────────────────────────────────────────────────────────────────────────────────
+# (voix edge-tts, hauteur, débit). Le traitement « radio » (voir TRAITEMENT_RADIO) donne le grain studio : chaleur dans les graves,
+# présence dans les médiums, compression, léger écho de cabine, puis la musique baisse automatiquement quand la voix parle.
+VOIX_PROFILS = {
+    "radio grave":      ("fr-FR-HenriNeural", "-6Hz", "-4%"),
+    "radio chaude":     ("fr-FR-DeniseNeural", "-3Hz", "-3%"),
+    "journal":          ("fr-FR-RemyMultilingualNeural", "-2Hz", "+0%"),
+    "velours":          ("fr-FR-VivienneMultilingualNeural", "-3Hz", "-4%"),
+    "dynamique":        ("fr-FR-EloiseNeural", "+0Hz", "+4%"),
+    "voix posée":       ("fr-FR-YvesNeural", "-4Hz", "-2%"),
+    "claire":           ("fr-FR-YvetteNeural", "-1Hz", "+0%"),
+    "belge":            ("fr-BE-GerardNeural", "-3Hz", "-2%"),
+    "suisse":           ("fr-CH-FabriceNeural", "-3Hz", "-2%"),
+    "québécois":        ("fr-CA-AntoineNeural", "-4Hz", "-2%"),
+}
+TRAITEMENT_RADIO = ("highpass=f=75,equalizer=f=130:t=q:w=1:g=3.5,equalizer=f=3000:t=q:w=1.2:g=2.5,"
+                    "acompressor=threshold=0.1:ratio=3.2:attack=5:release=90:makeup=2.0,aecho=0.8:0.3:30:0.15,alimiter=limit=0.95")
+VOIX_PAR_PALETTE = {   # voix qui va bien avec l'ambiance de couleur (sinon alternance par titre)
+    "doré": "radio grave", "grenat": "voix posée", "rouge brique": "radio grave", "jaune soleil": "dynamique", "mauve": "velours",
+    "bleu nuit": "journal", "émeraude": "radio chaude", "turquoise": "claire", "cuivre": "radio chaude", "bordeaux & or": "radio grave",
+    "indigo & corail": "dynamique", "sauge": "voix posée", "ardoise & cyan": "journal", "prune & rose": "velours", "pétrole & ambre": "voix posée",
+}
 
 
-# ── Audio + encodage ──────────────────────────────────────────────────────────────────────────────────────────────────────────
-def voix_off(texte, mp3):
+def choisir_voix(fiche):
+    nom = getattr(fiche, "voix_profil", "") or VOIX_PAR_PALETTE.get(fiche.palette, "radio chaude")
+    return nom if nom in VOIX_PROFILS else "radio chaude"
+
+
+def voix_off(texte, mp3, profil="radio chaude"):
     import edge_tts
+    voix, hauteur, debit = VOIX_PROFILS.get(profil, VOIX_PROFILS["radio chaude"])
 
     async def go():
-        await edge_tts.Communicate(texte, VOIX, rate="+2%").save(str(mp3))
+        await edge_tts.Communicate(texte, voix, rate=debit, pitch=hauteur).save(str(mp3))
     asyncio.run(asyncio.wait_for(go(), 60))
     return mp3
+
+
+def duree_audio(f):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return 0.0
 
 
 def mixer(duree, sortie_aac, voix=None):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(ASSETS / "tapis_info.mp3"),
            "-i", str(ASSETS / "jingle_intro.mp3"), "-i", str(ASSETS / "jingle_outro.mp3")]
+    ms = int(max(0, duree - 3.2) * 1000)
+    fc = f"[1:a]volume=0.7[a1];[2:a]adelay={ms}|{ms},volume=0.7[a2];"
     if voix:
         cmd += ["-i", str(voix)]
-    ms = int(max(0, duree - 3.2) * 1000)
-    fc = (f"[0:a]volume={0.16 if voix else 0.30},afade=t=in:d=1,afade=t=out:st={duree - 1.6:.2f}:d=1.6[a0];"
-          f"[1:a]volume=0.7[a1];[2:a]adelay={ms}|{ms},volume=0.7[a2];")
-    if voix:
-        fc += "[3:a]adelay=1400|1400,volume=1.5[a3];[a0][a1][a2][a3]amix=inputs=4:normalize=0[a]"
+        d = duree_audio(voix)
+        place = duree - 1.4 - 3.4                       # la voix démarre à 1,4 s et doit finir avant le jingle de fin
+        tempo = f"atempo={min(1.2, d / place):.3f}," if d > place > 0 else ""
+        fc += (f"[3:a]{tempo}{TRAITEMENT_RADIO},adelay=1400|1400,asplit=2[vo][vsc];"
+               f"[0:a]volume=0.34,afade=t=in:d=1,afade=t=out:st={duree - 1.6:.2f}:d=1.6[m0];"
+               "[m0][vsc]sidechaincompress=threshold=0.03:ratio=9:attack=15:release=350[md];"
+               "[md][a1][a2][vo]amix=inputs=4:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]")
     else:
-        fc += "[a0][a1][a2]amix=inputs=3:normalize=0[a]"
+        fc += (f"[0:a]volume=0.30,afade=t=in:d=1,afade=t=out:st={duree - 1.6:.2f}:d=1.6[a0];"
+               "[a0][a1][a2]amix=inputs=3:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]")
     subprocess.run(cmd + ["-filter_complex", fc, "-map", "[a]", "-t", f"{duree:.2f}", "-c:a", "aac", "-b:a", "160k", str(sortie_aac)], check=True)
 
 
-def produire(fiche, fmt, dossier, apercu=False):
+def texte_voix(fiche, fmt):
+    """Narration du format : texte propre au format (fiche.voix[fmt]) sinon narration générale de la fiche."""
+    v = getattr(fiche, "voix", {}) or {}
+    return v.get(fmt) or getattr(fiche, "narration", "") or ""
+
+
+def produire(fiche, fmt, dossier, apercu=False, nom_fichier=None):
     W, H = (1080, 1920) if fmt == "vertical" else (1280, 720)
     duree, rendre = CONSTRUCTEURS[fmt](fiche, W, H)
     dossier = Path(dossier)
     dossier.mkdir(parents=True, exist_ok=True)
-    cible = dossier / f"{fiche.id}_{FORMATS.index(fmt) + 1:02d}_{fmt}.mp4"
+    cible = dossier / (nom_fichier or f"{fiche.id}_{FORMATS.index(fmt) + 1:02d}_{fmt}.mp4")
     if apercu:
         for k, t in enumerate((duree * .2, duree * .55, duree * .85)):
             rendre(t).convert("RGB").save(dossier / f"apercu_{fiche.id}_{fmt}_{k}.png")
@@ -604,9 +699,9 @@ def produire(fiche, fmt, dossier, apercu=False):
     with tempfile.TemporaryDirectory() as tmp:
         aac = Path(tmp) / "a.m4a"
         voix = None
-        if fmt in VOCAUX and getattr(fiche, "voix", {}).get(fmt):
+        if fmt in VOCAUX and texte_voix(fiche, fmt):
             try:
-                voix = voix_off(fiche.voix[fmt], Path(tmp) / "v.mp3")
+                voix = voix_off(texte_voix(fiche, fmt), Path(tmp) / "v.mp3", choisir_voix(fiche))
             except Exception as e:  # noqa: BLE001
                 print(f"  voix off indisponible ({type(e).__name__}) : musique seule")
         mixer(duree, aac, voix)
@@ -620,12 +715,191 @@ def produire(fiche, fmt, dossier, apercu=False):
         err = ff.stderr.read().decode("utf-8", "replace")
         if ff.wait():
             raise RuntimeError("ffmpeg : " + err[-300:])
-    print(f"  ✓ {cible.name} — {cible.stat().st_size / 1e6:.1f} Mo, {duree:.0f} s")
+    print(f"  ✓ {cible.name} — {cible.stat().st_size / 1e6:.1f} Mo, {duree:.0f} s, palette « {fiche.palette} », voix « {choisir_voix(fiche)} »")
+    return cible
+
+
+# ── Fiche automatique : l'article → faits structurés → format adapté ─────────────────────────────────────────────────────────────
+PROMPT_FICHE = """Tu prépares la mise en scène d'une courte vidéo d'actualité à partir de l'article ci-dessous.
+RÈGLE ABSOLUE : tu n'utilises QUE des faits, chiffres, dates et noms PRÉSENTS dans l'article. Rien d'inventé, rien d'extérieur.
+Réponds en JSON pur avec ces clés (mets null quand l'article ne fournit pas la matière) :
+{{
+ "titre_court": "titre de 70 caractères max",
+ "kicker": "rubrique courte, ex : Santé · Stockage",
+ "points": ["4 phrases courtes (60 caractères max) tirées de l'article"],
+ "chiffres": [{{"valeur": nombre, "prefixe": "", "suffixe": "%", "label": "ce que mesure ce chiffre (60 car. max)", "decimales": 0}}],
+ "liens": {{"titre": "Qui fait quoi", "centre": "acteur central (1-2 mots)", "satellites": [["acteur", "rôle (30 car.)"]]}},
+ "etapes": [["étape (28 car.)", "explication (70 car.)"]],
+ "comparaison": {{"titre": "...", "a": ["intitulé", ["3 ou 4 lignes"]], "b": ["intitulé", ["3 ou 4 lignes"]]}},
+ "frise": [["date ou année", "événement (45 car.)"]],
+ "declaration": ["phrase TEXTUELLE de l'article, 60 à 160 caractères, complète", "qui la dit, ou ce qu'elle décrit"],
+ "vertical": ["le chiffre ou fait le plus fort (12 car. max)", "explication en une phrase"],
+ "narration": "texte lu à voix haute, 45 à 55 mots, ton radio sobre, chiffres écrits en toutes lettres, uniquement des faits de l'article",
+ "format_conseille": "jt|chiffres|liens|explainer|cinetique|comparaison|frise|declaration|cine|vertical"
+}}
+Contraintes : chiffres = 3 ou 4 entrées si l'article en contient, sinon null ; liens = 3 ou 4 satellites seulement s'il y a plusieurs acteurs
+distincts avec un rôle ; frise = 3 à 5 dates réelles ; etapes = 4 étapes seulement si l'article décrit un fonctionnement ou un plan.
+
+TITRE : {titre}
+ARTICLE :
+{corps}
+"""
+
+
+def _norm(s):
+    return " ".join(str(s).lower().replace(" ", " ").replace(" ", " ").replace(",", ".").split())
+
+
+def _present(valeur, texte_norm):
+    """Le nombre (ou son écriture avec espaces / virgule) figure-t-il dans l'article ?"""
+    if valeur is None:
+        return False
+    v = float(valeur)
+    cand = {f"{v:.0f}", f"{v:g}", f"{v:,.0f}".replace(",", " "), f"{v:.1f}", f"{v:.2f}"}
+    plat = texte_norm.replace(" ", "")
+    return any(c.replace(" ", "") in plat for c in cand)
+
+
+def _valider(f, texte):
+    tn = _norm(texte)
+    out = {}
+    out["points"] = [str(p)[:90] for p in (f.get("points") or []) if p][:4]
+    ch = []
+    for c in (f.get("chiffres") or []):
+        try:
+            if _present(c.get("valeur"), tn):
+                ch.append([float(c["valeur"]), str(c.get("prefixe") or ""), str(c.get("suffixe") or ""), str(c.get("label") or "")[:70], int(c.get("decimales") or 0)])
+        except (TypeError, ValueError, AttributeError):
+            continue
+    out["chiffres"] = ch[:4] if len(ch) >= 3 else None
+    lk = f.get("liens") or {}
+    sats = [[str(a)[:22], str(b)[:40]] for a, b in (lk.get("satellites") or []) if a][:4] if isinstance(lk, dict) else []
+    out["liens"] = {"titre": str(lk.get("titre") or "Qui fait quoi")[:40], "centre": str(lk.get("centre") or "")[:18], "satellites": sats} if len(sats) >= 3 and lk.get("centre") else None
+    et = [[str(a)[:34], str(b)[:90]] for a, b in (f.get("etapes") or []) if a][:4]
+    out["etapes"] = et if len(et) == 4 else None
+    cp = f.get("comparaison")
+    try:
+        out["comparaison"] = {"titre": str(cp["titre"])[:50], "a": [str(cp["a"][0])[:20], [str(x)[:48] for x in cp["a"][1]][:4]], "b": [str(cp["b"][0])[:20], [str(x)[:48] for x in cp["b"][1]][:4]]} if cp else None
+    except (KeyError, TypeError, IndexError):
+        out["comparaison"] = None
+    fr = [[str(a)[:16], str(b)[:55]] for a, b in (f.get("frise") or []) if a and _norm(a).replace(".", "") and _norm(a) in tn][:5]
+    out["frise"] = fr if len(fr) >= 3 else None
+    dc = f.get("declaration")
+    if dc and len(dc) == 2 and 60 <= len(str(dc[0])) <= 170:   # une citation n'est jamais tronquée
+        mots = [m for m in _norm(dc[0]).split() if len(m) > 3]
+        out["declaration"] = [str(dc[0])[:170], str(dc[1])[:70]] if mots and sum(m in tn for m in mots) / len(mots) >= .75 else None
+    else:
+        out["declaration"] = None
+    vt = f.get("vertical")
+    out["vertical"] = [str(vt[0])[:14], str(vt[1])[:140]] if vt and len(vt) == 2 else None
+    out["narration"] = " ".join(str(f.get("narration") or "").split())
+    out["titre_court"] = str(f.get("titre_court") or "")[:80]
+    out["kicker"] = str(f.get("kicker") or "")[:40]
+    out["format_conseille"] = f.get("format_conseille")
+    return out
+
+
+def _repli_tableau(corps):
+    """Chiffres et dates tirés d'un tableau Markdown de l'article quand l'IA n'est pas joignable."""
+    import re as _re
+    lignes = [l for l in corps.splitlines() if l.startswith("|") and not _re.match(r"^\|[\s\-|]+\|$", l)][1:]
+    chiffres, frise = [], []
+    for l in lignes:
+        c = [x.strip() for x in l.strip("|").split("|")]
+        if len(c) < 2:
+            continue
+        m = _re.search(r"(\d[\d  ]*(?:[.,]\d+)?)\s*(%|points?|Mbit/s|Mo/s|millions?|milliards?|Go)?", c[1])
+        if m:
+            try:
+                chiffres.append([float(m.group(1).replace(" ", "").replace(" ", "").replace(",", ".")), "", (" " + m.group(2)) if m.group(2) and m.group(2) != "%" else (m.group(2) or ""), c[0][:70], 0])
+            except ValueError:
+                pass
+        an = _re.fullmatch(r"(19|20)\d\d", c[1].strip()) or _re.search(r"\b(20\d\d)\b", c[0])
+        if an:
+            frise.append([an.group(0), c[0][:55] if _re.fullmatch(r"(19|20)\d\d", c[1].strip()) else c[1][:55]])
+    return chiffres[:4], frise[:5]
+
+
+def fiche_depuis_texte(ident, titre, cat, lead, corps, aretenir, photo_rel):
+    """Construit la Fiche d'un article. IA (chaîne du dépôt) pour structurer ; validation stricte contre le texte ; repli sans IA."""
+    import re as _re
+    texte = f"{titre}\n{lead}\n{corps}"
+    f = None
+    try:
+        sys.path.insert(0, str(RACINE / "scripts" / "express"))
+        from filtre_editorial import appeler_gemini  # noqa: E402
+        brut = appeler_gemini(PROMPT_FICHE.format(titre=titre, corps=texte[:6500]), temperature=0.2)
+        if isinstance(brut, dict):
+            f = _valider(brut, texte)
+    except Exception as e:  # noqa: BLE001
+        print(f"  IA indisponible pour la fiche ({type(e).__name__}) : repli sans IA")
+    if f is None:
+        ch, fr = _repli_tableau(corps)
+        pts = [p.strip() for p in str(aretenir).split("|") if p.strip()][:4]
+        f = {"points": pts, "chiffres": ch if len(ch) >= 3 else None, "frise": fr if len(fr) >= 3 else None, "liens": None, "etapes": None,
+             "comparaison": None, "declaration": None, "vertical": None, "narration": "", "titre_court": titre[:80], "kicker": cat, "format_conseille": None}
+    if not f["points"]:
+        f["points"] = [p.strip() for p in str(aretenir).split("|") if p.strip()][:4] or [lead[:90]]
+    if not f["narration"]:
+        f["narration"] = " ".join([lead] + f["points"])[:380]
+    d = dict(id=ident, titre=f["titre_court"] or titre, kicker=f["kicker"] or cat, cat=cat, photo=photo_rel, points=f["points"],
+             chiffres=f["chiffres"], liens=f["liens"], etapes=f["etapes"], explainer_titre="Comment ça marche", comparaison=f["comparaison"],
+             frise=f["frise"], frise_titre="Les dates clés", declaration=f["declaration"], vertical=f["vertical"], narration=f["narration"],
+             cinetique=f["points"] + ([f["declaration"][0]] if False else []), format_conseille=f["format_conseille"])
+    return Fiche({k: v for k, v in d.items() if v is not None})
+
+
+def choisir_format(fiche):
+    """Format adapté au contenu : le conseil de l'IA s'il est réalisable, sinon règles sur la matière disponible. Rotation pour varier."""
+    import zlib
+    dispo = {"chiffres": bool(getattr(fiche, "chiffres", None)), "frise": bool(getattr(fiche, "frise", None)),
+             "liens": bool(getattr(fiche, "liens", None)), "explainer": bool(getattr(fiche, "etapes", None)),
+             "comparaison": bool(getattr(fiche, "comparaison", None)), "declaration": bool(getattr(fiche, "declaration", None)),
+             "vertical": bool(getattr(fiche, "vertical", None)), "cine": bool(fiche.photo and fiche.photo.exists()),
+             "jt": bool(fiche.photo and fiche.photo.exists()), "cinetique": len(getattr(fiche, "points", [])) >= 3}
+    conseil = getattr(fiche, "format_conseille", None)
+    if conseil in dispo and dispo[conseil]:
+        return conseil
+    for fmt in ("chiffres", "frise", "comparaison", "liens", "explainer", "declaration"):
+        if dispo[fmt]:
+            return fmt
+    base = [f for f in ("cine", "jt", "cinetique") if dispo[f]] or ["cinetique"]
+    return base[zlib.crc32(fiche.id.encode()) % len(base)]
+
+
+def appliquer_a_article(ident, fmt=None, racine=None, forcer=False):
+    """Produit la vidéo studio d'un article publié (videos/articles/<id>.mp4) et renseigne `video:` + `mediaPriority: video`.
+    Repli quand Google Flow n'a plus de quota : Flow reste prioritaire (c'est le circuit qui décide d'appeler cette fonction)."""
+    import re as _re
+    racine = Path(racine or RACINE)
+    md_path = racine / "articles" / f"{ident}.md"
+    md = md_path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    m = _re.match(r"---\n([\s\S]*?)\n---\n?([\s\S]*)$", md)
+    entete, corps = m.group(1), m.group(2)
+
+    def champ(k):
+        r = _re.search(rf"^{k}:[ \t]*(.*)$", entete, _re.M)
+        return r.group(1).strip().strip('"') if r else ""
+    if champ("video") and not forcer:
+        print(f"  {ident} a déjà une vidéo : rien à faire")
+        return None
+    photo = champ("image")
+    fiche = fiche_depuis_texte(ident, champ("titre"), champ("categorie"), champ("extrait"), corps, champ("aretenir"), photo.lstrip("/") if photo else "")
+    fmt = fmt or choisir_format(fiche)
+    print(f"  format choisi : {fmt} (palette {fiche.palette}, voix {choisir_voix(fiche)})")
+    cible = produire(fiche, fmt, racine / "videos" / "articles", nom_fichier=f"{ident}.mp4")
+    web = f"/videos/articles/{ident}.mp4"
+    entete = _re.sub(r"^video:.*$", lambda _m: f'video: "{web}"', entete, count=1, flags=_re.M)
+    entete = _re.sub(r"^mediaPriority:.*$", "mediaPriority: video", entete, count=1, flags=_re.M)
+    md_path.write_text(f"---\n{entete}\n---\n\n{corps.lstrip()}", encoding="utf-8", newline="\n")
     return cible
 
 
 if __name__ == "__main__":
     a = sys.argv
+    if a[1] == "--article":                      # python video_studio.py --article <id> [format] [--forcer]
+        appliquer_a_article(a[2], a[3] if len(a) > 3 and not a[3].startswith("--") else None, forcer="--forcer" in a)
+        sys.exit(0)
     fiche = Fiche(json.loads(Path(a[1]).read_text(encoding="utf-8")))
     liste = FORMATS if a[2] == "tous" else a[2].split(",")
     for fmt in liste:
