@@ -262,6 +262,15 @@ function nowParts() {
            heure: `${pad(d.getHours())}:${pad(d.getMinutes())}` };
 }
 
+// PNG de moins de 400×200 px = logo de signature, pas une illustration
+function estPetitLogo(att) {
+  try {
+    const b = att.content;
+    if (!b || b.length < 24 || b.readUInt32BE(0) !== 0x89504e47) return false;
+    return b.readUInt32BE(16) <= 400 && b.readUInt32BE(20) <= 200;
+  } catch { return false; }
+}
+
 // ── Traitement d'un mail ────────────────────────────────────────────────────
 // force = true : ignore les dédups (utilisé par --test)
 async function processMail(parsed, state, force = false) {
@@ -339,6 +348,17 @@ async function processMail(parsed, state, force = false) {
       if (i === 0) existingImage = url.replace(/^\//, '');
       else extraMd.push(`\n\n![${subject}](${url})`);
     } catch (e) { log(`  upload image ${i + 1} KO:`, e.message); }
+  }
+
+  // Ooredoo : le seul « image » du mail est souvent le petit logo de signature (181×59 px), flou une fois agrandi. On le remplace par une
+  // vignette nette choisie selon le contenu (scripts/brouillons/vignette_ooredoo.py : B services/réseau, D terminaux, E hors télécoms).
+  if (/ooredoo/i.test(domain) && existingImage && images[0] && estPetitLogo(images[0])) {
+    try {
+      const { execFileSync } = require('child_process');
+      const rel = execFileSync('python', [path.join(__dirname, '..', 'scripts', 'brouillons', 'vignette_ooredoo.py'), 'choisir', subject, sourceText.slice(0, 900)],
+        { env: { ...process.env, PYTHONUTF8: '1' }, encoding: 'utf8', windowsHide: true, timeout: 60000 }).trim();
+      if (/^images\/ooredoo-[bde]\.jpg$/.test(rel)) { log(`  vignette Ooredoo : ${rel} (logo de signature remplacé)`); existingImage = rel; }
+    } catch (e) { log('  vignette Ooredoo KO :', String(e.message).slice(0, 120)); }
   }
 
   if (!CFG.autoPublish) {
