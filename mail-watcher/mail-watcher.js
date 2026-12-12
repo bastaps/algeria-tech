@@ -47,6 +47,42 @@ const CFG = {
   sinceHours:  parseInt(process.env.MAIL_SINCE_HOURS || '72', 10), // ne lire que les mails récents
 };
 
+// ── Expéditeurs ajoutés le 2026-12-12 : fournisseurs (Huawei, Ericsson), salons (MWC et GSMA, CES), forum (World Economic Forum) ─────────
+// Les opérateurs (Mobilis, Ooredoo, Djezzy) gardent leur circuit complet (communiqué officiel + article). Les autres expéditeurs :
+//  - jamais d'article tiré d'une invitation, d'une promotion ou d'une publicité (billets, inscriptions, webinaires, « (AD) ») ;
+//  - sujet TIC / télécoms / IA / numérique obligatoire (le WEF n'est repris que s'il parle de ces sujets) ;
+//  - plafond quotidien (MAIL_MAX_AUTRES_JOUR, 5 par défaut) pour rester dans les quotas GRATUITS de la chaîne IA (Gemini, Groq, OpenRouter, Mistral) ;
+//    au-delà, le mail reste non lu et sera repris le lendemain.
+const PROFILS = [
+  { rx: /(^|\.)huawei\.com$/, nom: 'Huawei', categorie: 'Entreprises' },
+  { rx: /(^|\.)ericsson\.com$/, nom: 'Ericsson', categorie: 'Entreprises' },
+  { rx: /(^|\.)(gsma\.com|4yfn\.com|mwc[a-z]*\.com)$/, nom: 'MWC / GSMA', categorie: 'Innovation' },
+  { rx: /(^|\.)(cta-tech\.org|cta\.tech|ces\.tech)$/, nom: 'CES', categorie: 'Innovation' },
+  { rx: /(^|\.)weforum\.org$/, nom: 'World Economic Forum', categorie: 'Monde' },
+];
+const DOMAINES_AJOUTES = ['huawei.com', 'ericsson.com', 'gsma.com', '4yfn.com', 'mwcbarcelona.com', 'mwclasvegas.com', 'mwcshanghai.com', 'mwckigali.com',
+  'cta-tech.org', 'cta.tech', 'ces.tech', 'weforum.org'];
+for (const d of DOMAINES_AJOUTES) if (!CFG.domains.includes(d)) CFG.domains.push(d);
+function profilExpediteur(domain) { for (const p of PROFILS) if (p.rx.test(domain || '')) return p; return null; }
+const MAX_AUTRES_JOUR = parseInt(process.env.MAIL_MAX_AUTRES_JOUR || '5', 10);
+const PROMO_RX = /(register|registration|tickets?\b|\bpass(es)?\b|early[- ]?bird|discount|% off|save the date|you are invited|invitation|join us|webinar|rsvp|last chance|don'?t miss|book your|exhibit|sponsorship|inscri|billet|réduction|offre limitée|dernière chance|newsletter|rejoignez)/i;
+const NEWS_RX = /(press release|communiqu|announce|unveil|launch|report\b|study|survey|rapport|étude|annonce|dévoile|lance\b|publie|record|award|prize|trophée|results?\b|résultats|renforce|présente|introduit|signe|partenariat|accord|collabor|nomm|inaugur|déploie|étend|obtient|remporte|distingu|advances|expands|introduces|partners|selects|signs|deploys|achieves|wins|new \w+)/i;
+function horsSujetTIC(titre, texte, strict) {
+  try {
+    const { execFileSync } = require('child_process');
+    const out = execFileSync('python', [path.join(__dirname, '..', 'scripts', 'brouillons', 'sujet_tic.py'), titre, String(texte).slice(0, 4000), ...(strict ? ['strict'] : [])],
+      { env: { ...process.env, PYTHONUTF8: '1' }, encoding: 'utf8', windowsHide: true, timeout: 60000 }).trim();
+    return out.startsWith('hors') ? out : '';
+  } catch { return ''; }   // vérification indisponible : on ne bloque pas
+}
+function nettoyerSource(t) {
+  return String(t || '')
+    .replace(/https?:\/\/\S+/g, ' ').replace(/&#?\w+;/g, ' ').replace(/[​-‏⁠͏­﻿]/g, '')
+    .replace(/^[ \t\-_=*•·|]+$/gm, ' ').replace(/(view|open) (this )?(email )?(in|on) (your )?(browser|web version)[^\n]*/gi, ' ')
+    .replace(/web version:?/gi, ' ').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n\n').trim();
+}
+const jourCle = () => new Date().toISOString().slice(0, 10);
+
 // Modes d'exécution (ligne de commande)
 const TEST_MODE = process.argv.includes('--test'); // 1 mail, même lu, publié
 const DRY_RUN   = process.argv.includes('--dry');  // ne publie pas
@@ -66,8 +102,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 function loadState() {
   try {
     const s = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
-    return { processed: s.processed || {}, subjects: s.subjects || {}, bodies: s.bodies || {} };
-  } catch { return { processed: {}, subjects: {}, bodies: {} }; }
+    return { processed: s.processed || {}, subjects: s.subjects || {}, bodies: s.bodies || {}, quota: s.quota || {} };
+  } catch { return { processed: {}, subjects: {}, bodies: {}, quota: {} }; }
 }
 function saveState(state) {
   const prune = (obj, max) => {
@@ -315,7 +351,8 @@ async function processMail(parsed, state, force = false) {
   if (doc) log(`  document trouvé : ${doc.filename} (${doc.text.length} car.)`);
 
   // Texte source : document Word/PDF si présent, sinon corps du mail
-  const sourceText = doc ? doc.text : bodyText;
+  let sourceText = doc ? doc.text : bodyText;
+  if (profilExpediteur(domain)) sourceText = nettoyerSource(sourceText);   // newsletters / mailings : liens de suivi, entités HTML, « view in browser »
   const categorie = cleanCategorie(CFG.categorie);
 
   // Garde-fous éditoriaux (2026-12-11) : jamais d'article tiré d'une publicité ni d'un mail vide.
@@ -331,6 +368,27 @@ async function processMail(parsed, state, force = false) {
 (${motsSource} mots : à traiter à la main)`);
     state.processed[messageId] = new Date().toISOString();
     return { skipped: 'source trop pauvre' };
+  }
+
+  const prof = profilExpediteur(domain);
+  if (prof && !force) {
+    if (!(NEWS_RX.test(subject) || doc) || (PROMO_RX.test(subject) && !NEWS_RX.test(subject) && !doc)) {   // un document joint (communiqué Word / PDF) vaut signal d'actualité
+   // un communiqué / rapport / annonce est exigé : pas d'article tiré d'une newsletter, d'un agenda ou d'une invitation
+      log(`  ✗ ignoré : ni communiqué ni annonce (invitation / newsletter / promotion) ${prof.nom} (« ${subject.slice(0, 60)} »)`);
+      state.processed[messageId] = new Date().toISOString();
+      return { skipped: `invitation ou promotion (${prof.nom})` };
+    }
+    const hs = horsSujetTIC(subject, sourceText, prof.nom === 'World Economic Forum');
+    if (hs) {
+      log(`  ✗ ignoré : ${hs}`);
+      state.processed[messageId] = new Date().toISOString();
+      return { skipped: `hors sujet (${prof.nom})` };
+    }
+    if (!state.quota || state.quota.jour !== jourCle()) state.quota = { jour: jourCle(), autres: 0 };
+    if (state.quota.autres >= MAX_AUTRES_JOUR) {
+      log(`  ⏸ plafond quotidien atteint (${MAX_AUTRES_JOUR} articles hors opérateurs) : « ${subject.slice(0, 60)} » repris demain`);
+      return { skipped: 'plafond quotidien (repris demain)' };   // volontairement NON marqué traité
+    }
   }
 
   if (DRY_RUN) {
@@ -372,9 +430,9 @@ async function processMail(parsed, state, force = false) {
   const { date, heure } = nowParts();
   let published = 0;
 
-  // ── 1) Communiqué officiel (texte brut du document) → catégorie Télécoms, type communique_officiel
+  // ── 1) Communiqué officiel (texte brut du document) → catégorie Télécoms, type communique_officiel (opérateurs seulement)
   const commContenu = sourceText + (extraMd.length ? `\n${extraMd.join('')}` : '');
-  try {
+  if (!prof) try {
     const commId = String(Date.now() - 1);
     await createArticle({
       id: commId, titre: subject, extrait: sourceText.slice(0, 200), contenu: commContenu,
@@ -397,14 +455,17 @@ async function processMail(parsed, state, force = false) {
     if (extraMd.length) artContenu += `\n${extraMd.join('')}`;
     const artTags = Array.isArray(g.tags) ? g.tags.join(', ') : (g.tags || '');
     const artId = String(Date.now());
+    const catOk = ALLOWED_CATS.find(a => a.toLowerCase() === String(g.categorie || '').split('|')[0].trim().toLowerCase());
+    const catFinale = prof ? (catOk || prof.categorie) : categorie;
     const created = await createArticle({
       id: artId, titre: artTitre, extrait: artExtrait, contenu: artContenu,
-      categorie, tags: artTags, date, heure,
+      categorie: catFinale, tags: artTags, date, heure,
       source: fromAddr, existingImage,
       video: '', type: '', position: FORCE_UNE ? '1' : '',
     });
     queueVideo(artTitre, artId);
     finition(artId);
+    if (prof) { state.quota = state.quota && state.quota.jour === jourCle() ? state.quota : { jour: jourCle(), autres: 0 }; state.quota.autres++; }
     log(`  ✓ article APS publié à la Une : « ${artTitre} »`);
     published++;
   } catch (e) { log(`  ✗ article APS KO:`, e.message); }
