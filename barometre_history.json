@@ -309,16 +309,16 @@
     {
       "period": "2026-12",
       "period_label": "Décembre 2026",
-      "generated": "2026-12-10T23:44:41.782Z",
+      "generated": "2026-12-12T00:08:38.481Z",
       "articles_total": 462,
       "topics": [
         {
           "key": "Intelligence Artificielle",
-          "count": 109
+          "count": 110
         },
         {
           "key": "Operateurs & Telecom",
-          "count": 35
+          "count": 41
         },
         {
           "key": "Cybersecurite",
@@ -326,11 +326,11 @@
         },
         {
           "key": "5G & Reseaux Mobiles",
-          "count": 30
+          "count": 31
         },
         {
           "key": "Startups & Innovation",
-          "count": 27
+          "count": 28
         },
         {
           "key": "Cloud & Data Center",
@@ -338,23 +338,23 @@
         },
         {
           "key": "E-commerce & Paiement",
-          "count": 12
+          "count": 14
         },
         {
           "key": "Formation & Emploi TIC",
-          "count": 10
+          "count": 12
+        },
+        {
+          "key": "Fibre Optique",
+          "count": 6
         },
         {
           "key": "Satellite & Spatial",
-          "count": 5
-        },
-        {
-          "key": "Regulation & Politique",
-          "count": 5
+          "count": 4
         }
       ],
-      "sentiment_pos_pct": 25,
-      "sentiment_neg_pct": 8,
+      "sentiment_pos_pct": 28,
+      "sentiment_neg_pct": 7,
       "top_topic": "Intelligence Artificielle"
     }
   ]
