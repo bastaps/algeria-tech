@@ -1,102 +1,102 @@
 {
- "creneau": "matin",
+ "creneau": "soir",
  "date": "2026-12-12",
- "genere": "2026-12-12T00:18:50",
+ "genere": "2026-12-12T22:59:51",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "matin",
-   "genere": "2026-12-12T00:19:43",
+   "creneau": "soir",
+   "genere": "2026-12-12T23:00:27",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.6,
-    "texte": "Bonjour et bienvenue sur Algeria Tech ! Voici les dix informations à ne pas manquer ce matin."
+    "duree": 6.5,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations pour éclairer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.0,
-    "texte": "C'est tout pour ce matin sur Algeria Tech. Restez connectés pour plus d'actualités."
+    "duree": 4.6,
+    "texte": "Merci de votre écoute, excellente soirée à tous sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Stellantis prépare une extension",
-     "texte": "Le groupe Stellantis, déjà présent avec Fiat en Algérie, étudie une deuxième extension de son usine. Le responsable des opérations a rencontré le Premier ministre pour discuter des futures ambitions d'investissement à long terme dans le pays.",
+     "titre": "Brad Bird et l'animation",
+     "texte": "Le réalisateur Brad Bird, célèbre pour des films d'animation à succès, a fait une confession surprenante : il n'a jamais vu l'anime Akira. Il partage aussi ses réflexions sur l'intelligence artificielle et ses conseils pour les jeunes animateurs.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.8,
+     "duree": 14.0,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Fiat Algérie vise l'exportation",
-     "texte": "Trois ans après son installation, l'usine Fiat de Stellantis à Tafraoui prépare son passage à l'exportation. Après avoir produit plus de 140 000 véhicules, le groupe souhaite approfondir son intégration locale.",
+     "titre": "Gadgets tech insolites",
+     "texte": "Découvrez une sélection de dix petits gadgets technologiques amusants et méconnus. Des contrôleurs ultra-portables aux mini-consoles, ces objets pourraient être des cadeaux parfaits ou égayer votre espace de travail.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.5,
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Trafic de mercure blanc",
+     "texte": "À Ksar El Boukhari, la police a démantelé un réseau criminel spécialisé dans le trafic de substances illicites. L'exploitation minière clandestine faisait également partie des activités illégales de ce groupe.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 12.1,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "La fripe séduit l'Algérie",
+     "texte": "Autrefois un simple choix économique, la fripe connaît une transformation radicale en Algérie. Portée par la jeunesse, elle devient une tendance mode recherchant authenticité et bonnes affaires.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "ChatGPT Plus face à Pro",
+     "texte": "Comprenez les différences entre les abonnements ChatGPT Plus et Pro. L'IA continue d'évoluer rapidement, ajoutant des fonctionnalités comme la génération d'images, rendant ces versions premium plus attrayantes.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Paiement électronique obligatoire",
+     "texte": "En Algérie, les commerçants sont encouragés par les ministères des Finances et du Commerce à adopter rapidement la carte bancaire et les terminaux de paiement électronique.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 8.8,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "Enfant disparu à Ain Defla",
+     "texte": "Une vaste opération de recherche est en cours à Ain Defla pour retrouver un enfant de deux ans disparu depuis deux jours. Tous les corps de sécurité et des citoyens sont mobilisés.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.0,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Algérie, top 3 main-d'œuvre arabe",
-     "texte": "Selon Global Firepower, l'Algérie se classe troisième parmi les pays arabes pour sa main-d'œuvre disponible en 2026. C'est une reconnaissance de son potentiel humain pour le marché.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.1,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Nouveautés sur My Idoom",
-     "texte": "Algérie Télécom enrichit son application mobile My Idoom. De nouveaux services et avantages sont désormais disponibles pour les clients, facilitant l'accès à de nombreuses fonctionnalités sans création de compte.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "NTIC.dz"
-    },
-    {
-     "titre": "L'Afrique connectée à l'honneur",
-     "texte": "Un discours a rappelé la responsabilité de l'Afrique dans l'intégration continentale. Les infrastructures clés comme la route et la dorsale transsaharienne, ainsi que les gazoducs, ont été mises en avant.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Mobilis lance le prix Athar",
-     "texte": "L'opérateur Mobilis lance un nouveau prix journalistique, Athar, pour récompenser l'excellence et l'impact dans la presse algérienne. Les lauréats pourront recevoir jusqu'à un million de dinars.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.1,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Régularisation fiscale : délai étendu",
-     "texte": "La Direction générale des impôts prolonge le délai de paiement pour la régularisation fiscale jusqu'en mai 2027. La date limite de souscription reste fixée à fin décembre 2026.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "My Idoom s'enrichit",
-     "texte": "Algérie Télécom met à jour son application My Idoom. Les clients bénéficient désormais d'un ensemble de nouveaux services et avantages directement sur leur smartphone, simplifiant leur expérience.",
+     "titre": "Google et Mercor",
+     "texte": "Il semblerait que Google ait suspendu sa collaboration avec Mercor, une startup spécialisée dans l'étiquetage de données. Cette décision pourrait être liée à des accusations concernant les activités de l'entreprise en Chine.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "Algérie360"
+     "duree": 12.5,
+     "pays": "INT",
+     "source": "TechCrunch"
     },
     {
-     "titre": "La BEA ouvre à Tizi-Ouzou",
-     "texte": "La Banque Extérieure d'Algérie a inauguré sa nouvelle direction régionale à Tizi-Ouzou. Cet événement marque une étape dans le renforcement du réseau de la banque publique sur le territoire national.",
+     "titre": "Cyberattaques contre des ministères",
+     "texte": "Plusieurs ministères français ont été la cible de cyberattaques, bien qu'aucun vol de données n'ait été signalé. Cela survient après des intrusions massives dans des services de finances publiques.",
      "mp3": "/podcast/fr/09.mp3",
      "duree": 10.8,
-     "pays": "DZ",
-     "source": "Algérie Éco"
+     "pays": "INT",
+     "source": "Le Monde Pixels"
     },
     {
-     "titre": "Nouvelles méthodes de blanchiment",
-     "texte": "L'intelligence artificielle, les cryptomonnaies et les faux procès sont les nouvelles armes des réseaux criminels en Algérie. Les autorités ont détecté ces diversifications pour dissimuler des fonds.",
+     "titre": "Samsung Galaxy Z Fold promo",
+     "texte": "Le nouveau Samsung Galaxy Z Fold8 est sorti. Profitez d'une baisse de prix spectaculaire sur l'ancienne version, le Galaxy Z Fold5, désormais disponible à un tarif très avantageux.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.9,
-     "pays": "DZ",
-     "source": "Algérie360"
+     "duree": 11.9,
+     "pays": "INT",
+     "source": "BFM Tech"
     }
    ]
   },
