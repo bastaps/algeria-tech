@@ -1,102 +1,102 @@
 {
- "creneau": "matin",
+ "creneau": "soir",
  "date": "2026-12-13",
- "genere": "2026-12-13T06:56:37",
+ "genere": "2026-12-13T22:22:40",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "matin",
-   "genere": "2026-12-13T06:57:23",
+   "creneau": "soir",
+   "genere": "2026-12-13T22:23:45",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.3,
-    "texte": "Bonjour et bienvenue sur Algeria Tech. Voici les dix infos tech et télécoms qui font l'actualité ce matin."
+    "duree": 7.0,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.6,
-    "texte": "C'était l'essentiel de l'actualité tech sur Algeria Tech. À très bientôt !"
+    "duree": 4.8,
+    "texte": "C'est tout pour ce soir, retrouvez-nous demain pour d'autres actualités tech."
    },
    "items": [
     {
-     "titre": "NVIDIA et la Chine, plus d'ombres que de lumières",
-     "texte": "De nouveaux éléments suggèrent que l'accord de NVIDIA avec la Chine en 2020 était plus complexe que ce qu'a déclaré Jensen Huang au Sénat américain. Les détails de l'approvisionnement futur pour la Chine restent flous, soulevant des questions sur la transparence de l'entreprise.",
+     "titre": "Câble sous-marin Medusa en 2027",
+     "texte": "L'Algérie sera bientôt connectée à l'Europe via le nouveau câble sous-marin Medusa. Sa mise en service est prévue pour la fin du premier semestre de l'année 2027, renforçant ainsi les liens numériques du pays avec le continent.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.5,
+     "duree": 12.5,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie Éco"
     },
     {
-     "titre": "Brad Bird, l'animation et l'IA",
-     "texte": "Le réalisateur Brad Bird, connu pour ses succès aux Oscars, partage ses réflexions sur l'intelligence artificielle dans l'animation. Il donne également des conseils précieux aux jeunes talents du secteur, soulignant l'importance de l'innovation et de la créativité dans ce domaine en constante évolution.",
+     "titre": "Nothing Headphone 1 Pro vs AirPods Max",
+     "texte": "Un comparatif met en lumière les différences entre le Nothing Headphone 1 Pro et les Apple AirPods Max. Le premier intègre trois haut-parleurs par oreillette, tandis que le second utilise un seul haut-parleur associé à sa puce H2.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 16.2,
+     "duree": 12.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Gadgets tech insolites à découvrir",
-     "texte": "Découvrez dix petits gadgets technologiques surprenants, des contrôleurs ultra-portables aux mini-consoles fonctionnelles. Ces objets, parfaits pour les cadeaux ou pour égayer votre espace de travail, prouvent que la technologie peut être à la fois innovante et ludique.",
+     "titre": "BADR augmente les plafonds CIB",
+     "texte": "La Banque de l'agriculture et du développement rural, la BADR, rehausse les plafonds de paiement de ses cartes CIB. Cette mesure concerne les particuliers et les professionnels, avec des nouveaux seuils hebdomadaires pour fluidifier les transactions.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 14.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "La fripe, nouvelle tendance mode en Algérie",
-     "texte": "Autrefois un simple recours économique, la fripe connaît une révolution en Algérie. La jeunesse redécouvre la seconde main pour son authenticité et son aspect économique, investissant boutiques spécialisées, événements et réseaux sociaux pour un style urbain unique.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 14.7,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "ChatGPT Plus ou Pro : lequel choisir ?",
-     "texte": "L'innovation dans l'intelligence artificielle ne ralentit pas. ChatGPT évolue avec de nouvelles fonctionnalités comme la génération d'images. Mais quelles sont les réelles différences entre les abonnements Plus et Pro, au-delà du prix ?",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Algérie : les paiements électroniques s'imposent",
-     "texte": "Le ministère des Finances et celui du Commerce poussent les commerçants algériens à adopter les terminaux de paiement électronique. L'objectif est de généraliser les paiements par carte bancaire pour moderniser les transactions et réduire l'usage des espèces.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.4,
+     "duree": 13.5,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Aïn Defla : vaste mobilisation pour un enfant disparu",
-     "texte": "Une importante opération de recherche est en cours à Aïn Defla pour retrouver un enfant de deux ans disparu depuis deux jours. La protection civile, l'ANP, les forces de sécurité et des citoyens bénévoles sont mobilisés pour retrouver le jeune garçon.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 14.2,
+     "titre": "WhatsApp lance l'alerte arnaque",
+     "texte": "WhatsApp intègre une nouvelle fonctionnalité baptisée « Alerte arnaque ». Elle permet de signaler les messages potentiellement frauduleux, en alertant l'utilisateur lorsqu'un message suspect est reçu d'un expéditeur inconnu.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Production agricole algérienne en hausse",
+     "texte": "Le département américain de l'agriculture, l'USDA, indique une légère croissance de la production agricole algérienne sur la dernière décennie. La production de blé a notamment connu une progression notable ces dernières années.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.7,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Apple conteste une lourde amende européenne",
-     "texte": "Apple attaque devant les tribunaux une amende de près de deux milliards de dollars infligée par l'Union européenne. Le géant de la tech soutient que ses règles permettent aux services de streaming comme Spotify de prospérer.",
+     "titre": "Casting et miroir d'écran TV",
+     "texte": "Comprendre la différence entre le casting et le miroir d'écran est essentiel pour contrôler ce qui s'affiche sur votre téléviseur. Cela permet d'éviter, par exemple, la diffusion de vos messages entrants.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Dossier médical numérisé : une nécessité",
+     "texte": "La numérisation du dossier médical est qualifiée de « nécessité incontournable » par le ministre de la Santé. Il appelle les établissements de santé à adopter pleinement ce système pour une meilleure gestion des informations.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 12.6,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Réduire l'espace Apple Maps",
+     "texte": "Pour les utilisateurs d'iPhone confrontés à un manque d'espace, des astuces existent pour réduire l'occupation de stockage par Apple Maps. La gestion des données système est un point clé à considérer.",
      "mp3": "/podcast/fr/08.mp3",
      "duree": 11.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Algérie : nouvelles méthodes de blanchiment d'argent",
-     "texte": "Malgré la récente sortie de l'Algérie des listes grises et noires, un juriste alerte sur l'apparition de nouvelles techniques utilisées par les réseaux de blanchiment d'argent pour contourner la loi.",
+     "titre": "Gouvernement impose le paiement électronique",
+     "texte": "Le gouvernement exhorte les commerçants à adopter les moyens de paiement électroniques. Cartes bancaires, virements et TPE sont encouragés pour moderniser les transactions commerciales et lutter contre l'argent liquide.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 9.8,
+     "duree": 11.6,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "NTIC.dz"
     },
     {
-     "titre": "Algérie-Mali : rapprochement numérique renforcé",
-     "texte": "L'Algérie et le Mali intensifient leur coopération dans le numérique. Ils visent à renforcer les infrastructures, développer les télécoms de nouvelle génération, explorer les technologies spatiales et améliorer la formation dans le secteur.",
+     "titre": "Tablette tactile à moins de 100€",
+     "texte": "Une tablette tactile de 10,1 pouces sous Android est actuellement proposée à moins de 100 euros sur Cdiscount. Un bon plan pour s'équiper à petit prix pour divers usages du quotidien.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "Crésus"
+     "duree": 10.8,
+     "pays": "INT",
+     "source": "BFM Tech"
     }
    ]
   },
