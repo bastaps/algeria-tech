@@ -1,296 +1,296 @@
 {
  "creneau": "matin",
  "date": "2026-12-13",
- "genere": "2026-12-13T03:46:41",
+ "genere": "2026-12-13T06:56:37",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "matin",
-   "genere": "2026-12-13T03:47:15",
+   "genere": "2026-12-13T06:57:23",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.7,
-    "texte": "Bonjour et bienvenue sur Algeria Tech ! Voici votre dose d'actualité tech et télécoms avec 10 infos clés pour bien démarrer la matinée."
+    "duree": 7.3,
+    "texte": "Bonjour et bienvenue sur Algeria Tech. Voici les dix infos tech et télécoms qui font l'actualité ce matin."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.9,
-    "texte": "C'est tout pour l'instant sur Algeria Tech. Retrouvez-nous bientôt pour une nouvelle mise à jour des informations."
+    "duree": 5.6,
+    "texte": "C'était l'essentiel de l'actualité tech sur Algeria Tech. À très bientôt !"
    },
    "items": [
     {
-     "titre": "Trafic de mercure démantelé",
-     "texte": "La police de Ksar El Boukhari a mis fin aux activités d'un réseau criminel. Ce groupe était impliqué dans le trafic de substances prohibées et l'exploitation minière clandestine de mercure.",
+     "titre": "NVIDIA et la Chine, plus d'ombres que de lumières",
+     "texte": "De nouveaux éléments suggèrent que l'accord de NVIDIA avec la Chine en 2020 était plus complexe que ce qu'a déclaré Jensen Huang au Sénat américain. Les détails de l'approvisionnement futur pour la Chine restent flous, soulevant des questions sur la transparence de l'entreprise.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 10.7,
+     "duree": 14.5,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Paiement électronique encouragé",
-     "texte": "Les ministères des Finances et du Commerce appellent les commerçants à adopter les paiements électroniques. L'objectif est de moderniser les transactions grâce aux cartes bancaires et aux terminaux de paiement.",
+     "titre": "Brad Bird, l'animation et l'IA",
+     "texte": "Le réalisateur Brad Bird, connu pour ses succès aux Oscars, partage ses réflexions sur l'intelligence artificielle dans l'animation. Il donne également des conseils précieux aux jeunes talents du secteur, soulignant l'importance de l'innovation et de la créativité dans ce domaine en constante évolution.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.3,
+     "duree": 16.2,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Réalisateur et IA",
-     "texte": "Brad Bird, réalisateur oscarisé, discute de son projet 'Ray Gunn' et de l'intelligence artificielle. Il partage également ses conseils destinés aux jeunes animateurs dans le domaine.",
+     "titre": "Gadgets tech insolites à découvrir",
+     "texte": "Découvrez dix petits gadgets technologiques surprenants, des contrôleurs ultra-portables aux mini-consoles fonctionnelles. Ces objets, parfaits pour les cadeaux ou pour égayer votre espace de travail, prouvent que la technologie peut être à la fois innovante et ludique.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.3,
+     "duree": 14.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Gadgets technologiques surprenants",
-     "texte": "Découvrez dix gadgets technologiques amusants et peu connus. Des contrôleurs ultra-portables aux mini-consoles, ces objets sont parfaits pour des cadeaux originaux ou pour décorer un bureau.",
+     "titre": "La fripe, nouvelle tendance mode en Algérie",
+     "texte": "Autrefois un simple recours économique, la fripe connaît une révolution en Algérie. La jeunesse redécouvre la seconde main pour son authenticité et son aspect économique, investissant boutiques spécialisées, événements et réseaux sociaux pour un style urbain unique.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "La fripe réinvente la mode",
-     "texte": "Longtemps simple recours économique, la fripe connaît une métamorphose en Algérie. Portée par la jeunesse, elle réinvente la mode urbaine avec des friperies et des événements dédiés.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.4,
+     "duree": 14.7,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "ChatGPT Plus vs Pro",
-     "texte": "L'intelligence artificielle continue d'innover. Nous examinons ce que proposent les abonnements ChatGPT Plus et Pro, analysant l'écart entre les fonctionnalités et les coûts.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.0,
+     "titre": "ChatGPT Plus ou Pro : lequel choisir ?",
+     "texte": "L'innovation dans l'intelligence artificielle ne ralentit pas. ChatGPT évolue avec de nouvelles fonctionnalités comme la génération d'images. Mais quelles sont les réelles différences entre les abonnements Plus et Pro, au-delà du prix ?",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Adoption des TPE obligatoire",
-     "texte": "Les commerçants algériens sont désormais sommés d'adopter les terminaux de paiement électronique et les cartes bancaires. Une mesure pour accélérer la transition vers le paiement électronique.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.2,
+     "titre": "Algérie : les paiements électroniques s'imposent",
+     "texte": "Le ministère des Finances et celui du Commerce poussent les commerçants algériens à adopter les terminaux de paiement électronique. L'objectif est de généraliser les paiements par carte bancaire pour moderniser les transactions et réduire l'usage des espèces.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 13.4,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Mobilisation pour un enfant disparu",
-     "texte": "Une vaste opération de recherche est en cours à Ain Defla pour retrouver un enfant de 2 ans disparu depuis deux jours. La Protection Civile et l'ANP sont mobilisés.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 9.6,
+     "titre": "Aïn Defla : vaste mobilisation pour un enfant disparu",
+     "texte": "Une importante opération de recherche est en cours à Aïn Defla pour retrouver un enfant de deux ans disparu depuis deux jours. La protection civile, l'ANP, les forces de sécurité et des citoyens bénévoles sont mobilisés pour retrouver le jeune garçon.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 14.2,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Six interpellés pour trafic de mercure",
-     "texte": "À Ksar El Boukhari, six personnes ont été interpellées. Elles sont impliquées dans un réseau de contrebande, de trafic de stupéfiants et d'extraction illégale de mercure.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.2,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Apple conteste une amende européenne",
-     "texte": "Apple conteste devant les tribunaux européens une amende de 2 milliards de dollars. La société affirme que les services de streaming prospèrent sous ses règles actuelles.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 9.5,
+     "titre": "Apple conteste une lourde amende européenne",
+     "texte": "Apple attaque devant les tribunaux une amende de près de deux milliards de dollars infligée par l'Union européenne. Le géant de la tech soutient que ses règles permettent aux services de streaming comme Spotify de prospérer.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Algérie : nouvelles méthodes de blanchiment d'argent",
+     "texte": "Malgré la récente sortie de l'Algérie des listes grises et noires, un juriste alerte sur l'apparition de nouvelles techniques utilisées par les réseaux de blanchiment d'argent pour contourner la loi.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 9.8,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Algérie-Mali : rapprochement numérique renforcé",
+     "texte": "L'Algérie et le Mali intensifient leur coopération dans le numérique. Ils visent à renforcer les infrastructures, développer les télécoms de nouvelle génération, explorer les technologies spatiales et améliorer la formation dans le secteur.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "Crésus"
     }
    ]
   },
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-13T03:47:58",
+   "genere": "2026-12-13T06:58:10",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 8.4,
-    "texte": "صباح الخير، هنا موجز الأخبار التقنية من Algeria Tech. إليكم أبرز 10 أخبار اليوم."
+    "duree": 8.7,
+    "texte": "صباح الخير مستمعينا الكرام، هنا ألكاس تيك، إليكم أبرز 10 أخبار تكنولوجية لهذا الصباح."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 6.5,
-    "texte": "شكراً لمتابعتكم، نلقاكم في نشرة الغد مع آخر أخبار التكنولوجيا."
+    "duree": 8.0,
+    "texte": "إلى هنا نصل لختام موجز أخبار اليوم. شكراً لحسن استماعكم، نلقاكم غداً."
    },
    "items": [
     {
-     "titre": "إيقاف شبكة لتهريب المواد والمناجم غير الشرعية",
-     "texte": "تمكنت شرطة قصر البخاري من تفكيك شبكة إجرامية متورطة في تجارة المواد الممنوعة واستغلال المناجم بطرق غير قانونية. يأتي هذا الإجراء كخطوة لمحاربة الجريمة المنظمة في المنطقة.",
+     "titre": "صفقة إنفيديا الصينية الجديدة",
+     "texte": "ظهرت تفاصيل جديدة حول صفقة إنفيديا مع الصين. يبدو أن الاتفاقية كانت أعمق مما صرح به المدير التنفيذي للشركة، جينسن هوانغ. الشهادة أمام مجلس الشيوخ الأمريكي كشفت جوانب أخرى لم تكن معروفة.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 16.0,
+     "duree": 18.0,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "دعوة للتجار لاعتماد الدفع الإلكتروني",
-     "texte": "دعت وزارتا المالية والتجارة التجار في الجزائر إلى اعتماد وسائل الدفع الإلكتروني مثل البطاقات البنكية وآلات الدفع الفوري. الهدف هو تحديث المعاملات التجارية وتحسين بيئة الأعمال.",
-     "mp3": "/podcast/ar/02.mp3",
-     "duree": 14.8,
-     "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
     },
     {
      "titre": "مخرج عالمي يتحدث عن الذكاء الاصطناعي",
-     "texte": "المخرج براد بيرد، الحائز على أوسكار، تحدث عن الذكاء الاصطناعي ونصائحه للشباب في مجال الرسوم المتحركة. تطرق إلى رؤيته المستقبلية وأهمية الإبداع في عصر التكنولوجيا.",
+     "texte": "المخرج الحائز على جائزة الأوسكار براد بيرد، المعروف بأعماله في الرسوم المتحركة، يتحدث عن الذكاء الاصطناعي. يقدم نصائحه للمخرجين الشباب في هذا المجال المتطور بسرعة، مؤكداً على أهمية الابتكار.",
+     "mp3": "/podcast/ar/02.mp3",
+     "duree": 17.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "أدوات تكنولوجية صغيرة ومبتكرة",
+     "texte": "اكتشفوا عشر أدوات تكنولوجية صغيرة ومسلية قد لا تعرفونها. من وحدات التحكم المحمولة إلى وحدات الألعاب المصغرة، هذه الأجهزة تقدم أفكاراً رائعة للهدايا أو لإضافة لمسة خاصة لمكتبكم.",
      "mp3": "/podcast/ar/03.mp3",
-     "duree": 15.3,
+     "duree": 17.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "أدوات تقنية صغيرة ومسلية",
-     "texte": "تعرفوا على عشر أدوات تقنية صغيرة وغير معروفة قد لا تسمعون بها، مثل وحدات تحكم محمولة وأجهزة ألعاب مصغرة. إنها هدايا مثالية أو إضافات مكتبية ممتعة.",
+     "titre": "البيئة تعود بقوة في الموضة",
+     "texte": "الملابس المستعملة، المعروفة شعبياً بـ \"الفريب\"، تعيد ابتكار الموضة في الجزائر. بدلاً من كونها مجرد خيار اقتصادي، أصبحت هذه الظاهرة تعكس بحث الشباب عن الأصالة والتفرد.",
      "mp3": "/podcast/ar/04.mp3",
-     "duree": 15.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "الملابس المستعملة تعيد تشكيل الموضة",
-     "texte": "ظاهرة الملابس المستعملة، المعروفة بـ \"الفريب\"، تشهد تحولاً جذرياً في الجزائر. أصبحت خياراً للشباب الباحث عن التميز والاقتصاد، وتنتشر في المحلات المتخصصة والفعاليات.",
-     "mp3": "/podcast/ar/05.mp3",
-     "duree": 16.2,
+     "duree": 16.0,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "مقارنة بين اشتراكات ChatGPT",
-     "texte": "توضح المقارنة بين اشتراكي ChatGPT Plus و Pro الفروقات الجوهرية التي تتجاوز مجرد السعر. مع تطور الذكاء الاصطناعي، تزداد الميزات المقدمة.",
-     "mp3": "/podcast/ar/06.mp3",
-     "duree": 13.0,
+     "titre": "مقارنة بين اشتراكات شات جي بي تي",
+     "texte": "ما الذي يميز اشتراك شات جي بي تي برو عن بلس؟ الفرق يتجاوز السعر فقط. مع تطور الذكاء الاصطناعي المستمر، تقدم هذه الاشتراكات ميزات إضافية ووظائف متقدمة للمستخدمين.",
+     "mp3": "/podcast/ar/05.mp3",
+     "duree": 16.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "التجار ملزمون باستخدام نقاط البيع",
-     "texte": "وزارتا المالية والتجارة تلزمان التجار في الجزائر بتسريع تبني الدفع الإلكتروني. الهدف هو تقليل التعامل النقدي وزيادة الشفافية في المعاملات التجارية.",
-     "mp3": "/podcast/ar/07.mp3",
-     "duree": 13.0,
+     "titre": "الجزائر تشجع الدفع الإلكتروني",
+     "texte": "تدعو وزارتا المالية والتجارة التجار في الجزائر إلى الإسراع في اعتماد الدفع الإلكتروني. الهدف هو تعزيز المعاملات غير النقدية وتحديث طرق الدفع في البلاد.",
+     "mp3": "/podcast/ar/06.mp3",
+     "duree": 12.8,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
      "titre": "عملية بحث مكثفة عن طفل مفقود",
-     "texte": "تجري عملية بحث واسعة في عين الدفلى للعثور على طفل يبلغ من العمر عامين اختفى قبل 48 ساعة. تشارك مختلف الأجهزة الأمنية والمواطنون المتطوعون في هذه المهمة.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 15.0,
+     "texte": "تتواصل جهود البحث في ولاية عين الدفلى للعثور على طفل في عامه الثاني فُقد منذ يومين. تشارك مختلف الأجهزة الأمنية والمواطنون المتطوعون في هذه العملية الواسعة.",
+     "mp3": "/podcast/ar/07.mp3",
+     "duree": 14.4,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "حجز الزئبق واعتقال 6 أشخاص",
-     "texte": "في قصر البخاري، تم إيقاف شبكة إجرامية متورطة في تهريب مواد ممنوعة واستخراج غير قانوني للمعادن. تم اعتقال ستة أشخاص في إطار هذه العملية.",
-     "mp3": "/podcast/ar/09.mp3",
-     "duree": 13.8,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
      "titre": "آبل تستأنف ضد غرامة أوروبية",
-     "texte": "قدمت شركة آبل استئنافاً رسمياً أمام المحاكم ضد غرامة الاتحاد الأوروبي البالغة ملياري دولار. تؤكد آبل أن خدمات البث تزدهر ضمن قوانينها الحالية.",
-     "mp3": "/podcast/ar/10.mp3",
-     "duree": 12.7,
+     "texte": "تطعن شركة آبل أمام المحاكم الأوروبية ضد غرامة بقيمة ملياري دولار فرضت عليها. ترى الشركة أن خدمات البث الموسيقي تزدهر رغم القواعد التي تطبقها.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 13.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "مخططات جديدة لغسيل الأموال في الجزائر",
+     "texte": "على الرغم من تحسن الوضع المالي للجزائر، يحذر خبير قانوني من ظهور أساليب جديدة في غسيل الأموال. تتكيف الشبكات الإجرامية مع التغييرات التشريعية لمواصلة أنشطتها.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 15.1,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "تعاون رقمي بين الجزائر ومالي",
+     "texte": "تسعى الجزائر ومالي لتعزيز تعاونهما الرقمي. يشمل ذلك تطوير البنية التحتية للاتصالات، والتقنيات الفضائية، وتدريب الكفاءات في هذا المجال الحيوي.",
+     "mp3": "/podcast/ar/10.mp3",
+     "duree": 13.8,
+     "pays": "DZ",
+     "source": "Crésus"
     }
    ]
   },
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-13T03:51:07",
+   "genere": "2026-12-13T07:01:49",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
-    "duree": 6.2,
-    "texte": "Good morning and welcome to Algeria Tech. Here are the top 10 tech and telecom news updates for today."
+    "duree": 7.5,
+    "texte": "Good morning and welcome to Algeria Tech's morning news. We have ten updates for you today on the tech and telecom landscape."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 5.5,
-    "texte": "That's all for today's Algeria Tech morning briefing. Join us tomorrow for more updates."
+    "duree": 5.7,
+    "texte": "That's all for today's Algeria Tech morning brief. Stay informed and join us again tomorrow."
    },
    "items": [
     {
-     "titre": "Mercury Trafficking Network Dismantled",
-     "texte": "Police in Ksar El Boukhari have busted an organized crime ring. The group was involved in illegal mining operations and the trafficking of prohibited substances. This action highlights ongoing efforts to combat illicit activities within the region.",
+     "titre": "NVIDIA's China Deal Deeper Than Revealed",
+     "texte": "New reports suggest NVIDIA's 2020 deal to acquire an Israeli network firm involved deeper commitments to China than previously disclosed by CEO Jensen Huang during Senate testimony. Details indicate ongoing supply promises to the Chinese market.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 15.2,
+     "duree": 17.1,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Call for Electronic Payments",
-     "texte": "Algerian ministries are urging businesses to adopt electronic payment methods. This includes encouraging the use of professional bank cards, transfers, and POS terminals to modernize commercial transactions and streamline financial operations.",
+     "titre": "Brad Bird on AI and Animation",
+     "texte": "Acclaimed director Brad Bird, known for The Incredibles and Ratatouille, discussed AI and offered advice to young animators. Despite his renown, Bird admitted to not having seen the influential anime film Akira, a fact he seemed sheepish about.",
      "mp3": "/podcast/en/02.mp3",
-     "duree": 15.8,
+     "duree": 15.7,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Director Discusses Animation and AI",
-     "texte": "Oscar-winning director Brad Bird, known for The Incredibles, shared his thoughts on AI and offered advice to young animators. He even admitted to not having seen the influential anime film Akira, sparking discussion about creative influences.",
+     "titre": "10 Fun, Underrated Tech Gadgets",
+     "texte": "Discover ten small, innovative tech gadgets you might not have heard of. From ultra-portable controllers to miniature functional consoles, these items make excellent gifts or desk accessories, proving that bigger isn't always better.",
      "mp3": "/podcast/en/03.mp3",
-     "duree": 15.1,
+     "duree": 15.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Ten Underrated Tech Gadgets",
-     "texte": "Discover ten surprisingly fun and unique tech gadgets you might not know exist. From ultra-portable controllers to functional mini-consoles, these items make great gifts or desk accessories for any tech enthusiast.",
+     "titre": "Thrift Stores Reshape Algerian Fashion",
+     "texte": "Algeria's second-hand clothing scene is undergoing a major cultural and commercial transformation. Once a necessity for modest households, thrifting is now embraced by youth seeking unique styles and bargains, appearing in specialized shops and online.",
      "mp3": "/podcast/en/04.mp3",
-     "duree": 14.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Thrift Fashion Reshapes Style",
-     "texte": "Second-hand clothing, once a budget necessity, is revolutionizing urban fashion in Algeria. Driven by youth seeking unique styles and deals, thrift stores and pop-up events are becoming increasingly popular.",
-     "mp3": "/podcast/en/05.mp3",
-     "duree": 13.9,
+     "duree": 16.2,
      "pays": "DZ",
      "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "ChatGPT Plus vs. Pro Explained",
-     "texte": "Explore the differences between ChatGPT Plus and Pro subscriptions. As AI innovation continues rapidly, understanding these advanced tiers is crucial for users seeking enhanced features like image generation and more.",
-     "mp3": "/podcast/en/06.mp3",
-     "duree": 14.9,
+     "titre": "ChatGPT Plus vs. Pro Subscription Value",
+     "texte": "While ChatGPT continues to innovate with features like image generation, understanding the difference between its Plus and Pro subscriptions is key. The value proposition goes beyond the price tag, offering distinct advantages for users.",
+     "mp3": "/podcast/en/05.mp3",
+     "duree": 15.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Traders Urged to Use POS",
-     "texte": "Algerian finance and commerce ministries are strongly encouraging traders to adopt electronic payment systems. This push includes promoting card payments and POS terminals to move away from cash transactions.",
-     "mp3": "/podcast/en/07.mp3",
-     "duree": 13.9,
+     "titre": "Algeria Pushes Electronic Payments",
+     "texte": "Algerian ministries are urging merchants to adopt electronic point-of-sale terminals and bank card payments. This joint call aims to accelerate the transition away from cash, promoting a more modernized transaction system across the country.",
+     "mp3": "/podcast/en/06.mp3",
+     "duree": 15.4,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
      "titre": "Massive Search for Missing Child",
-     "texte": "An extensive search operation is underway in Ain Defla to find a two-year-old child missing for 48 hours. Rescue services, military units, security forces, and volunteers are all involved.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 13.0,
+     "texte": "A large-scale search operation is underway in Ain Defla to find a two-year-old child who has been missing for 48 hours. Civil protection, the ANP, security forces, and volunteers are all involved in the extensive effort.",
+     "mp3": "/podcast/en/07.mp3",
+     "duree": 13.9,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Six Arrested for Mercury Smuggling",
-     "texte": "Authorities in Ksar El Boukhari have apprehended six individuals. They are implicated in a criminal network involved in smuggling, dealing in prohibited substances, and illegal underground excavation.",
-     "mp3": "/podcast/en/09.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Apple Fights EU Fine",
-     "texte": "Apple is challenging a nearly two billion dollar EU antitrust fine in court this week. The company's lawyers argue that streaming services like Spotify are thriving under Apple's current rules.",
-     "mp3": "/podcast/en/10.mp3",
-     "duree": 12.3,
+     "titre": "Apple Appeals EU Antitrust Fine",
+     "texte": "Apple is formally contesting a 1.84 billion euro antitrust fine imposed by the European Union. The tech giant's legal team argues that streaming services like Spotify are thriving under Apple's existing rules.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 13.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "New Money Laundering Methods in Algeria",
+     "texte": "Despite Algeria's removal from international grey and blacklists, an expert warns of emerging, sophisticated money laundering techniques. Networks are reportedly adapting their methods, requiring continued vigilance in financial oversight.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 16.4,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Algeria and Mali Boost Digital Cooperation",
+     "texte": "Algeria and Mali are set to enhance their digital cooperation, focusing on fiber optics, next-generation telecommunications, space technology, and training. This partnership signifies a commitment to advancing their digital infrastructure together.",
+     "mp3": "/podcast/en/10.mp3",
+     "duree": 16.1,
+     "pays": "DZ",
+     "source": "Crésus"
     }
    ]
   }
