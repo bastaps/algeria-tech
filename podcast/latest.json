@@ -1,100 +1,100 @@
 {
  "creneau": "matin",
  "date": "2026-12-14",
- "genere": "2026-12-14T03:26:14",
+ "genere": "2026-12-14T06:38:39",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "matin",
-   "genere": "2026-12-14T03:26:48",
+   "genere": "2026-12-14T06:39:10",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 5.5,
-    "texte": "Bonjour et bienvenue sur Algeria Tech, voici 10 infos pour bien démarrer votre journée."
+    "duree": 9.1,
+    "texte": "Bonjour et bienvenue sur Algeria Tech, votre rendez-vous matinal avec l'actualité du numérique. Voici 10 infos pour bien commencer la journée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.4,
-    "texte": "C'était votre dose d'actu tech. Restez connectés sur Algeria Tech."
+    "duree": 6.6,
+    "texte": "C'est tout pour aujourd'hui. Restez connectés sur Algeria Tech pour le meilleur de l'actualité tech."
    },
    "items": [
     {
-     "titre": "Batterie MacBook Pro hors garantie",
-     "texte": "Le coût de remplacement de la batterie de votre MacBook Pro hors garantie varie selon le modèle. Apple souligne l'efficacité énergétique de ses puces, mais même le meilleur matériel nécessite un entretien régulier.",
+     "titre": "Pannes chez Meta",
+     "texte": "Ce lundi, de nombreux utilisateurs ont signalé des difficultés d'accès à des plateformes populaires comme Facebook, Instagram et WhatsApp. Ces perturbations affectent plusieurs services du groupe Meta, rendant l'utilisation de ces réseaux sociaux temporairement impossible pour certains.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.1,
+     "duree": 15.5,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Icône boîte marron Windows expliquée",
-     "texte": "Cette mystérieuse icône de boîte marron sur vos fichiers Windows peut indiquer un conflit avec votre service cloud. Windows utilise de nombreux symboles, et celui-ci peut prêter à confusion.",
+     "titre": "Connexion Apple Watch",
+     "texte": "Si votre Apple Watch rencontre des problèmes de connexion avec votre iPhone, ne paniquez pas. Certaines vérifications et manipulations simples suffisent souvent à rétablir le lien entre votre montre connectée et votre smartphone Apple.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.0,
+     "duree": 12.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Fonctionnalités Nothing OS 5.0",
-     "texte": "Le Nothing Phone 5.0 apporte de nombreuses nouveautés malgré son nom. Son interface unique et son design séduisent les fans, offrant une expérience différente des smartphones habituels.",
+     "titre": "Symboles messages Android",
+     "texte": "Les coches et symboles à côté de vos messages sur Android ont une signification précise. Apprendre à les décrypter vous permettra de mieux comprendre l'état de transmission et de réception de vos SMS.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.0,
+     "duree": 11.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Nouveau câble sous-marin Medusa",
-     "texte": "Le câble sous-marin Medusa, reliant l'Algérie à l'Europe, sera opérationnel fin juin 2027. Cette annonce du ministère des Postes et Télécommunications améliore la connectivité internationale.",
+     "titre": "Batterie MacBook Pro",
+     "texte": "Le coût de remplacement de la batterie d'un MacBook Pro hors garantie varie selon le modèle. Même avec une autonomie impressionnante, une usure est inévitable sur le long terme.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.9,
+     "duree": 10.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Icône boîte marron Windows",
+     "texte": "Une petite boîte marron apparaissant sur vos fichiers Windows peut indiquer un conflit potentiel avec les services de stockage cloud. Ce symbole opaque a sa propre signification système.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Nothing Phone OS 5.0",
+     "texte": "La mise à jour vers Nothing OS 5.0 apporte son lot de nouveautés sur les téléphones Nothing. Même si la marque monte en popularité, ces fonctionnalités méritent d'être découvertes.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Câble sous-marin Medusa",
+     "texte": "Le nouveau câble sous-marin Medusa, connectant directement l'Algérie à l'Europe, sera opérationnel à la fin du premier semestre 2027. Cette infrastructure majeure renforcera la connectivité du pays.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 12.4,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Nothing Headphone 1 Pro vs AirPods Max",
-     "texte": "Le Nothing Headphone 1 Pro intègre trois haut-parleurs par écouteur, contrastant avec le haut-parleur unique des AirPods Max d'Apple. Une alternative intéressante sur le marché audio.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.5,
+     "titre": "Nothing vs Apple écouteurs",
+     "texte": "Comparatif entre les Nothing Headphone 1 Pro et les Apple AirPods Max. Les deux modèles visent le haut de gamme audio, mais proposent des approches techniques distinctes.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 9.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "BADR augmente plafonds cartes CIB",
-     "texte": "La Banque de l'Agriculture et du Développement Rural relève les plafonds de paiement de ses cartes CIB jusqu'à vingt millions de dinars. Une mesure pour faciliter les transactions.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 9.8,
+     "titre": "Plafonds cartes CIB BADR",
+     "texte": "La Banque de l'agriculture et du développement rural augmente les plafonds de ses cartes CIB. Ces nouveaux seuils, disponibles pour particuliers et professionnels, facilitent les transactions électroniques.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 11.9,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "WhatsApp lance alerte arnaque",
-     "texte": "WhatsApp intègre une nouvelle fonctionnalité baptisée 'Alerte arnaque'. Elle vous avertira des messages suspects provenant d'expéditeurs inconnus, renforçant la sécurité de vos communications.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Production agricole algérienne selon l'USDA",
-     "texte": "L'USDA indique une légère croissance de la production agricole algérienne. La production de blé est notamment passée de trois à 3,2 millions de tonnes récemment.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 9.6,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Paiement électronique: appel aux commerçants",
-     "texte": "Les ministères des Finances et du Commerce appellent les commerçants à adopter massivement le paiement électronique. La généralisation de ces moyens est essentielle pour l'économie.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 9.6,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Casting et miroir d'écran TV",
-     "texte": "Comprendre la différence entre casting et miroir d'écran est crucial pour partager du contenu de votre smartphone vers votre téléviseur sans diffuser vos notifications.",
+     "titre": "WhatsApp alerte arnaque",
+     "texte": "WhatsApp lance une nouvelle fonction 'Alerte arnaque' pour aider à identifier les messages frauduleux. Une notification apparaîtra si un message reçu d'un contact inconnu semble suspect.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 8.5,
+     "duree": 10.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
@@ -103,95 +103,95 @@
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-14T03:27:24",
+   "genere": "2026-12-14T06:39:47",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 8.2,
-    "texte": "صباح الخير، هذا بودكاست ألكيرينيا تيك، إليكم أهم 10 أخبار تكنولوجية لهذا الصباح."
+    "duree": 7.2,
+    "texte": "صباح الخير من ألكييريا تيك، إليكم أبرز 10 أخبار تكنولوجية لهذا الصباح."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 6.9,
-    "texte": "كانت هذه أهم أخبار التكنولوجيا لهذا الصباح. تابعونا للمزيد."
+    "duree": 8.0,
+    "texte": "كانت هذه آخر أخبار التكنولوجيا لهذا الصباح. تابعونا للمزيد من المستجدات."
    },
    "items": [
     {
-     "titre": "تكلفة استبدال بطارية ماك بوك برو",
-     "texte": "يختلف سعر استبدال بطارية جهاز ماك بوك برو خارج الضمان حسب طراز جهازك. تساعد بطاريات أبل، خاصة مع شرائح أبل سيليكون، في توفير طاقة تصل إلى 24 ساعة للفيديو.",
+     "titre": "تعطل فيسبوك وانستغرام وواتساب",
+     "texte": "واجه العديد من المستخدمين صعوبات في الوصول إلى خدمات فيسبوك، انستغرام، وواتساب التابعة لمجموعة ميتا يوم الإثنين. تم الإبلاغ عن تعطل أثر على استخدام هذه التطبيقات الشهيرة عالميًا.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 16.3,
+     "duree": 16.4,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "معنى أيقونة المجلد البني بويندوز",
-     "texte": "هذه الأيقونة الصغيرة في ويندوز تشير عادة إلى وجود تعارض مع خدمات التخزين السحابي. رموز ويندوز كثيرة، وهذه العلامة الغامضة للمجلد البني تثير تساؤلات لدى العديد من المستخدمين.",
+     "titre": "حلول لمشكلة اتصال ساعة آبل",
+     "texte": "إذا كانت ساعتك الذكية من آبل لا تتصل بالآيفون، فلا تقلق. هناك بعض الحلول والإجراءات البسيطة التي يمكنك تجربتها أولاً لإعادة الاتصال بين الجهازين.",
      "mp3": "/podcast/ar/02.mp3",
-     "duree": 16.3,
+     "duree": 13.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "ميزات جديدة في Nothing OS 5.0",
-     "texte": "نظام التشغيل الجديد للهواتف Nothing OS 5.0 يقدم العديد من التحديثات لمستخدمي هواتف Nothing. هذه الميزات الجديدة تهدف إلى تحسين تجربة الاستخدام وتقديم قيمة مضافة للمستخدمين.",
+     "titre": "معنى علامات الرسائل على أندرويد",
+     "texte": "هل تساءلت يومًا عن معنى العلامات بجوار رسائلك على أندرويد؟ هذه الرموز الصغيرة تحمل معلومات هامة حول حالة وصول رسائلك ومعالجتها.",
      "mp3": "/podcast/ar/03.mp3",
-     "duree": 15.3,
+     "duree": 12.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "كابل \"ميدوسا\" البحري يربط الجزائر بأوروبا",
-     "texte": "سيدخل كابل الإنترنت البحري الجديد \"ميدوسا\" الخدمة نهاية النصف الأول من عام 2027. هذا الكابل سيحسن الاتصال المباشر بين الجزائر وأوروبا، مما يعزز سرعة نقل البيانات.",
+     "titre": "تكلفة تغيير بطارية ماك بوك برو",
+     "texte": "تختلف تكلفة تغيير بطارية جهاز ماك بوك برو خارج الضمان حسب الطراز الذي تمتلكه. تساهم البطاريات الفعالة في توفير عمر استخدام أطول للجهاز.",
      "mp3": "/podcast/ar/04.mp3",
-     "duree": 16.6,
+     "duree": 12.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "رمز الصندوق البني في ويندوز",
+     "texte": "هل رأيت رمز صندوق بني غامض على ملفاتك في ويندوز؟ غالبًا ما يشير هذا الرمز إلى وجود مشكلة تتعلق بالمزامنة مع الخدمات السحابية.",
+     "mp3": "/podcast/ar/05.mp3",
+     "duree": 12.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "ميزات هاتف Nothing بعد التحديث",
+     "texte": "يأتي نظام التشغيل الجديد لهاتف Nothing OS 5.0 بالعديد من الميزات الجديدة والمثيرة. استكشف أبرز هذه الإضافات التي تجعل الهاتف أكثر تميزًا.",
+     "mp3": "/podcast/ar/06.mp3",
+     "duree": 12.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "كابل \"ميدوسا\" البحري يدخل الخدمة",
+     "texte": "سيدخل كابل الألياف البصرية البحري الجديد \"ميدوسا\" الخدمة نهاية النصف الأول من عام 2027. سيربط هذا الكابل الجزائر مباشرة بأوروبا عبر البحر الأبيض المتوسط.",
+     "mp3": "/podcast/ar/07.mp3",
+     "duree": 15.6,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "مقارنة سماعات Nothing و Apple",
-     "texte": "تقدم سماعات Nothing Phone 1 Pro ثلاثة مكبرات صوت في كل سماعة. تقارن هذه المقارنة بينها وبين سماعات Apple AirPods Max ذات السماعة الواحدة والرقاقة H2.",
-     "mp3": "/podcast/ar/05.mp3",
-     "duree": 14.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "بنك الفلاحة والتنمية الريفية يرفع سقف بطاقاته",
-     "texte": "أعلن بنك الفلاحة والتنمية الريفية عن رفع سقوف الدفع لبطاقات الدفع الوطنية CIB. تصل الحدود الجديدة إلى عشرين مليون دينار، مما يسهل المعاملات المالية.",
-     "mp3": "/podcast/ar/06.mp3",
-     "duree": 13.8,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "واتساب تطلق ميزة تنبيهات الاحتيال",
-     "texte": "يطلق واتساب خاصية جديدة \"تنبيه الاحتيال\" لتحديد الرسائل المشبوهة. تعتمد هذه الميزة على نماذج محلية للتعرف على الرسائل غير المرغوب فيها وحماية المستخدمين.",
-     "mp3": "/podcast/ar/07.mp3",
+     "titre": "مقارنة سماعات Nothing وApple",
+     "texte": "تتنافس سماعات Nothing Headphone 1 Pro مع سماعات Apple AirPods Max. تتميز سماعات Nothing بثلاث مكبرات صوت، بينما تعتمد Apple على مكبر صوت واحد مع شريحتها الخاصة.",
+     "mp3": "/podcast/ar/08.mp3",
      "duree": 15.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "إنتاج الجزائر الزراعي حسب USDA",
-     "texte": "كشف تقرير لوزارة الزراعة الأمريكية عن نمو طفيف في الإنتاج الزراعي الجزائري خلال العقد الماضي. يشمل ذلك زيادة في إنتاج القمح وزيت الزيتون واللحوم.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "دعوة التجار لتبني الدفع الإلكتروني",
-     "texte": "تدعو وزارتا المالية والتجارة التجار إلى تعميم استخدام وسائل الدفع الإلكتروني. هذا يشمل اعتماد أكبر للأدوات الكتابية لتسهيل المعاملات الاقتصادية.",
+     "titre": "رفع حدود بطاقات CIB في بنك BADR",
+     "texte": "أعلن بنك الفلاحة والتنمية الريفية عن زيادة في حدود السحب والدفع لبطاقات CIB. تم رفع هذه الحدود لتصل إلى عشرين مليون دينار جزائري.",
      "mp3": "/podcast/ar/09.mp3",
-     "duree": 12.8,
+     "duree": 12.5,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "الفرق بين الإرسال وعكس الشاشة",
-     "texte": "من المهم فهم الفرق بين \"الكاستينج\" و\"عكس الشاشة\" على التلفزيون. يساعد هذا في مشاركة المحتوى من هاتفك الذكي بأمان، دون عرض الإشعارات الواردة.",
+     "titre": "واتساب تطلق ميزة كشف الاحتيال",
+     "texte": "أطلق واتساب ميزة جديدة تسمى \"تنبيه الاحتيال\". تساعد هذه الميزة في اكتشاف الرسائل المشبوهة والتحذير منها قبل أن تتسبب في أي ضرر للمستخدم.",
      "mp3": "/podcast/ar/10.mp3",
-     "duree": 14.1,
+     "duree": 12.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
@@ -200,95 +200,95 @@
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-14T03:30:22",
+   "genere": "2026-12-14T06:43:41",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
-    "duree": 5.4,
-    "texte": "Good morning and welcome to Algeria Tech. Here are your top 10 tech updates for today."
+    "duree": 6.5,
+    "texte": "Good morning and welcome to Algeria Tech. Here are your top 10 tech and telecom news updates for today."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 5.4,
-    "texte": "That's all for today's Algeria Tech morning brief. Stay informed and have a great day."
+    "duree": 4.5,
+    "texte": "That's all for today's Algeria Tech briefing. Stay tuned for more updates!"
    },
    "items": [
     {
-     "titre": "MacBook Pro Battery Replacement Costs",
-     "texte": "Wondering about MacBook Pro battery replacement costs out of warranty? Prices vary by model. Apple Silicon Macs are efficient, but even they need battery service eventually. Learn what to expect for your specific device.",
+     "titre": "Meta Services Face Outages",
+     "texte": "Many users reported issues accessing Facebook, Instagram, and WhatsApp on Monday. The global outage affected several services belonging to Meta, causing widespread disruption for individuals relying on these popular platforms for daily communication and social networking.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 12.8,
+     "duree": 17.0,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Windows Brown Box Icon Meaning",
-     "texte": "Ever seen a small brown box icon on Windows files? It often signifies cloud sync conflicts. Windows uses many symbols, and this one can be puzzling. Understanding it helps manage your files better.",
+     "titre": "Apple Watch Connectivity Fixes",
+     "texte": "If your Apple Watch is not connecting to your iPhone, don't worry. Simple troubleshooting steps might be all you need to re-establish the connection. Before seeking further assistance, try these basic checks to get your watch synced again.",
      "mp3": "/podcast/en/02.mp3",
-     "duree": 13.3,
+     "duree": 13.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "New Nothing OS Features",
-     "texte": "Nothing OS 5.0 brings exciting new features to Nothing Phone users. Despite not yet matching top brands, Nothing's unique design and OS have gained a loyal following. Explore what's new.",
+     "titre": "Android Message Symbols Explained",
+     "texte": "Ever wondered about those checkmarks next to your Android messages? Understanding these symbols can provide more insight into your text conversations. Learn what each little marker signifies to better comprehend your message delivery and status.",
      "mp3": "/podcast/en/03.mp3",
+     "duree": 14.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "MacBook Pro Battery Replacement Cost",
+     "texte": "Wondering about the cost to replace your MacBook Pro battery out of warranty? The price varies depending on your specific model. Apple's efficient hardware, like the Apple Silicon chip, extends battery life, but eventual replacement costs can differ.",
+     "mp3": "/podcast/en/04.mp3",
      "duree": 14.1,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Medusa Submarine Cable Launch",
-     "texte": "The new Medusa submarine cable, directly linking Algeria to Europe, is set to go live by the end of the first half of 2027. This significant infrastructure upgrade was announced by the Ministry of Post and Telecommunications.",
-     "mp3": "/podcast/en/04.mp3",
+     "titre": "Windows Brown Box Icon Meaning",
+     "texte": "Encountered a small brown box icon on your Windows files? This often indicates potential conflicts with cloud storage services. This mysterious symbol can be confusing, but understanding its meaning can help resolve cloud synchronization issues.",
+     "mp3": "/podcast/en/05.mp3",
      "duree": 14.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Nothing Phone OS 5.0 Features",
+     "texte": "The latest Nothing OS 5.0 update for Nothing Phones brings exciting new features. Despite its name, the 'Nothing' phone's operating system is packed with improvements. Explore these new functionalities to enhance your user experience.",
+     "mp3": "/podcast/en/06.mp3",
+     "duree": 16.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Medusa Submarine Cable Launch",
+     "texte": "Algeria is set to get a major connectivity boost. The new Medusa submarine cable, directly linking Algeria to Europe, is scheduled to become operational by the end of the first half of 2027. This significant infrastructure project will enhance digital links.",
+     "mp3": "/podcast/en/07.mp3",
+     "duree": 17.6,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Nothing vs. Apple Headphones",
-     "texte": "Comparing Nothing Headphone 1 Pro and Apple AirPods Max reveals distinct audio engineering. While Apple uses one speaker per ear, Nothing incorporates three. Explore the differences in audio hardware.",
-     "mp3": "/podcast/en/05.mp3",
-     "duree": 13.3,
+     "titre": "Nothing Headphones vs. AirPods Max",
+     "texte": "A comparison between Nothing's Headphone 1 Pro and Apple's AirPods Max is out. While Apple uses one driver per earpiece, Nothing incorporates three. This review offers insights for audiophiles considering high-end wireless listening options.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 15.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "BADR Card Payment Limits Increased",
-     "texte": "The BADR bank is boosting its CIB card payment limits, now reaching up to 20 million dinars. This increase applies to both individuals and professionals, aiming to facilitate electronic transactions further.",
-     "mp3": "/podcast/en/06.mp3",
-     "duree": 14.2,
+     "titre": "BADR Increases CIB Card Limits",
+     "texte": "The Bank of Agriculture and Rural Development, BADR, has raised the payment limits for its CIB cards. This move aims to facilitate electronic payments, with new weekly thresholds introduced for both individuals and professionals using their banking cards.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 15.7,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "WhatsApp Scam Alert Feature",
-     "texte": "WhatsApp is rolling out a new 'Scam Alert' feature to help users identify fraudulent messages. This tool utilizes local models to flag potential scams, offering an extra layer of security for your conversations.",
-     "mp3": "/podcast/en/07.mp3",
-     "duree": 14.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Algeria's Agricultural Production Figures",
-     "texte": "The USDA has released data on Algeria's agricultural output. Wheat production shows a slight growth, increasing from 3 million to 3.2 million tons over recent seasons. Olive oil and meat figures are also detailed.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 15.4,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Call for Electronic Payment Adoption",
-     "texte": "Algerian authorities are urging merchants to embrace electronic payment methods more widely. This joint appeal from the Ministries of Finance and Commerce aims to accelerate the adoption of cashless transactions across the country.",
-     "mp3": "/podcast/en/09.mp3",
-     "duree": 14.0,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Casting vs. Screen Mirroring",
-     "texte": "Understand the difference between casting and screen mirroring on your TV. Both let you share content from your devices, but they work differently. Knowing this helps manage your viewing experience.",
+     "titre": "WhatsApp Scam Detection Alert",
+     "texte": "WhatsApp is rolling out a new 'Scam Alert' feature. This tool helps identify potentially fraudulent messages, especially from unknown senders. The feature uses local models to warn users about suspicious incoming communications.",
      "mp3": "/podcast/en/10.mp3",
-     "duree": 11.3,
+     "duree": 15.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
