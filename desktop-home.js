@@ -68,7 +68,7 @@
         ' muted loop playsinline preload="metadata" data-dhv onerror="dhFb(this)"></video>';
     }
     var emb = (v && typeof atSocialEmbed === 'function') ? atSocialEmbed(v) : null;
-    if (emb) return '<iframe src="' + esc(emb.src) + '" title="" loading="lazy" tabindex="-1" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;"></iframe>';
+    if (emb) return '<iframe src="' + esc(emb.src) + '" data-emb="1" title="" loading="lazy" tabindex="-1" aria-hidden="true" style="position:absolute;top:0;left:0;width:560px;height:315px;border:0;transform-origin:0 0;pointer-events:none;"></iframe>';
     var play = v ? '<span class="dh-play">▶</span>' : '';
     if (!src) return ph(a.titre) + play;
     var ytid = v.match(YT);

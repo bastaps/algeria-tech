@@ -28,7 +28,7 @@ function atSocialEmbed(u) {
     u = String(u || '').trim();
     let m;
     if (/^https?:\/\/(www\.|m\.|web\.)?(facebook\.com|fb\.watch|fb\.com)\//i.test(u))
-        return { src: 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(u) + '&show_text=false&width=560', vertical: /\/reel\//i.test(u), nom: 'Facebook' };
+        return { src: 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(u) + '&show_text=false&width=560&height=315', vertical: /\/reel\//i.test(u), nom: 'Facebook' };
     if ((m = u.match(/^https?:\/\/(?:www\.)?instagram\.com\/(reel|reels|p|tv)\/([A-Za-z0-9_-]+)/i)))
         return { src: 'https://www.instagram.com/' + (m[1] === 'reels' ? 'reel' : m[1]) + '/' + m[2] + '/embed', vertical: true, nom: 'Instagram' };
     if ((m = u.match(/^https?:\/\/(?:www\.|m\.)?tiktok\.com\/.*\/video\/(\d+)/i)))
@@ -52,9 +52,32 @@ function atMediaEl(a, imgSrc, cle) {
         return `<video src="${v}" ${poster ? 'poster="' + poster + '"' : ''} muted loop playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;display:block;" onloadeddata="var x=this;setTimeout(function(){var p=x.play();if(p&&p.catch)p.catch(function(){})},2000)"></video>`;
     }
     const emb = v ? atSocialEmbed(v) : null;
-    if (emb) return `<iframe src="${emb.src}" title="" loading="lazy" tabindex="-1" aria-hidden="true" style="pointer-events:none;width:100%;height:100%;border:0;display:block;"></iframe>`;
+    if (emb) return `<iframe src="${emb.src}" data-emb="1" title="" loading="lazy" tabindex="-1" aria-hidden="true" style="position:absolute;top:0;left:0;width:560px;height:315px;border:0;transform-origin:0 0;pointer-events:none;"></iframe>`;
     return `<img src="${atThumb(imgSrc)}" data-o="${imgSrc}" alt="${String(a.titre || '').replace(/"/g, '&quot;')}" loading="lazy" decoding="async" onerror="atImgFb(this)">`;
 }
+
+
+// Lecteurs intégrés dans les cartes (Facebook, Instagram…) : rendus à leur taille native 560×315 puis mis à l'échelle pour remplir la carte,
+// sinon le lecteur apparaissait coupé (2026-12-14).
+(function () {
+    function ajuster(f) {
+        const p = f.parentElement; if (!p) return;
+        const w = p.clientWidth, h = p.clientHeight || Math.round(w * 9 / 16);
+        if (!w) return;
+        const k = Math.max(w / 560, h / 315);
+        f.style.transform = 'translate(' + Math.round((w - 560 * k) / 2) + 'px,' + Math.round((h - 315 * k) / 2) + 'px) scale(' + k.toFixed(4) + ')';
+        if (getComputedStyle(p).position === 'static') p.style.position = 'relative';
+        p.style.overflow = 'hidden';
+    }
+    function brancher(f) {
+        if (f._atFit || !f.parentElement) return;
+        f._atFit = true; ajuster(f);
+        if (window.ResizeObserver) new ResizeObserver(() => ajuster(f)).observe(f.parentElement);
+    }
+    function scan(n) { if (n.nodeType !== 1) return; if (n.matches && n.matches('iframe[data-emb]')) brancher(n); n.querySelectorAll && n.querySelectorAll('iframe[data-emb]').forEach(brancher); }
+    new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(scan))).observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener('DOMContentLoaded', () => scan(document.body));
+})();
 
 function atImgFb(el) {
     if (el.dataset && el.dataset.o && el.src.indexOf('/images/t/') > -1) { const o = el.dataset.o; el.dataset.o = ''; el.src = o; return; }
@@ -719,6 +742,7 @@ window.openArticle = async function(id) {
     let mediaHeader = '';
     let bodyImage = '';
     let articleVideoId = null;
+    let articleVideoFloat = false;   // fichier vidéo ou lecteur intégré : même miniature flottante que YouTube
     if (art.video && art.video.trim() !== "  ") {
         const vId = art.video.match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([^&?]{11})/)?.[1];
         if (vId) {
@@ -726,10 +750,12 @@ window.openArticle = async function(id) {
             mediaHeader = `<div id="articleVideoAnchor" class="video-anchor"><div class="video-container" id="articleVideoContainer" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><iframe src="https://www.youtube-nocookie.com/embed/${vId}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen></iframe></div><div id="floatingVideoHeader" class="floating-video-header"><span class="floating-video-title"><i class="fab fa-youtube" style="color:#ff0000;margin-right:6px;"></i>Vidéo</span><button class="floating-video-close" onclick="closeFloatingVideo()" title="Fermer"><i class="fas fa-times"></i></button></div></div>`;
         } else if (atSocialEmbed(art.video)) {
             const emb = atSocialEmbed(art.video);
-            mediaHeader = `<div class="video-anchor"><div class="video-container" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><iframe src="${emb.src}" title="Vidéo ${emb.nom}" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe></div></div>`;   // 16/9 quel que soit le format d'origine
+            articleVideoFloat = true;
+            mediaHeader = `<div id="articleVideoAnchor" class="video-anchor"><div class="video-container" id="articleVideoContainer" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><iframe src="${emb.src.replace('width=560', 'width=' + Math.max(320, Math.min(734, window.innerWidth - 48)))}" title="Vidéo ${emb.nom}" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe></div><div id="floatingVideoHeader" class="floating-video-header"><span class="floating-video-title"><i class="fas fa-play-circle" style="color:#d21034;margin-right:6px;"></i>Vidéo</span><button class="floating-video-close" onclick="closeFloatingVideo()" title="Fermer"><i class="fas fa-times"></i></button></div></div>`;   // 16/9 quel que soit le format d'origine
         } else if (/\.(mp4|webm|ogv|ogg|mov|m4v)(\?|#|$)/i.test(art.video.trim())) {
             // Lien vidéo direct (fichier hébergé hors YouTube) : lecteur HTML5 natif.
-            mediaHeader = `<div class="video-anchor"><div class="video-container" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><video controls muted playsinline preload="metadata" poster="${art.image && art.image.trim() ? art.image.trim() : ''}" onloadeddata="var v=this;setTimeout(function(){var p=v.play();if(p&&p.catch)p.catch(function(){})},2000)" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;background:#000;" src="${art.video.trim()}"></video></div></div>`;
+            articleVideoFloat = true;
+            mediaHeader = `<div id="articleVideoAnchor" class="video-anchor"><div class="video-container" id="articleVideoContainer" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><video controls muted playsinline preload="metadata" poster="${art.image && art.image.trim() ? art.image.trim() : ''}" onloadeddata="var v=this;setTimeout(function(){var p=v.play();if(p&&p.catch)p.catch(function(){})},2000)" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;background:#000;" src="${art.video.trim()}"></video></div><div id="floatingVideoHeader" class="floating-video-header"><span class="floating-video-title"><i class="fas fa-play-circle" style="color:#d21034;margin-right:6px;"></i>Vidéo</span><button class="floating-video-close" onclick="closeFloatingVideo()" title="Fermer"><i class="fas fa-times"></i></button></div></div>`;
         }
         if (false && art.image && art.image.trim() !== "  ") {   // la vidéo prime : jamais l'image à côté
             bodyImage = `<img src="${art.image}" alt="${art.titre}" style="max-width:350px; width:100%; float:right; margin:0 0 20px 20px; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">`;
@@ -757,7 +783,7 @@ window.openArticle = async function(id) {
             if (/^https?:$/.test(u.protocol) && u.host !== location.host) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
         } catch (e) { /* lien non analysable : laissé tel quel */ }
     });
-    if (articleVideoId) setupFloatingVideo();
+    if (articleVideoId || articleVideoFloat) setupFloatingVideo();
     atLoadScript('/jargon.js').then(() => { if (typeof highlightJargon === 'function') highlightJargon(); }).catch(() => {});
     initAudioReader(art.titre + ".  " + art.rawContent);
     const rel = allArticles.filter(a => a.id != id && a.categorie === art.categorie).slice(0, 3);
