@@ -191,10 +191,15 @@ def publier_cloud(posts, pages_par_id):
                   '"tags":["3 à 5 mots-clés"],"nouveaute":true ou false (false si ce type de publication revient régulièrement sur la page : rappel, horaires, conseil, publicité récurrente, voeux),'
                   '"important":true ou false (true seulement si : activité d\'un ministre ou d\'un responsable du secteur, OU événement / salon / signature / forum auquel participe l\'entité, OU annonce majeure)}.'
                   "\n\nPublication :\n%s") % (meta['nom'], p['texte'][:2500])
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'brouillons'))
+        import glossaire as GL   # traduction professionnelle arabe → français (fonctions, institutions, noms) + filet de correction
+        prompt += GL.bloc(p['texte'])
         try:
             g = ia.appeler(prompt, lambda r: r.get('titre') and r.get('contenu'))
         except Exception as e:
             print('  échec rédaction :', e); continue
+        for _k in ('titre', 'lead', 'contenu'):
+            if isinstance(g.get(_k), str): g[_k] = GL.corriger(g[_k])
         if g.get('nouveaute') is False:
             p['publie'] = 'ignoré'; print('  ignoré (pas une nouveauté, avis IA) :', g['titre'][:60]); continue
         important = bool(g.get('important')) or bool(UNE_AUTO.search(p['texte']))
