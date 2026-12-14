@@ -21,6 +21,7 @@ const WordExtractor = require('word-extractor');
 const AdmZip   = require('adm-zip');
 const { generateReport } = require('./generator/html-template');
 
+const { blocGlossaire, corrigerSortie, corrigerArticle } = require('./glossaire-dz.js');   // glossaire officiel AR→FR + filet de correction (2026-12-14)
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -1495,7 +1496,7 @@ Règles impératives :
 - Réponds UNIQUEMENT avec le texte traduit, sans introduction, guillemets ni explication.
 
 TEXTE À TRADUIRE :
-${chunk}`;
+${chunk}${to === 'fr' ? blocGlossaire(chunk) : ''}`;
 
             const payload = JSON.stringify({
                 model: 'ministral-8b-latest',
@@ -1509,7 +1510,7 @@ ${chunk}`;
             if (result.error || result.object === 'error' || !result.choices) throw new Error((result.error && result.error.message) || result.message || 'Réponse Mistral invalide');
             const translated = result.choices?.[0]?.message?.content;
             if (!translated || !translated.trim()) throw new Error('Traduction vide');
-            return translated.trim();
+            return to === 'fr' ? corrigerSortie(translated.trim()) : translated.trim();
         }));
 
         res.json({ translated: translatedChunks.join('\n\n') });
@@ -1816,7 +1817,7 @@ SOURCE :
 ${text.substring(0, 4000)}`;
 
     const prompts = { breve: PROMPT_BREVE, pro: PROMPT_PRO, aps: PROMPT_APS };
-    const prompt = prompts[effectiveStyle] || PROMPT_APS;
+    const prompt = (prompts[effectiveStyle] || PROMPT_APS) + blocGlossaire(text);   // traduction professionnelle : fonctions, institutions et noms en forme officielle
 
     const payload = JSON.stringify({
         model: "ministral-8b-latest",
@@ -1847,6 +1848,7 @@ ${text.substring(0, 4000)}`;
         // Garde-fou : jamais de « Pour rappel » ni de paragraphe « X rapportait » (promotion d'un autre média), même si le modèle en écrit un
         if (article.contenu) article.contenu = String(article.contenu).replace(/\n#{1,3}\s*Pour rappel[^\n]*\n[\s\S]*?(?=\n#{1,3}\s|$)/gi, '').replace(/\n+Pour rappel,[^\n]*/gi, '');
 
+        corrigerArticle(article);   // filet : traductions littérales connues, graphie des noms
         res.json(article);
     } catch (e) { res.status(500).json({ error: "Erreur IA: " + e.message }); }
 });
@@ -4529,7 +4531,7 @@ RÉPONDS UNIQUEMENT EN JSON PUR (zéro texte en dehors du JSON) :
 }
 
 TEXTE SOURCE FACEBOOK (traduis si arabe/darija, puis rédige l'article) :
-${sourceText.substring(0, 3500) || '(Pas de description — génère un article complet à partir du titre : ' + (title || 'Vidéo Algeria Tech') + ')'}`;
+${sourceText.substring(0, 3500) || '(Pas de description — génère un article complet à partir du titre : ' + (title || 'Vidéo Algeria Tech') + ')'}` + blocGlossaire(sourceText);
 
     const payload = JSON.stringify({
         model:           'ministral-8b-latest',
@@ -4578,6 +4580,7 @@ ${sourceText.substring(0, 3500) || '(Pas de description — génère un article 
     }
 
     // ── Construction de l'article Markdown final ─────────────────────────────
+    corrigerArticle(article);
     const titre    = (article.titre   || title || 'Vidéo Algeria Tech').substring(0, 150);
     const lead     = article.lead     || '';
     const contenu  = article.contenu  || '';

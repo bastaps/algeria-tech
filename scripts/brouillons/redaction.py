@@ -21,7 +21,8 @@ from bs4 import BeautifulSoup
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "express"))
 from filtre_editorial import appeler_gemini  # noqa: E402
 from sources import UA  # noqa: E402
-import dedup as _DD  # noqa: E402  (pertinence des vidéos YouTube reprises)
+import dedup as _DD  # noqa: E402
+import glossaire as _GL  # noqa: E402  (traduction professionnelle arabe → français : fonctions, institutions, noms)  (pertinence des vidéos YouTube reprises)
 
 CATEGORIES = ["Algérie", "Télécoms", "Mobile", "Startups", "IA", "Fintech", "Innovation", "Monde", "Entreprises"]
 
@@ -175,6 +176,7 @@ def rediger(source, titre, corps, officiel=None):
             f"[{o['nom']} — {o['url']}]\n{o['extrait']}" for o in officiel) + "\n\n"
     base = PROMPT_REDACTION.format(officiel=bloc, source=source, titre=titre, corps=corps[:7000],
                                    categories=", ".join(CATEGORIES))
+    base += _GL.bloc(f"{titre}\n{corps}")
     red = None
     tableau_demande = False
     for essai in range(5):
@@ -198,10 +200,13 @@ def rediger(source, titre, corps, officiel=None):
     if len(pts) < 3:
         log("« À retenir » insuffisant")
         return None
-    red["a_retenir"] = pts[:5]
+    red["a_retenir"] = [_GL.corriger(p) for p in pts[:5]]
+    red["titre"] = _GL.corriger(str(red.get("titre") or ""))
     red["lead"] = re.sub(r"\s+", " ", str(red.get("lead") or red.get("extrait") or "")).strip()
     red["contenu"] = re.sub(r"\n#{1,3}\s*(À retenir|A retenir|Pour rappel|Contexte)\b[\s\S]*$", "", str(red["contenu"]),
                             flags=re.I).strip()
+    red["contenu"] = _GL.corriger(red["contenu"])
+    red["lead"] = _GL.corriger(red["lead"])
     return red
 
 

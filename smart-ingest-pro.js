@@ -970,6 +970,25 @@ function setupIllustrationInput() {
 // ═══════════════════════════════════════════════════════════
 // VIDÉO / RÉSEAUX SOCIAUX — collage fichier/URL + extraction auto
 // ═══════════════════════════════════════════════════════════
+
+// Intégration officielle des vidéos de réseaux sociaux (Facebook, Instagram, TikTok, Vimeo, Dailymotion) : aucune extraction ni Hub local,
+// le lecteur de la plateforme s'affiche dans l'article (2026-12-14). Renvoie { src, vertical } ou null.
+function atSocialEmbed(u) {
+    u = String(u || '').trim();
+    let m;
+    if (/^https?:\/\/(www\.|m\.|web\.)?(facebook\.com|fb\.watch|fb\.com)\//i.test(u))
+        return { src: 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(u) + '&show_text=false&width=560', vertical: /\/reel\//i.test(u), nom: 'Facebook' };
+    if ((m = u.match(/^https?:\/\/(?:www\.)?instagram\.com\/(reel|reels|p|tv)\/([A-Za-z0-9_-]+)/i)))
+        return { src: 'https://www.instagram.com/' + (m[1] === 'reels' ? 'reel' : m[1]) + '/' + m[2] + '/embed', vertical: true, nom: 'Instagram' };
+    if ((m = u.match(/^https?:\/\/(?:www\.|m\.)?tiktok\.com\/.*\/video\/(\d+)/i)))
+        return { src: 'https://www.tiktok.com/embed/v2/' + m[1], vertical: true, nom: 'TikTok' };
+    if ((m = u.match(/^https?:\/\/(?:www\.)?vimeo\.com\/(\d+)/i)))
+        return { src: 'https://player.vimeo.com/video/' + m[1], vertical: false, nom: 'Vimeo' };
+    if ((m = u.match(/^https?:\/\/(?:www\.)?dailymotion\.com\/video\/([A-Za-z0-9]+)/i)))
+        return { src: 'https://www.dailymotion.com/embed/video/' + m[1], vertical: false, nom: 'Dailymotion' };
+    return null;
+}
+
 function isYouTubeUrl(u) {
     return /(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=|shorts\/))/.test(u);
 }
@@ -1021,6 +1040,12 @@ async function handleVideoUrlEntered(url) {
     if (!url) { setVideoStatus(''); return; }
     if (!/^https?:\/\//.test(url)) return;
     if (isYouTubeUrl(url) || isDirectVideoUrl(url)) { renderVideoPreview(url); return; }
+    const emb = atSocialEmbed(url);
+    if (emb) {   // Facebook / Instagram / TikTok / Vimeo / Dailymotion : lecteur officiel intégré à l'article, rien à extraire (marche en ligne comme en local)
+        document.getElementById('siVideo').value = url;
+        setVideoStatus(`<span class="si-embed-video-link"><i class="fas fa-check-circle"></i> Vidéo ${emb.nom} détectée — elle s'affichera dans l'article avec le lecteur officiel ${emb.nom} (aucune extraction nécessaire)</span>`);
+        return;
+    }
 
     setVideoStatus(`<span class="si-embed-video-link"><i class="fas fa-spinner fa-spin"></i> Extraction de la vidéo…</span>`);
     try {

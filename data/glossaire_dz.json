@@ -1,0 +1,794 @@
+{
+  "version": "2026-12-14",
+  "source": "Gouvernement Ghrieb (septembre 2025, liste de la Présidence relayée par la presse) ; formes françaises de l'APS, de la Présidence et du Journal officiel. Les personnes servent à fixer la GRAPHIE d'un nom ; le titre exact est toujours celui de la source.",
+  "regles": [
+    "Traduis comme un journaliste professionnel, jamais mot à mot : restitue chaque fonction, institution et sigle dans sa forme française OFFICIELLE (celle de l'APS, de la Présidence, du Journal officiel).",
+    "Fonctions : « وزير البريد والمواصلات السلكية واللاسلكية » = « ministre de la Poste et des Télécommunications » (jamais « ministre du Courrier et des communications filaires et sans fil »). « وزير الدولة » = « ministre d'État » ; « الوزير الأول » = « Premier ministre » ; « الوالي » = « wali » ; « حافظ الأختام » = « garde des Sceaux ».",
+    "Le chef de l'État s'écrit « le président de la République, M. Abdelmadjid Tebboune » (jamais « le président Tebboune »).",
+    "Noms de personnes : graphie française de la presse algérienne (ex. زروقي = Zerrouki, عطاف = Attaf, شنقريحة = Chanegriha, غريب = Ghrieb). Ne devine jamais un prénom ou un titre absent de la source.",
+    "Garde les noms de wilayas, daïras, communes, entreprises et institutions sous leur graphie française usuelle (Algérie Télécom, Mobilis, Djezzy, Ooredoo, ARPCE, ANPT, Sonelgaz, Sonatrach).",
+    "Un titre ministériel change avec les remaniements : applique la forme du glossaire pour la TRADUCTION du libellé arabe, mais si la source précise un autre périmètre, suis la source."
+  ],
+  "fonctions": [
+    {
+      "cles": [
+        "الرئيس المدير العام",
+        "الرئيس المدير العام"
+      ],
+      "fr": "Président-directeur général (PDG)"
+    },
+    {
+      "cles": [
+        "وزير البريد والمواصلات",
+        "وزارة البريد والمواصلات",
+        "وزير البريد والاتصالات"
+      ],
+      "fr": "ministre de la Poste et des Télécommunications"
+    },
+    {
+      "cles": [
+        "وزارة البريد والمواصلات"
+      ],
+      "fr": "ministère de la Poste et des Télécommunications"
+    },
+    {
+      "cles": [
+        "وزير الداخلية والجماعات المحلية والنقل"
+      ],
+      "fr": "ministre de l'Intérieur, des Collectivités locales et des Transports"
+    },
+    {
+      "cles": [
+        "وزير العدل"
+      ],
+      "fr": "ministre de la Justice, garde des Sceaux"
+    },
+    {
+      "cles": [
+        "وزير المالية"
+      ],
+      "fr": "ministre des Finances"
+    },
+    {
+      "cles": [
+        "وزير الشؤون الخارجية"
+      ],
+      "fr": "ministre des Affaires étrangères, de la Communauté nationale à l'étranger et des Affaires africaines"
+    },
+    {
+      "cles": [
+        "وزير الدفاع الوطني"
+      ],
+      "fr": "ministre de la Défense nationale"
+    },
+    {
+      "cles": [
+        "وزير التعليم العالي"
+      ],
+      "fr": "ministre de l'Enseignement supérieur et de la Recherche scientifique"
+    },
+    {
+      "cles": [
+        "وزير التربية الوطنية"
+      ],
+      "fr": "ministre de l'Éducation nationale"
+    },
+    {
+      "cles": [
+        "وزير الصحة"
+      ],
+      "fr": "ministre de la Santé"
+    },
+    {
+      "cles": [
+        "وزير المجاهدين"
+      ],
+      "fr": "ministre des Moudjahidine et des Ayants droit"
+    },
+    {
+      "cles": [
+        "وزير الصناعة الصيدلانية"
+      ],
+      "fr": "ministre de l'Industrie pharmaceutique"
+    },
+    {
+      "cles": [
+        "وزير الصناعة"
+      ],
+      "fr": "ministre de l'Industrie"
+    },
+    {
+      "cles": [
+        "وزير الفلاحة"
+      ],
+      "fr": "ministre de l'Agriculture, du Développement rural et de la Pêche"
+    },
+    {
+      "cles": [
+        "وزير الطاقة والطاقات المتجددة"
+      ],
+      "fr": "ministre de l'Énergie et des Énergies renouvelables"
+    },
+    {
+      "cles": [
+        "وزير المحروقات والمناجم"
+      ],
+      "fr": "ministre d'État, ministre des Hydrocarbures et des Mines"
+    },
+    {
+      "cles": [
+        "وزير التجارة الخارجية"
+      ],
+      "fr": "ministre du Commerce extérieur et de la Promotion des exportations"
+    },
+    {
+      "cles": [
+        "وزيرة التجارة الداخلية",
+        "وزير التجارة الداخلية"
+      ],
+      "fr": "ministre du Commerce intérieur et de la Régulation du marché national"
+    },
+    {
+      "cles": [
+        "وزير السكن",
+        "وزيرة السكن"
+      ],
+      "fr": "ministre de l'Habitat, de l'Urbanisme, de la Ville et de l'Aménagement du territoire"
+    },
+    {
+      "cles": [
+        "وزير الشؤون الدينية"
+      ],
+      "fr": "ministre des Affaires religieuses et des Wakfs"
+    },
+    {
+      "cles": [
+        "وزيرة الثقافة",
+        "وزير الثقافة"
+      ],
+      "fr": "ministre de la Culture et des Arts"
+    },
+    {
+      "cles": [
+        "وزير الشباب"
+      ],
+      "fr": "ministre de la Jeunesse"
+    },
+    {
+      "cles": [
+        "وزير اقتصاد المعرفة",
+        "وزير اقتصاد المعرفه"
+      ],
+      "fr": "ministre de l'Économie de la connaissance, des Start-up et des Micro-entreprises"
+    },
+    {
+      "cles": [
+        "وزير الاتصال"
+      ],
+      "fr": "ministre de la Communication"
+    },
+    {
+      "cles": [
+        "وزيرة التكوين",
+        "وزير التكوين"
+      ],
+      "fr": "ministre de la Formation et de l'Enseignement professionnels"
+    },
+    {
+      "cles": [
+        "وزير الأشغال العمومية",
+        "وزير الاشغال العمومية"
+      ],
+      "fr": "ministre des Travaux publics et des Infrastructures de base"
+    },
+    {
+      "cles": [
+        "وزير الموارد المائية",
+        "وزير الري"
+      ],
+      "fr": "ministre de l'Hydraulique (Ressources en eau)"
+    },
+    {
+      "cles": [
+        "وزير العمل والتشغيل"
+      ],
+      "fr": "ministre du Travail, de l'Emploi et de la Sécurité sociale"
+    },
+    {
+      "cles": [
+        "وزيرة السياحة",
+        "وزير السياحة"
+      ],
+      "fr": "ministre du Tourisme et de l'Artisanat"
+    },
+    {
+      "cles": [
+        "وزيرة التضامن",
+        "وزير التضامن"
+      ],
+      "fr": "ministre de la Solidarité nationale, de la Famille et de la Condition de la femme"
+    },
+    {
+      "cles": [
+        "وزيرة البيئة",
+        "وزير البيئة"
+      ],
+      "fr": "ministre de l'Environnement et de la Qualité de la vie"
+    },
+    {
+      "cles": [
+        "وزيرة العلاقات مع البرلمان",
+        "وزير العلاقات مع البرلمان"
+      ],
+      "fr": "ministre des Relations avec le Parlement"
+    },
+    {
+      "cles": [
+        "وزير الرياضة",
+        "وزير الشباب والرياضة"
+      ],
+      "fr": "ministre des Sports"
+    },
+    {
+      "cles": [
+        "وزير النقل"
+      ],
+      "fr": "ministre des Transports"
+    },
+    {
+      "cles": [
+        "الوزير الأول",
+        "الوزير الاول"
+      ],
+      "fr": "Premier ministre"
+    },
+    {
+      "cles": [
+        "الأمين العام للحكومة",
+        "الامين العام للحكومه"
+      ],
+      "fr": "secrétaire général du Gouvernement"
+    },
+    {
+      "cles": [
+        "وزير دولة",
+        "وزير الدولة"
+      ],
+      "fr": "ministre d'État"
+    },
+    {
+      "cles": [
+        "كاتب الدولة",
+        "كاتبة الدولة"
+      ],
+      "fr": "secrétaire d'État"
+    },
+    {
+      "cles": [
+        "الوزير المنتدب"
+      ],
+      "fr": "ministre délégué"
+    },
+    {
+      "cles": [
+        "حافظ الأختام",
+        "حافظ الاختام"
+      ],
+      "fr": "garde des Sceaux"
+    },
+    {
+      "cles": [
+        "رئيس الجمهورية"
+      ],
+      "fr": "le président de la République, M. Abdelmadjid Tebboune"
+    },
+    {
+      "cles": [
+        "مجلس الوزراء"
+      ],
+      "fr": "Conseil des ministres"
+    },
+    {
+      "cles": [
+        "والي ولاية"
+      ],
+      "fr": "wali de la wilaya de …"
+    },
+    {
+      "cles": [
+        "الأمين العام للوزارة",
+        "الامين العام للوزاره"
+      ],
+      "fr": "secrétaire général du ministère"
+    },
+    {
+      "cles": [
+        "المدير العام"
+      ],
+      "fr": "directeur général (PDG pour une entreprise publique : « Président-directeur général »)"
+    }
+  ],
+  "institutions": [
+    {
+      "cles": [
+        "اتصالات الجزائر"
+      ],
+      "fr": "Algérie Télécom"
+    },
+    {
+      "cles": [
+        "بريد الجزائر"
+      ],
+      "fr": "Algérie Poste"
+    },
+    {
+      "cles": [
+        "موبيليس"
+      ],
+      "fr": "Mobilis (ATM Mobilis)"
+    },
+    {
+      "cles": [
+        "جازي"
+      ],
+      "fr": "Djezzy"
+    },
+    {
+      "cles": [
+        "أوريدو",
+        "اوريدو"
+      ],
+      "fr": "Ooredoo"
+    },
+    {
+      "cles": [
+        "سلطة ضبط البريد والاتصالات الإلكترونية",
+        "سلطه ضبط البريد والاتصالات الالكترونيه"
+      ],
+      "fr": "Autorité de régulation de la poste et des communications électroniques (ARPCE)"
+    },
+    {
+      "cles": [
+        "الوكالة الوطنية لترقية الحظائر التكنولوجية"
+      ],
+      "fr": "Agence nationale de promotion des parcs technologiques (ANPT)"
+    },
+    {
+      "cles": [
+        "الوكالة الوطنية للأمن الصحي",
+        "الوكاله الوطنيه للامن الصحي"
+      ],
+      "fr": "Agence nationale de sécurité sanitaire"
+    },
+    {
+      "cles": [
+        "المجلس الشعبي الوطني"
+      ],
+      "fr": "Assemblée populaire nationale (APN)"
+    },
+    {
+      "cles": [
+        "مجلس الأمة",
+        "مجلس الامه"
+      ],
+      "fr": "Conseil de la Nation"
+    },
+    {
+      "cles": [
+        "المجلس الدستوري",
+        "المحكمة الدستورية"
+      ],
+      "fr": "Cour constitutionnelle"
+    },
+    {
+      "cles": [
+        "الجريدة الرسمية"
+      ],
+      "fr": "Journal officiel"
+    },
+    {
+      "cles": [
+        "الجيش الوطني الشعبي"
+      ],
+      "fr": "Armée nationale populaire (ANP)"
+    },
+    {
+      "cles": [
+        "الأمن الوطني",
+        "الامن الوطني"
+      ],
+      "fr": "Sûreté nationale"
+    },
+    {
+      "cles": [
+        "الدرك الوطني"
+      ],
+      "fr": "Gendarmerie nationale"
+    },
+    {
+      "cles": [
+        "الحماية المدنية"
+      ],
+      "fr": "Protection civile"
+    },
+    {
+      "cles": [
+        "سونلغاز"
+      ],
+      "fr": "Sonelgaz"
+    },
+    {
+      "cles": [
+        "سوناطراك"
+      ],
+      "fr": "Sonatrach"
+    },
+    {
+      "cles": [
+        "الخطوط الجوية الجزائرية"
+      ],
+      "fr": "Air Algérie"
+    },
+    {
+      "cles": [
+        "المجلس الشعبي الولائي"
+      ],
+      "fr": "Assemblée populaire de wilaya (APW)"
+    },
+    {
+      "cles": [
+        "المجلس الشعبي البلدي"
+      ],
+      "fr": "Assemblée populaire communale (APC)"
+    },
+    {
+      "cles": [
+        "الهلال الأحمر الجزائري",
+        "الهلال الاحمر الجزائري"
+      ],
+      "fr": "Croissant-Rouge algérien"
+    },
+    {
+      "cles": [
+        "الاتحاد الدولي للاتصالات"
+      ],
+      "fr": "Union internationale des télécommunications (UIT)"
+    },
+    {
+      "cles": [
+        "المؤتمر العالمي للهواتف النقالة"
+      ],
+      "fr": "Mobile World Congress (MWC)"
+    },
+    {
+      "cles": [
+        "الاتحاد الإفريقي",
+        "الاتحاد الافريقي"
+      ],
+      "fr": "Union africaine"
+    },
+    {
+      "cles": [
+        "الجامعة العربية"
+      ],
+      "fr": "Ligue arabe"
+    },
+    {
+      "cles": [
+        "وكالة الأنباء الجزائرية",
+        "وكاله الانباء الجزائريه"
+      ],
+      "fr": "Algérie Presse Service (APS)"
+    }
+  ],
+  "personnes": [
+    {
+      "cles": [
+        "سيد علي زروقي",
+        "زروقي"
+      ],
+      "fr": "Sid Ali Zerrouki"
+    },
+    {
+      "cles": [
+        "سيفي غريب"
+      ],
+      "fr": "Sifi Ghrieb"
+    },
+    {
+      "cles": [
+        "عبد المجيد تبون",
+        "عبد المجيد تبّون",
+        "تبون"
+      ],
+      "fr": "Abdelmadjid Tebboune"
+    },
+    {
+      "cles": [
+        "أحمد عطاف",
+        "احمد عطاف"
+      ],
+      "fr": "Ahmed Attaf"
+    },
+    {
+      "cles": [
+        "السعيد شنقريحة",
+        "شنقريحة"
+      ],
+      "fr": "Saïd Chanegriha"
+    },
+    {
+      "cles": [
+        "محمد عرقاب",
+        "عرقاب"
+      ],
+      "fr": "Mohamed Arkab"
+    },
+    {
+      "cles": [
+        "إبراهيم مراد",
+        "ابراهيم مراد"
+      ],
+      "fr": "Brahim Merad"
+    },
+    {
+      "cles": [
+        "سعيد سعيود",
+        "سعيود"
+      ],
+      "fr": "Saïd Sayoud"
+    },
+    {
+      "cles": [
+        "لطفي بوجمعة"
+      ],
+      "fr": "Lotfi Boudjemaa"
+    },
+    {
+      "cles": [
+        "عبد الكريم بوالزرد",
+        "بوالزرد"
+      ],
+      "fr": "Abdelkrim Bouzred"
+    },
+    {
+      "cles": [
+        "كمال بداري"
+      ],
+      "fr": "Kamel Baddari"
+    },
+    {
+      "cles": [
+        "محمد صغير سعداوي",
+        "صغير سعداوي"
+      ],
+      "fr": "Mohamed Seghir Saâdaoui"
+    },
+    {
+      "cles": [
+        "محمد الصديق آيت مسعودان",
+        "ايت مسعودان",
+        "آيت مسعودان"
+      ],
+      "fr": "Mohamed Esseddik Ait Messaoudène"
+    },
+    {
+      "cles": [
+        "عبد المالك تاشريفت",
+        "تاشريفت"
+      ],
+      "fr": "Abdelmalek Tacherift"
+    },
+    {
+      "cles": [
+        "يحيى بشير"
+      ],
+      "fr": "Yahia Bachir"
+    },
+    {
+      "cles": [
+        "وسيم كويدري",
+        "كويدري"
+      ],
+      "fr": "Ouacim Kouidri"
+    },
+    {
+      "cles": [
+        "ياسين المهدي وليد"
+      ],
+      "fr": "Yacine El-Mahdi Oualid"
+    },
+    {
+      "cles": [
+        "مراد عجال"
+      ],
+      "fr": "Mourad Adjal"
+    },
+    {
+      "cles": [
+        "كمال رزيق",
+        "رزيق"
+      ],
+      "fr": "Kamel Rezig"
+    },
+    {
+      "cles": [
+        "أمال عبد اللطيف",
+        "امال عبد اللطيف"
+      ],
+      "fr": "Amel Abdellatif"
+    },
+    {
+      "cles": [
+        "محمد طارق بلعريبي",
+        "بلعريبي"
+      ],
+      "fr": "Mohamed Tarek Belaribi"
+    },
+    {
+      "cles": [
+        "يوسف بلمهدي",
+        "بلمهدي"
+      ],
+      "fr": "Youcef Belmehdi"
+    },
+    {
+      "cles": [
+        "مليكة بن دودة",
+        "بن دودة"
+      ],
+      "fr": "Malika Bendouda"
+    },
+    {
+      "cles": [
+        "مصطفى حيداوي",
+        "حيداوي"
+      ],
+      "fr": "Mustapha Hidaoui"
+    },
+    {
+      "cles": [
+        "نور الدين واضح",
+        "نورالدين واضح"
+      ],
+      "fr": "Noureddine Ouadah"
+    },
+    {
+      "cles": [
+        "زهير بوعمامة",
+        "بوعمامة"
+      ],
+      "fr": "Zouhir Bouamama"
+    },
+    {
+      "cles": [
+        "نسيمة أرحاب",
+        "نسيمه ارحاب",
+        "أرحاب"
+      ],
+      "fr": "Nacima Arhab"
+    },
+    {
+      "cles": [
+        "عبد القادر جلاوي",
+        "جلاوي"
+      ],
+      "fr": "Abdelkader Djellaoui"
+    },
+    {
+      "cles": [
+        "طه دربال",
+        "دربال"
+      ],
+      "fr": "Taha Derbal"
+    },
+    {
+      "cles": [
+        "عبد الحق سايحي",
+        "سايحي"
+      ],
+      "fr": "Abdelhak Saihi"
+    },
+    {
+      "cles": [
+        "حورية مداحي",
+        "مداحي"
+      ],
+      "fr": "Houria Meddahi"
+    },
+    {
+      "cles": [
+        "سورية مولوجي",
+        "مولوجي"
+      ],
+      "fr": "Soraya Mouloudji"
+    },
+    {
+      "cles": [
+        "كوثر كريكو",
+        "كريكو"
+      ],
+      "fr": "Kaoutar Krikou"
+    },
+    {
+      "cles": [
+        "نجيبة جيلالي"
+      ],
+      "fr": "Nadjiba Djilali"
+    },
+    {
+      "cles": [
+        "محمد عبد النور رابحي",
+        "رابحي"
+      ],
+      "fr": "Mohamed Abdennour Rabehi"
+    },
+    {
+      "cles": [
+        "سفيان شايب"
+      ],
+      "fr": "Sofiane Chaib"
+    },
+    {
+      "cles": [
+        "سلمى بختة منصوري"
+      ],
+      "fr": "Selma Bakhta Mansouri"
+    },
+    {
+      "cles": [
+        "كريمة بكير"
+      ],
+      "fr": "Karima Bakir"
+    },
+    {
+      "cles": [
+        "يحيى بوخاري",
+        "بوخاري"
+      ],
+      "fr": "Yahia Boukhari"
+    }
+  ],
+  "corrections": [
+    {
+      "re": "ministre des? Postes?,? (?:et )?(?:des )?(?:T[ée]l[ée]communications|communications)(?:,? (?:c[âa]bl[ée]es? et sans[- ]fil|filaires? et sans[- ]fil|filaires? et non filaires?|c[âa]bl[ée]es? et non c[âa]bl[ée]es?|sans fil et c[âa]bl[ée]es?))?",
+      "par": "ministre de la Poste et des Télécommunications"
+    },
+    {
+      "re": "ministre du Courrier(?:,? (?:et )?des? (?:T[ée]l[ée]communications|communications)[^,.;]{0,40})?",
+      "par": "ministre de la Poste et des Télécommunications"
+    },
+    {
+      "re": "minist[èe]re des? Postes?,? (?:et )?(?:des )?(?:T[ée]l[ée]communications|communications)(?:,? (?:c[âa]bl[ée]es? et sans[- ]fil|filaires? et sans[- ]fil))?",
+      "par": "ministère de la Poste et des Télécommunications"
+    },
+    {
+      "re": "Sa[iï]d? ?Ali Z[ae]r{1,2}o?u?[kq]i",
+      "par": "Sid Ali Zerrouki"
+    },
+    {
+      "re": "Sid[- ]?Ali Z[ae]r{1,2}o?u?[kq]i",
+      "par": "Sid Ali Zerrouki"
+    },
+    {
+      "re": "S[ei]{1,2}fi (?:Gh?a?rib|Ghri?e?b|Gharieb)",
+      "par": "Sifi Ghrieb"
+    },
+    {
+      "re": "(?:Chengriha|Chenegriha|Shanqriha|Chanegrih|Chengrih[ae])",
+      "par": "Chanegriha"
+    },
+    {
+      "re": "ministre des Moudjahidines? (?:et|&) (?:des )?(?:ayants?[- ]droits?|ayant droits?)",
+      "par": "ministre des Moudjahidine et des Ayants droit"
+    },
+    {
+      "re": "ministre de l'Éducation nationale et de l'enseignement",
+      "par": "ministre de l'Éducation nationale"
+    },
+    {
+      "re": "le président Tebboune",
+      "par": "le président de la République, M. Abdelmadjid Tebboune"
+    }
+  ]
+}

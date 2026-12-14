@@ -2,6 +2,7 @@
 // Généré à partir du moteur du Hub local (server.js : mêmes prompts « brève / aps / pro », même anti-boucle « Pour rappel »).
 // Variable Cloudflare requise : MISTRAL_API_KEY. Les JSON du site (revue_presse.json, veille_data.json) sont lus via env.ASSETS.
 import { json, requireAdmin } from '../_lib/admin.js';
+import { blocGlossaire, corrigerArticle } from '../_lib/glossaire.js';   // glossaire officiel AR→FR + filet de correction (2026-12-14)
 
 let ENV = null;
 
@@ -409,7 +410,7 @@ SOURCE :
 ${text.substring(0, 4000)}`;
 
     const prompts = { breve: PROMPT_BREVE, pro: PROMPT_PRO, aps: PROMPT_APS };
-    const prompt = (prompts[effectiveStyle] || PROMPT_APS) +
+    const prompt = (prompts[effectiveStyle] || PROMPT_APS) + blocGlossaire(text) +
         '\n\nFORMAT STRICT : réponds par UN objet JSON dont les champs titre, lead, contenu, categorie sont des CHAÎNES de texte ; '
         + '"contenu" est UNE SEULE chaîne Markdown (intertitres « ## », paragraphes séparés par une ligne vide, tableau Markdown, puis « ## À retenir » avec des puces « - »). '
         + 'Jamais d\'objet ni de liste JSON dans "contenu".';
@@ -426,6 +427,7 @@ ${text.substring(0, 4000)}`;
         // Garde-fou : jamais de « Pour rappel » ni de paragraphe « X rapportait » (promotion d'un autre média), même si le modèle en écrit un
         if (article.contenu) article.contenu = String(article.contenu).replace(/\n#{1,3}\s*Pour rappel[^\n]*\n[\s\S]*?(?=\n#{1,3}\s|$)/gi, '').replace(/\n+Pour rappel,[^\n]*/gi, '');
 
+        corrigerArticle(article);
         res.json(article);
     } catch (e) { res.status(500).json({ error: "Erreur IA: " + e.message }); }
 }

@@ -21,6 +21,25 @@ function atThumb(src) {
     const m = src.match(/(?:^|\/)images\/([^\/?#]+)\.(?:jpe?g|png|webp)(?:[?#].*)?$/i);
     return m ? '/images/t/' + m[1] + '.webp' : src;
 }
+
+// Intégration officielle des vidéos de réseaux sociaux (Facebook, Instagram, TikTok, Vimeo, Dailymotion) : aucune extraction ni Hub local,
+// le lecteur de la plateforme s'affiche dans l'article (2026-12-14). Renvoie { src, vertical } ou null.
+function atSocialEmbed(u) {
+    u = String(u || '').trim();
+    let m;
+    if (/^https?:\/\/(www\.|m\.|web\.)?(facebook\.com|fb\.watch|fb\.com)\//i.test(u))
+        return { src: 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(u) + '&show_text=false&width=560', vertical: /\/reel\//i.test(u), nom: 'Facebook' };
+    if ((m = u.match(/^https?:\/\/(?:www\.)?instagram\.com\/(reel|reels|p|tv)\/([A-Za-z0-9_-]+)/i)))
+        return { src: 'https://www.instagram.com/' + (m[1] === 'reels' ? 'reel' : m[1]) + '/' + m[2] + '/embed', vertical: true, nom: 'Instagram' };
+    if ((m = u.match(/^https?:\/\/(?:www\.|m\.)?tiktok\.com\/.*\/video\/(\d+)/i)))
+        return { src: 'https://www.tiktok.com/embed/v2/' + m[1], vertical: true, nom: 'TikTok' };
+    if ((m = u.match(/^https?:\/\/(?:www\.)?vimeo\.com\/(\d+)/i)))
+        return { src: 'https://player.vimeo.com/video/' + m[1], vertical: false, nom: 'Vimeo' };
+    if ((m = u.match(/^https?:\/\/(?:www\.)?dailymotion\.com\/video\/([A-Za-z0-9]+)/i)))
+        return { src: 'https://www.dailymotion.com/embed/video/' + m[1], vertical: false, nom: 'Dailymotion' };
+    return null;
+}
+
 function atImgFb(el) {
     if (el.dataset && el.dataset.o && el.src.indexOf('/images/t/') > -1) { const o = el.dataset.o; el.dataset.o = ''; el.src = o; return; }
     el.onerror = null; el.style.display = 'none';
@@ -661,6 +680,11 @@ window.openArticle = async function(id) {
         if (vId) {
             articleVideoId = vId;
             mediaHeader = `<div id="articleVideoAnchor" class="video-anchor"><div class="video-container" id="articleVideoContainer" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><iframe src="https://www.youtube-nocookie.com/embed/${vId}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen></iframe></div><div id="floatingVideoHeader" class="floating-video-header"><span class="floating-video-title"><i class="fab fa-youtube" style="color:#ff0000;margin-right:6px;"></i>Vidéo</span><button class="floating-video-close" onclick="closeFloatingVideo()" title="Fermer"><i class="fas fa-times"></i></button></div></div>`;
+        } else if (atSocialEmbed(art.video)) {
+            const emb = atSocialEmbed(art.video);
+            mediaHeader = emb.vertical
+                ? `<div class="video-anchor"><div class="video-container" style="position:relative;width:100%;max-width:400px;margin:0 auto 20px;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#000;"><iframe src="${emb.src}" title="Vidéo ${emb.nom}" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div></div>`
+                : `<div class="video-anchor"><div class="video-container" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><iframe src="${emb.src}" title="Vidéo ${emb.nom}" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe></div></div>`;
         } else if (/\.(mp4|webm|ogv|ogg|mov|m4v)(\?|#|$)/i.test(art.video.trim())) {
             // Lien vidéo direct (fichier hébergé hors YouTube) : lecteur HTML5 natif.
             mediaHeader = `<div class="video-anchor"><div class="video-container" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><video controls muted playsinline preload="metadata" poster="${art.image && art.image.trim() ? art.image.trim() : ''}" onloadeddata="var v=this;setTimeout(function(){var p=v.play();if(p&&p.catch)p.catch(function(){})},2000)" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;background:#000;" src="${art.video.trim()}"></video></div></div>`;
