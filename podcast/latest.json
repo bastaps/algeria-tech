@@ -1,296 +1,296 @@
 {
- "creneau": "soir",
- "date": "2026-12-13",
- "genere": "2026-12-13T22:22:40",
+ "creneau": "matin",
+ "date": "2026-12-14",
+ "genere": "2026-12-14T03:26:14",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-13T22:23:45",
+   "creneau": "matin",
+   "genere": "2026-12-14T03:26:48",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.0,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour votre soirée."
+    "duree": 5.5,
+    "texte": "Bonjour et bienvenue sur Algeria Tech, voici 10 infos pour bien démarrer votre journée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 4.8,
-    "texte": "C'est tout pour ce soir, retrouvez-nous demain pour d'autres actualités tech."
+    "duree": 5.4,
+    "texte": "C'était votre dose d'actu tech. Restez connectés sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Câble sous-marin Medusa en 2027",
-     "texte": "L'Algérie sera bientôt connectée à l'Europe via le nouveau câble sous-marin Medusa. Sa mise en service est prévue pour la fin du premier semestre de l'année 2027, renforçant ainsi les liens numériques du pays avec le continent.",
+     "titre": "Batterie MacBook Pro hors garantie",
+     "texte": "Le coût de remplacement de la batterie de votre MacBook Pro hors garantie varie selon le modèle. Apple souligne l'efficacité énergétique de ses puces, mais même le meilleur matériel nécessite un entretien régulier.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.5,
+     "duree": 12.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Icône boîte marron Windows expliquée",
+     "texte": "Cette mystérieuse icône de boîte marron sur vos fichiers Windows peut indiquer un conflit avec votre service cloud. Windows utilise de nombreux symboles, et celui-ci peut prêter à confusion.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 11.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Fonctionnalités Nothing OS 5.0",
+     "texte": "Le Nothing Phone 5.0 apporte de nombreuses nouveautés malgré son nom. Son interface unique et son design séduisent les fans, offrant une expérience différente des smartphones habituels.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Nouveau câble sous-marin Medusa",
+     "texte": "Le câble sous-marin Medusa, reliant l'Algérie à l'Europe, sera opérationnel fin juin 2027. Cette annonce du ministère des Postes et Télécommunications améliore la connectivité internationale.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.9,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
      "titre": "Nothing Headphone 1 Pro vs AirPods Max",
-     "texte": "Un comparatif met en lumière les différences entre le Nothing Headphone 1 Pro et les Apple AirPods Max. Le premier intègre trois haut-parleurs par oreillette, tandis que le second utilise un seul haut-parleur associé à sa puce H2.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.4,
+     "texte": "Le Nothing Headphone 1 Pro intègre trois haut-parleurs par écouteur, contrastant avec le haut-parleur unique des AirPods Max d'Apple. Une alternative intéressante sur le marché audio.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.5,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "BADR augmente les plafonds CIB",
-     "texte": "La Banque de l'agriculture et du développement rural, la BADR, rehausse les plafonds de paiement de ses cartes CIB. Cette mesure concerne les particuliers et les professionnels, avec des nouveaux seuils hebdomadaires pour fluidifier les transactions.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.5,
+     "titre": "BADR augmente plafonds cartes CIB",
+     "texte": "La Banque de l'Agriculture et du Développement Rural relève les plafonds de paiement de ses cartes CIB jusqu'à vingt millions de dinars. Une mesure pour faciliter les transactions.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 9.8,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "WhatsApp lance l'alerte arnaque",
-     "texte": "WhatsApp intègre une nouvelle fonctionnalité baptisée « Alerte arnaque ». Elle permet de signaler les messages potentiellement frauduleux, en alertant l'utilisateur lorsqu'un message suspect est reçu d'un expéditeur inconnu.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.2,
+     "titre": "WhatsApp lance alerte arnaque",
+     "texte": "WhatsApp intègre une nouvelle fonctionnalité baptisée 'Alerte arnaque'. Elle vous avertira des messages suspects provenant d'expéditeurs inconnus, renforçant la sécurité de vos communications.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Production agricole algérienne en hausse",
-     "texte": "Le département américain de l'agriculture, l'USDA, indique une légère croissance de la production agricole algérienne sur la dernière décennie. La production de blé a notamment connu une progression notable ces dernières années.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.7,
+     "titre": "Production agricole algérienne selon l'USDA",
+     "texte": "L'USDA indique une légère croissance de la production agricole algérienne. La production de blé est notamment passée de trois à 3,2 millions de tonnes récemment.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 9.6,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Casting et miroir d'écran TV",
-     "texte": "Comprendre la différence entre le casting et le miroir d'écran est essentiel pour contrôler ce qui s'affiche sur votre téléviseur. Cela permet d'éviter, par exemple, la diffusion de vos messages entrants.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Dossier médical numérisé : une nécessité",
-     "texte": "La numérisation du dossier médical est qualifiée de « nécessité incontournable » par le ministre de la Santé. Il appelle les établissements de santé à adopter pleinement ce système pour une meilleure gestion des informations.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Réduire l'espace Apple Maps",
-     "texte": "Pour les utilisateurs d'iPhone confrontés à un manque d'espace, des astuces existent pour réduire l'occupation de stockage par Apple Maps. La gestion des données système est un point clé à considérer.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Gouvernement impose le paiement électronique",
-     "texte": "Le gouvernement exhorte les commerçants à adopter les moyens de paiement électroniques. Cartes bancaires, virements et TPE sont encouragés pour moderniser les transactions commerciales et lutter contre l'argent liquide.",
+     "titre": "Paiement électronique: appel aux commerçants",
+     "texte": "Les ministères des Finances et du Commerce appellent les commerçants à adopter massivement le paiement électronique. La généralisation de ces moyens est essentielle pour l'économie.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.6,
+     "duree": 9.6,
      "pays": "DZ",
-     "source": "NTIC.dz"
+     "source": "Le Jeune Indépendant"
     },
     {
-     "titre": "Tablette tactile à moins de 100€",
-     "texte": "Une tablette tactile de 10,1 pouces sous Android est actuellement proposée à moins de 100 euros sur Cdiscount. Un bon plan pour s'équiper à petit prix pour divers usages du quotidien.",
+     "titre": "Casting et miroir d'écran TV",
+     "texte": "Comprendre la différence entre casting et miroir d'écran est crucial pour partager du contenu de votre smartphone vers votre téléviseur sans diffuser vos notifications.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.8,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 8.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     }
    ]
   },
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-13T06:58:10",
+   "genere": "2026-12-14T03:27:24",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 8.7,
-    "texte": "صباح الخير مستمعينا الكرام، هنا ألكاس تيك، إليكم أبرز 10 أخبار تكنولوجية لهذا الصباح."
+    "duree": 8.2,
+    "texte": "صباح الخير، هذا بودكاست ألكيرينيا تيك، إليكم أهم 10 أخبار تكنولوجية لهذا الصباح."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 8.0,
-    "texte": "إلى هنا نصل لختام موجز أخبار اليوم. شكراً لحسن استماعكم، نلقاكم غداً."
+    "duree": 6.9,
+    "texte": "كانت هذه أهم أخبار التكنولوجيا لهذا الصباح. تابعونا للمزيد."
    },
    "items": [
     {
-     "titre": "صفقة إنفيديا الصينية الجديدة",
-     "texte": "ظهرت تفاصيل جديدة حول صفقة إنفيديا مع الصين. يبدو أن الاتفاقية كانت أعمق مما صرح به المدير التنفيذي للشركة، جينسن هوانغ. الشهادة أمام مجلس الشيوخ الأمريكي كشفت جوانب أخرى لم تكن معروفة.",
+     "titre": "تكلفة استبدال بطارية ماك بوك برو",
+     "texte": "يختلف سعر استبدال بطارية جهاز ماك بوك برو خارج الضمان حسب طراز جهازك. تساعد بطاريات أبل، خاصة مع شرائح أبل سيليكون، في توفير طاقة تصل إلى 24 ساعة للفيديو.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 18.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "مخرج عالمي يتحدث عن الذكاء الاصطناعي",
-     "texte": "المخرج الحائز على جائزة الأوسكار براد بيرد، المعروف بأعماله في الرسوم المتحركة، يتحدث عن الذكاء الاصطناعي. يقدم نصائحه للمخرجين الشباب في هذا المجال المتطور بسرعة، مؤكداً على أهمية الابتكار.",
-     "mp3": "/podcast/ar/02.mp3",
-     "duree": 17.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "أدوات تكنولوجية صغيرة ومبتكرة",
-     "texte": "اكتشفوا عشر أدوات تكنولوجية صغيرة ومسلية قد لا تعرفونها. من وحدات التحكم المحمولة إلى وحدات الألعاب المصغرة، هذه الأجهزة تقدم أفكاراً رائعة للهدايا أو لإضافة لمسة خاصة لمكتبكم.",
-     "mp3": "/podcast/ar/03.mp3",
-     "duree": 17.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "البيئة تعود بقوة في الموضة",
-     "texte": "الملابس المستعملة، المعروفة شعبياً بـ \"الفريب\"، تعيد ابتكار الموضة في الجزائر. بدلاً من كونها مجرد خيار اقتصادي، أصبحت هذه الظاهرة تعكس بحث الشباب عن الأصالة والتفرد.",
-     "mp3": "/podcast/ar/04.mp3",
-     "duree": 16.0,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "مقارنة بين اشتراكات شات جي بي تي",
-     "texte": "ما الذي يميز اشتراك شات جي بي تي برو عن بلس؟ الفرق يتجاوز السعر فقط. مع تطور الذكاء الاصطناعي المستمر، تقدم هذه الاشتراكات ميزات إضافية ووظائف متقدمة للمستخدمين.",
-     "mp3": "/podcast/ar/05.mp3",
      "duree": 16.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "الجزائر تشجع الدفع الإلكتروني",
-     "texte": "تدعو وزارتا المالية والتجارة التجار في الجزائر إلى الإسراع في اعتماد الدفع الإلكتروني. الهدف هو تعزيز المعاملات غير النقدية وتحديث طرق الدفع في البلاد.",
-     "mp3": "/podcast/ar/06.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "عملية بحث مكثفة عن طفل مفقود",
-     "texte": "تتواصل جهود البحث في ولاية عين الدفلى للعثور على طفل في عامه الثاني فُقد منذ يومين. تشارك مختلف الأجهزة الأمنية والمواطنون المتطوعون في هذه العملية الواسعة.",
-     "mp3": "/podcast/ar/07.mp3",
-     "duree": 14.4,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "آبل تستأنف ضد غرامة أوروبية",
-     "texte": "تطعن شركة آبل أمام المحاكم الأوروبية ضد غرامة بقيمة ملياري دولار فرضت عليها. ترى الشركة أن خدمات البث الموسيقي تزدهر رغم القواعد التي تطبقها.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 13.3,
+     "titre": "معنى أيقونة المجلد البني بويندوز",
+     "texte": "هذه الأيقونة الصغيرة في ويندوز تشير عادة إلى وجود تعارض مع خدمات التخزين السحابي. رموز ويندوز كثيرة، وهذه العلامة الغامضة للمجلد البني تثير تساؤلات لدى العديد من المستخدمين.",
+     "mp3": "/podcast/ar/02.mp3",
+     "duree": 16.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "مخططات جديدة لغسيل الأموال في الجزائر",
-     "texte": "على الرغم من تحسن الوضع المالي للجزائر، يحذر خبير قانوني من ظهور أساليب جديدة في غسيل الأموال. تتكيف الشبكات الإجرامية مع التغييرات التشريعية لمواصلة أنشطتها.",
-     "mp3": "/podcast/ar/09.mp3",
-     "duree": 15.1,
+     "titre": "ميزات جديدة في Nothing OS 5.0",
+     "texte": "نظام التشغيل الجديد للهواتف Nothing OS 5.0 يقدم العديد من التحديثات لمستخدمي هواتف Nothing. هذه الميزات الجديدة تهدف إلى تحسين تجربة الاستخدام وتقديم قيمة مضافة للمستخدمين.",
+     "mp3": "/podcast/ar/03.mp3",
+     "duree": 15.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "كابل \"ميدوسا\" البحري يربط الجزائر بأوروبا",
+     "texte": "سيدخل كابل الإنترنت البحري الجديد \"ميدوسا\" الخدمة نهاية النصف الأول من عام 2027. هذا الكابل سيحسن الاتصال المباشر بين الجزائر وأوروبا، مما يعزز سرعة نقل البيانات.",
+     "mp3": "/podcast/ar/04.mp3",
+     "duree": 16.6,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "مقارنة سماعات Nothing و Apple",
+     "texte": "تقدم سماعات Nothing Phone 1 Pro ثلاثة مكبرات صوت في كل سماعة. تقارن هذه المقارنة بينها وبين سماعات Apple AirPods Max ذات السماعة الواحدة والرقاقة H2.",
+     "mp3": "/podcast/ar/05.mp3",
+     "duree": 14.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "بنك الفلاحة والتنمية الريفية يرفع سقف بطاقاته",
+     "texte": "أعلن بنك الفلاحة والتنمية الريفية عن رفع سقوف الدفع لبطاقات الدفع الوطنية CIB. تصل الحدود الجديدة إلى عشرين مليون دينار، مما يسهل المعاملات المالية.",
+     "mp3": "/podcast/ar/06.mp3",
+     "duree": 13.8,
+     "pays": "DZ",
+     "source": "Maghreb Emergent"
+    },
+    {
+     "titre": "واتساب تطلق ميزة تنبيهات الاحتيال",
+     "texte": "يطلق واتساب خاصية جديدة \"تنبيه الاحتيال\" لتحديد الرسائل المشبوهة. تعتمد هذه الميزة على نماذج محلية للتعرف على الرسائل غير المرغوب فيها وحماية المستخدمين.",
+     "mp3": "/podcast/ar/07.mp3",
+     "duree": 15.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "إنتاج الجزائر الزراعي حسب USDA",
+     "texte": "كشف تقرير لوزارة الزراعة الأمريكية عن نمو طفيف في الإنتاج الزراعي الجزائري خلال العقد الماضي. يشمل ذلك زيادة في إنتاج القمح وزيت الزيتون واللحوم.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 13.2,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "تعاون رقمي بين الجزائر ومالي",
-     "texte": "تسعى الجزائر ومالي لتعزيز تعاونهما الرقمي. يشمل ذلك تطوير البنية التحتية للاتصالات، والتقنيات الفضائية، وتدريب الكفاءات في هذا المجال الحيوي.",
-     "mp3": "/podcast/ar/10.mp3",
-     "duree": 13.8,
+     "titre": "دعوة التجار لتبني الدفع الإلكتروني",
+     "texte": "تدعو وزارتا المالية والتجارة التجار إلى تعميم استخدام وسائل الدفع الإلكتروني. هذا يشمل اعتماد أكبر للأدوات الكتابية لتسهيل المعاملات الاقتصادية.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 12.8,
      "pays": "DZ",
-     "source": "Crésus"
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "الفرق بين الإرسال وعكس الشاشة",
+     "texte": "من المهم فهم الفرق بين \"الكاستينج\" و\"عكس الشاشة\" على التلفزيون. يساعد هذا في مشاركة المحتوى من هاتفك الذكي بأمان، دون عرض الإشعارات الواردة.",
+     "mp3": "/podcast/ar/10.mp3",
+     "duree": 14.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     }
    ]
   },
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-13T07:01:49",
+   "genere": "2026-12-14T03:30:22",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
-    "duree": 7.5,
-    "texte": "Good morning and welcome to Algeria Tech's morning news. We have ten updates for you today on the tech and telecom landscape."
+    "duree": 5.4,
+    "texte": "Good morning and welcome to Algeria Tech. Here are your top 10 tech updates for today."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 5.7,
-    "texte": "That's all for today's Algeria Tech morning brief. Stay informed and join us again tomorrow."
+    "duree": 5.4,
+    "texte": "That's all for today's Algeria Tech morning brief. Stay informed and have a great day."
    },
    "items": [
     {
-     "titre": "NVIDIA's China Deal Deeper Than Revealed",
-     "texte": "New reports suggest NVIDIA's 2020 deal to acquire an Israeli network firm involved deeper commitments to China than previously disclosed by CEO Jensen Huang during Senate testimony. Details indicate ongoing supply promises to the Chinese market.",
+     "titre": "MacBook Pro Battery Replacement Costs",
+     "texte": "Wondering about MacBook Pro battery replacement costs out of warranty? Prices vary by model. Apple Silicon Macs are efficient, but even they need battery service eventually. Learn what to expect for your specific device.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 17.1,
+     "duree": 12.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Brad Bird on AI and Animation",
-     "texte": "Acclaimed director Brad Bird, known for The Incredibles and Ratatouille, discussed AI and offered advice to young animators. Despite his renown, Bird admitted to not having seen the influential anime film Akira, a fact he seemed sheepish about.",
+     "titre": "Windows Brown Box Icon Meaning",
+     "texte": "Ever seen a small brown box icon on Windows files? It often signifies cloud sync conflicts. Windows uses many symbols, and this one can be puzzling. Understanding it helps manage your files better.",
      "mp3": "/podcast/en/02.mp3",
-     "duree": 15.7,
+     "duree": 13.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "10 Fun, Underrated Tech Gadgets",
-     "texte": "Discover ten small, innovative tech gadgets you might not have heard of. From ultra-portable controllers to miniature functional consoles, these items make excellent gifts or desk accessories, proving that bigger isn't always better.",
+     "titre": "New Nothing OS Features",
+     "texte": "Nothing OS 5.0 brings exciting new features to Nothing Phone users. Despite not yet matching top brands, Nothing's unique design and OS have gained a loyal following. Explore what's new.",
      "mp3": "/podcast/en/03.mp3",
-     "duree": 15.0,
+     "duree": 14.1,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Thrift Stores Reshape Algerian Fashion",
-     "texte": "Algeria's second-hand clothing scene is undergoing a major cultural and commercial transformation. Once a necessity for modest households, thrifting is now embraced by youth seeking unique styles and bargains, appearing in specialized shops and online.",
+     "titre": "Medusa Submarine Cable Launch",
+     "texte": "The new Medusa submarine cable, directly linking Algeria to Europe, is set to go live by the end of the first half of 2027. This significant infrastructure upgrade was announced by the Ministry of Post and Telecommunications.",
      "mp3": "/podcast/en/04.mp3",
-     "duree": 16.2,
+     "duree": 14.8,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "Algérie Éco"
     },
     {
-     "titre": "ChatGPT Plus vs. Pro Subscription Value",
-     "texte": "While ChatGPT continues to innovate with features like image generation, understanding the difference between its Plus and Pro subscriptions is key. The value proposition goes beyond the price tag, offering distinct advantages for users.",
+     "titre": "Nothing vs. Apple Headphones",
+     "texte": "Comparing Nothing Headphone 1 Pro and Apple AirPods Max reveals distinct audio engineering. While Apple uses one speaker per ear, Nothing incorporates three. Explore the differences in audio hardware.",
      "mp3": "/podcast/en/05.mp3",
-     "duree": 15.0,
+     "duree": 13.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Algeria Pushes Electronic Payments",
-     "texte": "Algerian ministries are urging merchants to adopt electronic point-of-sale terminals and bank card payments. This joint call aims to accelerate the transition away from cash, promoting a more modernized transaction system across the country.",
+     "titre": "BADR Card Payment Limits Increased",
+     "texte": "The BADR bank is boosting its CIB card payment limits, now reaching up to 20 million dinars. This increase applies to both individuals and professionals, aiming to facilitate electronic transactions further.",
      "mp3": "/podcast/en/06.mp3",
-     "duree": 15.4,
+     "duree": 14.2,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Massive Search for Missing Child",
-     "texte": "A large-scale search operation is underway in Ain Defla to find a two-year-old child who has been missing for 48 hours. Civil protection, the ANP, security forces, and volunteers are all involved in the extensive effort.",
+     "titre": "WhatsApp Scam Alert Feature",
+     "texte": "WhatsApp is rolling out a new 'Scam Alert' feature to help users identify fraudulent messages. This tool utilizes local models to flag potential scams, offering an extra layer of security for your conversations.",
      "mp3": "/podcast/en/07.mp3",
-     "duree": 13.9,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Apple Appeals EU Antitrust Fine",
-     "texte": "Apple is formally contesting a 1.84 billion euro antitrust fine imposed by the European Union. The tech giant's legal team argues that streaming services like Spotify are thriving under Apple's existing rules.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 13.9,
+     "duree": 14.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "New Money Laundering Methods in Algeria",
-     "texte": "Despite Algeria's removal from international grey and blacklists, an expert warns of emerging, sophisticated money laundering techniques. Networks are reportedly adapting their methods, requiring continued vigilance in financial oversight.",
-     "mp3": "/podcast/en/09.mp3",
-     "duree": 16.4,
+     "titre": "Algeria's Agricultural Production Figures",
+     "texte": "The USDA has released data on Algeria's agricultural output. Wheat production shows a slight growth, increasing from 3 million to 3.2 million tons over recent seasons. Olive oil and meat figures are also detailed.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 15.4,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Algeria and Mali Boost Digital Cooperation",
-     "texte": "Algeria and Mali are set to enhance their digital cooperation, focusing on fiber optics, next-generation telecommunications, space technology, and training. This partnership signifies a commitment to advancing their digital infrastructure together.",
-     "mp3": "/podcast/en/10.mp3",
-     "duree": 16.1,
+     "titre": "Call for Electronic Payment Adoption",
+     "texte": "Algerian authorities are urging merchants to embrace electronic payment methods more widely. This joint appeal from the Ministries of Finance and Commerce aims to accelerate the adoption of cashless transactions across the country.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 14.0,
      "pays": "DZ",
-     "source": "Crésus"
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Casting vs. Screen Mirroring",
+     "texte": "Understand the difference between casting and screen mirroring on your TV. Both let you share content from your devices, but they work differently. Knowing this helps manage your viewing experience.",
+     "mp3": "/podcast/en/10.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     }
    ]
   }
