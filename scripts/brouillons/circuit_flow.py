@@ -569,8 +569,8 @@ def finaliser(ident, clip, sans_push):
     extra_promo = "promo: true\ndefaut: entreprise\n" if promo else ""
     if promo:
         cat = "Entreprises"
-    if P.est_jeu(g["titre"], g["lead"]):   # jeux vidéo : rubrique spéciale « Jeux vidéo », hors flux de l'accueil, JAMAIS en Une
-        cat, promo = "Jeux", False
+    if P.est_univers(g["titre"], g["lead"]):   # jeux vidéo : rubrique « Univers Tech » (jeux, guides, tests, fiches produit), hors flux de l'accueil, JAMAIS en Une
+        cat, promo = "Univers Tech", False
         extra_promo = "hors_une: true\n"
     # Flow indisponible (Chrome déconnecté, approbation sans réponse, crédits…) : vidéo de repli « titre + voix off » fabriquée en local
     video_repli = False

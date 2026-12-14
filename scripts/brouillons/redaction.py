@@ -24,7 +24,7 @@ from sources import UA  # noqa: E402
 import dedup as _DD  # noqa: E402
 import glossaire as _GL  # noqa: E402  (traduction professionnelle arabe → français : fonctions, institutions, noms)  (pertinence des vidéos YouTube reprises)
 
-CATEGORIES = ["Algérie", "Télécoms", "Mobile", "Startups", "IA", "Fintech", "Innovation", "Monde", "Entreprises"]
+CATEGORIES = ["Algérie", "Télécoms", "Mobile", "Startups", "IA", "Fintech", "Innovation", "Monde", "Entreprises", "Univers Tech"]
 
 # Hôtes qui ne sont jamais une « source officielle » d'une entité
 EXCLUS = ("wikipedia.", "linkedin.", "facebook.", "twitter.", "x.com", "youtube.", "youtu.be", "instagram.", "tiktok.",

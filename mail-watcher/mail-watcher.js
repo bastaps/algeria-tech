@@ -283,7 +283,7 @@ function isWatched(domain, addr) {
   if (CFG.senders.includes(addr)) return true;
   return CFG.domains.some(d => domain === d || domain.endsWith('.' + d));
 }
-const ALLOWED_CATS = ['Algérie', 'Télécoms', 'Mobile', 'Startups', 'IA', 'Fintech', 'Innovation', 'Monde', 'Entreprises', 'Vidéo', 'Infographies'];
+const ALLOWED_CATS = ['Algérie', 'Télécoms', 'Mobile', 'Startups', 'IA', 'Fintech', 'Innovation', 'Monde', 'Entreprises', 'Univers Tech', 'Vidéo', 'Infographies'];
 function cleanCategorie(c) {
   if (!c) return 'Télécoms';
   for (const part of String(c).split('|').map(s => s.trim())) {

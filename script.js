@@ -40,6 +40,22 @@ function atSocialEmbed(u) {
     return null;
 }
 
+
+// Média d'une carte : quand l'article a une vidéo, c'est elle qui s'affiche (jamais l'image seule) — 2026-12-14.
+//  - fichier vidéo du site : lecteur muet, l'animation démarre 2 s après l'affichage ;
+//  - Facebook / Instagram / TikTok / Vimeo / Dailymotion : lecteur officiel intégré (non cliquable dans la carte, le clic ouvre l'article) ;
+//  - YouTube : vignette de la vidéo (animée ailleurs). Sans vidéo : l'image.
+function atMediaEl(a, imgSrc, cle) {
+    const v = String(a && a.video || '').trim();
+    const poster = (a.image && String(a.image).trim()) ? String(a.image).trim() : '';
+    if (v && /\.(mp4|webm|mov|m4v)(\?|#|$)/i.test(v) && !/^https?:\/\/(www\.)?youtu/i.test(v)) {
+        return `<video src="${v}" ${poster ? 'poster="' + poster + '"' : ''} muted loop playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;display:block;" onloadeddata="var x=this;setTimeout(function(){var p=x.play();if(p&&p.catch)p.catch(function(){})},2000)"></video>`;
+    }
+    const emb = v ? atSocialEmbed(v) : null;
+    if (emb) return `<iframe src="${emb.src}" title="" loading="lazy" tabindex="-1" aria-hidden="true" style="pointer-events:none;width:100%;height:100%;border:0;display:block;"></iframe>`;
+    return `<img src="${atThumb(imgSrc)}" data-o="${imgSrc}" alt="${String(a.titre || '').replace(/"/g, '&quot;')}" loading="lazy" decoding="async" onerror="atImgFb(this)">`;
+}
+
 function atImgFb(el) {
     if (el.dataset && el.dataset.o && el.src.indexOf('/images/t/') > -1) { const o = el.dataset.o; el.dataset.o = ''; el.src = o; return; }
     el.onerror = null; el.style.display = 'none';
@@ -428,8 +444,10 @@ async function loadArticles() {
             .map(_mapArt);
 
         // Jeux vidéo : retirés du flux principal (donc de la Une, des cartes et de la pagination de l'accueil)
-        jeuxArticles = allArticles.filter(a => String(a.categorie || '').split('|')[0].trim() === 'Jeux');
+        jeuxArticles = allArticles.filter(a => ['Jeux', 'Univers Tech'].includes(String(a.categorie || '').split('|')[0].trim()));
         allArticles = allArticles.filter(a => !jeuxArticles.includes(a));
+        atRecalerUne(allArticles);   // une Une de plus de 48 h retombe dans le flux ; seules les nouveautés restent en tête
+        renderUniversTech();
 
         // Mise en cache pour la prochaine visite
         localStorage.setItem('at_articles_cache', JSON.stringify(allArticles));
@@ -565,6 +583,32 @@ async function ensureRawContent(art) {
     return art.rawContent || art.extrait || '';
 }
 
+
+// Les nouveautés priment : un article épinglé en Une (position 1 ou 2) n'y reste que 48 h, puis retombe à sa place chronologique (2026-12-14).
+function atAgeHeures(a) {
+    const t = Date.parse(String(a.date || '') + 'T' + (String(a.heure || '00:00').slice(0, 5)) + ':00+01:00');
+    return isNaN(t) ? 0 : (Date.now() - t) / 3600000;
+}
+function atRecalerUne(liste) {
+    const epingles = liste.filter(a => (a.position === '1' || a.position === '2') && atAgeHeures(a) <= 48);
+    const reste = liste.filter(a => !epingles.includes(a));
+    const cle = a => Date.parse(String(a.date || '') + 'T' + (String(a.heure || '00:00').slice(0, 5)) + ':00+01:00') || 0;
+    reste.sort((x, y) => cle(y) - cle(x));
+    epingles.sort((x, y) => String(x.position).localeCompare(String(y.position)));
+    liste.length = 0;
+    liste.push(...epingles, ...reste);
+}
+// Bande « Univers Tech » de l'accueil : 3 articles de la rubrique + un espace partenaire pour une entreprise locale
+function renderUniversTech() {
+    const band = document.getElementById('universTechBand'), grid = document.getElementById('universTechGrid');
+    if (!band || !grid) return;
+    const th = a => { const m = String(a.video || '').match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=|shorts\/))([^&?]{11})/); return m ? 'https://img.youtube.com/vi/' + m[1] + '/hqdefault.jpg' : (a.image || ''); };
+    const cartes = (jeuxArticles || []).slice(0, 3).map(a => `<div class="at-ut-card" onclick="openArticle('${a.id}')"><div class="at-ut-im">${atMediaEl(a, th(a))}</div><h3>${a.titre}</h3></div>`);
+    cartes.push(`<div class="at-ut-partner"><em>Espace partenaire</em><b>Votre entreprise ici</b><span>Annoncez-vous dans l'Univers Tech</span></div>`);
+    grid.innerHTML = cartes.join('');
+    band.hidden = false;
+}
+
 // ===== FONCTIONS D'AFFICHAGE =====
 function renderHero(arts) {
     if (!arts || arts.length === 0) return;
@@ -578,9 +622,9 @@ function renderHero(arts) {
         const hasImg = art.image && art.image.trim() !== "" && !art.image.includes('%20%20') && !art.image.endsWith('/') && !art.image.endsWith('  ');
         if (hasImg) return art.image;
     };
-    let html = `<div class="hero-main" onclick="openArticle('${h.id}')"><img src="${getT(h)}" alt="${h.titre}" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.style.display='none'">${h.video ? '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(210,16,52,0.8);color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;z-index:2;pointer-events:none;"><i class="fas fa-play"></i></div>' : ''}<div class="hero-overlay"><div class="hero-meta-wrapper"><span class="category-tag ${cls(h.categorie)}">${h.categorie}</span><span class="hero-meta-tag"><i class="far fa-calendar-alt"></i> ${h.date}</span><span class="hero-meta-tag"><i class="far fa-clock"></i> ${h.heure}</span></div><h2>${h.titre}</h2><p>${h.extrait}</p></div></div><div class="hero-side-card">`;
+    let html = `<div class="hero-main" onclick="openArticle('${h.id}')">${atMediaEl(h, getT(h))}${h.video ? '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(210,16,52,0.8);color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;z-index:2;pointer-events:none;"><i class="fas fa-play"></i></div>' : ''}<div class="hero-overlay"><div class="hero-meta-wrapper"><span class="category-tag ${cls(h.categorie)}">${h.categorie}</span><span class="hero-meta-tag"><i class="far fa-calendar-alt"></i> ${h.date}</span><span class="hero-meta-tag"><i class="far fa-clock"></i> ${h.heure}</span></div><h2>${h.titre}</h2><p>${h.extrait}</p></div></div><div class="hero-side-card">`;
     s.forEach(a => {
-        html += `<div onclick="openArticle('${a.id}')" style="position:relative;"><img src="${atThumb(getT(a))}" data-o="${getT(a)}" alt="${a.titre}" loading="lazy" decoding="async" onerror="atImgFb(this)">${a.video ? '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(210,16,52,0.8);color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem;z-index:2;pointer-events:none;"><i class="fas fa-play"></i></div>' : ''}<div class="hero-overlay"><div class="hero-meta-wrapper"><span class="category-tag ${cls(a.categorie)}">${a.categorie}</span><span class="hero-meta-tag"><i class="far fa-calendar-alt"></i> ${a.date}</span><span class="hero-meta-tag"><i class="far fa-clock"></i> ${a.heure}</span></div><h2>${a.titre}</h2></div></div>`;
+        html += `<div onclick="openArticle('${a.id}')" style="position:relative;">${atMediaEl(a, getT(a))}${a.video ? '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(210,16,52,0.8);color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem;z-index:2;pointer-events:none;"><i class="fas fa-play"></i></div>' : ''}<div class="hero-overlay"><div class="hero-meta-wrapper"><span class="category-tag ${cls(a.categorie)}">${a.categorie}</span><span class="hero-meta-tag"><i class="far fa-calendar-alt"></i> ${a.date}</span><span class="hero-meta-tag"><i class="far fa-clock"></i> ${a.heure}</span></div><h2>${a.titre}</h2></div></div>`;
     });
     html += '</div>';
     grid.innerHTML = html;
@@ -624,7 +668,7 @@ function renderGrid(arts) {
         if (hasImg) return art.image;
     };
     grid.innerHTML = arts.map((a, i) => `<div class="news-card" style="animation-delay:${i*0.1}s" onclick="openArticle('${a.id}')">
-<div class="news-card-img" style="position:relative;"><img src="${atThumb(getT(a))}" data-o="${getT(a)}" alt="${a.titre}" loading="lazy" decoding="async" onerror="atImgFb(this)">${a.video ? '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(210,16,52,0.8);color:#fff;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;z-index:2;pointer-events:none;"><i class="fas fa-play"></i></div>' : ''}<span class="category-tag ${cls(a.categorie)}">${a.categorie}</span>${window.hasImmersive && window.hasImmersive(a) ? '<span class="at-badge-interactif" title="Cet article a une version interactive"><i class="fas fa-layer-group"></i> Interactif</span>' : ''}</div>
+<div class="news-card-img" style="position:relative;">${atMediaEl(a, getT(a))}${a.video ? '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(210,16,52,0.8);color:#fff;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;z-index:2;pointer-events:none;"><i class="fas fa-play"></i></div>' : ''}<span class="category-tag ${cls(a.categorie)}">${a.categorie}</span>${window.hasImmersive && window.hasImmersive(a) ? '<span class="at-badge-interactif" title="Cet article a une version interactive"><i class="fas fa-layer-group"></i> Interactif</span>' : ''}</div>
 <div class="news-card-body"><h3>${a.titre}</h3><p>${a.extrait}</p>
 <div class="card-meta"><span><i class="far fa-calendar"></i> ${a.date}</span><span><i class="far fa-clock"></i> ${a.heure}</span><span><i class="far fa-eye"></i> ${a.views}</span></div></div></div>`).join('');
 }
@@ -682,14 +726,12 @@ window.openArticle = async function(id) {
             mediaHeader = `<div id="articleVideoAnchor" class="video-anchor"><div class="video-container" id="articleVideoContainer" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><iframe src="https://www.youtube-nocookie.com/embed/${vId}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen></iframe></div><div id="floatingVideoHeader" class="floating-video-header"><span class="floating-video-title"><i class="fab fa-youtube" style="color:#ff0000;margin-right:6px;"></i>Vidéo</span><button class="floating-video-close" onclick="closeFloatingVideo()" title="Fermer"><i class="fas fa-times"></i></button></div></div>`;
         } else if (atSocialEmbed(art.video)) {
             const emb = atSocialEmbed(art.video);
-            mediaHeader = emb.vertical
-                ? `<div class="video-anchor"><div class="video-container" style="position:relative;width:100%;max-width:400px;margin:0 auto 20px;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#000;"><iframe src="${emb.src}" title="Vidéo ${emb.nom}" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div></div>`
-                : `<div class="video-anchor"><div class="video-container" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><iframe src="${emb.src}" title="Vidéo ${emb.nom}" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe></div></div>`;
+            mediaHeader = `<div class="video-anchor"><div class="video-container" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><iframe src="${emb.src}" title="Vidéo ${emb.nom}" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe></div></div>`;   // 16/9 quel que soit le format d'origine
         } else if (/\.(mp4|webm|ogv|ogg|mov|m4v)(\?|#|$)/i.test(art.video.trim())) {
             // Lien vidéo direct (fichier hébergé hors YouTube) : lecteur HTML5 natif.
             mediaHeader = `<div class="video-anchor"><div class="video-container" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000;margin-bottom:20px;"><video controls muted playsinline preload="metadata" poster="${art.image && art.image.trim() ? art.image.trim() : ''}" onloadeddata="var v=this;setTimeout(function(){var p=v.play();if(p&&p.catch)p.catch(function(){})},2000)" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;background:#000;" src="${art.video.trim()}"></video></div></div>`;
         }
-        if (art.image && art.image.trim() !== "  ") {
+        if (false && art.image && art.image.trim() !== "  ") {   // la vidéo prime : jamais l'image à côté
             bodyImage = `<img src="${art.image}" alt="${art.titre}" style="max-width:350px; width:100%; float:right; margin:0 0 20px 20px; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">`;
         }
     } else if (art.image && art.image.trim() !== "  ") {
@@ -2341,7 +2383,7 @@ window.filterByCategory = function(cat, ev) {
     currentPage = 1;
     // On affiche le Hero (grandes images) uniquement sur l'Accueil, on le cache ailleurs
     document.getElementById('heroSection').classList.toggle('hidden', cat !== 'all');
-    const filtered = cat === 'all' ? allArticles : (cat === 'Jeux' ? jeuxArticles : allArticles.filter(a => a.categorie === cat));
+    const filtered = cat === 'all' ? allArticles : ((cat === 'Jeux' || cat === 'Univers Tech') ? jeuxArticles : allArticles.filter(a => a.categorie === cat));
     renderGrid(filtered.slice(0, ITEMS_PER_PAGE));
     renderPagination(filtered);
 };

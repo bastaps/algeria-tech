@@ -45,9 +45,9 @@
   // ── Média : vraie vidéo réduite (mp4 du site, muette, en boucle) sinon image d'origine réduite
   function imgSrc(a) {
     var v = String(a.video || ''), m = v.match(YT);
+    if (m) return 'https://img.youtube.com/vi/' + m[1] + '/hqdefault.jpg';   // la vidéo prime : sa vignette, jamais l'image de l'article
     var ok = a.image && String(a.image).trim() && String(a.image).indexOf('%20%20') < 0 && !/\/$/.test(a.image);
-    if (ok) return a.image;
-    return m ? 'https://img.youtube.com/vi/' + m[1] + '/hqdefault.jpg' : '';
+    return ok ? a.image : '';
   }
   // Jamais le logo à la place d'une image ou d'une vidéo (2026-12-11) : si l'image de l'article est introuvable, on affiche d'abord la vignette
   // de sa vidéo YouTube ; à défaut, une carte-titre aux couleurs du site (le titre de l'article), pas le logo.
@@ -55,6 +55,8 @@
   window.dhFb = function (el) {
     var p = el.parentNode; if (!p) return;
     var yt = el.getAttribute && el.getAttribute('data-yt');
+    var fb = el.getAttribute && el.getAttribute('data-fb');
+    if (fb && !el.getAttribute('data-fbf')) { el.setAttribute('data-fbf', '1'); el.src = fb; return; }
     if (yt && !el.getAttribute('data-ytf')) { el.setAttribute('data-ytf', '1'); el.src = 'https://img.youtube.com/vi/' + yt + '/hqdefault.jpg'; return; }
     var h = document.createElement('div'); h.innerHTML = ph(el.getAttribute && el.getAttribute('data-t'));
     p.replaceChild(h.firstChild, el);
@@ -65,10 +67,12 @@
       return '<video src="' + esc(v) + '"' + (src ? ' poster="' + esc(src) + '"' : '') + ' data-t="' + esc(a.titre) + '"' +
         ' muted loop playsinline preload="metadata" data-dhv onerror="dhFb(this)"></video>';
     }
+    var emb = (v && typeof atSocialEmbed === 'function') ? atSocialEmbed(v) : null;
+    if (emb) return '<iframe src="' + esc(emb.src) + '" title="" loading="lazy" tabindex="-1" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;"></iframe>';
     var play = v ? '<span class="dh-play">▶</span>' : '';
     if (!src) return ph(a.titre) + play;
     var ytid = v.match(YT);
-    return '<img src="' + esc(src) + '" alt="" data-t="' + esc(a.titre) + '"' + (ytid ? ' data-yt="' + ytid[1] + '"' : '') + ' loading="lazy" decoding="async" onerror="dhFb(this)">' + play;
+    return '<img src="' + esc(src) + '" alt="" data-t="' + esc(a.titre) + '"' + (a.image && ytid ? ' data-fb="' + esc(a.image) + '"' : '') + (ytid ? ' data-yt="' + ytid[1] + '"' : '') + ' loading="lazy" decoding="async" onerror="dhFb(this)">' + play;
   }
   function open(a) { return 'href="/article/' + esc(a.id) + '" onclick="if(event.ctrlKey||event.metaKey||event.shiftKey)return;openArticle(\'' + esc(a.id) + '\');return false;"'; }
   function catTag(a, cls) {

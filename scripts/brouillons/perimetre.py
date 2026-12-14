@@ -97,6 +97,25 @@ def est_jeu(titre, extrait=""):
     return bool(JEUX.search(f"{titre or ''} {(extrait or '')[:160]}"))
 
 
+# ── « Univers Tech » (2026-12-14) : ce qui n'est PAS une nouveauté — guides, tests, fiches produit, explications, gadgets, jeux, concours ─────────
+# Ces articles n'ont jamais la Une : rubrique « Univers Tech » (visible, avec espaces partenaires). Les annonces des institutions et des opérateurs restent des nouveautés.
+EVERGREEN = re.compile(
+    r"caract[ée]ristiques|fiche technique|prise en main|\bavis\b|\btest\b|comparatif|comparaison de|meilleurs? (?:smartphones?|applications?|[a-zé]+ )|"
+    r"\bguide\b|tutoriel|\btuto\b|astuces?|conseils?\b|comment (?:[a-zéèêàç']+ ){0,4}(?:choisir|utiliser|activer|installer|configurer|savoir|fonctionne|faire)|"
+    r"c'est quoi|qu'est-ce (?:que|qu')|r[ôo]les? et|fonctionnement d[eu]|tout savoir|pourquoi (?:les?|la|vos?|votre) |top ?\d+|"
+    r"[àa] gagner|jeu[- ]concours|offre[- ]moi|concours (?:photo|vid[ée]o|de dessin)|gadgets?|montres? connect[ée]es?|objets? connect[ée]s?", re.I)
+INSTITUTIONNEL = re.compile(
+    r"arpce|minist[èe]re|ministre|gouvernement|d[ée]cret|\bloi\b|apn\b|alg[ée]rie t[ée]l[ée]com|mobilis|djezzy|ooredoo|anpt|\bwali\b|conseil des ministres|"
+    r"journal officiel|sonelgaz|sonatrach|annonce|lance\b|signe|inaugur", re.I)
+
+
+def est_univers(titre, extrait=""):
+    """True si l'article relève de l'« Univers Tech » : jeux vidéo, ou contenu de fond (guide, test, fiche produit…) sans annonce institutionnelle."""
+    if est_jeu(titre, extrait):
+        return True
+    return bool(EVERGREEN.search(titre or "")) and not INSTITUTIONNEL.search(titre or "")
+
+
 # ── Sujet : TIC / mobile / télécoms / IA / numérique — exigé de TOUT article (Algérie comme international) ─────────────────────
 # 2026-11-03 : après l'ouverture aux médias algériens sans .dz et aux cas « ambigus » (1er novembre), le filtre thématique de l'express
 # (mots-clés faibles : « loi », « projet de loi » = régulation, vocabulaire de santé…) laissait passer un article sur la grippe, un sujet

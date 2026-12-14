@@ -855,7 +855,7 @@ def choisir_format(fiche):
     dispo = {"chiffres": bool(getattr(fiche, "chiffres", None)), "frise": bool(getattr(fiche, "frise", None)),
              "liens": bool(getattr(fiche, "liens", None)), "explainer": bool(getattr(fiche, "etapes", None)),
              "comparaison": bool(getattr(fiche, "comparaison", None)), "declaration": bool(getattr(fiche, "declaration", None)),
-             "vertical": bool(getattr(fiche, "vertical", None)), "cine": bool(fiche.photo and fiche.photo.exists()),
+             "vertical": False, "cine": bool(fiche.photo and fiche.photo.exists()),
              "jt": bool(fiche.photo and fiche.photo.exists()), "cinetique": len(getattr(fiche, "points", [])) >= 3}
     conseil = getattr(fiche, "format_conseille", None)
     if conseil in dispo and dispo[conseil]:

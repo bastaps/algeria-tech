@@ -271,8 +271,8 @@ def ecrire_brouillon(ident, c, red, officiels, slot, notif, src=None, direct=Fal
     extra_promo = "promo: true\ndefaut: entreprise\n" if promo else ""
     if promo:
         cat = "Entreprises"
-    if C.P.est_jeu(red["titre"], red.get("extrait", "")):   # jeux vidéo : rubrique « Jeux vidéo », hors flux de l'accueil, JAMAIS en Une
-        cat, promo = "Jeux", False
+    if C.P.est_univers(red["titre"], red.get("extrait", "")):   # jeux vidéo : rubrique « Univers Tech » (jeux, guides, tests, fiches produit), hors flux de l'accueil, JAMAIS en Une
+        cat, promo = "Univers Tech", False
         extra_promo = "hors_une: true\n"
     now = C.maintenant_alger()
     canal_choix = "atchoix-" + secrets.token_hex(8)

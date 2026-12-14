@@ -90,8 +90,10 @@ articles.sort((a, b) => {
 // ── Épinglage manuel en Une : un article marqué position "1" ou "2"
 // passe devant le tri chronologique normal (même logique que server.js).
 {
-    const pinned1 = articles.find(a => a.position === '1');
-    const pinned2 = articles.find(a => a.position === '2' && a !== pinned1);
+    // Les nouveautés priment : une Une épinglée depuis plus de 48 h, ou classée « Univers Tech », ne tient plus la position (2026-12-14)
+    const _pinOk = a => !['Jeux', 'Univers Tech'].includes(String(a.categorie || '').split('|')[0].trim()) && (Date.now() - Date.parse(String(a.date) + 'T' + String(a.heure || '00:00').slice(0, 5) + ':00+01:00')) <= 48 * 3600e3;
+    const pinned1 = articles.find(a => a.position === '1' && _pinOk(a));
+    const pinned2 = articles.find(a => a.position === '2' && a !== pinned1 && _pinOk(a));
     const rest = articles.filter(a => a !== pinned1 && a !== pinned2);
     const ordered = [pinned1, pinned2, ...rest].filter(Boolean);
     articles.length = 0;
