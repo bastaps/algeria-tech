@@ -1,102 +1,102 @@
 {
- "creneau": "matin",
+ "creneau": "midi",
  "date": "2026-12-15",
- "genere": "2026-12-15T02:25:56",
+ "genere": "2026-12-15T12:59:53",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "matin",
-   "genere": "2026-12-15T02:26:27",
+   "creneau": "midi",
+   "genere": "2026-12-15T13:00:49",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 5.9,
-    "texte": "Bonjour et bienvenue sur Algeria Tech ! Voici les informations tech du matin."
+    "duree": 7.2,
+    "texte": "Bon après-midi et bienvenue sur Algeria Tech. Voici 10 infos pour faire le point sur l'actualité tech."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.1,
-    "texte": "C'était Algeria Tech. Restez connectés pour plus d'informations."
+    "duree": 5.4,
+    "texte": "C'était l'essentiel de l'actualité tech. Merci de nous avoir écoutés."
    },
    "items": [
     {
-     "titre": "Djezzy soutient l'inclusion numérique",
-     "texte": "Djezzy signe une convention avec Nesda pour favoriser l'inclusion numérique. Cet accord vise spécifiquement à soutenir les micro-entreprises algériennes dans leur adoption des technologies et du numérique.",
+     "titre": "Royaume-Uni ordonne Meta à ouvrir WhatsApp",
+     "texte": "Au Royaume-Uni, l'Autorité de la concurrence enquête sur Meta. Elle demande à l'entreprise d'ouvrir WhatsApp à des agents d'intelligence artificielle tiers pour évaluer d'éventuelles violations des règles de concurrence sur la plateforme.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.4,
+     "duree": 12.6,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Démantèlement réseau de psychotropes",
-     "texte": "Les services de sûreté d'Alger ont réussi à démanteler un réseau criminel impliqué dans le trafic de drogues et de psychotropes. Trois individus ont été arrêtés dans le cadre de cette opération.",
+     "titre": "Vaste réseau de drogue démantelé",
+     "texte": "Douze personnes ont été arrêtées à Tizi Ouzou suite au démantèlement d'un vaste réseau de trafic de drogue. L'opération a permis de saisir 90 000 euros en espèces, ainsi que de la cocaïne et du kif.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.4,
+     "duree": 11.9,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "Algérie360"
     },
     {
-     "titre": "Cyberattaques et sanctions de l'UE",
-     "texte": "L'Union Européenne a imposé des sanctions à l'Iran. Ces mesures font suite à des cyberattaques présumées ayant ciblé des équipements informatiques, notamment des réfrigérateurs en France.",
+     "titre": "AGIS : RSE, climat et sobriété numérique",
+     "texte": "La 4e édition de l'AGIS se tient à Alger. Les acteurs économiques du continent discutent de la responsabilité sociale des entreprises, face aux enjeux climatiques et à la nécessité d'une sobriété numérique accrue.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.5,
+     "duree": 12.4,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "Google Gemini s'inspire du Muse Playbook",
-     "texte": "Google lance son nouvel agent d'intelligence artificielle, Gemini. Il semble s'inspirer de services existants pour offrir une interaction plus personnelle et proactive à l'utilisateur.",
+     "titre": "Rendre le pointeur Mac plus visible",
+     "texte": "Apple propose une solution simple pour améliorer la visibilité du pointeur sur MacBook. Via les paramètres d'accessibilité, vous pouvez modifier la taille et l'apparence de votre curseur pour un confort visuel accru.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.8,
+     "duree": 12.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Améliorer le son de l'Apple TV",
-     "texte": "Découvrez quatre réglages essentiels sur votre Apple TV 4K pour optimiser la qualité audio. Ces ajustements simples peuvent considérablement améliorer votre expérience sonore.",
+     "titre": "PASA mise sur la data et le conseil",
+     "texte": "Le cabinet algérien PASA présente sa Vision 2030. L'entreprise mise sur la donnée, le conseil et le développement des talents pour accompagner la transformation des entreprises algériennes et répondre aux besoins en gouvernance.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.7,
+     "duree": 12.8,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "Transformer un smartphone en caméra thermique",
-     "texte": "Il est possible de transformer n'importe quel smartphone en caméra thermique de poche. Cela nécessite toutefois l'ajout d'un capteur infrarouge externe et une compréhension des limites.",
+     "titre": "ARPCE annule une consultation",
+     "texte": "L'Autorité de régulation de la poste et des communications électroniques annonce l'annulation du lot numéro un de sa consultation ouverte numéro 017. Ce lot concernait des services spécifiques de la consultation.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.0,
+     "duree": 12.1,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "ARPCE"
     },
     {
-     "titre": "Spam : votre adresse e-mail utilisée",
-     "texte": "Recevoir un spam venant de votre propre adresse n'indique pas toujours un piratage. Comprenez comment les cybercriminels peuvent exploiter votre identité pour envoyer des courriels indésirables.",
+     "titre": "Smartphones Android plus de RAM",
+     "texte": "Certains smartphones Android surpassent le futur Samsung Galaxy S26 en quantité de mémoire vive. Avec plus de 12 Go de RAM, ces appareils offrent une puissance accrue pour les tâches gourmandes en ressources.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.7,
+     "duree": 12.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "ChatGPT contrôle votre ordinateur",
-     "texte": "OpenAI déploie une mise à niveau majeure pour ChatGPT. L'IA peut désormais exécuter des commandes sur votre ordinateur, avec une rapidité de traitement considérablement accrue.",
+     "titre": "AMD profite de la baisse des ventes PC",
+     "texte": "Malgré une baisse générale des ventes de PC, AMD se réjouit. La demande soutenue par l'intelligence artificielle pour la mémoire et le stockage profite à l'entreprise, contrastant avec la situation des fabricants de PC.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.7,
+     "duree": 12.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Paiement électronique : plafonds relevés",
-     "texte": "Les banques algériennes augmentent les plafonds des cartes CIB. Cette mesure s'inscrit dans la généralisation du paiement électronique, accompagnée du déploiement de nouveaux terminaux.",
+     "titre": "Siri IA sur le HomePod Mini 2",
+     "texte": "La dernière mise à jour logicielle d'Apple intègre l'assistant vocal Siri à l'HomePod Mini 2. Cette fonctionnalité, promise lors du lancement, est désormais disponible pour les utilisateurs de l'enceinte connectée.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.0,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "App Santé d'Apple repensée",
-     "texte": "L'application Santé d'Apple se dote d'une refonte majeure avec iOS 27.3. Un nouvel onglet 'Insights' propose des résumés intelligents alimentés par Apple Intelligence.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.7,
+     "duree": 12.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Usine de batteries au lithium",
+     "texte": "Le gouvernement algérien lance officiellement un projet d'usine de batteries au lithium. D'une capacité de 5 gigawattheures, cette nouvelle installation s'inscrit dans le développement des technologies d'énergie renouvelable.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "EcomNewsMed DZ"
     }
    ]
   },
