@@ -1,130 +1,131 @@
 {
-  "generated": "2026-12-13T22:33:59.012Z",
+  "generated": "2026-12-15T03:10:05.943Z",
   "mode": "monthly",
   "period": "2026-12",
   "period_label": "Décembre 2026",
   "stats": {
-    "articles_total": 460,
+    "articles_total": 462,
     "veille_articles": 150,
     "social_posts": 300,
-    "presse_articles": 10,
+    "presse_articles": 12,
     "sources_count": 31
   },
   "top_topics": [
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 98,
-      "prev_count": 100,
-      "trend": -2,
-      "trend_pct": -2
+      "count": 101,
+      "prev_count": 98,
+      "trend": 3,
+      "trend_pct": 3
     },
     {
       "key": "Operateurs & Telecom",
       "emoji": "📶",
-      "count": 39,
-      "prev_count": 40,
-      "trend": -1,
-      "trend_pct": -2
+      "count": 41,
+      "prev_count": 39,
+      "trend": 2,
+      "trend_pct": 5
+    },
+    {
+      "key": "Cybersecurite",
+      "emoji": "🔒",
+      "count": 35,
+      "prev_count": 30,
+      "trend": 5,
+      "trend_pct": 17
     },
     {
       "key": "5G & Reseaux Mobiles",
       "emoji": "📡",
       "count": 30,
-      "prev_count": 31,
-      "trend": -1,
-      "trend_pct": -3
-    },
-    {
-      "key": "Cybersecurite",
-      "emoji": "🔒",
-      "count": 30,
-      "prev_count": 33,
-      "trend": -3,
-      "trend_pct": -9
+      "prev_count": 30,
+      "trend": 0,
+      "trend_pct": 0
     },
     {
       "key": "Cloud & Data Center",
       "emoji": "☁️",
-      "count": 28,
-      "prev_count": 29,
-      "trend": -1,
-      "trend_pct": -3
+      "count": 30,
+      "prev_count": 28,
+      "trend": 2,
+      "trend_pct": 7
     },
     {
       "key": "Startups & Innovation",
       "emoji": "🚀",
-      "count": 20,
-      "prev_count": 21,
-      "trend": -1,
-      "trend_pct": -5
+      "count": 17,
+      "prev_count": 20,
+      "trend": -3,
+      "trend_pct": -15
     },
     {
       "key": "E-commerce & Paiement",
       "emoji": "🛒",
-      "count": 12,
-      "prev_count": 14,
-      "trend": -2,
-      "trend_pct": -14
-    },
-    {
-      "key": "Formation & Emploi TIC",
-      "emoji": "🎓",
-      "count": 10,
-      "prev_count": 11,
+      "count": 11,
+      "prev_count": 12,
       "trend": -1,
-      "trend_pct": -9
+      "trend_pct": -8
     },
     {
       "key": "Fibre Optique",
       "emoji": "🔌",
-      "count": 7,
-      "prev_count": 6,
+      "count": 8,
+      "prev_count": 7,
       "trend": 1,
-      "trend_pct": 17
+      "trend_pct": 14
+    },
+    {
+      "key": "Formation & Emploi TIC",
+      "emoji": "🎓",
+      "count": 8,
+      "prev_count": 10,
+      "trend": -2,
+      "trend_pct": -20
     },
     {
       "key": "Satellite & Spatial",
       "emoji": "🛰️",
-      "count": 4,
+      "count": 3,
       "prev_count": 4,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -1,
+      "trend_pct": -25
     }
   ],
   "sentiment": {
-    "positive": 120,
-    "negative": 31,
+    "positive": 118,
+    "negative": 35,
     "neutral": 309,
     "positive_pct": 26,
-    "negative_pct": 7,
+    "negative_pct": 8,
     "neutral_pct": 67
   },
   "top_sources": [
     {
       "source": "Wired",
-      "count": 62
+      "count": 56
     },
     {
       "source": "TechCrunch",
       "count": 52
     },
     {
+      "source": "Silicon.fr",
+      "count": 49
+    },
+    {
       "source": "Algérie Éco",
-      "count": 44
+      "count": 41
     },
     {
       "source": "ZDNet France",
-      "count": 42
-    },
-    {
-      "source": "Silicon.fr",
       "count": 38
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 98 occurrences dans les publications.",
-    "Sentiment equilibre ce mois : 26% positif, 7% negatif sur 460 publications."
+    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 101 occurrences dans les publications.",
+    "\"Formation & Emploi TIC\" en recul : -20% par rapport a le mois precedent.",
+    "Sentiment equilibre ce mois : 26% positif, 8% negatif sur 462 publications."
   ],
   "previous_period": {
     "period": "2026-12",
