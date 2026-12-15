@@ -1,100 +1,100 @@
 {
  "creneau": "matin",
- "date": "2026-12-14",
- "genere": "2026-12-14T06:38:39",
+ "date": "2026-12-15",
+ "genere": "2026-12-15T02:25:56",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "matin",
-   "genere": "2026-12-14T06:39:10",
+   "genere": "2026-12-15T02:26:27",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 9.1,
-    "texte": "Bonjour et bienvenue sur Algeria Tech, votre rendez-vous matinal avec l'actualité du numérique. Voici 10 infos pour bien commencer la journée."
+    "duree": 5.9,
+    "texte": "Bonjour et bienvenue sur Algeria Tech ! Voici les informations tech du matin."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.6,
-    "texte": "C'est tout pour aujourd'hui. Restez connectés sur Algeria Tech pour le meilleur de l'actualité tech."
+    "duree": 5.1,
+    "texte": "C'était Algeria Tech. Restez connectés pour plus d'informations."
    },
    "items": [
     {
-     "titre": "Pannes chez Meta",
-     "texte": "Ce lundi, de nombreux utilisateurs ont signalé des difficultés d'accès à des plateformes populaires comme Facebook, Instagram et WhatsApp. Ces perturbations affectent plusieurs services du groupe Meta, rendant l'utilisation de ces réseaux sociaux temporairement impossible pour certains.",
+     "titre": "Djezzy soutient l'inclusion numérique",
+     "texte": "Djezzy signe une convention avec Nesda pour favoriser l'inclusion numérique. Cet accord vise spécifiquement à soutenir les micro-entreprises algériennes dans leur adoption des technologies et du numérique.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 15.5,
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Démantèlement réseau de psychotropes",
+     "texte": "Les services de sûreté d'Alger ont réussi à démanteler un réseau criminel impliqué dans le trafic de drogues et de psychotropes. Trois individus ont été arrêtés dans le cadre de cette opération.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 10.4,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Connexion Apple Watch",
-     "texte": "Si votre Apple Watch rencontre des problèmes de connexion avec votre iPhone, ne paniquez pas. Certaines vérifications et manipulations simples suffisent souvent à rétablir le lien entre votre montre connectée et votre smartphone Apple.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Symboles messages Android",
-     "texte": "Les coches et symboles à côté de vos messages sur Android ont une signification précise. Apprendre à les décrypter vous permettra de mieux comprendre l'état de transmission et de réception de vos SMS.",
+     "titre": "Cyberattaques et sanctions de l'UE",
+     "texte": "L'Union Européenne a imposé des sanctions à l'Iran. Ces mesures font suite à des cyberattaques présumées ayant ciblé des équipements informatiques, notamment des réfrigérateurs en France.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.2,
+     "duree": 10.5,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Batterie MacBook Pro",
-     "texte": "Le coût de remplacement de la batterie d'un MacBook Pro hors garantie varie selon le modèle. Même avec une autonomie impressionnante, une usure est inévitable sur le long terme.",
+     "titre": "Google Gemini s'inspire du Muse Playbook",
+     "texte": "Google lance son nouvel agent d'intelligence artificielle, Gemini. Il semble s'inspirer de services existants pour offrir une interaction plus personnelle et proactive à l'utilisateur.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Icône boîte marron Windows",
-     "texte": "Une petite boîte marron apparaissant sur vos fichiers Windows peut indiquer un conflit potentiel avec les services de stockage cloud. Ce symbole opaque a sa propre signification système.",
-     "mp3": "/podcast/fr/05.mp3",
      "duree": 10.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Nothing Phone OS 5.0",
-     "texte": "La mise à jour vers Nothing OS 5.0 apporte son lot de nouveautés sur les téléphones Nothing. Même si la marque monte en popularité, ces fonctionnalités méritent d'être découvertes.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.2,
+     "titre": "Améliorer le son de l'Apple TV",
+     "texte": "Découvrez quatre réglages essentiels sur votre Apple TV 4K pour optimiser la qualité audio. Ces ajustements simples peuvent considérablement améliorer votre expérience sonore.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Câble sous-marin Medusa",
-     "texte": "Le nouveau câble sous-marin Medusa, connectant directement l'Algérie à l'Europe, sera opérationnel à la fin du premier semestre 2027. Cette infrastructure majeure renforcera la connectivité du pays.",
+     "titre": "Transformer un smartphone en caméra thermique",
+     "texte": "Il est possible de transformer n'importe quel smartphone en caméra thermique de poche. Cela nécessite toutefois l'ajout d'un capteur infrarouge externe et une compréhension des limites.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 10.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Spam : votre adresse e-mail utilisée",
+     "texte": "Recevoir un spam venant de votre propre adresse n'indique pas toujours un piratage. Comprenez comment les cybercriminels peuvent exploiter votre identité pour envoyer des courriels indésirables.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.4,
+     "duree": 10.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "ChatGPT contrôle votre ordinateur",
+     "texte": "OpenAI déploie une mise à niveau majeure pour ChatGPT. L'IA peut désormais exécuter des commandes sur votre ordinateur, avec une rapidité de traitement considérablement accrue.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 10.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Paiement électronique : plafonds relevés",
+     "texte": "Les banques algériennes augmentent les plafonds des cartes CIB. Cette mesure s'inscrit dans la généralisation du paiement électronique, accompagnée du déploiement de nouveaux terminaux.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 10.0,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Nothing vs Apple écouteurs",
-     "texte": "Comparatif entre les Nothing Headphone 1 Pro et les Apple AirPods Max. Les deux modèles visent le haut de gamme audio, mais proposent des approches techniques distinctes.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 9.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Plafonds cartes CIB BADR",
-     "texte": "La Banque de l'agriculture et du développement rural augmente les plafonds de ses cartes CIB. Ces nouveaux seuils, disponibles pour particuliers et professionnels, facilitent les transactions électroniques.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.9,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "WhatsApp alerte arnaque",
-     "texte": "WhatsApp lance une nouvelle fonction 'Alerte arnaque' pour aider à identifier les messages frauduleux. Une notification apparaîtra si un message reçu d'un contact inconnu semble suspect.",
+     "titre": "App Santé d'Apple repensée",
+     "texte": "L'application Santé d'Apple se dote d'une refonte majeure avec iOS 27.3. Un nouvel onglet 'Insights' propose des résumés intelligents alimentés par Apple Intelligence.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.4,
+     "duree": 10.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
@@ -103,95 +103,95 @@
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-14T06:39:47",
+   "genere": "2026-12-15T02:27:18",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 7.2,
-    "texte": "صباح الخير من ألكييريا تيك، إليكم أبرز 10 أخبار تكنولوجية لهذا الصباح."
+    "duree": 6.8,
+    "texte": "صباح الخير من الجزائر تك، نستمع لأهم أخبار التكنولوجيا لهذا الصباح."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 8.0,
-    "texte": "كانت هذه آخر أخبار التكنولوجيا لهذا الصباح. تابعونا للمزيد من المستجدات."
+    "duree": 6.2,
+    "texte": "نهاية موجز أخبار التكنولوجيا، كونوا في الموعد غداً لأخبار جديدة."
    },
    "items": [
     {
-     "titre": "تعطل فيسبوك وانستغرام وواتساب",
-     "texte": "واجه العديد من المستخدمين صعوبات في الوصول إلى خدمات فيسبوك، انستغرام، وواتساب التابعة لمجموعة ميتا يوم الإثنين. تم الإبلاغ عن تعطل أثر على استخدام هذه التطبيقات الشهيرة عالميًا.",
+     "titre": "جيزي ونسدا لدعم الشركات الصغيرة",
+     "texte": "تم توقيع اتفاقية بين جيزي ونسدا بهدف دعم الشركات الصغيرة وتعزيز الشمول الرقمي لها. تهدف هذه المبادرة إلى تسهيل وصول الشركات الناشئة إلى الأدوات والخدمات الرقمية الضرورية لنموها وتطورها في السوق.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 16.4,
+     "duree": 17.3,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "ضبط مواد مخدرة في العاصمة",
+     "texte": "قامت مصالح الأمن بولاية الجزائر بتفكيك شبكة إجرامية متخصصة في ترويج المخدرات والمؤثرات العقلية. تم توقيف ثلاثة أشخاص وضبط أكثر من ألفي كبسولة من المواد المخدرة خلال العملية.",
+     "mp3": "/podcast/ar/02.mp3",
+     "duree": 16.1,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "حلول لمشكلة اتصال ساعة آبل",
-     "texte": "إذا كانت ساعتك الذكية من آبل لا تتصل بالآيفون، فلا تقلق. هناك بعض الحلول والإجراءات البسيطة التي يمكنك تجربتها أولاً لإعادة الاتصال بين الجهازين.",
-     "mp3": "/podcast/ar/02.mp3",
-     "duree": 13.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "معنى علامات الرسائل على أندرويد",
-     "texte": "هل تساءلت يومًا عن معنى العلامات بجوار رسائلك على أندرويد؟ هذه الرموز الصغيرة تحمل معلومات هامة حول حالة وصول رسائلك ومعالجتها.",
+     "titre": "عقوبات أوروبية ضد إيران",
+     "texte": "فرض الاتحاد الأوروبي عقوبات على إيران على خلفية هجمات سيبرانية استهدفت ثلاجات في فرنسا. يأتي هذا الإجراء كاستجابة لتهديدات الأمن السيبراني المتزايدة التي تهدد الدول الأعضاء.",
      "mp3": "/podcast/ar/03.mp3",
-     "duree": 12.4,
+     "duree": 15.7,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "جوجل تستوحي من ميوز لـ Gemini",
+     "texte": "أطلقت جوجل عميل ذكاء اصطناعي جديد باسم Gemini، مستوحى من خدمات مثل Meta Muse. يهدف Gemini إلى تقديم تجربة شخصية واستباقية للمستخدمين من خلال محادثات مستمرة.",
+     "mp3": "/podcast/ar/04.mp3",
+     "duree": 15.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "تكلفة تغيير بطارية ماك بوك برو",
-     "texte": "تختلف تكلفة تغيير بطارية جهاز ماك بوك برو خارج الضمان حسب الطراز الذي تمتلكه. تساهم البطاريات الفعالة في توفير عمر استخدام أطول للجهاز.",
-     "mp3": "/podcast/ar/04.mp3",
+     "titre": "تحسين جودة صوت Apple TV 4K",
+     "texte": "هناك أربع طرق فعالة لتحسين جودة الصوت في جهاز Apple TV 4K. تتيح لك هذه الإعدادات الاستمتاع بتجربة صوتية غامرة ومميزة.",
+     "mp3": "/podcast/ar/05.mp3",
      "duree": 12.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "رمز الصندوق البني في ويندوز",
-     "texte": "هل رأيت رمز صندوق بني غامض على ملفاتك في ويندوز؟ غالبًا ما يشير هذا الرمز إلى وجود مشكلة تتعلق بالمزامنة مع الخدمات السحابية.",
-     "mp3": "/podcast/ar/05.mp3",
-     "duree": 12.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "ميزات هاتف Nothing بعد التحديث",
-     "texte": "يأتي نظام التشغيل الجديد لهاتف Nothing OS 5.0 بالعديد من الميزات الجديدة والمثيرة. استكشف أبرز هذه الإضافات التي تجعل الهاتف أكثر تميزًا.",
+     "titre": "حوّل هاتفك لكاميرا حرارية",
+     "texte": "يمكن تحويل أي هاتف ذكي إلى كاميرا حرارية محمولة باستخدام مستشعر الأشعة تحت الحمراء. هذه التقنية تسمح برؤية بصمات الحرارة في محيطك.",
      "mp3": "/podcast/ar/06.mp3",
-     "duree": 12.2,
+     "duree": 13.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "كابل \"ميدوسا\" البحري يدخل الخدمة",
-     "texte": "سيدخل كابل الألياف البصرية البحري الجديد \"ميدوسا\" الخدمة نهاية النصف الأول من عام 2027. سيربط هذا الكابل الجزائر مباشرة بأوروبا عبر البحر الأبيض المتوسط.",
+     "titre": "كيف ترسل رسائل مزعجة",
+     "texte": "غالباً ما تصلك رسائل سبام من عنوان بريدك الإلكتروني الخاص، وهذا لا يعني بالضرورة اختراق حسابك. هناك طرق معينة يستخدمها المجرمون لإرسالها.",
      "mp3": "/podcast/ar/07.mp3",
-     "duree": 15.6,
+     "duree": 13.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "شات جي بي تي يتحكم بحاسوبك",
+     "texte": "أصبح بإمكان شات جي بي تي الآن تنفيذ أوامر المستخدمين على أجهزة الكمبيوتر الخاصة بهم. يأتي هذا التحديث بتحسين كبير في سرعة معالجة الأوامر وتنفيذها.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 13.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "زيادة سقف بطاقات الدفع",
+     "texte": "رفعت البنوك في الجزائر سقف التعاملات ببطاقات الدفع الوطنية (CIB). هذه الخطوة تهدف إلى تسريع تعميم الدفع الإلكتروني وتشجيع استخدامه على نطاق واسع.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 13.8,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "مقارنة سماعات Nothing وApple",
-     "texte": "تتنافس سماعات Nothing Headphone 1 Pro مع سماعات Apple AirPods Max. تتميز سماعات Nothing بثلاث مكبرات صوت، بينما تعتمد Apple على مكبر صوت واحد مع شريحتها الخاصة.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 15.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "رفع حدود بطاقات CIB في بنك BADR",
-     "texte": "أعلن بنك الفلاحة والتنمية الريفية عن زيادة في حدود السحب والدفع لبطاقات CIB. تم رفع هذه الحدود لتصل إلى عشرين مليون دينار جزائري.",
-     "mp3": "/podcast/ar/09.mp3",
-     "duree": 12.5,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "واتساب تطلق ميزة كشف الاحتيال",
-     "texte": "أطلق واتساب ميزة جديدة تسمى \"تنبيه الاحتيال\". تساعد هذه الميزة في اكتشاف الرسائل المشبوهة والتحذير منها قبل أن تتسبب في أي ضرر للمستخدم.",
+     "titre": "تطبيق الصحة من آبل الجديد",
+     "texte": "يأتي تطبيق الصحة من آبل بتصميم جديد مع تحديث iOS 27.3. يقدم التطبيق الجديد قسم 'رؤى' لتلخيص البيانات الصحية باستخدام تقنيات آبل المتقدمة.",
      "mp3": "/podcast/ar/10.mp3",
-     "duree": 12.9,
+     "duree": 14.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
@@ -200,95 +200,95 @@
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-14T06:43:41",
+   "genere": "2026-12-15T02:30:32",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
-    "duree": 6.5,
-    "texte": "Good morning and welcome to Algeria Tech. Here are your top 10 tech and telecom news updates for today."
+    "duree": 8.0,
+    "texte": "Good morning and welcome to Algeria Tech, your daily tech and telecom news update. We have 10 key stories for you today."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 4.5,
-    "texte": "That's all for today's Algeria Tech briefing. Stay tuned for more updates!"
+    "duree": 5.3,
+    "texte": "That's all the tech news for today. Join us tomorrow for more updates from Algeria and the world."
    },
    "items": [
     {
-     "titre": "Meta Services Face Outages",
-     "texte": "Many users reported issues accessing Facebook, Instagram, and WhatsApp on Monday. The global outage affected several services belonging to Meta, causing widespread disruption for individuals relying on these popular platforms for daily communication and social networking.",
+     "titre": "Djezzy and Nesda Digital Inclusion",
+     "texte": "Djezzy has signed a framework agreement with Nesda. The partnership aims to promote digital inclusion for microenterprises across Algeria, expanding access to essential digital tools and services.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 17.0,
+     "duree": 12.8,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Drug Network Dismantled in Algiers",
+     "texte": "Authorities in Algiers have dismantled a criminal network involved in drug and psychotropic trafficking. Three individuals were arrested, and over two thousand psychotropic capsules were seized during the operation.",
+     "mp3": "/podcast/en/02.mp3",
+     "duree": 13.3,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Apple Watch Connectivity Fixes",
-     "texte": "If your Apple Watch is not connecting to your iPhone, don't worry. Simple troubleshooting steps might be all you need to re-establish the connection. Before seeking further assistance, try these basic checks to get your watch synced again.",
-     "mp3": "/podcast/en/02.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Android Message Symbols Explained",
-     "texte": "Ever wondered about those checkmarks next to your Android messages? Understanding these symbols can provide more insight into your text conversations. Learn what each little marker signifies to better comprehend your message delivery and status.",
+     "titre": "EU Sanctions Iran Over Cyberattacks",
+     "texte": "The European Union has imposed sanctions on Iran. This action follows a series of cyberattacks that targeted refrigerators in France, highlighting growing international concerns about cyber threats.",
      "mp3": "/podcast/en/03.mp3",
-     "duree": 14.6,
+     "duree": 12.2,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "MacBook Pro Battery Replacement Cost",
-     "texte": "Wondering about the cost to replace your MacBook Pro battery out of warranty? The price varies depending on your specific model. Apple's efficient hardware, like the Apple Silicon chip, extends battery life, but eventual replacement costs can differ.",
+     "titre": "Google's New AI Agent Gemini",
+     "texte": "Google has launched a new AI agent named Gemini. This tool is inspired by services like Muse Playbook and aims to offer a personal, proactive, and powerful way to accomplish tasks through continuous conversation.",
      "mp3": "/podcast/en/04.mp3",
-     "duree": 14.1,
+     "duree": 14.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Windows Brown Box Icon Meaning",
-     "texte": "Encountered a small brown box icon on your Windows files? This often indicates potential conflicts with cloud storage services. This mysterious symbol can be confusing, but understanding its meaning can help resolve cloud synchronization issues.",
+     "titre": "Improve Apple TV 4K Sound",
+     "texte": "Discover four key settings on your Apple TV 4K to enhance your audio experience. These adjustments can significantly improve the sound quality for your movies and shows.",
      "mp3": "/podcast/en/05.mp3",
-     "duree": 14.8,
+     "duree": 10.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Nothing Phone OS 5.0 Features",
-     "texte": "The latest Nothing OS 5.0 update for Nothing Phones brings exciting new features. Despite its name, the 'Nothing' phone's operating system is packed with improvements. Explore these new functionalities to enhance your user experience.",
+     "titre": "Smartphone Thermal Camera Trick",
+     "texte": "Learn how to transform your smartphone into a pocket thermal camera. While not a built-in feature, this method uses external infrared sensors for thermography applications.",
      "mp3": "/podcast/en/06.mp3",
-     "duree": 16.1,
+     "duree": 10.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Medusa Submarine Cable Launch",
-     "texte": "Algeria is set to get a major connectivity boost. The new Medusa submarine cable, directly linking Algeria to Europe, is scheduled to become operational by the end of the first half of 2027. This significant infrastructure project will enhance digital links.",
+     "titre": "How Email Spam Works",
+     "texte": "Understand how cybercriminals send spam emails appearing to be from your own address. This is often a spoofing tactic, not necessarily a sign your account has been hacked.",
      "mp3": "/podcast/en/07.mp3",
-     "duree": 17.6,
+     "duree": 10.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "ChatGPT Gets Computer Control",
+     "texte": "OpenAI is rolling out a major ChatGPT upgrade enabling it to control your computer. This new feature, Skydive, significantly speeds up command processing with minimal delays.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Higher CIB Card Limits",
+     "texte": "Algerian banks are raising CIB card payment limits. This move accelerates the adoption of electronic payments, with increased terminal deployment and awareness campaigns.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 11.1,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "Nothing Headphones vs. AirPods Max",
-     "texte": "A comparison between Nothing's Headphone 1 Pro and Apple's AirPods Max is out. While Apple uses one driver per earpiece, Nothing incorporates three. This review offers insights for audiophiles considering high-end wireless listening options.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 15.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "BADR Increases CIB Card Limits",
-     "texte": "The Bank of Agriculture and Rural Development, BADR, has raised the payment limits for its CIB cards. This move aims to facilitate electronic payments, with new weekly thresholds introduced for both individuals and professionals using their banking cards.",
-     "mp3": "/podcast/en/09.mp3",
-     "duree": 15.7,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "WhatsApp Scam Detection Alert",
-     "texte": "WhatsApp is rolling out a new 'Scam Alert' feature. This tool helps identify potentially fraudulent messages, especially from unknown senders. The feature uses local models to warn users about suspicious incoming communications.",
+     "titre": "Redesigned Apple Health App",
+     "texte": "Apple's Health app has been redesigned in iOS 27.3 and iPadOS 27.3. The update includes a new Insights tab featuring summaries powered by Apple Intelligence.",
      "mp3": "/podcast/en/10.mp3",
-     "duree": 15.0,
+     "duree": 12.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
