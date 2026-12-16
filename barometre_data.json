@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T17:46:44.679Z",
+  "generated": "2026-12-16T20:56:03.056Z",
   "mode": "monthly",
   "period": "2026-12",
   "period_label": "Décembre 2026",
@@ -14,42 +14,42 @@
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 111,
+      "count": 108,
       "prev_count": 111,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -3,
+      "trend_pct": -3
     },
     {
       "key": "Operateurs & Telecom",
       "emoji": "📶",
-      "count": 37,
+      "count": 35,
       "prev_count": 37,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -2,
+      "trend_pct": -5
     },
     {
       "key": "Cybersecurite",
       "emoji": "🔒",
-      "count": 34,
+      "count": 31,
       "prev_count": 34,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -3,
+      "trend_pct": -9
     },
     {
       "key": "5G & Reseaux Mobiles",
       "emoji": "📡",
-      "count": 29,
+      "count": 30,
       "prev_count": 29,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 1,
+      "trend_pct": 3
     },
     {
       "key": "Cloud & Data Center",
       "emoji": "☁️",
-      "count": 26,
+      "count": 28,
       "prev_count": 26,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 2,
+      "trend_pct": 8
     },
     {
       "key": "Startups & Innovation",
@@ -62,10 +62,10 @@
     {
       "key": "E-commerce & Paiement",
       "emoji": "🛒",
-      "count": 12,
+      "count": 10,
       "prev_count": 12,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -2,
+      "trend_pct": -17
     },
     {
       "key": "Formation & Emploi TIC",
@@ -76,29 +76,29 @@
       "trend_pct": 0
     },
     {
-      "key": "Fibre Optique",
-      "emoji": "🔌",
-      "count": 5,
-      "prev_count": 5,
-      "trend": 0,
-      "trend_pct": 0
-    },
-    {
       "key": "Regulation & Politique",
       "emoji": "⚖️",
-      "count": 5,
+      "count": 6,
       "prev_count": 5,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 1,
+      "trend_pct": 20
+    },
+    {
+      "key": "Fibre Optique",
+      "emoji": "🔌",
+      "count": 4,
+      "prev_count": 5,
+      "trend": -1,
+      "trend_pct": -20
     }
   ],
   "sentiment": {
-    "positive": 109,
-    "negative": 37,
-    "neutral": 316,
-    "positive_pct": 24,
+    "positive": 108,
+    "negative": 35,
+    "neutral": 319,
+    "positive_pct": 23,
     "negative_pct": 8,
-    "neutral_pct": 68
+    "neutral_pct": 69
   },
   "top_sources": [
     {
@@ -106,16 +106,16 @@
       "count": 60
     },
     {
-      "source": "Silicon.fr",
+      "source": "TechCrunch",
       "count": 53
     },
     {
-      "source": "TechCrunch",
-      "count": 50
+      "source": "Silicon.fr",
+      "count": 51
     },
     {
       "source": "ZDNet France",
-      "count": 39
+      "count": 42
     },
     {
       "source": "Le Monde Informatique",
@@ -123,8 +123,10 @@
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 111 occurrences dans les publications.",
-    "Sentiment equilibre ce mois : 24% positif, 8% negatif sur 462 publications."
+    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 108 occurrences dans les publications.",
+    "\"Regulation & Politique\" en forte hausse : +20% par rapport a le mois precedent.",
+    "\"Fibre Optique\" en recul : -20% par rapport a le mois precedent.",
+    "Sentiment equilibre ce mois : 23% positif, 8% negatif sur 462 publications."
   ],
   "previous_period": {
     "period": "2026-12",
