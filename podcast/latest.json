@@ -1,197 +1,197 @@
 {
- "creneau": "midi",
- "date": "2026-12-15",
- "genere": "2026-12-15T12:59:53",
+ "creneau": "matin",
+ "date": "2026-12-16",
+ "genere": "2026-12-16T08:23:49",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-15T13:00:49",
+   "creneau": "matin",
+   "genere": "2026-12-16T08:24:30",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.2,
-    "texte": "Bon après-midi et bienvenue sur Algeria Tech. Voici 10 infos pour faire le point sur l'actualité tech."
+    "duree": 9.5,
+    "texte": "Bonjour et bienvenue sur Algeria Tech, votre podcast matinal pour l'actualité tech et télécoms. Voici 10 informations à ne pas manquer ce matin."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.4,
-    "texte": "C'était l'essentiel de l'actualité tech. Merci de nous avoir écoutés."
+    "duree": 6.4,
+    "texte": "C'était l'essentiel de l'actualité tech pour ce matin. Restez connectés sur Algeria Tech !"
    },
    "items": [
     {
-     "titre": "Royaume-Uni ordonne Meta à ouvrir WhatsApp",
-     "texte": "Au Royaume-Uni, l'Autorité de la concurrence enquête sur Meta. Elle demande à l'entreprise d'ouvrir WhatsApp à des agents d'intelligence artificielle tiers pour évaluer d'éventuelles violations des règles de concurrence sur la plateforme.",
+     "titre": "Realme Algérie mise sur la durabilité",
+     "texte": "Adlane Hadji, de Realme Algérie, a souligné que la durabilité est centrale dans leur stratégie, notamment avec le lancement de la nouvelle série C100. L'entreprise explore aussi la production locale et le service après-vente.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.6,
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "24H Algérie"
+    },
+    {
+     "titre": "Realme lance sa série C100 en Algérie",
+     "texte": "Le constructeur chinois Realme a présenté sa nouvelle série de smartphones C100 à Alger. Axée sur l'autonomie et la résistance, cette gamme confirme l'engagement de la marque sur le marché algérien et sa volonté de production locale.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 13.0,
+     "pays": "DZ",
+     "source": "24H Algérie"
+    },
+    {
+     "titre": "Amazon, en panne ou pas ?",
+     "texte": "Des problèmes pour accéder à Amazon, Prime Video ou l'application? Quelques vérifications simples peuvent déterminer si le souci vient du géant du e-commerce ou de votre connexion internet personnelle.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Vaste réseau de drogue démantelé",
-     "texte": "Douze personnes ont été arrêtées à Tizi Ouzou suite au démantèlement d'un vaste réseau de trafic de drogue. L'opération a permis de saisir 90 000 euros en espèces, ainsi que de la cocaïne et du kif.",
-     "mp3": "/podcast/fr/02.mp3",
+     "titre": "Android Auto devient incompatible avec d'anciens téléphones",
+     "texte": "Attention, certains smartphones Android plus anciens ne seront bientôt plus compatibles avec Android Auto. Google impose désormais Android 11 ou une version ultérieure pour assurer le bon fonctionnement de l'application dans votre véhicule.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Fonctionnement du bouton spam dans Gmail",
+     "texte": "Marquer un e-mail comme spam dans Gmail ne se limite pas à un seul message. Cette action a un impact sur votre boîte de réception, l'expéditeur et contribue à améliorer le filtrage des messages indésirables.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "NYT et Google collaborent sur l'IA",
+     "texte": "Le New York Times et Google ont conclu un accord de licence pour le contenu généré par l'intelligence artificielle. Le moteur de recherche pourra ainsi afficher des résumés et des extraits d'articles du journal.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Inconvénients du passage Google vers Microsoft",
+     "texte": "Passer de l'écosystème Google à celui de Microsoft demande réflexion. Plusieurs points sont à considérer, que ce soit pour la messagerie, le stockage de données ou l'organisation de votre quotidien numérique.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Optimiser Android Auto sur votre voiture",
+     "texte": "Pour une expérience optimale avec Android Auto, certains paramètres peuvent être ajustés. Personnaliser l'affichage, les notifications et les applications par défaut améliore l'utilisation sur le système d'infodivertissement de votre véhicule.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 13.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Réparer l'écran 'Problème' sur Windows",
+     "texte": "Face à l'écran bleu de la mort ou à un message d'erreur sur votre PC Windows, tout n'est pas perdu. Des solutions existent pour diagnostiquer et corriger ce type de dysfonctionnement fréquent sur les ordinateurs.",
+     "mp3": "/podcast/fr/09.mp3",
      "duree": 11.9,
      "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "AGIS : RSE, climat et sobriété numérique",
-     "texte": "La 4e édition de l'AGIS se tient à Alger. Les acteurs économiques du continent discutent de la responsabilité sociale des entreprises, face aux enjeux climatiques et à la nécessité d'une sobriété numérique accrue.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.4,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Rendre le pointeur Mac plus visible",
-     "texte": "Apple propose une solution simple pour améliorer la visibilité du pointeur sur MacBook. Via les paramètres d'accessibilité, vous pouvez modifier la taille et l'apparence de votre curseur pour un confort visuel accru.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.3,
-     "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "PASA mise sur la data et le conseil",
-     "texte": "Le cabinet algérien PASA présente sa Vision 2030. L'entreprise mise sur la donnée, le conseil et le développement des talents pour accompagner la transformation des entreprises algériennes et répondre aux besoins en gouvernance.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "ARPCE annule une consultation",
-     "texte": "L'Autorité de régulation de la poste et des communications électroniques annonce l'annulation du lot numéro un de sa consultation ouverte numéro 017. Ce lot concernait des services spécifiques de la consultation.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.1,
-     "pays": "DZ",
-     "source": "ARPCE"
-    },
-    {
-     "titre": "Smartphones Android plus de RAM",
-     "texte": "Certains smartphones Android surpassent le futur Samsung Galaxy S26 en quantité de mémoire vive. Avec plus de 12 Go de RAM, ces appareils offrent une puissance accrue pour les tâches gourmandes en ressources.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "AMD profite de la baisse des ventes PC",
-     "texte": "Malgré une baisse générale des ventes de PC, AMD se réjouit. La demande soutenue par l'intelligence artificielle pour la mémoire et le stockage profite à l'entreprise, contrastant avec la situation des fabricants de PC.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Siri IA sur le HomePod Mini 2",
-     "texte": "La dernière mise à jour logicielle d'Apple intègre l'assistant vocal Siri à l'HomePod Mini 2. Cette fonctionnalité, promise lors du lancement, est désormais disponible pour les utilisateurs de l'enceinte connectée.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Usine de batteries au lithium",
-     "texte": "Le gouvernement algérien lance officiellement un projet d'usine de batteries au lithium. D'une capacité de 5 gigawattheures, cette nouvelle installation s'inscrit dans le développement des technologies d'énergie renouvelable.",
+     "titre": "Dossier Windows.old et stockage",
+     "texte": "Après une mise à jour de Windows 11, il est possible qu'un dossier nommé 'Windows.old' occupe beaucoup d'espace disque. Ce vestige peut représenter plusieurs gigaoctets et réduire votre espace de stockage disponible.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.0,
+     "duree": 12.4,
      "pays": "DZ",
-     "source": "EcomNewsMed DZ"
+     "source": "GeekyAlgeria"
     }
    ]
   },
   "ar": {
    "voix": "ar-SA-HamedNeural",
    "creneau": "matin",
-   "genere": "2026-12-15T02:27:18",
+   "genere": "2026-12-16T08:25:27",
    "intro": {
     "mp3": "/podcast/ar/intro.mp3",
-    "duree": 6.8,
-    "texte": "صباح الخير من الجزائر تك، نستمع لأهم أخبار التكنولوجيا لهذا الصباح."
+    "duree": 7.5,
+    "texte": "صباح الخير، هنا ألكيريا تك، إليكم أبرز عناوين أخبار التكنولوجيا لهذا الصباح."
    },
    "outro": {
     "mp3": "/podcast/ar/outro.mp3",
-    "duree": 6.2,
-    "texte": "نهاية موجز أخبار التكنولوجيا، كونوا في الموعد غداً لأخبار جديدة."
+    "duree": 6.8,
+    "texte": "كانت هذه أبرز أخبار التكنولوجيا لهذا اليوم. تابعونا للمزيد."
    },
    "items": [
     {
-     "titre": "جيزي ونسدا لدعم الشركات الصغيرة",
-     "texte": "تم توقيع اتفاقية بين جيزي ونسدا بهدف دعم الشركات الصغيرة وتعزيز الشمول الرقمي لها. تهدف هذه المبادرة إلى تسهيل وصول الشركات الناشئة إلى الأدوات والخدمات الرقمية الضرورية لنموها وتطورها في السوق.",
+     "titre": "ريلمي تعلن عن استراتيجية الاستدامة",
+     "texte": "أعلن عدلان حاجي، مدير التسويق الرقمي لريلمي الجزائر، عن أن الاستدامة هي المحور الأساسي لاستراتيجية الشركة. جاء هذا خلال إطلاق سلسلة هواتف C100 الجديدة في الجزائر، مع التركيز على الإنتاج المحلي وخدمة ما بعد البيع.",
      "mp3": "/podcast/ar/01.mp3",
-     "duree": 17.3,
+     "duree": 18.9,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "24H Algérie"
     },
     {
-     "titre": "ضبط مواد مخدرة في العاصمة",
-     "texte": "قامت مصالح الأمن بولاية الجزائر بتفكيك شبكة إجرامية متخصصة في ترويج المخدرات والمؤثرات العقلية. تم توقيف ثلاثة أشخاص وضبط أكثر من ألفي كبسولة من المواد المخدرة خلال العملية.",
+     "titre": "ريلمي C100 الجديدة في الجزائر",
+     "texte": "أطلقت شركة ريلمي الصينية سلسلة هواتفها الذكية الجديدة C100 في الجزائر. تركز هذه السلسلة بشكل أساسي على متانة الأجهزة واستقلالية البطارية، وتم الإعلان عن ذلك خلال حدث خاص جمع الصحفيين والمتخصصين.",
      "mp3": "/podcast/ar/02.mp3",
-     "duree": 16.1,
+     "duree": 18.8,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "24H Algérie"
     },
     {
-     "titre": "عقوبات أوروبية ضد إيران",
-     "texte": "فرض الاتحاد الأوروبي عقوبات على إيران على خلفية هجمات سيبرانية استهدفت ثلاجات في فرنسا. يأتي هذا الإجراء كاستجابة لتهديدات الأمن السيبراني المتزايدة التي تهدد الدول الأعضاء.",
+     "titre": "تحقق من أعطال أمازون",
+     "texte": "إذا كنت تواجه مشكلة في تحميل صفحات أمازون أو تشغيل خدمة برايم فيديو، يمكنك التحقق لمعرفة ما إذا كانت المشكلة من جانب أمازون نفسه أو من اتصالك بالإنترنت.",
      "mp3": "/podcast/ar/03.mp3",
-     "duree": 15.7,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "جوجل تستوحي من ميوز لـ Gemini",
-     "texte": "أطلقت جوجل عميل ذكاء اصطناعي جديد باسم Gemini، مستوحى من خدمات مثل Meta Muse. يهدف Gemini إلى تقديم تجربة شخصية واستباقية للمستخدمين من خلال محادثات مستمرة.",
-     "mp3": "/podcast/ar/04.mp3",
-     "duree": 15.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "تحسين جودة صوت Apple TV 4K",
-     "texte": "هناك أربع طرق فعالة لتحسين جودة الصوت في جهاز Apple TV 4K. تتيح لك هذه الإعدادات الاستمتاع بتجربة صوتية غامرة ومميزة.",
-     "mp3": "/podcast/ar/05.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "حوّل هاتفك لكاميرا حرارية",
-     "texte": "يمكن تحويل أي هاتف ذكي إلى كاميرا حرارية محمولة باستخدام مستشعر الأشعة تحت الحمراء. هذه التقنية تسمح برؤية بصمات الحرارة في محيطك.",
-     "mp3": "/podcast/ar/06.mp3",
      "duree": 13.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "كيف ترسل رسائل مزعجة",
-     "texte": "غالباً ما تصلك رسائل سبام من عنوان بريدك الإلكتروني الخاص، وهذا لا يعني بالضرورة اختراق حسابك. هناك طرق معينة يستخدمها المجرمون لإرسالها.",
-     "mp3": "/podcast/ar/07.mp3",
-     "duree": 13.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "شات جي بي تي يتحكم بحاسوبك",
-     "texte": "أصبح بإمكان شات جي بي تي الآن تنفيذ أوامر المستخدمين على أجهزة الكمبيوتر الخاصة بهم. يأتي هذا التحديث بتحسين كبير في سرعة معالجة الأوامر وتنفيذها.",
-     "mp3": "/podcast/ar/08.mp3",
-     "duree": 13.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "زيادة سقف بطاقات الدفع",
-     "texte": "رفعت البنوك في الجزائر سقف التعاملات ببطاقات الدفع الوطنية (CIB). هذه الخطوة تهدف إلى تسريع تعميم الدفع الإلكتروني وتشجيع استخدامه على نطاق واسع.",
-     "mp3": "/podcast/ar/09.mp3",
+     "titre": "أندرويد أوتو يتوقف عن دعم هواتف قديمة",
+     "texte": "لن تتمكن بعض الهواتف القديمة التي تعمل بنظام أندرويد من استخدام خدمة أندرويد أوتو بعد الآن. يتطلب استخدام الخدمة حاليًا نظام أندرويد 11 أو إصدار أحدث.",
+     "mp3": "/podcast/ar/04.mp3",
      "duree": 13.8,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "تطبيق الصحة من آبل الجديد",
-     "texte": "يأتي تطبيق الصحة من آبل بتصميم جديد مع تحديث iOS 27.3. يقدم التطبيق الجديد قسم 'رؤى' لتلخيص البيانات الصحية باستخدام تقنيات آبل المتقدمة.",
+     "titre": "كيف يعمل زر الإبلاغ عن البريد المزعج في جيميل؟",
+     "texte": "عندما تحدد بريدًا إلكترونيًا كرسالة مزعجة في جيميل، فإن هذا الإجراء يؤثر على طريقة تنظيم صندوق الوارد الخاص بك وعلى طريقة تعامل الخدمة مع رسائل المرسل في المستقبل.",
+     "mp3": "/podcast/ar/05.mp3",
+     "duree": 13.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "نيويورك تايمز وجوجل تتعاونان في الذكاء الاصطناعي",
+     "texte": "أبرمت صحيفة نيويورك تايمز اتفاقية مع جوجل لعرض ملخصات ومقتطفات قصيرة لمقالاتها تم إنشاؤها بواسطة الذكاء الاصطناعي، وذلك بموجب اتفاقية ترخيص محتوى متعددة السنوات.",
+     "mp3": "/podcast/ar/06.mp3",
+     "duree": 15.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "عيوب الانتقال من جوجل إلى مايكروسوفت",
+     "texte": "قبل التفكير في تغيير منصة خدماتك الرقمية، هناك بعض الجوانب التي يجب أن تأخذها بعين الاعتبار، خاصة عند الانتقال من خدمات جوجل المعتادة إلى خدمات مايكروسوفت.",
+     "mp3": "/podcast/ar/07.mp3",
+     "duree": 13.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "إعدادات مهمة في أندرويد أوتو",
+     "texte": "لتجربة استخدام أفضل لنظام أندرويد أوتو في سيارتك، تأكد من ضبط الإعدادات المتعلقة بالعرض والإشعارات والتطبيقات الافتراضية لضمان عملها بسلاسة.",
+     "mp3": "/podcast/ar/08.mp3",
+     "duree": 12.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "إصلاح مشكلة شاشة ويندوز الزرقاء",
+     "texte": "إذا واجه جهاز الكمبيوتر الذي يعمل بنظام ويندوز مشكلة أدت إلى ظهور الشاشة الزرقاء، فهناك خطوات يمكنك اتباعها لمحاولة إصلاح هذه المشكلة واستعادة عمل الجهاز.",
+     "mp3": "/podcast/ar/09.mp3",
+     "duree": 14.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "مجلد ويندوز القديم يستهلك مساحة",
+     "texte": "بعد تحديث نظام ويندوز 11، قد تلاحظ أن مجلد \"Windows.old\" لا يزال موجودًا ويستهلك مساحة تخزين كبيرة قد تصل إلى عدة غيغابايتات على جهازك.",
      "mp3": "/podcast/ar/10.mp3",
-     "duree": 14.7,
+     "duree": 13.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
@@ -200,95 +200,95 @@
   "en": {
    "voix": "en-US-AndrewMultilingualNeural",
    "creneau": "matin",
-   "genere": "2026-12-15T02:30:32",
+   "genere": "2026-12-16T08:28:30",
    "intro": {
     "mp3": "/podcast/en/intro.mp3",
-    "duree": 8.0,
-    "texte": "Good morning and welcome to Algeria Tech, your daily tech and telecom news update. We have 10 key stories for you today."
+    "duree": 6.0,
+    "texte": "Good morning and welcome to Algeria Tech! Here are ten tech updates to kickstart your day."
    },
    "outro": {
     "mp3": "/podcast/en/outro.mp3",
-    "duree": 5.3,
-    "texte": "That's all the tech news for today. Join us tomorrow for more updates from Algeria and the world."
+    "duree": 5.1,
+    "texte": "That's all for today's tech briefing. Stay tuned for more updates from Algeria Tech."
    },
    "items": [
     {
-     "titre": "Djezzy and Nesda Digital Inclusion",
-     "texte": "Djezzy has signed a framework agreement with Nesda. The partnership aims to promote digital inclusion for microenterprises across Algeria, expanding access to essential digital tools and services.",
+     "titre": "Realme C100 Launched in Algeria",
+     "texte": "Realme Algeria's Digital Marketing Manager, Adlane Hadji, highlighted sustainability as a core strategy during the launch of the new C100 smartphone series in Algiers. The focus is on local production and after-sales service development.",
      "mp3": "/podcast/en/01.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
-     "titre": "Drug Network Dismantled in Algiers",
-     "texte": "Authorities in Algiers have dismantled a criminal network involved in drug and psychotropic trafficking. Three individuals were arrested, and over two thousand psychotropic capsules were seized during the operation.",
-     "mp3": "/podcast/en/02.mp3",
-     "duree": 13.3,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "EU Sanctions Iran Over Cyberattacks",
-     "texte": "The European Union has imposed sanctions on Iran. This action follows a series of cyberattacks that targeted refrigerators in France, highlighting growing international concerns about cyber threats.",
-     "mp3": "/podcast/en/03.mp3",
-     "duree": 12.2,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Google's New AI Agent Gemini",
-     "texte": "Google has launched a new AI agent named Gemini. This tool is inspired by services like Muse Playbook and aims to offer a personal, proactive, and powerful way to accomplish tasks through continuous conversation.",
-     "mp3": "/podcast/en/04.mp3",
      "duree": 14.9,
      "pays": "DZ",
+     "source": "24H Algérie"
+    },
+    {
+     "titre": "Realme Prioritizes Durability in Algeria",
+     "texte": "Chinese smartphone maker Realme introduced its C100 series in Algiers, emphasizing device autonomy and resistance. This launch also signals the brand's strategic positioning within the Algerian market.",
+     "mp3": "/podcast/en/02.mp3",
+     "duree": 14.3,
+     "pays": "DZ",
+     "source": "24H Algérie"
+    },
+    {
+     "titre": "Check Amazon Service Status",
+     "texte": "Experiencing issues with Amazon pages or Prime Video? Quick checks can help determine if the problem lies with Amazon's network infrastructure or your own internet connection.",
+     "mp3": "/podcast/en/03.mp3",
+     "duree": 10.2,
+     "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Improve Apple TV 4K Sound",
-     "texte": "Discover four key settings on your Apple TV 4K to enhance your audio experience. These adjustments can significantly improve the sound quality for your movies and shows.",
+     "titre": "Older Android Phones Lose Android Auto",
+     "texte": "Users with older Android versions are losing access to Android Auto. Google now requires Android 11 or later for the service to function, impacting compatibility with some devices.",
+     "mp3": "/podcast/en/04.mp3",
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Gmail Spam Reporting Explained",
+     "texte": "Marking an email as spam in Gmail does more than just filter one message. It affects your inbox, influences future filtering, and signals the sender, impacting how your inbox functions.",
      "mp3": "/podcast/en/05.mp3",
-     "duree": 10.7,
+     "duree": 13.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Smartphone Thermal Camera Trick",
-     "texte": "Learn how to transform your smartphone into a pocket thermal camera. While not a built-in feature, this method uses external infrared sensors for thermography applications.",
+     "titre": "NYT Partners with Google on AI Content",
+     "texte": "The New York Times has signed a multi-year deal with Google. This agreement allows the search giant to display AI-generated summaries and short excerpts from NYT articles.",
      "mp3": "/podcast/en/06.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "How Email Spam Works",
-     "texte": "Understand how cybercriminals send spam emails appearing to be from your own address. This is often a spoofing tactic, not necessarily a sign your account has been hacked.",
-     "mp3": "/podcast/en/07.mp3",
-     "duree": 10.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "ChatGPT Gets Computer Control",
-     "texte": "OpenAI is rolling out a major ChatGPT upgrade enabling it to control your computer. This new feature, Skydive, significantly speeds up command processing with minimal delays.",
-     "mp3": "/podcast/en/08.mp3",
-     "duree": 12.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Higher CIB Card Limits",
-     "texte": "Algerian banks are raising CIB card payment limits. This move accelerates the adoption of electronic payments, with increased terminal deployment and awareness campaigns.",
-     "mp3": "/podcast/en/09.mp3",
      "duree": 11.1,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Redesigned Apple Health App",
-     "texte": "Apple's Health app has been redesigned in iOS 27.3 and iPadOS 27.3. The update includes a new Insights tab featuring summaries powered by Apple Intelligence.",
+     "titre": "Drawbacks of Switching from Google",
+     "texte": "Considering a move from Google's ecosystem to Microsoft? Several factors need consideration, from email management to cloud storage, affecting your daily digital activities and workflows.",
+     "mp3": "/podcast/en/07.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Optimize Your Android Auto Experience",
+     "texte": "Android Auto offers several settings that can significantly improve your driving experience. Adjusting display, notifications, and default apps can enhance usability on your car's infotainment system.",
+     "mp3": "/podcast/en/08.mp3",
+     "duree": 12.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Fixing Windows 'Ran into a problem'",
+     "texte": "Encountering the dreaded 'Your PC ran into a problem' screen on your Windows laptop? Don't despair, as there are often straightforward solutions to resolve these critical errors.",
+     "mp3": "/podcast/en/09.mp3",
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Windows 11 Update Frees Up Space",
+     "texte": "A lingering Windows.old folder after a Windows 11 update can occupy gigabytes of storage. Identifying and managing such residual files is key to reclaiming valuable disk space.",
      "mp3": "/podcast/en/10.mp3",
-     "duree": 12.3,
+     "duree": 13.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     }
