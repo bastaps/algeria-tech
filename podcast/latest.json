@@ -1,102 +1,102 @@
 {
- "creneau": "matin",
+ "creneau": "soir",
  "date": "2026-12-16",
- "genere": "2026-12-16T08:23:49",
+ "genere": "2026-12-16T18:20:07",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "matin",
-   "genere": "2026-12-16T08:24:30",
+   "creneau": "soir",
+   "genere": "2026-12-16T18:20:43",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 9.5,
-    "texte": "Bonjour et bienvenue sur Algeria Tech, votre podcast matinal pour l'actualité tech et télécoms. Voici 10 informations à ne pas manquer ce matin."
+    "duree": 7.4,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les cinq informations tech et télécoms qui ont marqué cette soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.4,
-    "texte": "C'était l'essentiel de l'actualité tech pour ce matin. Restez connectés sur Algeria Tech !"
+    "duree": 6.2,
+    "texte": "C'est tout pour ce soir. Retrouvez-nous bientôt pour plus d'actualités sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Realme Algérie mise sur la durabilité",
-     "texte": "Adlane Hadji, de Realme Algérie, a souligné que la durabilité est centrale dans leur stratégie, notamment avec le lancement de la nouvelle série C100. L'entreprise explore aussi la production locale et le service après-vente.",
+     "titre": "Gouvernance mondiale de l'IA",
+     "texte": "L'Algérie plaide pour un renforcement de la gouvernance mondiale de l'intelligence artificielle. Une initiative qui se déroulerait sous l'égide des Nations Unies, marquant ainsi une volonté de coopération internationale sur ce sujet crucial.",
      "mp3": "/podcast/fr/01.mp3",
      "duree": 13.2,
      "pays": "DZ",
-     "source": "24H Algérie"
+     "source": "Radio Algérie"
     },
     {
-     "titre": "Realme lance sa série C100 en Algérie",
-     "texte": "Le constructeur chinois Realme a présenté sa nouvelle série de smartphones C100 à Alger. Axée sur l'autonomie et la résistance, cette gamme confirme l'engagement de la marque sur le marché algérien et sa volonté de production locale.",
+     "titre": "Football : Akbou veut confirmer",
+     "texte": "En Ligue 1 Mobilis, le club d'Akbou cherche à consolider sa position sur le podium. Pendant ce temps, les équipes mal classées joueront pour relancer leur saison et éviter la zone de relégation.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.0,
-     "pays": "DZ",
-     "source": "24H Algérie"
-    },
-    {
-     "titre": "Amazon, en panne ou pas ?",
-     "texte": "Des problèmes pour accéder à Amazon, Prime Video ou l'application? Quelques vérifications simples peuvent déterminer si le souci vient du géant du e-commerce ou de votre connexion internet personnelle.",
-     "mp3": "/podcast/fr/03.mp3",
      "duree": 11.4,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Radio Algérie"
     },
     {
-     "titre": "Android Auto devient incompatible avec d'anciens téléphones",
-     "texte": "Attention, certains smartphones Android plus anciens ne seront bientôt plus compatibles avec Android Auto. Google impose désormais Android 11 ou une version ultérieure pour assurer le bon fonctionnement de l'application dans votre véhicule.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Fonctionnement du bouton spam dans Gmail",
-     "texte": "Marquer un e-mail comme spam dans Gmail ne se limite pas à un seul message. Cette action a un impact sur votre boîte de réception, l'expéditeur et contribue à améliorer le filtrage des messages indésirables.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "NYT et Google collaborent sur l'IA",
-     "texte": "Le New York Times et Google ont conclu un accord de licence pour le contenu généré par l'intelligence artificielle. Le moteur de recherche pourra ainsi afficher des résumés et des extraits d'articles du journal.",
-     "mp3": "/podcast/fr/06.mp3",
+     "titre": "Cadre éthique pour l'IA",
+     "texte": "La nécessité d'établir un cadre éthique et juridique pour l'intelligence artificielle a été soulignée. Cette démarche vise à encadrer le développement et l'utilisation de l'IA pour assurer une application responsable.",
+     "mp3": "/podcast/fr/03.mp3",
      "duree": 11.7,
      "pays": "DZ",
+     "source": "APS"
+    },
+    {
+     "titre": "Réinitialiser votre MacBook Pro",
+     "texte": "Vous envisagez de vendre votre MacBook Pro ou de repartir à zéro ? Apprenez comment réinitialiser facilement votre appareil aux paramètres d'usine pour une nouvelle expérience ou une cession en toute sérénité.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.2,
+     "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Inconvénients du passage Google vers Microsoft",
-     "texte": "Passer de l'écosystème Google à celui de Microsoft demande réflexion. Plusieurs points sont à considérer, que ce soit pour la messagerie, le stockage de données ou l'organisation de votre quotidien numérique.",
+     "titre": "Technologie Micro-RGB pour téléviseurs",
+     "texte": "LG annonce une nouvelle technologie d'écran Micro-RGB pour ses futurs téléviseurs. Présentée avant le CES 2027, cette innovation promet des améliorations significatives en matière de qualité d'image.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Mobilisation contre candidature ONU",
+     "texte": "Une mobilisation internationale prend de l'ampleur contre la candidature d'une Émirienne au poste de SG de l'ONU. Des critiques pointent le passif de son pays et ses propres positions passées.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 10.6,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Verrouillage iCloud : comprendre et supprimer",
+     "texte": "Le verrouillage d'activation iCloud d'Apple, lié à la fonction Localiser mon iPhone, peut être complexe. Découvrez son fonctionnement et les limites pour sa suppression.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.0,
+     "duree": 10.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Optimiser Android Auto sur votre voiture",
-     "texte": "Pour une expérience optimale avec Android Auto, certains paramètres peuvent être ajustés. Personnaliser l'affichage, les notifications et les applications par défaut améliore l'utilisation sur le système d'infodivertissement de votre véhicule.",
+     "titre": "Ooredoo : Lauréats Concours Artistique",
+     "texte": "Ooredoo Algérie a célébré la créativité algérienne en dévoilant les cinq lauréats de son concours artistique \"Born to be DZ\" lors d'une cérémonie.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.8,
+     "duree": 8.3,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algeria Tech"
     },
     {
-     "titre": "Réparer l'écran 'Problème' sur Windows",
-     "texte": "Face à l'écran bleu de la mort ou à un message d'erreur sur votre PC Windows, tout n'est pas perdu. Des solutions existent pour diagnostiquer et corriger ce type de dysfonctionnement fréquent sur les ordinateurs.",
+     "titre": "Ooredoo récompense les artistes DZ",
+     "texte": "L'opérateur Ooredoo Algérie a couronné cinq lauréats pour sa première compétition artistique \"Born to be DZ\". L'événement a rassemblé plus de mille sept cents participants.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.9,
+     "duree": 10.3,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algeria Tech"
     },
     {
-     "titre": "Dossier Windows.old et stockage",
-     "texte": "Après une mise à jour de Windows 11, il est possible qu'un dossier nommé 'Windows.old' occupe beaucoup d'espace disque. Ce vestige peut représenter plusieurs gigaoctets et réduire votre espace de stockage disponible.",
+     "titre": "Djezzy discute IA et Cloud",
+     "texte": "Djezzy a accueilli les professeurs Haba et Halimi pour échanger sur leurs solutions innovantes en matière de cloud, d'intelligence artificielle et de cybersécurité.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.4,
+     "duree": 8.7,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algeria Tech"
     }
    ]
   },
