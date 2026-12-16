@@ -91,6 +91,7 @@ def note(a, creneau, derniere_cat, maintenant):
         return None
     s = -((maintenant - t).total_seconds() / 3600) / 12
     s += 2 * bool(a.get("video"))                                 # la vidéo est favorite
+    s += 10 if str(a.get("position")) == "1" else 9 if str(a.get("position")) == "2" else 0   # « En Une » du site (position 1/2, 48 h) : prioritaire
     if creneau <= 10:
         s += 4 * ("Algérie" in c) + 2 * ("Télécoms" in c) + 2 * ("Mobile" in c)
     else:
