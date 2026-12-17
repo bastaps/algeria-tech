@@ -99,6 +99,8 @@ def wiki_entrees(mmjj: str, rubrique: str) -> list:
             "id": f"wiki-{rubrique}-{ev['year']}-{mmjj}", "mmjj": mmjj, "annee": int(ev["year"]),
             "titre": texte[:90].rstrip(" ,;:") + ("…" if len(texte) > 90 else ""),
             "faits": faits, "source": {"nom": "Wikipédia", "url": url},
+            "recherche_image": [t for t in dict.fromkeys(
+                (pg.get("titles") or {}).get("normalized") or pg.get("title", "") for pg in [page] + pages) if t][:3],
             "sensible": bool(SENSIBLE.search(brut)), "_score": score})
     sortie.sort(key=lambda x: (-x["_score"], -x["annee"]))
     return sortie
@@ -108,6 +110,7 @@ def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
     """Retourne (entrée, rubrique). Sans --id : grille de la semaine, avec repli Algérie puis monde."""
     entrees = json.loads(DONNEES.read_text(encoding="utf-8"))["entrees"]
     patri = json.loads(PATRIMOINE.read_text(encoding="utf-8"))["entrees"]
+    ident = ident or ""
     if ident.startswith("patrimoine-"):
         e = next((x for x in patri if x["id"] == ident), None)
         return (dict(e, rubrique="patrimoine", sensible=False), "patrimoine") if e else (None, "")
@@ -170,7 +173,7 @@ def rediger(e: dict) -> dict:
             sc = r["scenes"]
             mots = sum(len(s["texte"].split()) for s in sc)
             if len(sc) == 4 and 60 <= mots <= 115 and all(s.get("texte") and s.get("carte") for s in sc):
-                return {"scenes": [{"texte": s["texte"].strip(), "carte": s["carte"].strip()} for s in sc],
+                return {"scenes": [{"texte": s["texte"].replace("‑", "-").replace(" ", " ").strip(), "carte": s["carte"].replace("‑", "-").strip()} for s in sc],
                         "legende": (r.get("legende") or e["titre"]).strip()}
         except Exception:
             pass
@@ -191,7 +194,21 @@ LICENCE_OK = re.compile(r"^(CC0|Public domain|PD[- ]|CC BY(-SA)? \d)", re.I)
 TITRE_KO = re.compile(r"(map|carte|plan[ _]|logo|flag|drapeau|sch[eé]ma|diagram|stamp|timbre|coat|blason|panorama\.svg|portrait)", re.I)
 
 
-def commons_images(requete: str, n: int = 3) -> list:
+def commons_images(requete, n: int = 3) -> list:
+    """Accepte une requête ou une liste de requêtes, essayées dans l'ordre jusqu'à n photos."""
+    requetes = [requete] if isinstance(requete, str) else list(requete or [])
+    trouvees, vues = [], set()
+    for q in requetes:
+        for ph in _commons_une_requete(q, n):
+            if ph["url"] not in vues and len(trouvees) < n:
+                vues.add(ph["url"])
+                trouvees.append(ph)
+        if len(trouvees) >= n:
+            break
+    return trouvees
+
+
+def _commons_une_requete(requete: str, n: int = 3) -> list:
     """Photos libres de Wikimedia Commons (CC0, domaine public, CC BY, CC BY-SA), sans cartes ni logos.
     Retourne [{img, credit, auteur, licence, url}]."""
     if not requete:
@@ -275,7 +292,8 @@ def carte(i: int, total: int, scene: dict, e: dict, photo: dict = None) -> Image
         x = 540 - (total * 44) // 2 + k * 44 + 22
         d.ellipse([x - 9, 1640, x + 9, 1658], fill=ROUGE if k == i else (70, 80, 75))
     if photo:
-        texte_centre(d, photo["credit"], 1730, 28, (200, 200, 195), largeur_max=980, grasse=False)
+        legende = (e["photo_legende"] + " — ") if e.get("photo_legende") else ""
+        texte_centre(d, legende + photo["credit"], 1705 if legende else 1730, 28, (200, 200, 195), largeur_max=980, grasse=False)
     texte_centre(d, "FLASH CULTURE · @bastaps", 1790, 36, (150, 155, 150), grasse=False)
     return img
 
@@ -345,6 +363,7 @@ def produire(e: dict, dossier: Path) -> Path:
         "legende": f"{red['legende']}\n\nSource : {e['source']['nom']}.\n" + "".join(
             f"{ph['credit']} — {ph['url']}\n" for ph in photos) + f"\n{HASHTAGS[e['rubrique']]}",
         "photos": [{"auteur": ph["auteur"], "licence": ph["licence"], "url": ph["url"]} for ph in photos],
+        "photo_legende": e.get("photo_legende", ""),
         "contenu_ia": True, "statut": "a_valider",
         "texte": [s["texte"] for s in red["scenes"]],
     }
