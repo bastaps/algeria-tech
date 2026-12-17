@@ -1,0 +1,33 @@
+{
+  "_regle": "Rubrique « Un titre, une histoire » : musiques et chants du patrimoine algérien. Chaque entrée n'utilise QUE des faits repris de la fiche officielle citée (UNESCO, patrimoine culturel immatériel, ou source .dz). Aucun extrait sonore protégé : voix de présentation + photos libres.",
+  "entrees": [
+    {
+      "id": "musique-rai", "nom": "Le raï", "badge": "Patrimoine immatériel · UNESCO 2022",
+      "titre": "Le raï, chant populaire d'Algérie",
+      "faits": [
+        "Le raï, chant populaire d'Algérie, est inscrit en 2022 sur la Liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO.",
+        "Selon l'UNESCO, il traite de sujets sociaux : l'amour, la liberté, le désespoir et les pressions sociales.",
+        "À l'origine, il était pratiqué en milieu rural par des doyens qui chantaient des textes poétiques en arabe vernaculaire, accompagnés d'un orchestre traditionnel.",
+        "Au début du XXe siècle, les cheikhat, ces grandes chanteuses, y ont introduit des thèmes plus transgressifs.",
+        "Le raï s'est d'abord imposé lors de rituels et de mariages, puis à l'international grâce à des artistes comme Khaled et Mami.",
+        "Il est considéré comme un genre de la jeunesse, un moyen d'exprimer ses sentiments."
+      ],
+      "source": {"nom": "UNESCO, patrimoine culturel immatériel", "url": "https://ich.unesco.org/fr/RL/le-rai-chant-populaire-d-algerie-01894"},
+      "recherche_image": ["Raï Algérie concert", "Cheb Khaled concert", "Oran Algérie musique"]
+    },
+    {
+      "id": "musique-ahellil", "nom": "L'Ahellil du Gourara", "badge": "Patrimoine immatériel · UNESCO 2008",
+      "titre": "L'Ahellil du Gourara, chant et poésie des Zénètes",
+      "faits": [
+        "L'Ahellil est un genre poétique et musical emblématique des Zénètes du Gourara, dans le sud-ouest algérien.",
+        "Il réunit un joueur de bengri, une flûte, un chanteur et un chœur qui peut compter une centaine de personnes.",
+        "Le chœur tourne autour du soliste et lui donne la réplique en battant des mains.",
+        "Une séance suit un ordre fixe : le lemserreh, ouvert à tous, puis l'aougrout, réservé aux plus expérimentés, qui se poursuit jusqu'à l'aube.",
+        "L'Ahellil est régulièrement exécuté lors de fêtes religieuses, de pèlerinages, mais aussi de mariages.",
+        "Il est inscrit en 2008 sur la Liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO, et un festival annuel lui est consacré à Timimoun."
+      ],
+      "source": {"nom": "UNESCO, patrimoine culturel immatériel", "url": "https://ich.unesco.org/fr/RL/lahellil-du-gourara-00121"},
+      "recherche_image": ["Ahellil Gourara", "Timimoun Algérie", "Gourara Algérie"]
+    }
+  ]
+}
