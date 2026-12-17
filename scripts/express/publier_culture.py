@@ -2,7 +2,7 @@
 data/culture-latest.json (le plus récent en premier, 60 au maximum, dont la réserve) — lu par la Régie.
 
     VIDEOS_REPO_DIR=videos-repo python publier_culture.py <flash-culture.json> [<flash-culture.json> ...]
-Chaque fiche est « a_valider » : rien n'est envoyé sur un réseau sans passer par la Régie.
+Statut de la fiche : « pret » (sans approbation) ou « a_approuver » (promotion, sujet sensible) ; la Régie programme les créneaux.
 RESERVE=oui : fiches marquées « reserve » (vidéos permanentes, lançables n'importe quand, sans date d'actualité).
 """
 import json
@@ -32,7 +32,7 @@ def deposer(meta_path: Path, dossier: Path, reserve: bool) -> dict:
     base = f"{URL_PUBLIQUE}/culture/{ident}"
     return {"id": ident, "rubrique": meta["rubrique"], "titre": meta["titre"], "texte": meta["legende"],
             "source": meta["source"]["nom"], "url": meta["source"]["url"], "sensible": meta.get("sensible", False),
-            "contenuIA": True, "statut": "a_valider", "reserve": reserve, "langue": meta.get("langue", "fr"),
+            "contenuIA": True, "statut": meta.get("statut", "a_valider"), "creneau": meta.get("creneau", ""), "reserve": reserve, "langue": meta.get("langue", "fr"),
             "voix": meta.get("voix", []), "duree": meta["duree_s"],
             "mp4Url": base + ".mp4", "poster": base + ".jpg",
             "publishedAt": maintenant.strftime("%Y-%m-%dT%H:%M:%SZ")}
