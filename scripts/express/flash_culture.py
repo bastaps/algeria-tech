@@ -79,8 +79,10 @@ def wiki_entrees(mmjj: str, rubrique: str) -> list:
         else:
             if CONFLIT.search(brut):
                 continue
-            score = len(POSITIF.findall(texte)) * 2 + (3 if ALGERIE.search(brut) else 0)
-            if score == 0:
+            score = len(POSITIF.findall(texte)) * 2 + len(POSITIF.findall(brut)) + (3 if ALGERIE.search(brut) else 0)
+            if SENSIBLE.search(brut) and not ALGERIE.search(brut):
+                score -= 4          # sujets politiques : seulement s'il n'y a rien de mieux
+            if score <= 0:
                 continue
         page = pages[1] if len(pages) > 1 else pages[0]
         faits = [f"En {ev['year']} : {texte}"]
