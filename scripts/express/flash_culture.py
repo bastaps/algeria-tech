@@ -14,6 +14,7 @@ import argparse
 import hashlib
 import json
 import re
+import shutil
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -361,6 +362,118 @@ def pexels_images(requetes, n: int = 4) -> list:
     return sortie
 
 
+def _mots_requete(q: str) -> list:
+    return [m.lower() for m in re.findall(r"[\wÀ-ÿ']+", q) if len(m) > 3 and m.lower() not in ("algérie", "algeria", "alger", "algiers")]
+
+
+def pixabay_images(requetes, n: int = 4) -> list:
+    """Photos Pixabay (licence gratuite). Peu de requêtes (limite de l'API), images téléchargées, jamais liées en direct."""
+    cle = os.environ.get("PIXABAY_API_KEY", "")
+    requetes = [requetes] if isinstance(requetes, str) else list(requetes or [])
+    sortie = []
+    if not cle:
+        return sortie
+    for q in requetes[:3]:
+        mots = _mots_requete(q)
+        try:
+            r = requests.get("https://pixabay.com/api/", timeout=30, headers={"User-Agent": "Mozilla/5.0"},
+                             params={"key": cle, "q": q, "image_type": "photo", "orientation": "vertical", "per_page": 15, "safesearch": "true", "lang": "fr"})
+            hits = r.json().get("hits", [])
+        except Exception as ex:
+            X.journal(f"Pixabay indisponible ({type(ex).__name__})")
+            return sortie
+        time.sleep(1.0)
+        for h in hits:
+            if mots and not any(m in (h.get("tags", "") + " " + h.get("pageURL", "")).lower() for m in mots):
+                continue
+            try:
+                img = Image.open(io.BytesIO(requests.get(h["largeImageURL"], timeout=60, headers={"User-Agent": "Mozilla/5.0"}).content)).convert("RGB")
+            except Exception:
+                continue
+            sortie.append({"img": img, "auteur": h.get("user", "Pixabay"), "licence": "Licence Pixabay", "url": h.get("pageURL", ""),
+                           "credit": f"Photo : {h.get('user', 'Pixabay')} · Pixabay"})
+            if len(sortie) >= n:
+                return sortie
+    X.journal(f"photos Pixabay retenues : {len(sortie)}")
+    return sortie
+
+
+def clips_video(requetes, dossier: Path, n: int = 2) -> list:
+    """Courts clips verticaux libres (Pexels puis Pixabay) servant de fond animé. Retourne [{fichier, credit, url}]."""
+    requetes = [requetes] if isinstance(requetes, str) else list(requetes or [])
+    sortie = []
+    dossier.mkdir(parents=True, exist_ok=True)
+
+    def telecharger(url: str, nom: str):
+        f = dossier / nom
+        with requests.get(url, stream=True, timeout=90, headers={"User-Agent": "Mozilla/5.0"}) as r:
+            r.raise_for_status()
+            taille = 0
+            with open(f, "wb") as fh:
+                for bloc in r.iter_content(1 << 20):
+                    taille += len(bloc)
+                    if taille > 30 * (1 << 20):
+                        raise RuntimeError("clip trop lourd")
+                    fh.write(bloc)
+        return f
+
+    cle_px = os.environ.get("PEXELS_API_KEY", "")
+    for q in requetes[:3]:
+        if len(sortie) >= n:
+            break
+        mots = _mots_requete(q)
+        if cle_px:
+            try:
+                r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": cle_px, "User-Agent": "Mozilla/5.0"},
+                                 params={"query": q, "per_page": 12, "orientation": "portrait", "size": "medium"}, timeout=30)
+                for v in r.json().get("videos", []):
+                    if mots and not any(m in v.get("url", "").lower() for m in mots):
+                        continue
+                    if not 4 <= v.get("duration", 0) <= 40:
+                        continue
+                    fichiers = [f for f in v.get("video_files", []) if f.get("file_type") == "video/mp4" and (f.get("height") or 0) >= 1280 and (f.get("width") or 0) <= 1440]
+                    if not fichiers:
+                        continue
+                    f = min(fichiers, key=lambda x: (x.get("height") or 0))
+                    try:
+                        fich = telecharger(f["link"], f"clip{len(sortie)}.mp4")
+                    except Exception:
+                        continue
+                    sortie.append({"fichier": fich, "credit": f"Vidéo : {v.get('user', {}).get('name', 'Pexels')} · Pexels", "url": v.get("url", "")})
+                    if len(sortie) >= n:
+                        break
+            except Exception as ex:
+                X.journal(f"Pexels vidéos indisponible ({type(ex).__name__})")
+    cle_pb = os.environ.get("PIXABAY_API_KEY", "")
+    for q in requetes[:2]:
+        if len(sortie) >= n or not cle_pb:
+            break
+        mots = _mots_requete(q)
+        try:
+            r = requests.get("https://pixabay.com/api/videos/", timeout=30, headers={"User-Agent": "Mozilla/5.0"},
+                             params={"key": cle_pb, "q": q, "per_page": 12, "safesearch": "true"})
+            time.sleep(1.0)
+            for h in r.json().get("hits", []):
+                if mots and not any(m in (h.get("tags", "") + " " + h.get("pageURL", "")).lower() for m in mots):
+                    continue
+                if not 4 <= h.get("duration", 0) <= 40:
+                    continue
+                v = (h.get("videos") or {}).get("medium") or (h.get("videos") or {}).get("small")
+                if not v or not v.get("url"):
+                    continue
+                try:
+                    fich = telecharger(v["url"], f"clip{len(sortie)}.mp4")
+                except Exception:
+                    continue
+                sortie.append({"fichier": fich, "credit": f"Vidéo : {h.get('user', 'Pixabay')} · Pixabay", "url": h.get("pageURL", "")})
+                if len(sortie) >= n:
+                    break
+        except Exception as ex:
+            X.journal(f"Pixabay vidéos indisponible ({type(ex).__name__})")
+    X.journal(f"clips vidéo retenus : {len(sortie)}")
+    return sortie
+
+
 def fond_photo(photo: dict) -> Image.Image:
     img = photo["img"]
     k = max(W / img.width, H / img.height)
@@ -389,9 +502,12 @@ def texte_centre(d, texte, y, taille, couleur, largeur_max=900, grasse=True, int
     return y
 
 
-def carte(i: int, total: int, scene: dict, e: dict, photo: dict = None) -> Image.Image:
+def carte(i: int, total: int, scene: dict, e: dict, photo: dict = None, calque: str = "") -> Image.Image:
     rubrique = etiquette(e["rubrique"]).upper()
-    img = fond_photo(photo) if photo else Image.new("RGB", (W, H), NUIT)
+    if calque:                      # fond vidéo : calque transparent assombri, le texte est posé dessus
+        img = Image.new("RGBA", (W, H), (0, 0, 0, 105))
+    else:
+        img = fond_photo(photo) if photo else Image.new("RGB", (W, H), NUIT)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, 26], fill=VERT)
     d.rectangle([0, 26, W, 40], fill=BLANC)
@@ -409,7 +525,10 @@ def carte(i: int, total: int, scene: dict, e: dict, photo: dict = None) -> Image
     for k in range(total):
         x = 540 - (total * 44) // 2 + k * 44 + 22
         d.ellipse([x - 9, 1640, x + 9, 1658], fill=ROUGE if k == i else (70, 80, 75))
-    if photo:
+    if calque:
+        legende = (e["photo_legende"] + " — ") if e.get("photo_legende") else ""
+        texte_centre(d, legende + calque, 1705 if legende else 1730, 28, (200, 200, 195), largeur_max=980, grasse=False)
+    elif photo:
         legende = (e["photo_legende"] + " — ") if e.get("photo_legende") else ""
         texte_centre(d, legende + photo["credit"], 1705 if legende else 1730, 28, (200, 200, 195), largeur_max=980, grasse=False)
     texte_centre(d, "FLASH CULTURE · @bastaps", 1790, 36, (150, 155, 150), grasse=False)
@@ -448,24 +567,41 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
         requetes = list(e.get("recherche_image") or []) if isinstance(e.get("recherche_image"), list) else [e.get("recherche_image", "")]
         requetes += [f"{e['nom']} Algeria"] if e.get("nom") else [f"{e['titre']}"]
         photos += pexels_images([q for q in requetes if q], 4 - len(photos))
-    clips, auds, mots_scenes, t = [], [], [], 0.0
+    if len(photos) < 3:
+        photos += pixabay_images([q for q in requetes if q], 4 - len(photos))
+    try:
+        fonds_video = clips_video([q for q in (e.get("recherche_clip") or e.get("recherche_image") or [e.get("titre", "")]) if q]
+                            if isinstance(e.get("recherche_clip") or e.get("recherche_image"), list) else [q for q in [e.get("recherche_image", ""), e.get("titre", "")] if q],
+                            dossier / "clips", 2)
+    except Exception as ex:
+        X.journal(f"clips vidéo ignorés ({type(ex).__name__})")
+        fonds_video = []
+    scenes_mp4, auds, mots_scenes, t = [], [], [], 0.0
     fournisseurs = set()
     for i, sc in enumerate(red["scenes"]):
         mp3, mots, fournisseur = V.synth(sc["texte"], LANGUE, dossier, f"src{i}", voix)
         fournisseurs.add(fournisseur)
         d = X.duree(mp3) + PAUSE
         png, mp4, wav = dossier / f"carte{i}.png", dossier / f"scene{i}.mp4", dossier / f"voix{i}.wav"
-        carte(i, len(red["scenes"]), sc, e, photos[i % len(photos)] if photos else None).save(png)
-        X.ffmpeg("-loop", 1, "-i", png, "-vf",
-                 f"zoompan=z='min(zoom+0.0005,1.07)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(d * FPS) + 1}:s={W}x{H}:fps={FPS},format=yuv420p",
-                 "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", mp4)
+        # scènes impaires : clip vidéo si disponible ; sinon photo ; sinon cartes typographiques
+        clip = fonds_video[(i // 2) % len(fonds_video)] if fonds_video and (i % 2 == 1 or not photos) else None
+        if clip:
+            carte(i, len(red["scenes"]), sc, e, None, clip["credit"]).save(png)
+            X.ffmpeg("-stream_loop", -1, "-i", clip["fichier"], "-loop", 1, "-i", png, "-filter_complex",
+                     f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1[v];[v][1:v]overlay=0:0:format=auto,format=yuv420p[o]",
+                     "-map", "[o]", "-t", f"{d:.3f}", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "21", mp4)
+        else:
+            carte(i, len(red["scenes"]), sc, e, photos[i % len(photos)] if photos else None).save(png)
+            X.ffmpeg("-loop", 1, "-i", png, "-vf",
+                     f"zoompan=z='min(zoom+0.0005,1.07)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(d * FPS) + 1}:s={W}x{H}:fps={FPS},format=yuv420p",
+                     "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", mp4)
         X.ffmpeg("-i", mp3, "-af", f"apad=pad_dur={PAUSE}", "-ar", 44100, "-ac", 2, wav)
-        clips.append(mp4)
+        scenes_mp4.append(mp4)
         auds.append(wav)
         mots_scenes.append((mots, t))
         t += d
     liste_v, liste_a = dossier / "v.txt", dossier / "a.txt"
-    liste_v.write_text("".join(f"file '{c.name}'\n" for c in clips), encoding="utf-8")
+    liste_v.write_text("".join(f"file '{c.name}'\n" for c in scenes_mp4), encoding="utf-8")
     liste_a.write_text("".join(f"file '{a.name}'\n" for a in auds), encoding="utf-8")
     X.ffmpeg("-f", "concat", "-safe", 0, "-i", "v.txt", "-c", "copy", "corps.mp4", cwd=dossier)
     X.ffmpeg("-f", "concat", "-safe", 0, "-i", "a.txt", "-c", "copy", "voix.wav", cwd=dossier)
@@ -484,8 +620,9 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
         "date_evenement": date_longue(e), "sensible": bool(e.get("sensible")),
         "duree_s": round(total, 1), "source": e["source"],
         "legende": f"{red['legende']}\n\nSource : {e['source']['nom']}.\n" + "".join(
-            f"{ph['credit']} — {ph['url']}\n" for ph in photos) + f"\n{HASHTAGS[e['rubrique']]}",
+            f"{ph['credit']} — {ph['url']}\n" for ph in photos) + "".join(f"{c['credit']} — {c['url']}\n" for c in fonds_video) + f"\n{HASHTAGS[e['rubrique']]}",
         "photos": [{"auteur": ph["auteur"], "licence": ph["licence"], "url": ph["url"]} for ph in photos],
+        "clips": [{"credit": c["credit"], "url": c["url"]} for c in fonds_video],
         "photo_legende": e.get("photo_legende", ""),
         "contenu_ia": True, "statut": "a_valider", "langue": LANGUE, "voix": sorted(fournisseurs),
         "texte": [s["texte"] for s in red["scenes"]],
@@ -493,7 +630,7 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     (dossier / "flash-culture.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     for p in dossier.glob("*"):
         if p.name not in ("flash-culture.mp4", "flash-culture.json"):
-            p.unlink()
+            shutil.rmtree(p) if p.is_dir() else p.unlink()
     return sortie
 
 
