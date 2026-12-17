@@ -19,8 +19,10 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import io
+
 import requests
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageEnhance
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import express as X  # noqa: E402  (voix Henri, polices, ffmpeg)
@@ -30,17 +32,19 @@ W, H = 1080, 1920
 FPS = 30
 PAUSE = 0.35
 DONNEES = X.RACINE / "data" / "culture" / "ephemerides.json"
+PATRIMOINE = X.RACINE / "data" / "culture" / "patrimoine.json"
 TAPIS = X.SONS / "tapis_info.mp3"
 VERT, ROUGE, BLANC, NUIT = (0, 98, 51), (210, 16, 52), (245, 245, 240), (12, 20, 16)
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
-RUBRIQUES = {"algerie": "Ce jour-là en Algérie", "monde": "Ce jour-là dans le monde"}
+RUBRIQUES = {"algerie": "Ce jour-là en Algérie", "monde": "Ce jour-là dans le monde", "patrimoine": "Patrimoine & culture"}
 HASHTAGS = {"algerie": "#CeJourLàEnAlgérie #HistoireDeLAlgérie #Algérie #Mémoire #FlashCulture",
-            "monde": "#CeJourLàDansLeMonde #Histoire #Culture #Sciences #FlashCulture"}
+            "monde": "#CeJourLàDansLeMonde #Histoire #Culture #Sciences #FlashCulture",
+            "patrimoine": "#PatrimoineAlgérien #Algérie #Culture #UNESCO #FlashCulture"}
 # Grille de la semaine (0 = lundi). Les rubriques pas encore branchées retombent sur Algérie puis monde.
 GRILLE = {0: "algerie", 1: "patrimoine", 2: "monde", 3: "titre", 4: "patrimoine", 5: "patrimoine", 6: "patrimoine"}
 UA = {"User-Agent": "AlgeriaTechBot/1.0 (algeriatech2026@gmail.com)"}
-CONFLIT = re.compile(r"(guerr|attentat|massacr|bombard|assassin|meurtr|tu[ée]|mort|génocid|coup d'[ÉE]tat|invasion|exécut|attaqu|terroris|explosion|crash|accident|séisme|tremblement|catastroph|naufrag|[ée]lection|référendum|arm[ée]e|militair|batail|siège|otage|prise d'assaut|révolt|émeute|violen|victime|détenu|prison|condamn|bataillon|conflit|armé|missile|armement|armes?|fusil|bombe|nucléaire|militaire)", re.I)
+CONFLIT = re.compile(r"(guerr|attentat|massacr|bombard|assassin|meurtr|\btu[ée]s?\b|\bmort|génocid|coup d'[ÉE]tat|invasion|exécut|attaqu|terroris|explosion|\bcrash|accident|séisme|tremblement|catastroph|naufrag|[ée]lection|référendum|arm[ée]e|militair|batail|\bsiège\b|otage|prise d'assaut|révolt|émeute|violen|victime|détenu|prison|condamn|bataillon|conflit|\barmé|missile|armement|\barmes?\b|fusil|bombe|nucléaire)", re.I)
 POSITIF = re.compile(r"(découvr|invent|premi[eè]r|lancement|lanc[ée]|fond[ée]|inaugur|nobel|scien|espace|fus[ée]e|satellite|sonde|orbite|astronaut|musée|festival|cin[ée]ma|film|livre|roman|album|chanson|théâtre|opéra|sport|champion|olympi|coupe du monde|record|universit|télévision|radio|internet|ordinateur|téléphone|vaccin|médecin|ouvre)", re.I)
 ALGERIE = re.compile(r"(Alg[ée]ri|\bAlger\b|\bOran\b|Constantine|Annaba|Tlemcen|Béjaïa|Kabylie|Sahara|\bFLN\b|Tassili|Hoggar|Aurès|Tipaza)")
 SENSIBLE = re.compile(r"(coloni|guerre|\bFLN\b|\bOAS\b|massacre|attentat|torture|indépendance|arm[ée]e|Évian|harki|répression|émeutes?|assassin)", re.I)
@@ -103,6 +107,10 @@ def wiki_entrees(mmjj: str, rubrique: str) -> list:
 def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
     """Retourne (entrée, rubrique). Sans --id : grille de la semaine, avec repli Algérie puis monde."""
     entrees = json.loads(DONNEES.read_text(encoding="utf-8"))["entrees"]
+    patri = json.loads(PATRIMOINE.read_text(encoding="utf-8"))["entrees"]
+    if ident.startswith("patrimoine-"):
+        e = next((x for x in patri if x["id"] == ident), None)
+        return (dict(e, rubrique="patrimoine", sensible=False), "patrimoine") if e else (None, "")
     if ident:
         e = next((x for x in entrees if x["id"] == ident), None)
         return (dict(e, rubrique="algerie", sensible=True), "algerie") if e else (None, "")
@@ -110,6 +118,9 @@ def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
     voulue = rubrique or GRILLE[n.weekday()]
     ordre = list(dict.fromkeys([voulue if voulue in RUBRIQUES else "algerie", "algerie", "monde"]))
     for rub in ordre:
+        if rub == "patrimoine":
+            e = patri[n.date().toordinal() % len(patri)]
+            return dict(e, rubrique="patrimoine", sensible=False), "patrimoine"
         if rub == "algerie":
             e = next((x for x in entrees if x["mmjj"] == mmjj), None)
             if e:
@@ -123,6 +134,8 @@ def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
 
 
 def date_longue(e: dict) -> str:
+    if "annee" not in e:
+        return e.get("badge", "")
     m, j = e["mmjj"].split("-")
     return f"{int(j)} {MOIS[int(m) - 1]} {e['annee']}"
 
@@ -133,7 +146,7 @@ RÈGLES ABSOLUES :
 - Ne répète jamais une information déjà dite dans une scène précédente.
 - Ton sobre, respectueux, sans emphase ni jugement personnel ; attribue les appréciations (« selon l'APS », « selon le président »).
 - 4 scènes. Total entre 85 et 100 mots. Phrases courtes, faciles à dire à voix haute.
-- Scène 1 : accroche qui commence par « %(rubrique)s » et donne la date.
+- Scène 1 : %(accroche)s
 - Dernière scène : une phrase de conclusion tirée des faits, puis « Source : %(source)s. »
 - Pour chaque scène, une « carte » : 2 à 5 mots à afficher en gros à l'écran.
 Réponds en JSON : {"scenes":[{"texte":"...","carte":"..."}],"legende":"une phrase de légende sans hashtag"}
@@ -145,7 +158,11 @@ Faits :
 
 
 def rediger(e: dict) -> dict:
-    prompt = CONSIGNE % {"rubrique": RUBRIQUES[e["rubrique"]], "source": e["source"]["nom"].split(" (")[0], "titre": e["titre"], "date": date_longue(e),
+    if e["rubrique"] == "patrimoine":
+        accroche = f"accroche qui commence par le nom du lieu « {e['nom']} » et le situe (région, ville proche)."
+    else:
+        accroche = f"accroche qui commence par « {RUBRIQUES[e['rubrique']]} » et donne la date."
+    prompt = CONSIGNE % {"accroche": accroche, "rubrique": RUBRIQUES[e["rubrique"]], "source": e["source"]["nom"].split(" (")[0], "titre": e["titre"], "date": date_longue(e),
                          "faits": "\n".join("- " + f for f in e["faits"])}
     for essai in range(4):
         r = appeler_gemini(prompt, json_mode=True, temperature=0.2)
@@ -162,11 +179,61 @@ def rediger(e: dict) -> dict:
     X.journal("rédaction IA inutilisable : texte de secours tiré des faits")
     f = e["faits"]
     return {"scenes": [
-        {"texte": f"{RUBRIQUES[e['rubrique']]}, le {date_longue(e)}. {f[0]}", "carte": date_longue(e)},
+        ({"texte": f"{e['nom']}. {f[0]}", "carte": e["nom"]} if e["rubrique"] == "patrimoine" else
+         {"texte": f"{RUBRIQUES[e['rubrique']]}, le {date_longue(e)}. {f[0]}", "carte": date_longue(e)}),
         {"texte": f[1] if len(f) > 1 else f[0], "carte": "Le contexte"},
         {"texte": f[-1], "carte": "À retenir"},
         {"texte": "Source : " + e["source"]["nom"].split(" (")[0] + ".", "carte": "Source"},
     ], "legende": e["titre"]}
+
+
+LICENCE_OK = re.compile(r"^(CC0|Public domain|PD[- ]|CC BY(-SA)? \d)", re.I)
+TITRE_KO = re.compile(r"(map|carte|plan[ _]|logo|flag|drapeau|sch[eé]ma|diagram|stamp|timbre|coat|blason|panorama\.svg|portrait)", re.I)
+
+
+def commons_images(requete: str, n: int = 3) -> list:
+    """Photos libres de Wikimedia Commons (CC0, domaine public, CC BY, CC BY-SA), sans cartes ni logos.
+    Retourne [{img, credit, auteur, licence, url}]."""
+    if not requete:
+        return []
+    try:
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+            "action": "query", "generator": "search", "gsrsearch": requete + " filetype:bitmap", "gsrnamespace": 6,
+            "gsrlimit": 25, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1500, "format": "json"})
+        pages = (r.json().get("query") or {}).get("pages", {})
+    except Exception as ex:
+        X.journal(f"Commons indisponible ({type(ex).__name__})")
+        return []
+    sortie = []
+    for p in sorted(pages.values(), key=lambda p: p.get("index", 0)):
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata", {})
+        licence = (meta.get("LicenseShortName", {}).get("value") or "").strip()
+        if not LICENCE_OK.search(licence) or ii.get("mime") != "image/jpeg" or TITRE_KO.search(p.get("title", "")):
+            continue
+        if ii.get("width", 0) < 1200 or ii.get("height", 0) < 800 or not ii.get("thumburl"):
+            continue
+        auteur = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value") or "").strip()
+        auteur = " ".join(auteur.split())[:40] or "auteur inconnu"
+        try:
+            img = Image.open(io.BytesIO(requests.get(ii["thumburl"], headers=UA, timeout=60).content)).convert("RGB")
+        except Exception:
+            continue
+        sortie.append({"img": img, "auteur": auteur, "licence": licence, "url": ii.get("descriptionurl", ""),
+                       "credit": f"Photo : {auteur} · {licence} · Wikimedia Commons"})
+        if len(sortie) >= n:
+            break
+    X.journal(f"photos Commons retenues : {len(sortie)} pour « {requete} »")
+    return sortie
+
+
+def fond_photo(photo: dict) -> Image.Image:
+    img = photo["img"]
+    k = max(W / img.width, H / img.height)
+    img = img.resize((int(img.width * k) + 1, int(img.height * k) + 1), Image.LANCZOS)
+    x, y = (img.width - W) // 2, (img.height - H) // 2
+    img = img.crop((x, y, x + W, y + H))
+    return ImageEnhance.Brightness(img).enhance(0.42)
 
 
 def texte_centre(d, texte, y, taille, couleur, largeur_max=900, grasse=True, interligne=1.15):
@@ -187,16 +254,19 @@ def texte_centre(d, texte, y, taille, couleur, largeur_max=900, grasse=True, int
     return y
 
 
-def carte(i: int, total: int, scene: dict, e: dict) -> Image.Image:
+def carte(i: int, total: int, scene: dict, e: dict, photo: dict = None) -> Image.Image:
     rubrique = RUBRIQUES[e["rubrique"]].upper()
-    img = Image.new("RGB", (W, H), NUIT)
+    img = fond_photo(photo) if photo else Image.new("RGB", (W, H), NUIT)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, 26], fill=VERT)
     d.rectangle([0, 26, W, 40], fill=BLANC)
     d.rectangle([0, 40, W, 54], fill=ROUGE)
     texte_centre(d, rubrique, 150, 46, (200, 200, 195))
     d.line([(390, 225), (690, 225)], fill=ROUGE, width=6)
-    if i == 0:
+    if i == 0 and e["rubrique"] == "patrimoine":
+        y = texte_centre(d, e["nom"].upper(), 600, 110, BLANC, largeur_max=900)
+        texte_centre(d, e["badge"], y + 30, 44, (255, 210, 90), grasse=False)
+    elif i == 0:
         y = texte_centre(d, f"{int(e['mmjj'].split('-')[1])} {MOIS[int(e['mmjj'].split('-')[0]) - 1].upper()}", 560, 120, BLANC)
         texte_centre(d, str(e["annee"]), y + 10, 220, ROUGE)
     else:
@@ -204,6 +274,8 @@ def carte(i: int, total: int, scene: dict, e: dict) -> Image.Image:
     for k in range(total):
         x = 540 - (total * 44) // 2 + k * 44 + 22
         d.ellipse([x - 9, 1640, x + 9, 1658], fill=ROUGE if k == i else (70, 80, 75))
+    if photo:
+        texte_centre(d, photo["credit"], 1730, 28, (200, 200, 195), largeur_max=980, grasse=False)
     texte_centre(d, "FLASH CULTURE · @bastaps", 1790, 36, (150, 155, 150), grasse=False)
     return img
 
@@ -235,13 +307,14 @@ def produire(e: dict, dossier: Path) -> Path:
     dossier.mkdir(parents=True, exist_ok=True)
     red = rediger(e)
     X.journal("texte : " + " | ".join(s["texte"] for s in red["scenes"]))
+    photos = commons_images(e.get("recherche_image", ""))
     clips, auds, mots_scenes, t = [], [], [], 0.0
     for i, sc in enumerate(red["scenes"]):
         mp3 = dossier / f"voix{i}.mp3"
         mots = X.synthetiser(sc["texte"], mp3)
         d = X.duree(mp3) + PAUSE
         png, mp4, wav = dossier / f"carte{i}.png", dossier / f"scene{i}.mp4", dossier / f"voix{i}.wav"
-        carte(i, len(red["scenes"]), sc, e).save(png)
+        carte(i, len(red["scenes"]), sc, e, photos[i % len(photos)] if photos else None).save(png)
         X.ffmpeg("-loop", 1, "-i", png, "-vf",
                  f"zoompan=z='min(zoom+0.0005,1.07)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(d * FPS) + 1}:s={W}x{H}:fps={FPS},format=yuv420p",
                  "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", mp4)
@@ -269,7 +342,9 @@ def produire(e: dict, dossier: Path) -> Path:
         "rubrique": RUBRIQUES[e["rubrique"]], "id": e["id"], "titre": f"{RUBRIQUES[e['rubrique']]} · {e['titre']}",
         "date_evenement": date_longue(e), "sensible": bool(e.get("sensible")),
         "duree_s": round(total, 1), "source": e["source"],
-        "legende": f"{red['legende']}\n\nSource : {e['source']['nom']}.\n\n{HASHTAGS[e['rubrique']]}",
+        "legende": f"{red['legende']}\n\nSource : {e['source']['nom']}.\n" + "".join(
+            f"{ph['credit']} — {ph['url']}\n" for ph in photos) + f"\n{HASHTAGS[e['rubrique']]}",
+        "photos": [{"auteur": ph["auteur"], "licence": ph["licence"], "url": ph["url"]} for ph in photos],
         "contenu_ia": True, "statut": "a_valider",
         "texte": [s["texte"] for s in red["scenes"]],
     }
