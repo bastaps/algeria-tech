@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-17",
- "genere": "2026-12-17T18:12:55",
+ "genere": "2026-12-17T20:42:48",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-17T18:13:38",
+   "genere": "2026-12-17T20:43:44",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.1,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Voici 10 informations tech et télécoms pour votre soirée."
+    "duree": 8.7,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici ce qui fait l'actualité tech et télécoms ce soir, avec dix informations à ne pas manquer."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.7,
-    "texte": "C'est tout pour ce soir. Merci de votre écoute et à bientôt sur Algeria Tech !"
+    "duree": 6.1,
+    "texte": "C'était l'essentiel de l'actu tech et télécoms ce soir. Merci de nous avoir écoutés."
    },
    "items": [
     {
-     "titre": "Spotify permet d'importer des fichiers audio",
-     "texte": "Spotify renforce sa fonctionnalité d'importation de fichiers audio locaux. Les utilisateurs peuvent désormais accéder à leurs propres morceaux sur plusieurs appareils, une option déjà disponible bien avant l'arrivée de services concurrents sur le marché.",
+     "titre": "IA en santé : nouveau comité",
+     "texte": "Le ministre de la Santé a officiellement installé le Comité national de l'intelligence artificielle en santé. Une étape importante pour encadrer et développer l'usage de l'IA dans le secteur de la santé en Algérie.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.8,
+     "duree": 11.7,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Radio Algérie"
     },
     {
-     "titre": "Nouveau système pour l'accès au foncier",
-     "texte": "Les promoteurs immobiliers algériens auront bientôt un accès facilité au foncier de l'État. Une nouvelle plateforme numérique leur permettra de consulter les terrains disponibles et de préparer leurs projets, marquant une évolution vers la propriété.",
+     "titre": "IA : le coût pour l'Afrique",
+     "texte": "L'intelligence artificielle représente-t-elle un levier de développement ou une nouvelle source de dépendance pour l'Afrique ? Des experts se sont penchés à Alger sur le coût réel de l'IA, notamment en termes de données et d'énergie.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.2,
+     "duree": 12.0,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Marche contre Saïed en Tunisie",
-     "texte": "Des milliers de Tunisiens ont manifesté à Tunis contre la dégradation des conditions de vie et les restrictions des libertés. La marche a également réclamé la libération de détenus politiques, dénonçant une situation sociale tendue.",
+     "titre": "Photoshop désactive l'IA",
+     "texte": "Adobe Photoshop intègre désormais une option pour désactiver complètement l'IA générative. Cette fonctionnalité s'adresse aux créatifs souhaitant travailler sans l'assistance de ces technologies, via un simple réglage dans les paramètres.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.7,
+     "duree": 12.9,
      "pays": "DZ",
-     "source": "Maghreb Emergent"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Optimiser les photos sur Samsung",
-     "texte": "Découvrez cinq réglages essentiels sur votre smartphone Samsung pour améliorer la qualité de vos photos. Ces astuces permettent de libérer le potentiel du capteur, y compris ceux de 200 mégapixels des modèles haut de gamme.",
+     "titre": "Air Algérie Cargo s'agrandit",
+     "texte": "La flotte d'Air Algérie Cargo sera renforcée d'ici 2027 avec trois nouveaux appareils. Cette expansion vise à accroître les capacités opérationnelles et à améliorer les services de fret aérien pour les entreprises.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.8,
+     "duree": 12.4,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "iPad prend une leçon d'iPhone",
+     "texte": "iPadOS évolue discrètement avec une nouvelle configuration en écran partagé. Cette mise à jour offre une expérience multitâche inspirée de l'iPhone, potentiellement transformatrice pour le flux de travail des utilisateurs.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Realme C100 arrive en Algérie",
-     "texte": "La nouvelle série de smartphones realme C100 fait son entrée sur le marché algérien. Composée des modèles C100 et C100x, cette gamme met l'accent sur l'autonomie, la résistance et la fiabilité pour le quotidien des utilisateurs.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 13.2,
+     "titre": "Numérisation : blocages administratifs",
+     "texte": "La numérisation en Algérie rencontre des résistances. Certaines administrations refusent encore les documents officiels délivrés électroniquement via le portail national des services numériques, malgré les efforts du Haut-commissariat.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.9,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Spotify lit vos fichiers locaux",
+     "texte": "Spotify facilite à nouveau la lecture des fichiers audio importés par les utilisateurs. La plateforme permet d'accéder à ces contenus locaux sur plusieurs appareils, comme elle le faisait à ses débuts.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Foncier de l'État : nouvelle voie",
+     "texte": "Une nouvelle approche pour l'accès au foncier de l'État destiné à la promotion immobilière a été publiée. Les promoteurs bénéficieront d'une plateforme numérique pour identifier les terrains disponibles.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.0,
      "pays": "DZ",
      "source": "Maghreb Emergent"
     },
     {
-     "titre": "Désactiver le contrôle des applications Windows 11",
-     "texte": "Si la protection Smart App Control de Windows 11 bloque des programmes légitimes, voici comment la désactiver facilement. Il est possible de la gérer via les paramètres de sécurité de votre système d'exploitation.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Contrôle des opérateurs mobiles par l'ARPCE",
-     "texte": "L'Autorité de régulation de la poste et des communications électroniques a mené des contrôles. L'objectif était de vérifier le respect des engagements par les opérateurs de téléphonie mobile Mobilis, Djezzy et Ooredoo en Algérie.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "ARPCE"
-    },
-    {
-     "titre": "Google paie pour régler litige IA",
-     "texte": "Google versera un milliard de dollars pour clore un litige avec la FTC concernant l'IA et la vie privée des enfants. L'accord prévoit plus de contrôle pour les parents et les écoles sur les outils d'intelligence artificielle.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Avantages Googlebook limités",
-     "texte": "Pour l'achat d'un nouveau Googlebook, des avantages exclusifs sont disponibles. Les utilisateurs éligibles bénéficieront d'un an d'abonnement gratuit à Google AI Pro, d'une valeur d'environ 240 dollars.",
+     "titre": "Marche en Tunisie : économie",
+     "texte": "Des milliers de Tunisiens ont manifesté contre la dégradation des conditions de vie et les restrictions des libertés. La marche dénonce une situation économique difficile et réclame la libération de détenus.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.2,
+     "duree": 11.3,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "Les bots dominent le web selon Cloudflare",
-     "texte": "Le dernier bilan de Cloudflare Radar révèle une tendance marquante. Soixante pour cent des requêtes HTML proviennent désormais de robots, surpassant la croissance du trafic généré par les internautes humains.",
+     "titre": "Samsung : optimiser vos photos",
+     "texte": "Pour améliorer la qualité des photos prises avec votre smartphone Samsung, ajustez certains réglages. Augmenter la résolution et réduire le traitement peut libérer le plein potentiel de votre appareil.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.6,
+     "duree": 11.4,
      "pays": "DZ",
-     "source": "Algeria Tech"
+     "source": "GeekyAlgeria"
     }
    ]
   },
