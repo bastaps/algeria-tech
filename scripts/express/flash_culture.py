@@ -27,27 +27,62 @@ from PIL import Image, ImageDraw, ImageEnhance
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import express as X  # noqa: E402  (voix Henri, polices, ffmpeg)
 from filtre_editorial import appeler_gemini  # noqa: E402
+import voix_flash as V  # noqa: E402  (voix validées dans VoxStudio : Gemini -> ElevenLabs -> Edge)
 
 W, H = 1080, 1920
 FPS = 30
 PAUSE = 0.35
 DONNEES = X.RACINE / "data" / "culture" / "ephemerides.json"
 PATRIMOINE = X.RACINE / "data" / "culture" / "patrimoine.json"
+MUSIQUE = X.RACINE / "data" / "culture" / "musique.json"
+HISTORIQUE = X.RACINE / "data" / "culture-latest.json"
 TAPIS = X.SONS / "tapis_info.mp3"
 VERT, ROUGE, BLANC, NUIT = (0, 98, 51), (210, 16, 52), (245, 245, 240), (12, 20, 16)
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
-RUBRIQUES = {"algerie": "Ce jour-là en Algérie", "monde": "Ce jour-là dans le monde", "patrimoine": "Patrimoine & culture"}
+RUBRIQUES = {"algerie": "Ce jour-là en Algérie", "monde": "Ce jour-là dans le monde", "patrimoine": "Patrimoine & culture",
+              "musique": "Un titre, une histoire", "actualite": "L'actualité culturelle"}
 HASHTAGS = {"algerie": "#CeJourLàEnAlgérie #HistoireDeLAlgérie #Algérie #Mémoire #FlashCulture",
             "monde": "#CeJourLàDansLeMonde #Histoire #Culture #Sciences #FlashCulture",
-            "patrimoine": "#PatrimoineAlgérien #Algérie #Culture #UNESCO #FlashCulture"}
+            "patrimoine": "#PatrimoineAlgérien #Algérie #Culture #UNESCO #FlashCulture",
+            "musique": "#MusiqueAlgérienne #Raï #Chaâbi #Patrimoine #FlashCulture",
+            "actualite": "#CultureAlgérie #Actualité #Algérie #FlashCulture"}
 # Grille de la semaine (0 = lundi). Les rubriques pas encore branchées retombent sur Algérie puis monde.
-GRILLE = {0: "algerie", 1: "patrimoine", 2: "monde", 3: "titre", 4: "patrimoine", 5: "patrimoine", 6: "patrimoine"}
+GRILLE = {0: "algerie", 1: "patrimoine", 2: "monde", 3: "musique", 4: "patrimoine", 5: "patrimoine", 6: "patrimoine"}
+LANGUES = {"fr": "français", "en": "English", "ar": "arabe standard (العربية)", "dz": "darija algérienne (dialecte d'Alger), écrite en lettres arabes"}
+LIBELLES = {
+    "fr": RUBRIQUES,
+    "en": {"algerie": "This day in Algeria", "monde": "This day in the world", "patrimoine": "Heritage & culture",
+           "musique": "A song, a story", "actualite": "Culture news"},
+    "ar": {"algerie": "في مثل هذا اليوم في الجزائر", "monde": "في مثل هذا اليوم في العالم", "patrimoine": "التراث والثقافة",
+           "musique": "أغنية وحكاية", "actualite": "الأخبار الثقافية"},
+}
+LIBELLES["dz"] = LIBELLES["ar"]
+MOIS_L = {
+    "fr": MOIS,
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "ar": ["جانفي", "فيفري", "مارس", "أفريل", "ماي", "جوان", "جويلية", "أوت", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
+}
+MOIS_L["dz"] = MOIS_L["ar"]
+LANGUE = "fr"          # langue de la vidéo en cours (définie par --langue)
 UA = {"User-Agent": "AlgeriaTechBot/1.0 (algeriatech2026@gmail.com)"}
 CONFLIT = re.compile(r"(guerr|attentat|massacr|bombard|assassin|meurtr|\btu[ée]s?\b|\bmort|génocid|coup d'[ÉE]tat|invasion|exécut|attaqu|terroris|explosion|\bcrash|accident|séisme|tremblement|catastroph|naufrag|[ée]lection|référendum|arm[ée]e|militair|batail|\bsiège\b|otage|prise d'assaut|révolt|émeute|violen|victime|détenu|prison|condamn|bataillon|conflit|\barmé|missile|armement|\barmes?\b|fusil|bombe|nucléaire)", re.I)
 POSITIF = re.compile(r"(découvr|invent|premi[eè]r|lancement|lanc[ée]|fond[ée]|inaugur|nobel|scien|espace|fus[ée]e|satellite|sonde|orbite|astronaut|musée|festival|cin[ée]ma|film|livre|roman|album|chanson|théâtre|opéra|sport|champion|olympi|coupe du monde|record|universit|télévision|radio|internet|ordinateur|téléphone|vaccin|médecin|ouvre)", re.I)
 ALGERIE = re.compile(r"(Alg[ée]ri|\bAlger\b|\bOran\b|Constantine|Annaba|Tlemcen|Béjaïa|Kabylie|Sahara|\bFLN\b|Tassili|Hoggar|Aurès|Tipaza)")
 SENSIBLE = re.compile(r"(coloni|guerre|\bFLN\b|\bOAS\b|massacre|attentat|torture|indépendance|arm[ée]e|Évian|harki|répression|émeutes?|assassin)", re.I)
+
+
+def etiquette(rubrique: str) -> str:
+    return LIBELLES[LANGUE][rubrique]
+
+
+def arabe(texte: str) -> str:
+    """Texte arabe prêt à dessiner (lettres reliées, sens de lecture de droite à gauche) ; inchangé sinon."""
+    if not re.search(r"[\u0600-\u06FF]", texte):
+        return texte
+    from arabic_reshaper import reshape
+    from bidi.algorithm import get_display
+    return get_display(reshape(texte))
 
 
 def aujourdhui_alger() -> datetime:
@@ -106,11 +141,47 @@ def wiki_entrees(mmjj: str, rubrique: str) -> list:
     return sortie
 
 
+SOURCES_OFFICIELLES = {"APS", "Radio Algérie", "El Moudjahid", "Horizons"}      # médias nationaux : jamais d'avis de consultants
+CULT = re.compile(r"(culture|culturel|cin[ée]ma|film|musique|musicien|chanteu|chanson|festival|patrimoine|livre|roman|auteur|écrivain|th[ée]âtre|exposition|artiste|peinture|concert|biblioth|musée|danse|po[èe]te|poésie|raï|cha[âa]bi)", re.I)
+
+
+def actualite_culturelle():
+    """Dernière actualité culturelle (36 h) des médias nationaux, pas encore traitée. Retourne une entrée ou None."""
+    try:
+        from sources import collecter
+        articles = collecter(max_age_h=36, par_source=20, journal=X.journal)
+    except Exception as ex:
+        X.journal(f"collecte d'actualités indisponible ({type(ex).__name__})")
+        return None
+    try:
+        deja = " ".join(x.get("id", "") for x in json.loads(HISTORIQUE.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        deja = ""
+    for a in sorted(articles, key=lambda x: x.get("ts") or 0, reverse=True):
+        if a.get("source") not in SOURCES_OFFICIELLES or not CULT.search(a["title"] + " " + a.get("summary", "")) or CONFLIT.search(a["title"]):
+            continue
+        ident = "actu-" + hashlib.sha1(a["url"].split("?")[0].encode()).hexdigest()[:8]
+        if ident in deja:
+            continue
+        corps = X.lire_article(dict(a)).get("corps", "") or a.get("summary", "")
+        phrases = [p.strip() for p in re.split(r"(?<=[.!?])\s+", corps) if len(p.strip()) > 50][:6]
+        if len(phrases) < 2:
+            continue
+        return {"id": ident, "nom": a["title"][:70], "badge": f"{a['source']} · actualité culturelle", "titre": a["title"],
+                "faits": [f"Selon {a['source']} : {a['title']}."] + phrases,
+                "source": {"nom": a["source"], "url": a["url"]}, "sensible": bool(SENSIBLE.search(corps))}
+    return None
+
+
 def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
     """Retourne (entrée, rubrique). Sans --id : grille de la semaine, avec repli Algérie puis monde."""
     entrees = json.loads(DONNEES.read_text(encoding="utf-8"))["entrees"]
     patri = json.loads(PATRIMOINE.read_text(encoding="utf-8"))["entrees"]
+    musiq = json.loads(MUSIQUE.read_text(encoding="utf-8"))["entrees"]
     ident = ident or ""
+    if ident.startswith("musique-"):
+        e = next((x for x in musiq if x["id"] == ident), None)
+        return (dict(e, rubrique="musique", sensible=False), "musique") if e else (None, "")
     if ident.startswith("patrimoine-"):
         e = next((x for x in patri if x["id"] == ident), None)
         return (dict(e, rubrique="patrimoine", sensible=False), "patrimoine") if e else (None, "")
@@ -120,7 +191,17 @@ def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
     mmjj, n = date_cible(mmjj)
     voulue = rubrique or GRILLE[n.weekday()]
     ordre = list(dict.fromkeys([voulue if voulue in RUBRIQUES else "algerie", "algerie", "monde"]))
+    if not rubrique:
+        ordre.insert(0, "actualite")      # l'actualité culturelle des dernières 36 h passe en premier
     for rub in ordre:
+        if rub == "actualite":
+            e = actualite_culturelle()
+            if e:
+                return dict(e, rubrique="actualite"), "actualite"
+            continue
+        if rub == "musique":
+            e = musiq[n.date().toordinal() % len(musiq)]
+            return dict(e, rubrique="musique", sensible=False), "musique"
         if rub == "patrimoine":
             e = patri[n.date().toordinal() % len(patri)]
             return dict(e, rubrique="patrimoine", sensible=False), "patrimoine"
@@ -146,6 +227,7 @@ def date_longue(e: dict) -> str:
 CONSIGNE = """Tu écris le texte lu d'un flash culture vertical de 35 secondes, « %(rubrique)s ».
 RÈGLES ABSOLUES :
 - Utilise UNIQUEMENT les faits fournis ci-dessous. N'ajoute aucun fait, aucun chiffre, aucun nom, aucune date.
+- LANGUE : écris le texte lu ET les « cartes » en %(langue_nom)s (traduis fidèlement les faits, sans rien ajouter).
 - Ne répète jamais une information déjà dite dans une scène précédente.
 - Ton sobre, respectueux, sans emphase ni jugement personnel ; attribue les appréciations (« selon l'APS », « selon le président »).
 - 4 scènes. Total entre 85 et 100 mots. Phrases courtes, faciles à dire à voix haute.
@@ -161,11 +243,11 @@ Faits :
 
 
 def rediger(e: dict) -> dict:
-    if e["rubrique"] == "patrimoine":
-        accroche = f"accroche qui commence par le nom du lieu « {e['nom']} » et le situe (région, ville proche)."
+    if e.get("nom"):
+        accroche = (f"accroche qui annonce le sujet « {e['nom']} » " + ("et le situe (région, ville proche)." if e["rubrique"] == "patrimoine" else "dès les premiers mots."))
     else:
-        accroche = f"accroche qui commence par « {RUBRIQUES[e['rubrique']]} » et donne la date."
-    prompt = CONSIGNE % {"accroche": accroche, "rubrique": RUBRIQUES[e["rubrique"]], "source": e["source"]["nom"].split(" (")[0], "titre": e["titre"], "date": date_longue(e),
+        accroche = f"accroche qui commence par « {etiquette(e['rubrique'])} » et donne la date."
+    prompt = CONSIGNE % {"langue_nom": LANGUES[LANGUE], "accroche": accroche, "rubrique": etiquette(e["rubrique"]), "source": e["source"]["nom"].split(" (")[0], "titre": e["titre"], "date": date_longue(e),
                          "faits": "\n".join("- " + f for f in e["faits"])}
     for essai in range(4):
         r = appeler_gemini(prompt, json_mode=True, temperature=0.2)
@@ -179,10 +261,12 @@ def rediger(e: dict) -> dict:
             pass
         X.journal(f"rédaction IA : essai {essai + 1} inutilisable, nouvelle tentative")
         time.sleep(10 * (essai + 1))
+    if LANGUE != "fr":
+        raise RuntimeError("rédaction IA indisponible : pas de texte de secours en " + LANGUES[LANGUE])
     X.journal("rédaction IA inutilisable : texte de secours tiré des faits")
     f = e["faits"]
     return {"scenes": [
-        ({"texte": f"{e['nom']}. {f[0]}", "carte": e["nom"]} if e["rubrique"] == "patrimoine" else
+        ({"texte": f"{e['nom']}. {f[0]}", "carte": e["nom"][:40]} if e.get("nom") else
          {"texte": f"{RUBRIQUES[e['rubrique']]}, le {date_longue(e)}. {f[0]}", "carte": date_longue(e)}),
         {"texte": f[1] if len(f) > 1 else f[0], "carte": "Le contexte"},
         {"texte": f[-1], "carte": "À retenir"},
@@ -258,13 +342,14 @@ def texte_centre(d, texte, y, taille, couleur, largeur_max=900, grasse=True, int
     lignes, cur = [], ""
     for mot in texte.split():
         t = (cur + " " + mot).strip()
-        if d.textlength(t, font=f) <= largeur_max:
+        if d.textlength(arabe(t), font=f) <= largeur_max:
             cur = t
         else:
             lignes.append(cur)
             cur = mot
     lignes.append(cur)
     for l in lignes:
+        l = arabe(l)
         w = d.textlength(l, font=f)
         d.text(((W - w) / 2, y), l, font=f, fill=couleur)
         y += int(taille * interligne)
@@ -272,7 +357,7 @@ def texte_centre(d, texte, y, taille, couleur, largeur_max=900, grasse=True, int
 
 
 def carte(i: int, total: int, scene: dict, e: dict, photo: dict = None) -> Image.Image:
-    rubrique = RUBRIQUES[e["rubrique"]].upper()
+    rubrique = etiquette(e["rubrique"]).upper()
     img = fond_photo(photo) if photo else Image.new("RGB", (W, H), NUIT)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, 26], fill=VERT)
@@ -280,11 +365,11 @@ def carte(i: int, total: int, scene: dict, e: dict, photo: dict = None) -> Image
     d.rectangle([0, 40, W, 54], fill=ROUGE)
     texte_centre(d, rubrique, 150, 46, (200, 200, 195))
     d.line([(390, 225), (690, 225)], fill=ROUGE, width=6)
-    if i == 0 and e["rubrique"] == "patrimoine":
+    if i == 0 and e.get("nom"):
         y = texte_centre(d, e["nom"].upper(), 600, 110, BLANC, largeur_max=900)
         texte_centre(d, e["badge"], y + 30, 44, (255, 210, 90), grasse=False)
     elif i == 0:
-        y = texte_centre(d, f"{int(e['mmjj'].split('-')[1])} {MOIS[int(e['mmjj'].split('-')[0]) - 1].upper()}", 560, 120, BLANC)
+        y = texte_centre(d, f"{int(e['mmjj'].split('-')[1])} {MOIS_L[LANGUE][int(e['mmjj'].split('-')[0]) - 1].upper()}", 560, 120, BLANC)
         texte_centre(d, str(e["annee"]), y + 10, 220, ROUGE)
     else:
         texte_centre(d, scene["carte"].upper(), 640, 96, BLANC, largeur_max=860)
@@ -321,15 +406,16 @@ def ass(mots_par_scene: list, sortie: Path):
     sortie.write_text("\n".join(lignes), encoding="utf-8")
 
 
-def produire(e: dict, dossier: Path) -> Path:
+def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     dossier.mkdir(parents=True, exist_ok=True)
     red = rediger(e)
     X.journal("texte : " + " | ".join(s["texte"] for s in red["scenes"]))
     photos = commons_images(e.get("recherche_image", ""))
     clips, auds, mots_scenes, t = [], [], [], 0.0
+    fournisseurs = set()
     for i, sc in enumerate(red["scenes"]):
-        mp3 = dossier / f"voix{i}.mp3"
-        mots = X.synthetiser(sc["texte"], mp3)
+        mp3, mots, fournisseur = V.synth(sc["texte"], LANGUE, dossier, f"src{i}", voix)
+        fournisseurs.add(fournisseur)
         d = X.duree(mp3) + PAUSE
         png, mp4, wav = dossier / f"carte{i}.png", dossier / f"scene{i}.mp4", dossier / f"voix{i}.wav"
         carte(i, len(red["scenes"]), sc, e, photos[i % len(photos)] if photos else None).save(png)
@@ -357,14 +443,14 @@ def produire(e: dict, dossier: Path) -> Path:
              "-crf", "20", "-pix_fmt", "yuv420p", "-r", FPS, "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
              sortie.name, cwd=dossier)
     meta = {
-        "rubrique": RUBRIQUES[e["rubrique"]], "id": e["id"], "titre": f"{RUBRIQUES[e['rubrique']]} · {e['titre']}",
+        "rubrique": RUBRIQUES[e["rubrique"]], "id": e["id"], "titre": f"{etiquette(e['rubrique'])} · {e['titre']}",
         "date_evenement": date_longue(e), "sensible": bool(e.get("sensible")),
         "duree_s": round(total, 1), "source": e["source"],
         "legende": f"{red['legende']}\n\nSource : {e['source']['nom']}.\n" + "".join(
             f"{ph['credit']} — {ph['url']}\n" for ph in photos) + f"\n{HASHTAGS[e['rubrique']]}",
         "photos": [{"auteur": ph["auteur"], "licence": ph["licence"], "url": ph["url"]} for ph in photos],
         "photo_legende": e.get("photo_legende", ""),
-        "contenu_ia": True, "statut": "a_valider",
+        "contenu_ia": True, "statut": "a_valider", "langue": LANGUE, "voix": sorted(fournisseurs),
         "texte": [s["texte"] for s in red["scenes"]],
     }
     (dossier / "flash-culture.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -379,13 +465,17 @@ def main():
     ap.add_argument("--id")
     ap.add_argument("--rubrique", choices=list(RUBRIQUES), help="forcer la rubrique (sinon : grille de la semaine)")
     ap.add_argument("--date", help="MM-JJ (sinon : aujourd'hui, heure d'Alger)")
+    ap.add_argument("--langue", choices=list(LANGUES), default="fr", help="langue de la vidéo (texte + voix)")
+    ap.add_argument("--voix", default="", help="identifiant d'une voix validée (sinon : voix par défaut de la langue)")
     ap.add_argument("--sortie", default="culture-out")
     a = ap.parse_args()
+    global LANGUE
+    LANGUE = a.langue
     e, _ = choisir(a.id, a.rubrique or "", a.date or "")
     if not e:
         X.journal("aucune entrée d'éphéméride pour cette date : rien à produire")
         sys.exit(3)
-    out = produire(e, Path(a.sortie).resolve())
+    out = produire(e, Path(a.sortie).resolve(), a.voix)
     X.journal(f"terminé : {out}")
 
 
