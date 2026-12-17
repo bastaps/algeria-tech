@@ -37,27 +37,39 @@ PAUSE = 0.35
 DONNEES = X.RACINE / "data" / "culture" / "ephemerides.json"
 PATRIMOINE = X.RACINE / "data" / "culture" / "patrimoine.json"
 MUSIQUE = X.RACINE / "data" / "culture" / "musique.json"
+FRIGO = X.RACINE / "data" / "culture" / "frigo.json"
+CRENEAU = ""            # matin | apres-midi | soir (défini par --creneau)
 HISTORIQUE = X.RACINE / "data" / "culture-latest.json"
 TAPIS = X.SONS / "tapis_info.mp3"
 VERT, ROUGE, BLANC, NUIT = (0, 98, 51), (210, 16, 52), (245, 245, 240), (12, 20, 16)
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
 RUBRIQUES = {"algerie": "Ce jour-là en Algérie", "monde": "Ce jour-là dans le monde", "patrimoine": "Patrimoine & culture",
-              "musique": "Un titre, une histoire", "actualite": "L'actualité culturelle"}
+              "musique": "Un titre, une histoire", "actualite": "L'actualité culturelle",
+              "site": "Un site à découvrir", "musee": "Un musée en 30 secondes", "opera": "Opéra et théâtre",
+              "danse": "Une danse, une tradition", "style": "Un style musical", "artiste": "Un artiste, une histoire",
+              "promotion": "À ne pas manquer"}
 HASHTAGS = {"algerie": "#CeJourLàEnAlgérie #HistoireDeLAlgérie #Algérie #Mémoire #FlashCulture",
             "monde": "#CeJourLàDansLeMonde #Histoire #Culture #Sciences #FlashCulture",
             "patrimoine": "#PatrimoineAlgérien #Algérie #Culture #UNESCO #FlashCulture",
             "musique": "#MusiqueAlgérienne #Raï #Chaâbi #Patrimoine #FlashCulture",
-            "actualite": "#CultureAlgérie #Actualité #Algérie #FlashCulture"}
+            "actualite": "#CultureAlgérie #Actualité #Algérie #FlashCulture",
+            "site": "#Tourisme #Algérie #Patrimoine #Découverte #FlashCulture", "musee": "#Musée #Culture #Algérie #Art #FlashCulture",
+            "opera": "#Opéra #Théâtre #Culture #Algérie #FlashCulture", "danse": "#Danse #Tradition #Algérie #Patrimoine #FlashCulture",
+            "style": "#Musique #Algérie #Chaâbi #Patrimoine #FlashCulture", "artiste": "#Artiste #Culture #Algérie #Mémoire #FlashCulture",
+            "promotion": "#Algérie #Culture #ÀNePasManquer #FlashCulture"}
 # Grille de la semaine (0 = lundi). Les rubriques pas encore branchées retombent sur Algérie puis monde.
 GRILLE = {0: "algerie", 1: "patrimoine", 2: "monde", 3: "musique", 4: "patrimoine", 5: "patrimoine", 6: "patrimoine"}
 LANGUES = {"fr": "français", "en": "English", "ar": "arabe standard (العربية)", "dz": "darija algérienne (dialecte d'Alger), écrite en lettres arabes"}
 LIBELLES = {
     "fr": RUBRIQUES,
     "en": {"algerie": "This day in Algeria", "monde": "This day in the world", "patrimoine": "Heritage & culture",
-           "musique": "A song, a story", "actualite": "Culture news"},
+           "musique": "A song, a story", "actualite": "Culture news", "site": "A place to discover", "musee": "A museum in 30 seconds",
+           "opera": "Opera and theatre", "danse": "A dance, a tradition", "style": "A musical style", "artiste": "An artist, a story",
+           "promotion": "Don't miss"},
     "ar": {"algerie": "في مثل هذا اليوم في الجزائر", "monde": "في مثل هذا اليوم في العالم", "patrimoine": "التراث والثقافة",
-           "musique": "أغنية وحكاية", "actualite": "الأخبار الثقافية"},
+           "musique": "أغنية وحكاية", "actualite": "الأخبار الثقافية", "site": "موقع للاكتشاف", "musee": "متحف في 30 ثانية",
+           "opera": "الأوبرا والمسرح", "danse": "رقصة وتقليد", "style": "لون موسيقي", "artiste": "فنان وحكاية", "promotion": "لا تفوّتوا"},
 }
 LIBELLES["dz"] = LIBELLES["ar"]
 MOIS_L = {
@@ -81,6 +93,9 @@ def etiquette(rubrique: str) -> str:
 def arabe(texte: str) -> str:
     """Texte arabe prêt à dessiner (lettres reliées, sens de lecture de droite à gauche) ; inchangé sinon."""
     if not re.search(r"[\u0600-\u06FF]", texte):
+        return texte
+    from PIL import features
+    if features.check("raqm"):          # Pillow + raqm : lettres reliées et sens de lecture gérés nativement
         return texte
     from arabic_reshaper import reshape
     from bidi.algorithm import get_display
@@ -175,12 +190,106 @@ def actualite_culturelle():
     return None
 
 
+def _intro_wikipedia(titre: str):
+    """Introduction complète d'un article Wikipédia (texte brut) et son adresse. (None, None) si indisponible."""
+    try:
+        r = requests.get("https://fr.wikipedia.org/w/api.php", headers=UA, timeout=30, params={
+            "action": "query", "prop": "extracts|info", "inprop": "url", "exintro": 1, "explaintext": 1, "redirects": 1, "titles": titre, "format": "json"})
+        pg = list(r.json()["query"]["pages"].values())[0]
+        return " ".join((pg.get("extract") or "").split()), pg.get("fullurl", "https://fr.wikipedia.org")
+    except Exception:
+        return None, None
+
+
+def sujet_frigo(entree: dict):
+    """Entrée « frigo » (sujet permanent) : faits = phrases de l'introduction Wikipédia relue à l'instant."""
+    texte, url = _intro_wikipedia(entree["wiki"])
+    if not texte:
+        return None
+    phrases = [p.strip() for p in re.split(r"(?<=[.!?])\s+", texte) if len(p.strip()) > 40][:6]
+    if len(phrases) < 3:
+        return None
+    return dict(entree, rubrique=entree["categorie"], faits=phrases, titre=entree["nom"],
+                source={"nom": "Wikipédia", "url": url}, sensible=bool(entree.get("sensible")) or bool(SENSIBLE.search(texte)))
+
+
+def _ids_recents() -> str:
+    try:
+        return " ".join(x.get("id", "") for x in json.loads(HISTORIQUE.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        return ""
+
+
+def piocher_frigo(categories=None, ordinal: int = 0):
+    """Sujet permanent pas encore traité récemment (sinon le plus ancien) ; sujets sensibles écartés du circuit automatique."""
+    deja = _ids_recents()
+    candidats = []
+    for e in json.loads(FRIGO.read_text(encoding="utf-8"))["entrees"]:
+        if not e.get("sensible"):
+            candidats.append(("frigo", e))
+    for fichier, rub in ((PATRIMOINE, "patrimoine"), (MUSIQUE, "musique")):
+        for e in json.loads(fichier.read_text(encoding="utf-8"))["entrees"]:
+            candidats.append(("curated", dict(e, categorie=rub)))
+    if categories:
+        candidats = [c for c in candidats if c[1]["categorie"] in categories]
+    neufs = [c for c in candidats if c[1]["id"] not in deja] or candidats
+    for k in range(len(neufs)):
+        type_, e = neufs[(ordinal + k) % len(neufs)]
+        if type_ == "curated":
+            return dict(e, rubrique=e["categorie"], sensible=False)
+        sujet = sujet_frigo(e)
+        if sujet and not sujet["sensible"]:
+            return sujet
+    return None
+
+
+SOIR = {0: "site", 1: "musee", 2: "danse", 3: "musique", 4: "style", 5: "artiste", 6: "opera"}
+
+
+def choisir_creneau(creneau: str, mmjj: str = ""):
+    """3 créneaux par jour : matin = « Ce jour-là » ; après-midi = actualité culturelle ; soir = sujet permanent du jour.
+    En l'absence d'information du jour, un sujet « frigo » prend la place."""
+    mmjj, n = date_cible(mmjj)
+    ordinal = n.date().toordinal()
+    if creneau == "matin":
+        e, rub = choisir("", "algerie", mmjj)
+        if e:
+            return e, rub
+    elif creneau == "apres-midi":
+        e = actualite_culturelle()
+        if e:
+            return dict(e, rubrique="actualite"), "actualite"
+    else:
+        e = piocher_frigo([SOIR[n.weekday()]], ordinal)
+        if e:
+            return e, e["rubrique"]
+    X.journal(f"créneau {creneau} : pas d'information du jour, sujet « frigo »")
+    e = piocher_frigo(None, ordinal + {"matin": 0, "apres-midi": 7, "soir": 13}.get(creneau, 0))
+    return (e, e["rubrique"]) if e else (None, "")
+
+
+def promotion(url: str, nom: str):
+    """Vidéo de promotion d'un lieu / événement à partir d'une page officielle : TOUJOURS soumise à l'approbation."""
+    corps = X.lire_article({"url": url, "summary": ""}).get("corps", "")
+    phrases = [p.strip() for p in re.split(r"(?<=[.!?])\s+", corps) if len(p.strip()) > 50][:6]
+    if len(phrases) < 2:
+        return None
+    from urllib.parse import urlparse
+    return {"id": "promo-" + hashlib.sha1(url.encode()).hexdigest()[:8], "rubrique": "promotion", "nom": nom[:48], "badge": "À ne pas manquer",
+            "titre": nom, "faits": phrases, "source": {"nom": urlparse(url).netloc, "url": url}, "sensible": True,
+            "recherche_image": [f"{nom} Algérie", nom]}
+
+
 def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
     """Retourne (entrée, rubrique). Sans --id : grille de la semaine, avec repli Algérie puis monde."""
     entrees = json.loads(DONNEES.read_text(encoding="utf-8"))["entrees"]
     patri = json.loads(PATRIMOINE.read_text(encoding="utf-8"))["entrees"]
     musiq = json.loads(MUSIQUE.read_text(encoding="utf-8"))["entrees"]
     ident = ident or ""
+    if ident.startswith("frigo-"):
+        e = next((x for x in json.loads(FRIGO.read_text(encoding="utf-8"))["entrees"] if x["id"] == ident), None)
+        sujet = sujet_frigo(e) if e else None
+        return (sujet, sujet["rubrique"]) if sujet else (None, "")
     if ident.startswith("musique-"):
         e = next((x for x in musiq if x["id"] == ident), None)
         return (dict(e, rubrique="musique", sensible=False), "musique") if e else (None, "")
@@ -230,13 +339,14 @@ CONSIGNE = """Tu écris le texte lu d'un flash culture vertical de 35 secondes, 
 RÈGLES ABSOLUES :
 - Utilise UNIQUEMENT les faits fournis ci-dessous. N'ajoute aucun fait, aucun chiffre, aucun nom, aucune date.
 - LANGUE : écris le texte lu ET les « cartes » en %(langue_nom)s (traduis fidèlement les faits, sans rien ajouter).
+- Si la langue n'est pas le français : AUCUN mot français ni mélange de langues, y compris dans les cartes et le nom du sujet (seuls les noms propres restent tels quels).
 - Ne répète jamais une information déjà dite dans une scène précédente.
 - Ton sobre, respectueux, sans emphase ni jugement personnel ; attribue les appréciations (« selon l'APS », « selon le président »).
 - 4 scènes. Total entre 85 et 100 mots. Phrases courtes, faciles à dire à voix haute.
 - Scène 1 : %(accroche)s
 - Dernière scène : une phrase de conclusion tirée des faits, puis « Source : %(source)s. »
 - Pour chaque scène, une « carte » : 2 à 5 mots à afficher en gros à l'écran.
-Réponds en JSON : {"scenes":[{"texte":"...","carte":"..."}],"legende":"une phrase de légende sans hashtag"}
+Réponds en JSON : {"scenes":[{"texte":"...","carte":"..."}],"legende":"une phrase de légende sans hashtag","nom":"nom court du sujet (%(nom)s) dans la langue","badge":"mention « %(badge)s » dans la langue"}
 
 Événement : %(titre)s (%(date)s)
 Faits :
@@ -249,7 +359,7 @@ def rediger(e: dict) -> dict:
         accroche = (f"accroche qui annonce le sujet « {e['nom']} » " + ("et le situe (région, ville proche)." if e["rubrique"] == "patrimoine" else "dès les premiers mots."))
     else:
         accroche = f"accroche qui commence par « {etiquette(e['rubrique'])} » et donne la date."
-    prompt = CONSIGNE % {"langue_nom": LANGUES[LANGUE], "accroche": accroche, "rubrique": etiquette(e["rubrique"]), "source": e["source"]["nom"].split(" (")[0], "titre": e["titre"], "date": date_longue(e),
+    prompt = CONSIGNE % {"nom": e.get("nom", ""), "badge": e.get("badge", ""), "langue_nom": LANGUES[LANGUE], "accroche": accroche, "rubrique": etiquette(e["rubrique"]), "source": e["source"]["nom"].split(" (")[0], "titre": e["titre"], "date": date_longue(e),
                          "faits": "\n".join("- " + f for f in e["faits"])}
     for essai in range(4):
         r = appeler_gemini(prompt, json_mode=True, temperature=0.2)
@@ -257,7 +367,8 @@ def rediger(e: dict) -> dict:
             sc = r["scenes"]
             mots = sum(len(s["texte"].split()) for s in sc)
             if len(sc) == 4 and 60 <= mots <= 115 and all(s.get("texte") and s.get("carte") for s in sc):
-                return {"scenes": [{"texte": s["texte"].replace("‑", "-").replace(" ", " ").strip(), "carte": s["carte"].replace("‑", "-").strip()} for s in sc],
+                return {"nom": (r.get("nom") or "").strip(), "badge": (r.get("badge") or "").strip(),
+                        "scenes": [{"texte": s["texte"].replace("‑", "-").replace(" ", " ").strip(), "carte": s["carte"].replace("‑", "-").strip()} for s in sc],
                         "legende": (r.get("legende") or e["titre"]).strip()}
         except Exception:
             pass
@@ -561,6 +672,12 @@ def ass(mots_par_scene: list, sortie: Path):
 def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     dossier.mkdir(parents=True, exist_ok=True)
     red = rediger(e)
+    if LANGUE != "fr" and e.get("nom") and red.get("nom"):      # première carte dans la langue de la vidéo
+        badge = red.get("badge") or ""
+        if not badge or badge == e.get("badge", ""):             # l'IA n'a pas traduit : traduction de secours
+            r = appeler_gemini(f"Traduis en {LANGUES[LANGUE]}, sans commentaire ni guillemets : {e.get('badge', '')}", json_mode=False, temperature=0)
+            badge = (r or "").strip().strip('"«» ') if isinstance(r, str) else ""
+        e = dict(e, nom=red["nom"], badge=badge or e.get("badge", ""))
     X.journal("texte : " + " | ".join(s["texte"] for s in red["scenes"]))
     photos = commons_images(e.get("recherche_image", ""))
     if len(photos) < 3:        # peu de photos libres sur Commons : complément Pexels (requêtes anglaises + nom du sujet)
@@ -624,7 +741,8 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
         "photos": [{"auteur": ph["auteur"], "licence": ph["licence"], "url": ph["url"]} for ph in photos],
         "clips": [{"credit": c["credit"], "url": c["url"]} for c in fonds_video],
         "photo_legende": e.get("photo_legende", ""),
-        "contenu_ia": True, "statut": "a_valider", "langue": LANGUE, "voix": sorted(fournisseurs),
+        "contenu_ia": True, "statut": "a_approuver" if (e["rubrique"] == "promotion" or e.get("sensible")) else "pret",
+        "creneau": CRENEAU, "langue": LANGUE, "voix": sorted(fournisseurs),
         "texte": [s["texte"] for s in red["scenes"]],
     }
     (dossier / "flash-culture.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -641,11 +759,20 @@ def main():
     ap.add_argument("--date", help="MM-JJ (sinon : aujourd'hui, heure d'Alger)")
     ap.add_argument("--langue", choices=list(LANGUES), default="fr", help="langue de la vidéo (texte + voix)")
     ap.add_argument("--voix", default="", help="identifiant d'une voix validée (sinon : voix par défaut de la langue)")
+    ap.add_argument("--creneau", choices=["matin", "apres-midi", "soir"], help="créneau du jour (3 par jour) : choisit le sujet intelligemment")
+    ap.add_argument("--promotion", help="adresse d'une page officielle à promouvoir (approbation obligatoire)")
+    ap.add_argument("--nom", default="", help="nom du lieu/événement pour --promotion")
     ap.add_argument("--sortie", default="culture-out")
     a = ap.parse_args()
-    global LANGUE
+    global LANGUE, CRENEAU
     LANGUE = a.langue
-    e, _ = choisir(a.id, a.rubrique or "", a.date or "")
+    CRENEAU = a.creneau or ""
+    if a.promotion:
+        e = promotion(a.promotion, a.nom or "À ne pas manquer")
+    elif a.creneau and not a.id:
+        e, _ = choisir_creneau(a.creneau, a.date or "")
+    else:
+        e, _ = choisir(a.id, a.rubrique or "", a.date or "")
     if not e:
         X.journal("aucune entrée d'éphéméride pour cette date : rien à produire")
         sys.exit(3)
