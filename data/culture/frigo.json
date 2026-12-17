@@ -1,0 +1,401 @@
+{
+ "_regle": "Sujets permanents (« frigo ») : le résumé Wikipédia est relu à chaque fabrication ; sujets sensibles = approbation obligatoire.",
+ "entrees": [
+  {
+   "id": "frigo-site-parc-culturel-de-l-ahaggar",
+   "categorie": "site",
+   "wiki": "Parc national de l'Ahaggar",
+   "nom": "Parc culturel de l'Ahaggar",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Parc culturel de l'Ahaggar Algérie",
+    "Parc culturel de l'Ahaggar"
+   ]
+  },
+  {
+   "id": "frigo-site-basilique-notre-dame-d-afrique",
+   "categorie": "site",
+   "wiki": "Notre-Dame d'Afrique",
+   "nom": "Basilique Notre-Dame-d'Afrique",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Basilique Notre-Dame-d'Afrique Algérie",
+    "Basilique Notre-Dame-d'Afrique"
+   ]
+  },
+  {
+   "id": "frigo-site-jardin-d-essai-du-hamma",
+   "categorie": "site",
+   "wiki": "Jardin d'Essai du Hamma",
+   "nom": "Jardin d'essai du Hamma",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Jardin d'essai du Hamma Algérie",
+    "Jardin d'essai du Hamma"
+   ]
+  },
+  {
+   "id": "frigo-site-grande-poste-d-alger",
+   "categorie": "site",
+   "wiki": "Grande Poste d'Alger",
+   "nom": "Grande Poste d'Alger",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Grande Poste d'Alger Algérie",
+    "Grande Poste d'Alger"
+   ]
+  },
+  {
+   "id": "frigo-site-parc-national-du-djurdjura",
+   "categorie": "site",
+   "wiki": "Parc national du Djurdjura",
+   "nom": "Parc national du Djurdjura",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Parc national du Djurdjura Algérie",
+    "Parc national du Djurdjura"
+   ]
+  },
+  {
+   "id": "frigo-site-timimoun",
+   "categorie": "site",
+   "wiki": "Timimoun",
+   "nom": "Timimoun",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Timimoun Algérie",
+    "Timimoun"
+   ]
+  },
+  {
+   "id": "frigo-site-taghit",
+   "categorie": "site",
+   "wiki": "Taghit",
+   "nom": "Taghit",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Taghit Algérie",
+    "Taghit"
+   ]
+  },
+  {
+   "id": "frigo-site-djanet",
+   "categorie": "site",
+   "wiki": "Djanet",
+   "nom": "Djanet",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Djanet Algérie",
+    "Djanet"
+   ]
+  },
+  {
+   "id": "frigo-site-ghoufi",
+   "categorie": "site",
+   "wiki": "Canyon de Ghoufi",
+   "nom": "Ghoufi",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Ghoufi Algérie",
+    "Ghoufi"
+   ]
+  },
+  {
+   "id": "frigo-site-palais-des-ras",
+   "categorie": "site",
+   "wiki": "Palais des Raïs",
+   "nom": "Palais des Raïs",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Palais des Raïs Algérie",
+    "Palais des Raïs"
+   ]
+  },
+  {
+   "id": "frigo-site-tamanrasset",
+   "categorie": "site",
+   "wiki": "Tamanrasset",
+   "nom": "Tamanrasset",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Tamanrasset Algérie",
+    "Tamanrasset"
+   ]
+  },
+  {
+   "id": "frigo-site-bou-sada",
+   "categorie": "site",
+   "wiki": "Bou Saâda",
+   "nom": "Bou Saâda",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Bou Saâda Algérie",
+    "Bou Saâda"
+   ]
+  },
+  {
+   "id": "frigo-site-tbessa",
+   "categorie": "site",
+   "wiki": "Tébessa",
+   "nom": "Tébessa",
+   "badge": "Site à découvrir",
+   "sensible": false,
+   "recherche_image": [
+    "Tébessa Algérie",
+    "Tébessa"
+   ]
+  },
+  {
+   "id": "frigo-musee-muse-national-des-beaux-arts-d-alger",
+   "categorie": "musee",
+   "wiki": "Musée national des beaux-arts d'Alger",
+   "nom": "Musée national des Beaux-Arts d'Alger",
+   "badge": "Musée",
+   "sensible": false,
+   "recherche_image": [
+    "Musée national des Beaux-Arts d'Alger Algérie",
+    "Musée national des Beaux-Arts d'Alger"
+   ]
+  },
+  {
+   "id": "frigo-musee-muse-national-des-antiquits-et-des-arts",
+   "categorie": "musee",
+   "wiki": "Musée national des antiquités et des arts islamiques",
+   "nom": "Musée national des Antiquités et des Arts islami",
+   "badge": "Musée",
+   "sensible": false,
+   "recherche_image": [
+    "Musée national des Antiquités et des Arts islamiques Algérie",
+    "Musée national des Antiquités et des Arts islamiques"
+   ]
+  },
+  {
+   "id": "frigo-danse-sebeba",
+   "categorie": "danse",
+   "wiki": "Sebeïba",
+   "nom": "Sebeïba",
+   "badge": "Danse & tradition",
+   "sensible": false,
+   "recherche_image": [
+    "Sebeïba Algérie",
+    "Sebeïba"
+   ]
+  },
+  {
+   "id": "frigo-danse-gnaoua",
+   "categorie": "danse",
+   "wiki": "Gnawa",
+   "nom": "Gnaoua",
+   "badge": "Danse & tradition",
+   "sensible": false,
+   "recherche_image": [
+    "Gnaoua Algérie",
+    "Gnaoua"
+   ]
+  },
+  {
+   "id": "frigo-danse-yennayer",
+   "categorie": "danse",
+   "wiki": "Yennayer",
+   "nom": "Yennayer",
+   "badge": "Danse & tradition",
+   "sensible": false,
+   "recherche_image": [
+    "Yennayer Algérie",
+    "Yennayer"
+   ]
+  },
+  {
+   "id": "frigo-danse-karakou",
+   "categorie": "danse",
+   "wiki": "Karakou",
+   "nom": "Karakou",
+   "badge": "Danse & tradition",
+   "sensible": false,
+   "recherche_image": [
+    "Karakou Algérie",
+    "Karakou"
+   ]
+  },
+  {
+   "id": "frigo-danse-bendir",
+   "categorie": "danse",
+   "wiki": "Bendir",
+   "nom": "Bendir",
+   "badge": "Danse & tradition",
+   "sensible": false,
+   "recherche_image": [
+    "Bendir Algérie",
+    "Bendir"
+   ]
+  },
+  {
+   "id": "frigo-danse-gasba",
+   "categorie": "danse",
+   "wiki": "Gasba",
+   "nom": "Gasba",
+   "badge": "Danse & tradition",
+   "sensible": false,
+   "recherche_image": [
+    "Gasba Algérie",
+    "Gasba"
+   ]
+  },
+  {
+   "id": "frigo-danse-imzad",
+   "categorie": "danse",
+   "wiki": "Imzad",
+   "nom": "Imzad",
+   "badge": "Danse & tradition",
+   "sensible": false,
+   "recherche_image": [
+    "Imzad Algérie",
+    "Imzad"
+   ]
+  },
+  {
+   "id": "frigo-danse-hak-vtement",
+   "categorie": "danse",
+   "wiki": "Haïk (vêtement)",
+   "nom": "Haïk (vêtement)",
+   "badge": "Danse & tradition",
+   "sensible": true,
+   "recherche_image": [
+    "Haïk (vêtement) Algérie",
+    "Haïk (vêtement)"
+   ]
+  },
+  {
+   "id": "frigo-style-musique-kabyle",
+   "categorie": "style",
+   "wiki": "Musique kabyle",
+   "nom": "Musique kabyle",
+   "badge": "Style musical",
+   "sensible": false,
+   "recherche_image": [
+    "Musique kabyle Algérie",
+    "Musique kabyle"
+   ]
+  },
+  {
+   "id": "frigo-style-hip-hop-algrien",
+   "categorie": "style",
+   "wiki": "Rap algérien",
+   "nom": "Hip-hop algérien",
+   "badge": "Style musical",
+   "sensible": false,
+   "recherche_image": [
+    "Hip-hop algérien Algérie",
+    "Hip-hop algérien"
+   ]
+  },
+  {
+   "id": "frigo-style-assawa",
+   "categorie": "style",
+   "wiki": "Aïssaoua",
+   "nom": "Aïssawa",
+   "badge": "Style musical",
+   "sensible": false,
+   "recherche_image": [
+    "Aïssawa Algérie",
+    "Aïssawa"
+   ]
+  },
+  {
+   "id": "frigo-artiste-dahmane-el-harrachi",
+   "categorie": "artiste",
+   "wiki": "Dahmane El Harrachi",
+   "nom": "Dahmane El Harrachi",
+   "badge": "Artiste & auteur",
+   "sensible": false,
+   "recherche_image": [
+    "Dahmane El Harrachi Algérie",
+    "Dahmane El Harrachi"
+   ]
+  },
+  {
+   "id": "frigo-artiste-assia-djebar",
+   "categorie": "artiste",
+   "wiki": "Assia Djebar",
+   "nom": "Assia Djebar",
+   "badge": "Artiste & auteur",
+   "sensible": false,
+   "recherche_image": [
+    "Assia Djebar Algérie",
+    "Assia Djebar"
+   ]
+  },
+  {
+   "id": "frigo-artiste-taos-amrouche",
+   "categorie": "artiste",
+   "wiki": "Taos Amrouche",
+   "nom": "Taos Amrouche",
+   "badge": "Artiste & auteur",
+   "sensible": false,
+   "recherche_image": [
+    "Taos Amrouche Algérie",
+    "Taos Amrouche"
+   ]
+  },
+  {
+   "id": "frigo-artiste-idir",
+   "categorie": "artiste",
+   "wiki": "Idir",
+   "nom": "Idir",
+   "badge": "Artiste & auteur",
+   "sensible": false,
+   "recherche_image": [
+    "Idir Algérie",
+    "Idir"
+   ]
+  },
+  {
+   "id": "frigo-artiste-cheb-mami",
+   "categorie": "artiste",
+   "wiki": "Cheb Mami",
+   "nom": "Cheb Mami",
+   "badge": "Artiste & auteur",
+   "sensible": false,
+   "recherche_image": [
+    "Cheb Mami Algérie",
+    "Cheb Mami"
+   ]
+  },
+  {
+   "id": "frigo-artiste-rachid-taha",
+   "categorie": "artiste",
+   "wiki": "Rachid Taha",
+   "nom": "Rachid Taha",
+   "badge": "Artiste & auteur",
+   "sensible": false,
+   "recherche_image": [
+    "Rachid Taha Algérie",
+    "Rachid Taha"
+   ]
+  },
+  {
+   "id": "frigo-artiste-mohammed-racim",
+   "categorie": "artiste",
+   "wiki": "Mohammed Racim",
+   "nom": "Mohammed Racim",
+   "badge": "Artiste & auteur",
+   "sensible": true,
+   "recherche_image": [
+    "Mohammed Racim Algérie",
+    "Mohammed Racim"
+   ]
+  }
+ ]
+}
