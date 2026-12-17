@@ -1,0 +1,297 @@
+"""Flash Culture — rubrique « Ce jour-là en Algérie » (TikTok @bastaps).
+
+Éphéméride vidéo verticale de 30 à 45 s, rédigée UNIQUEMENT à partir des faits
+sourcés de data/culture/ephemerides.json (APS, médias nationaux, sites .dz).
+Aucun visage généré, aucune image inventée : cartes typographiques aux couleurs
+nationales + voix de synthèse (Henri) + sous-titres + tapis musical discret.
+
+    python flash_culture.py --id 1960-12-11 --sortie culture-out    # une entrée précise
+    python flash_culture.py --sortie culture-out                     # entrée du jour (sinon code 3)
+
+Sortie : <sortie>/flash-culture.mp4 + <sortie>/flash-culture.json (titre, légende, hashtags, source).
+"""
+import argparse
+import hashlib
+import json
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+from PIL import Image, ImageDraw
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import express as X  # noqa: E402  (voix Henri, polices, ffmpeg)
+from filtre_editorial import appeler_gemini  # noqa: E402
+
+W, H = 1080, 1920
+FPS = 30
+PAUSE = 0.35
+DONNEES = X.RACINE / "data" / "culture" / "ephemerides.json"
+TAPIS = X.SONS / "tapis_info.mp3"
+VERT, ROUGE, BLANC, NUIT = (0, 98, 51), (210, 16, 52), (245, 245, 240), (12, 20, 16)
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+        "septembre", "octobre", "novembre", "décembre"]
+RUBRIQUES = {"algerie": "Ce jour-là en Algérie", "monde": "Ce jour-là dans le monde"}
+HASHTAGS = {"algerie": "#CeJourLàEnAlgérie #HistoireDeLAlgérie #Algérie #Mémoire #FlashCulture",
+            "monde": "#CeJourLàDansLeMonde #Histoire #Culture #Sciences #FlashCulture"}
+# Grille de la semaine (0 = lundi). Les rubriques pas encore branchées retombent sur Algérie puis monde.
+GRILLE = {0: "algerie", 1: "patrimoine", 2: "monde", 3: "titre", 4: "patrimoine", 5: "patrimoine", 6: "patrimoine"}
+UA = {"User-Agent": "AlgeriaTechBot/1.0 (algeriatech2026@gmail.com)"}
+CONFLIT = re.compile(r"(guerr|attentat|massacr|bombard|assassin|meurtr|tu[ée]|mort|génocid|coup d'[ÉE]tat|invasion|exécut|attaqu|terroris|explosion|crash|accident|séisme|tremblement|catastroph|naufrag|[ée]lection|référendum|arm[ée]e|militair|batail|siège|otage|prise d'assaut|révolt|émeute|violen|victime|détenu|prison|condamn|bataillon|conflit|armé)", re.I)
+POSITIF = re.compile(r"(découvr|invent|premi[eè]r|lancement|lanc[ée]|fond[ée]|inaugur|nobel|scien|espace|fus[ée]e|satellite|sonde|orbite|astronaut|musée|festival|cin[ée]ma|film|livre|roman|album|chanson|théâtre|opéra|sport|champion|olympi|coupe du monde|record|universit|télévision|radio|internet|ordinateur|téléphone|vaccin|médecin|ouvre)", re.I)
+ALGERIE = re.compile(r"(Alg[ée]ri|\bAlger\b|\bOran\b|Constantine|Annaba|Tlemcen|Béjaïa|Kabylie|Sahara|\bFLN\b|Tassili|Hoggar|Aurès|Tipaza)")
+SENSIBLE = re.compile(r"(coloni|guerre|\bFLN\b|\bOAS\b|massacre|attentat|torture|indépendance|arm[ée]e|Évian|harki|répression|émeutes?|assassin)", re.I)
+
+
+def aujourdhui_alger() -> datetime:
+    return datetime.now(timezone.utc) + timedelta(hours=1)
+
+
+def date_cible(mmjj: str = ""):
+    n = aujourdhui_alger()
+    return mmjj or f"{n.month:02d}-{n.day:02d}", n
+
+
+def wiki_entrees(mmjj: str, rubrique: str) -> list:
+    """Candidats Wikipédia (API « Ce jour-là »), filtrés selon la rubrique."""
+    m, j = mmjj.split("-")
+    try:
+        r = requests.get(f"https://api.wikimedia.org/feed/v1/wikipedia/fr/onthisday/events/{m}/{j}", headers=UA, timeout=30)
+        r.raise_for_status()
+        evenements = r.json().get("events", [])
+    except Exception as ex:
+        X.journal(f"Wikipédia indisponible ({type(ex).__name__})")
+        return []
+    sortie = []
+    for ev in evenements:
+        texte = " ".join((ev.get("text") or "").split())
+        pages = ev.get("pages") or []
+        if not texte or not ev.get("year") or not pages:
+            continue
+        brut = texte + " " + " ".join(p.get("extract", "") for p in pages[:2])
+        if rubrique == "algerie":
+            if not ALGERIE.search(texte):
+                continue
+            score = 1
+        else:
+            if CONFLIT.search(brut):
+                continue
+            score = len(POSITIF.findall(texte)) * 2 + (3 if ALGERIE.search(brut) else 0)
+            if score == 0:
+                continue
+        page = pages[1] if len(pages) > 1 else pages[0]
+        faits = [f"En {ev['year']} : {texte}"]
+        extrait = " ".join((page.get("extract") or "").split())
+        if extrait:
+            faits.append(extrait[:420])
+        url = page.get("content_urls", {}).get("desktop", {}).get("page", "https://fr.wikipedia.org")
+        score += min(len(" ".join((page.get("extract") or "").split())) // 150, 3)
+        sortie.append({
+            "id": f"wiki-{rubrique}-{ev['year']}-{mmjj}", "mmjj": mmjj, "annee": int(ev["year"]),
+            "titre": texte[:90].rstrip(" ,;:") + ("…" if len(texte) > 90 else ""),
+            "faits": faits, "source": {"nom": "Wikipédia", "url": url},
+            "sensible": bool(SENSIBLE.search(brut)), "_score": score})
+    sortie.sort(key=lambda x: (-x["_score"], -x["annee"]))
+    return sortie
+
+
+def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
+    """Retourne (entrée, rubrique). Sans --id : grille de la semaine, avec repli Algérie puis monde."""
+    entrees = json.loads(DONNEES.read_text(encoding="utf-8"))["entrees"]
+    if ident:
+        e = next((x for x in entrees if x["id"] == ident), None)
+        return (dict(e, rubrique="algerie", sensible=True), "algerie") if e else (None, "")
+    mmjj, n = date_cible(mmjj)
+    voulue = rubrique or GRILLE[n.weekday()]
+    ordre = list(dict.fromkeys([voulue if voulue in RUBRIQUES else "algerie", "algerie", "monde"]))
+    for rub in ordre:
+        if rub == "algerie":
+            e = next((x for x in entrees if x["mmjj"] == mmjj), None)
+            if e:
+                return dict(e, rubrique="algerie", sensible=True), "algerie"
+        cand = wiki_entrees(mmjj, rub)
+        if cand:
+            k = int(hashlib.md5(f"{mmjj}{rub}".encode()).hexdigest(), 16) % min(3, len(cand))
+            return dict(cand[k], rubrique=rub), rub
+        X.journal(f"rien trouvé pour la rubrique « {rub} » à la date {mmjj}")
+    return None, ""
+
+
+def date_longue(e: dict) -> str:
+    m, j = e["mmjj"].split("-")
+    return f"{int(j)} {MOIS[int(m) - 1]} {e['annee']}"
+
+
+CONSIGNE = """Tu écris le texte lu d'un flash culture vertical de 35 secondes, « %(rubrique)s ».
+RÈGLES ABSOLUES :
+- Utilise UNIQUEMENT les faits fournis ci-dessous. N'ajoute aucun fait, aucun chiffre, aucun nom, aucune date.
+- Ne répète jamais une information déjà dite dans une scène précédente.
+- Ton sobre, respectueux, sans emphase ni jugement personnel ; attribue les appréciations (« selon l'APS », « selon le président »).
+- 4 scènes. Total entre 85 et 100 mots. Phrases courtes, faciles à dire à voix haute.
+- Scène 1 : accroche qui commence par « %(rubrique)s » et donne la date.
+- Dernière scène : une phrase de conclusion tirée des faits, puis « Source : %(source)s. »
+- Pour chaque scène, une « carte » : 2 à 5 mots à afficher en gros à l'écran.
+Réponds en JSON : {"scenes":[{"texte":"...","carte":"..."}],"legende":"une phrase de légende sans hashtag"}
+
+Événement : %(titre)s (%(date)s)
+Faits :
+%(faits)s
+"""
+
+
+def rediger(e: dict) -> dict:
+    prompt = CONSIGNE % {"rubrique": RUBRIQUES[e["rubrique"]], "source": e["source"]["nom"].split(" (")[0], "titre": e["titre"], "date": date_longue(e),
+                         "faits": "\n".join("- " + f for f in e["faits"])}
+    for essai in range(4):
+        r = appeler_gemini(prompt, json_mode=True, temperature=0.2)
+        try:
+            sc = r["scenes"]
+            mots = sum(len(s["texte"].split()) for s in sc)
+            if len(sc) == 4 and 60 <= mots <= 115 and all(s.get("texte") and s.get("carte") for s in sc):
+                return {"scenes": [{"texte": s["texte"].strip(), "carte": s["carte"].strip()} for s in sc],
+                        "legende": (r.get("legende") or e["titre"]).strip()}
+        except Exception:
+            pass
+        X.journal(f"rédaction IA : essai {essai + 1} inutilisable, nouvelle tentative")
+        time.sleep(10 * (essai + 1))
+    X.journal("rédaction IA inutilisable : texte de secours tiré des faits")
+    f = e["faits"]
+    return {"scenes": [
+        {"texte": f"{RUBRIQUES[e['rubrique']]}, le {date_longue(e)}. {f[0]}", "carte": date_longue(e)},
+        {"texte": f[1] if len(f) > 1 else f[0], "carte": "Le contexte"},
+        {"texte": f[-1], "carte": "À retenir"},
+        {"texte": "Source : " + e["source"]["nom"].split(" (")[0] + ".", "carte": "Source"},
+    ], "legende": e["titre"]}
+
+
+def texte_centre(d, texte, y, taille, couleur, largeur_max=900, grasse=True, interligne=1.15):
+    f = X.police(taille, grasse)
+    lignes, cur = [], ""
+    for mot in texte.split():
+        t = (cur + " " + mot).strip()
+        if d.textlength(t, font=f) <= largeur_max:
+            cur = t
+        else:
+            lignes.append(cur)
+            cur = mot
+    lignes.append(cur)
+    for l in lignes:
+        w = d.textlength(l, font=f)
+        d.text(((W - w) / 2, y), l, font=f, fill=couleur)
+        y += int(taille * interligne)
+    return y
+
+
+def carte(i: int, total: int, scene: dict, e: dict) -> Image.Image:
+    rubrique = RUBRIQUES[e["rubrique"]].upper()
+    img = Image.new("RGB", (W, H), NUIT)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, 26], fill=VERT)
+    d.rectangle([0, 26, W, 40], fill=BLANC)
+    d.rectangle([0, 40, W, 54], fill=ROUGE)
+    texte_centre(d, rubrique, 150, 46, (200, 200, 195))
+    d.line([(390, 225), (690, 225)], fill=ROUGE, width=6)
+    if i == 0:
+        y = texte_centre(d, f"{int(e['mmjj'].split('-')[1])} {MOIS[int(e['mmjj'].split('-')[0]) - 1].upper()}", 560, 120, BLANC)
+        texte_centre(d, str(e["annee"]), y + 10, 220, ROUGE)
+    else:
+        texte_centre(d, scene["carte"].upper(), 640, 96, BLANC, largeur_max=860)
+    for k in range(total):
+        x = 540 - (total * 44) // 2 + k * 44 + 22
+        d.ellipse([x - 9, 1640, x + 9, 1658], fill=ROUGE if k == i else (70, 80, 75))
+    texte_centre(d, "FLASH CULTURE · @bastaps", 1790, 36, (150, 155, 150), grasse=False)
+    return img
+
+
+def ass(mots_par_scene: list, sortie: Path):
+    def ts(s):
+        return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
+    lignes = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "",
+              "[V4+ Styles]",
+              "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
+              "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, "
+              "Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+              f"Style: S,{X.police_ass()},62,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,70,70,595,1",
+              "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    for mots, decal in mots_par_scene:
+        blocs = [mots[i:i + 4] for i in range(0, len(mots), 4)]
+        for b, bloc in enumerate(blocs):
+            fin_bloc = blocs[b + 1][0]["debut"] if b + 1 < len(blocs) else bloc[-1]["fin"] + 0.3
+            for k, m in enumerate(bloc):
+                debut = m["debut"]
+                fin = bloc[k + 1]["debut"] if k + 1 < len(bloc) else fin_bloc
+                txt = " ".join((r"{\c&H00D4FF&}" + x["mot"] + r"{\c&HFFFFFF&}") if j == k else x["mot"]
+                               for j, x in enumerate(bloc))
+                lignes.append(f"Dialogue: 0,{ts(debut + decal)},{ts(fin + decal)},S,,0,0,0,,{txt}")
+    sortie.write_text("\n".join(lignes), encoding="utf-8")
+
+
+def produire(e: dict, dossier: Path) -> Path:
+    dossier.mkdir(parents=True, exist_ok=True)
+    red = rediger(e)
+    X.journal("texte : " + " | ".join(s["texte"] for s in red["scenes"]))
+    clips, auds, mots_scenes, t = [], [], [], 0.0
+    for i, sc in enumerate(red["scenes"]):
+        mp3 = dossier / f"voix{i}.mp3"
+        mots = X.synthetiser(sc["texte"], mp3)
+        d = X.duree(mp3) + PAUSE
+        png, mp4, wav = dossier / f"carte{i}.png", dossier / f"scene{i}.mp4", dossier / f"voix{i}.wav"
+        carte(i, len(red["scenes"]), sc, e).save(png)
+        X.ffmpeg("-loop", 1, "-i", png, "-vf",
+                 f"zoompan=z='min(zoom+0.0005,1.07)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(d * FPS) + 1}:s={W}x{H}:fps={FPS},format=yuv420p",
+                 "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", mp4)
+        X.ffmpeg("-i", mp3, "-af", f"apad=pad_dur={PAUSE}", "-ar", 44100, "-ac", 2, wav)
+        clips.append(mp4)
+        auds.append(wav)
+        mots_scenes.append((mots, t))
+        t += d
+    liste_v, liste_a = dossier / "v.txt", dossier / "a.txt"
+    liste_v.write_text("".join(f"file '{c.name}'\n" for c in clips), encoding="utf-8")
+    liste_a.write_text("".join(f"file '{a.name}'\n" for a in auds), encoding="utf-8")
+    X.ffmpeg("-f", "concat", "-safe", 0, "-i", "v.txt", "-c", "copy", "corps.mp4", cwd=dossier)
+    X.ffmpeg("-f", "concat", "-safe", 0, "-i", "a.txt", "-c", "copy", "voix.wav", cwd=dossier)
+    ass(mots_scenes, dossier / "sub.ass")
+    total = t
+    sortie = dossier / "flash-culture.mp4"
+    X.ffmpeg("-i", "corps.mp4", "-i", "voix.wav", "-stream_loop", -1, "-i", TAPIS,
+             "-filter_complex",
+             f"[0:v]ass=sub.ass[v];[2:a]volume=0.10,afade=t=out:st={total - 1.5:.2f}:d=1.5[m];"
+             f"[1:a][m]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+             "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium",
+             "-crf", "20", "-pix_fmt", "yuv420p", "-r", FPS, "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+             sortie.name, cwd=dossier)
+    meta = {
+        "rubrique": RUBRIQUES[e["rubrique"]], "id": e["id"], "titre": f"{RUBRIQUES[e['rubrique']]} · {e['titre']}",
+        "date_evenement": date_longue(e), "sensible": bool(e.get("sensible")),
+        "duree_s": round(total, 1), "source": e["source"],
+        "legende": f"{red['legende']}\n\nSource : {e['source']['nom']}.\n\n{HASHTAGS[e['rubrique']]}",
+        "contenu_ia": True, "statut": "a_valider",
+        "texte": [s["texte"] for s in red["scenes"]],
+    }
+    (dossier / "flash-culture.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    for p in dossier.glob("*"):
+        if p.name not in ("flash-culture.mp4", "flash-culture.json"):
+            p.unlink()
+    return sortie
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--id")
+    ap.add_argument("--rubrique", choices=list(RUBRIQUES), help="forcer la rubrique (sinon : grille de la semaine)")
+    ap.add_argument("--date", help="MM-JJ (sinon : aujourd'hui, heure d'Alger)")
+    ap.add_argument("--sortie", default="culture-out")
+    a = ap.parse_args()
+    e, _ = choisir(a.id, a.rubrique or "", a.date or "")
+    if not e:
+        X.journal("aucune entrée d'éphéméride pour cette date : rien à produire")
+        sys.exit(3)
+    out = produire(e, Path(a.sortie).resolve())
+    X.journal(f"terminé : {out}")
+
+
+if __name__ == "__main__":
+    main()
