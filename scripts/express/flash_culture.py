@@ -20,6 +20,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import io
+import os
 
 import requests
 from PIL import Image, ImageDraw, ImageEnhance
@@ -328,6 +329,38 @@ def _commons_une_requete(requete: str, n: int = 3) -> list:
     return sortie
 
 
+def pexels_images(requetes, n: int = 4) -> list:
+    """Photos libres de Pexels (licence gratuite, sans attribution obligatoire) pertinentes : le texte descriptif doit citer un mot de la requête."""
+    cle = os.environ.get("PEXELS_API_KEY", "")
+    if not cle:
+        return []
+    requetes = [requetes] if isinstance(requetes, str) else list(requetes or [])
+    sortie = []
+    for q in requetes:
+        mots = [m.lower() for m in re.findall(r"[\wÀ-ÿ']+", q) if len(m) > 3 and m.lower() not in ("algérie", "algeria", "alger")]
+        try:
+            r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": cle, "User-Agent": "Mozilla/5.0"},
+                             params={"query": q, "per_page": 15, "orientation": "portrait"}, timeout=30)
+            fiches = r.json().get("photos", [])
+        except Exception as ex:
+            X.journal(f"Pexels indisponible ({type(ex).__name__})")
+            return sortie
+        for f in fiches:
+            alt = (f.get("alt") or "").lower() + " " + f.get("url", "").lower()
+            if mots and not any(m in alt for m in mots):
+                continue
+            try:
+                img = Image.open(io.BytesIO(requests.get(f["src"]["large2x"], timeout=60).content)).convert("RGB")
+            except Exception:
+                continue
+            sortie.append({"img": img, "auteur": f.get("photographer", "Pexels"), "licence": "Licence Pexels", "url": f.get("url", ""),
+                           "credit": f"Photo : {f.get('photographer', 'Pexels')} · Pexels"})
+            if len(sortie) >= n:
+                return sortie
+    X.journal(f"photos Pexels retenues : {len(sortie)}")
+    return sortie
+
+
 def fond_photo(photo: dict) -> Image.Image:
     img = photo["img"]
     k = max(W / img.width, H / img.height)
@@ -411,6 +444,10 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     red = rediger(e)
     X.journal("texte : " + " | ".join(s["texte"] for s in red["scenes"]))
     photos = commons_images(e.get("recherche_image", ""))
+    if len(photos) < 3:        # peu de photos libres sur Commons : complément Pexels (requêtes anglaises + nom du sujet)
+        requetes = list(e.get("recherche_image") or []) if isinstance(e.get("recherche_image"), list) else [e.get("recherche_image", "")]
+        requetes += [f"{e['nom']} Algeria"] if e.get("nom") else [f"{e['titre']}"]
+        photos += pexels_images([q for q in requetes if q], 4 - len(photos))
     clips, auds, mots_scenes, t = [], [], [], 0.0
     fournisseurs = set()
     for i, sc in enumerate(red["scenes"]):
