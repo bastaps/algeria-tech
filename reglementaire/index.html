@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="format-detection" content="telephone=no">
+    <title>Veille réglementaire télécoms en Algérie — Algeria Tech</title>
+    <meta name="description" content="Suivez la réglementation des télécommunications en Algérie : décisions de l'ARPCE et textes du Journal officiel.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://algeriatechnews.com/reglementaire/">
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website">
+    <meta property="og:title"       content="Veille réglementaire télécoms en Algérie — Algeria Tech">
+    <meta property="og:description" content="Suivez la réglementation des télécommunications en Algérie : décisions de l'ARPCE et textes du Journal officiel.">
+    <meta property="og:image"       content="https://algeriatechnews.com/images/logo_v2.png">
+    <meta property="og:url"         content="https://algeriatechnews.com/reglementaire/">
+    <meta property="og:site_name"   content="Algeria Tech">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card"        content="summary">
+    <meta name="twitter:title"       content="Veille réglementaire télécoms en Algérie — Algeria Tech">
+    <meta name="twitter:description" content="Suivez la réglementation des télécommunications en Algérie : décisions de l'ARPCE et textes du Journal officiel.">
+    <meta name="twitter:image"       content="https://algeriatechnews.com/images/logo_v2.png">
+
+    <!-- Flux RSS -->
+    <link rel="alternate" type="application/rss+xml" title="Algeria Tech — Flux RSS" href="/rss.xml">
+
+    <!-- Schema.org Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Algeria Tech",
+      "url": "https://algeriatechnews.com",
+      "logo": "https://algeriatechnews.com/images/logo_v2.png",
+      "description": "Média numérique algérien spécialisé dans les télécommunications, la tech et l'innovation.",
+      "founder": { "@type": "Person", "name": "Basta" },
+      "sameAs": ["https://www.youtube.com/@algeriatechbasta"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Algeria Tech",
+      "url": "https://algeriatechnews.com/",
+      "inLanguage": "fr",
+      "publisher": { "@type": "Organization", "name": "Algeria Tech" }
+    }
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#006233">
+    <link rel="apple-touch-icon" href="/images/logo_v2.jpeg">
+
+    <!-- Préconnexions aux CDN (élimine la latence DNS + TLS au plus tôt) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://api.rss2json.com">
+    <link rel="dns-prefetch" href="https://rss.app">
+
+    <!-- CSS critique chargé en priorité -->
+    <script>try{var _q=location.search.match(/[?&]ui=(\w+)/);if(_q)localStorage.setItem('at-ui',_q[1]);var _u=localStorage.getItem('at-ui')||'a';if(_u==='a'||_u==='b'||_u==='c')document.documentElement.classList.add('m'+_u)}catch(e){document.documentElement.classList.add('ma')}</script>
+    <link rel="stylesheet" href="/mobile-a.css?v=2" media="(max-width:640px)">
+    <link rel="stylesheet" href="/mobile-b.css?v=1" media="(max-width:640px)">
+    <link rel="stylesheet" href="/mobile-c.css?v=1" media="(max-width:640px)">
+    <link rel="stylesheet" href="/mobile-ui.css?v=1">
+    <link rel="preload" href="/style.css?v=21" as="style">
+    <!-- Données des cartes : téléchargement lancé dès le <head> (avant l'exécution de script.js) -->
+    <link rel="preload" href="/articles-list.json" as="fetch" crossorigin="anonymous">
+    <link rel="stylesheet" href="/style.css?v=21">
+    <link rel="stylesheet" href="/at-personnalisation.css?v=1">
+
+    <!-- Font Awesome : async (non-bloquant) — icônes apparaissent après le contenu, évite les 7s de blocage CDN -->
+    <link rel="preload" href="/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+
+    <!-- Google Fonts : non-bloquant avec display=swap -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
+
+    <!-- Liens réservés à l'admin connecté (cookie indicateur at_ui posé à la connexion ; la page reste protégée côté serveur) -->
+    <style>html:not(.is-admin) .at-admin-only{display:none!important}</style>
+    <script>try{if(/(?:^|;\s*)at_ui=1/.test(document.cookie))document.documentElement.classList.add('is-admin')}catch(e){}</script>
+</head>
+<body>
+    <div class="reading-progress" id="readingProgress"></div>
+    
+    <header>
+        <div class="top-bar" dir="ltr">
+            <div class="container">
+                <div class="top-bar-left">
+                    <span><i class="fas fa-map-marker-alt" style="color:#D21034; margin-right:5px;"></i> Alger, Algérie</span>
+                    <span id="liveClock" style="font-weight: 500; margin-left: 8px;"></span>
+                    <span id="currentDate"></span>
+                    <div class="weather-wrap">
+                        <span id="weatherWidget" class="weather-trigger"><i class="fas fa-sun" style="color:#fbbf24; margin-right:4px;"></i><b>–°C</b></span>
+                        <div class="weather-card" id="weatherCard"></div>
+                    </div>
+                    <div class="currency-wrap">
+                        <span class="currency-trigger" title="Cours Officiels Banque d'Algérie">
+                            <i class="fas fa-exchange-alt" style="color:#f59e0b; margin-right:4px;"></i><b>DZD</b>
+                            <i class="fas fa-circle-notch fa-spin" id="ccLoadingIcon" style="display:none; font-size:0.6rem; margin-left:3px; color:#f59e0b; opacity:0.8;"></i>
+                        </span>
+                        <div class="currency-card" id="currencyCard"></div>
+                    </div>
+                </div>
+                <div class="top-bar-right">
+                    <a href="https://www.facebook.com/algeriatechbasta/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/@algeriatechbasta" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                    <a href="https://wa.me/?text=Algeria%20Tech%20%E2%80%94%20https%3A%2F%2Falgeriatechnews.com" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header" id="siteHeader" dir="ltr">
+            <div class="container header-content at-grid">
+
+                <!-- ═══ Logo (occupe les 2 lignes) ═══ -->
+                <div class="logo at-logo" onclick="goHome()">
+                    <img src="/images/logo_v2-256.webp" alt="Algeria Tech" class="logo-img">
+                    <div class="logo-text">
+                        <h1>Algeria <span>Tech</span></h1>
+                        <p>By Basta</p>
+                    </div>
+                </div>
+
+                <!-- ═══ Pile de navigation : 2 lignes ═══ -->
+                <div class="at-nav-stack">
+
+                    <!-- ── Ligne 1 : Navigation principale ── -->
+                    <nav class="main-nav at-mainnav" aria-label="Navigation principale">
+                        <ul>
+                            <li><a href="#" class="active" onclick="goHome()" data-i18n-ar="الرئيسية" data-i18n-en="Home">Accueil</a></li>
+                            <li><a href="#" onclick="filterByCategory('Algérie')" data-i18n-ar="الجزائر" data-i18n-en="Algeria">Algérie</a></li>
+                            <li><a href="#" onclick="filterByCategory('Télécoms')" data-i18n-ar="الاتصالات" data-i18n-en="Telecoms">Télécoms</a></li>
+                            <li><a href="#" onclick="filterByCategory('Mobile')" data-i18n-ar="الهاتف المحمول" data-i18n-en="Mobile">Mobile</a></li>
+                            <li><a href="#" onclick="filterByCategory('Startups')" data-i18n-ar="الشركات الناشئة" data-i18n-en="Startups">Startups</a></li>
+                            <li><a href="#" onclick="filterByCategory('IA')" data-i18n-ar="الذكاء الاصطناعي" data-i18n-en="AI">IA</a></li>
+                            <li><a href="#" class="at-ut-nav" onclick="filterByCategory('Univers Tech')" data-i18n-ar="عالم التقنية" data-i18n-en="Tech Universe"><i class="fas fa-layer-group" aria-hidden="true"></i> Univers Tech</a></li>
+                            <li><a href="#" onclick="filterByCategory('Fintech')" data-i18n-ar="التكنولوجيا المالية" data-i18n-en="Fintech">Fintech</a></li>
+                            <li><a href="#" onclick="filterByCategory('Innovation')" data-i18n-ar="الابتكار" data-i18n-en="Innovation">Innovation</a></li>
+                            <li><a href="#" onclick="filterByCategory('Internationale')" data-i18n-ar="العالم" data-i18n-en="World">Monde</a></li>
+                        </ul>
+                    </nav>
+
+                    <!-- ── Ligne 2 : Le Hub des catégories (badges scrollables) ── -->
+                    <div class="at-hub" aria-label="Hub des catégories">
+                        <div class="at-hub-track">
+                            <!-- Outils plateforme mis en avant (puces de marque) -->
+                            <a class="at-badge at-badge--tool" id="nav-revue" href="#" onclick="showRevue();return false;" style="--chip:#38bdf8" data-i18n-ar="مراجعة الصحافة" data-i18n-en="Press Review"><i class="fas fa-newspaper"></i>Revue de Presse</a>
+                            <a class="at-badge at-badge--tool" id="nav-comparateur" href="#" onclick="showComparateur();return false;" style="--chip:#fb923c" data-i18n-ar="مقارنة العروض" data-i18n-en="Mobile Comparison"><i class="fas fa-mobile-alt"></i>Comparateur Mobile</a>
+                            <a class="at-badge at-badge--tool" href="/operateurs" style="--chip:#34d399" data-i18n-ar="المشغّلون" data-i18n-en="Operators"><i class="fas fa-signal"></i>Opérateurs</a>
+                            <a class="at-badge at-badge--tool" href="/entreprises" style="--chip:#c8962e" data-i18n-ar="الشركات" data-i18n-en="Companies"><i class="fas fa-building"></i>Entreprises</a>
+                            <a class="at-badge at-badge--tool" href="/infographies/index.html" style="--chip:#f87171" data-i18n-ar="الإنفوغرافيك" data-i18n-en="Infographics"><i class="fas fa-chart-pie"></i>Infographies</a>
+                            <a class="at-badge at-badge--tool" href="/ae-tech.html" style="--chip:#10b981" data-i18n-ar="دليل المقاول الذاتي" data-i18n-en="AE Guide"><i class="fas fa-briefcase"></i>AE Tech DZ</a>
+                            <a class="at-badge at-badge--tool" href="/cv-massar/A-en-ligne/" style="--chip:#d4a017" data-i18n-ar="مسار المهني" data-i18n-en="CV Massar"><i class="fas fa-file-alt"></i>CV Massar El Mihani</a>
+                            <a class="at-badge at-badge--tool at-admin-only" href="/assistant-vocal" style="--chip:#8b5cf6" data-i18n-ar="المساعد الصوتي" data-i18n-en="Voice Assistant"><i class="fas fa-microphone-lines"></i>Basta Info</a>
+                            <!-- Studio : visible uniquement sur l'installation locale (révélé par JS) -->
+                            <a class="at-badge at-badge--tool at-local-only" id="nav-studio" href="/studio" hidden style="--chip:#e7c66b;display:none" data-i18n-ar="الاستوديو" data-i18n-en="Studio"><i class="fas fa-layer-group"></i>Studio</a>
+
+                        </div>
+
+                        <!-- Menu déroulant épinglé hors du rail défilant : toujours visible -->
+                        <button type="button" id="exploreBtn" class="at-badge at-badge--explore" aria-haspopup="true" aria-expanded="false" aria-controls="exploreMenu" data-i18n-ar="استكشاف" data-i18n-en="Explore">
+                            <i class="fas fa-compass"></i>Explorer<i class="fas fa-chevron-down at-explore-caret" aria-hidden="true"></i>
+                            <span class="at-explore-live" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ═══ Bloc utilitaires compact (colonne verticale) ═══ -->
+                <div class="header-actions at-utils">
+                    <div class="at-search" id="atSearch">
+                        <input type="text" id="searchInput" class="at-search-input" placeholder="Rechercher…" aria-label="Rechercher un article">
+                        <button class="at-util-btn at-search-btn" id="searchToggle" aria-label="Ouvrir la recherche" title="Rechercher">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                    <button class="at-util-btn theme-toggle" onclick="toggleTheme()" aria-label="Basculer mode nuit / jour" title="Mode nuit / jour">
+                        <i class="fas fa-moon at-i-moon"></i><i class="fas fa-sun at-i-sun"></i>
+                    </button>
+                    <button id="langToggle" class="lang-toggle" onclick="AT_LANG.cycle()" title="Changer de langue" aria-label="Changer de langue">
+                        <span class="lt-opt lt-active" data-lang="fr">Français</span><span class="lt-opt" data-lang="ar">عربي</span><span class="lt-opt" data-lang="en">English</span>
+                    </button>
+                    <button class="hamburger-btn at-hamburger" id="hamburgerBtn" onclick="toggleMobileMenu()" aria-label="Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══ Menu « Explorer » du hub (panneau flottant, positionné en JS) ═══ -->
+    <div id="exploreMenu" class="at-explore-menu" role="menu" aria-label="Explorer la plateforme">
+        <a role="menuitem" href="#" onclick="filterByCategory('Univers Tech');return false;" style="--chip:#8b5cf6"><i class="fas fa-layer-group"></i><span>Univers Tech</span></a>
+        <a role="menuitem" href="#" onclick="showVeille();return false;" style="--chip:#4a9eff" data-i18n-ar="الرصد الذكي"><i class="fas fa-satellite-dish"></i><span>Veille</span><span class="at-mini-dot" aria-hidden="true"></span></a>
+        <a role="menuitem" href="/actualites-tic" style="--chip:#fb7185" data-i18n-ar="مراقبة المؤسسات والإعلام"><i class="fas fa-share-alt"></i><span>Institutions &amp; médias</span><span class="at-mini-dot" aria-hidden="true"></span></a>
+        <a role="menuitem" href="/barometre" style="--chip:#a78bfa" data-i18n-ar="المرصد"><i class="fas fa-chart-line"></i><span>Observatoire</span></a>
+        <a role="menuitem" href="#" onclick="filterByCategory('Vidéo');return false;" style="--chip:#DC2626" data-i18n-ar="فيديو"><i class="fas fa-play-circle"></i><span>Vidéo</span></a>
+        <a role="menuitem" href="/ae-tech.html" style="--chip:#10b981" data-i18n-ar="دليل المقاول الذاتي"><i class="fas fa-briefcase"></i><span>Guide Auto-entrepreneur</span></a>
+        <a role="menuitem" href="/dzphones/" style="--chip:#6366f1" data-i18n-ar="مقارنة الهواتف الذكية"><i class="fas fa-mobile-alt"></i><span>Comparateur Smartphones</span></a>
+        <a role="menuitem" href="/cv-massar/A-en-ligne/" style="--chip:#d4a017" data-i18n-ar="مسار المهني"><i class="fas fa-file-alt"></i><span>CV Massar El Mihani</span><span class="at-mini-dot" aria-hidden="true"></span></a>
+        <div class="at-explore-sep" aria-hidden="true"></div>
+        <a role="menuitem" href="#" onclick="showReglementaire();return false;" style="--chip:#818cf8" data-i18n-ar="الإطار القانوني"><i class="fas fa-gavel"></i><span>Cadre légal</span></a>
+        <a role="menuitem" href="/wiki" style="--chip:#2dd4bf" data-i18n-ar="المعجم"><i class="fas fa-book-open"></i><span>Lexique TIC</span></a>
+        <!-- Studio : local uniquement (révélé par JS) -->
+        <a role="menuitem" href="/studio" class="at-local-only" hidden style="--chip:#e7c66b;display:none" data-i18n-ar="الاستوديو"><i class="fas fa-layer-group"></i><span>Studio (local)</span><span class="at-mini-dot" aria-hidden="true"></span></a>
+    </div>
+
+    <main id="mainContent">
+
+        <section class="breaking-news" id="breakingNewsSection">
+            <div class="container">
+                <span class="breaking-label-group">
+                    <span class="breaking-label" data-i18n-ar="عاجل">URGENT</span>
+                    <span class="breaking-live-dot" aria-hidden="true"></span>
+                </span>
+                <div class="breaking-ticker">
+                    <div class="ticker-track" id="breakingTicker"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-section container" id="heroSection">
+            <div class="hero-grid" id="heroGrid"></div>
+        </section>
+
+        <section class="container at-ut-band" id="universTechBand" aria-label="Univers Tech" hidden>
+            <div class="at-ut-head">
+                <h2><i class="fas fa-layer-group" aria-hidden="true"></i> Univers Tech <small>guides, tests, produits, jeux et concours</small></h2>
+                <a href="#" onclick="filterByCategory('Univers Tech');return false;" class="at-ut-all">Tout voir <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+            <div class="at-ut-grid" id="universTechGrid"></div>
+        </section>
+
+        <div class="container content-layout">
+            <div class="news-column">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n-ar="آخر الأخبار"><span class="icon"><i class="fas fa-bolt"></i></span> Dernières Actualités</h2>
+                    <div class="tag-filters">
+                        <button class="tag-filter active" onclick="filterByCategory('all', event)" data-i18n-ar="الكل">Tous</button>
+                        <button class="tag-filter" onclick="filterByCategory('Télécoms', event)" data-i18n-ar="الاتصالات">Télécoms</button>
+                        <button class="tag-filter" onclick="filterByCategory('Startups', event)" data-i18n-ar="الشركات الناشئة">Startups</button>
+                        <button class="tag-filter" onclick="filterByCategory('Mobile', event)" data-i18n-ar="الهاتف المحمول">Mobile</button>
+                        <button class="tag-filter" onclick="filterByCategory('Entreprises', event)" data-i18n-ar="المؤسسات">Entreprises</button>
+                        <button class="tag-filter tag-ut" onclick="filterByCategory('Univers Tech', event)" data-i18n-ar="عالم التقنية">Univers Tech</button>
+                    </div>
+                </div>
+                <div class="news-grid" id="newsGrid"></div>
+                <div class="pagination" id="pagination"></div>
+            </div>
+            <aside class="sidebar">
+                <div class="sidebar-widget express-widget" id="expressWidget" hidden></div>
+                <div class="sidebar-widget">
+                    <h3 class="widget-title" data-i18n-ar="أخبار سريعة"><i class="fas fa-bolt"></i> Brèves</h3>
+                    <ul class="trending-list" id="brevesList"></ul>
+                    <div class="pagination breves-pagination" id="brevesPagination"></div>
+                </div>
+                <div class="sidebar-widget newsletter-widget">
+                    <h3 class="widget-title" data-i18n-ar="النشرة الإخبارية"><i class="fas fa-envelope-open-text"></i> Newsletter</h3>
+                    <p data-i18n-ar="احصل على أهم أخبار التكنولوجيا كل صباح.">Recevez l'essentiel de l'actualité tech chaque matin.</p>
+                    <form class="newsletter-form" novalidate>
+                        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:0;top:0;pointer-events:none;width:1px;height:1px;opacity:0">
+                        <input type="email" required aria-label="Votre adresse email" placeholder="Votre adresse email" data-i18n-ar="بريدك الإلكتروني">
+                        <button type="submit" data-i18n-ar="اشترك">S'abonner</button>
+                    </form>
+                </div>
+                <div class="sidebar-widget">
+                    <h3 class="widget-title"><i class="fas fa-tags"></i> Tags</h3>
+                    <div class="tag-cloud" id="tagCloud"></div>
+                </div>
+                <div class="sidebar-widget">
+                    <h3 class="widget-title" data-i18n-ar="الأكثر قراءة"><i class="fas fa-fire"></i> Les Plus Lus</h3>
+                    <ul class="trending-list" id="trendingList"></ul>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- ════════════════════════════════════════════════════
+         VEILLE V2 — Dashboard Thématique RSS
+         ════════════════════════════════════════════════════ -->
+    <section id="veilleSection" style="display:none; margin:0 auto;">
+      <div class="veille-v2">
+
+        <!-- ── Bande KPI ──────────────────────────────────── -->
+        <div class="v2-stats-bar">
+          <div class="container v2-stats-inner">
+            <div class="v2-kpis">
+              <div class="v2-kpi"><i class="fas fa-newspaper"></i><strong id="vs-total">—</strong><span>articles</span></div>
+              <div class="v2-kpi v2-kpi--dz"><i class="fas fa-map-marker-alt"></i><strong id="vs-dz">—</strong><span>Algérie</span></div>
+              <div class="v2-kpi v2-kpi--fr"><i class="fas fa-globe-africa"></i><strong id="vs-fr">—</strong><span>Francophones</span></div>
+              <div class="v2-kpi v2-kpi--tic"><i class="fas fa-microchip"></i><strong id="vs-tic">—</strong><span>TIC & Digital</span></div>
+            </div>
+            <div class="v2-stats-right">
+              <span class="v2-live-badge" id="vSyncLabel"><i class="fas fa-circle"></i> Live</span>
+              <button class="v2-add-btn" onclick="openVeilleModal('add')"><i class="fas fa-plus"></i> Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Onglets Flux ───────────────────────────────── -->
+        <div class="v2-tabs-bar">
+          <div class="container">
+            <div class="v2-tabs" role="tablist">
+              <button class="v2-tab v2-tab--dz active" onclick="switchVeilleFlux('algerie',this)" data-flux="algerie">
+                <span>🇩🇿</span><span class="v2-tab-label">Algérie</span>
+                <span class="v2-tab-count" id="vtc-algerie">0</span>
+              </button>
+              <button class="v2-tab v2-tab--fr" onclick="switchVeilleFlux('francophone',this)" data-flux="francophone">
+                <span>🌍</span><span class="v2-tab-label">International Fr.</span>
+                <span class="v2-tab-count" id="vtc-francophone">0</span>
+              </button>
+              <button class="v2-tab v2-tab--tic" onclick="switchVeilleFlux('tic',this)" data-flux="tic">
+                <span>💻</span><span class="v2-tab-label">TIC & Digital</span>
+                <span class="v2-tab-count" id="vtc-tic">0</span>
+              </button>
+              <button class="v2-tab v2-tab--manuel" onclick="switchVeilleFlux('manuel',this)" data-flux="manuel">
+                <span>✏️</span><span class="v2-tab-label">Mes articles</span>
+                <span class="v2-tab-count" id="vtc-manuel">0</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Filtres thématiques ────────────────────────── -->
+        <div class="v2-topics-bar">
+          <div class="container v2-topics-inner">
+            <button class="v2-pill active" onclick="filterVeilleTopic('all',this)">Tous</button>
+            <button class="v2-pill" onclick="filterVeilleTopic('Infrastructures &amp; Réseaux',this)">📡 Infrastructures &amp; Réseaux</button>
+            <button class="v2-pill" onclick="filterVeilleTopic('Opérateurs &amp; Mobile',this)">📱 Opérateurs &amp; Mobile</button>
+            <button class="v2-pill" onclick="filterVeilleTopic('Internet &amp; Web',this)">🌐 Internet &amp; Web</button>
+            <button class="v2-pill" onclick="filterVeilleTopic('Data &amp; Cybersécurité',this)">🔒 Data &amp; Cyber</button>
+            <button class="v2-pill" onclick="filterVeilleTopic('Innovation &amp; Recherche',this)">🚀 Innovation</button>
+            <button class="v2-pill" onclick="filterVeilleTopic('Tech &amp; Numérique',this)">💻 Tech &amp; Numérique</button>
+            <button class="v2-pill" onclick="filterVeilleTopic('Tech',this)">🧩 Autres</button>
+          </div>
+        </div>
+
+        <!-- ── Grille de cartes ───────────────────────────── -->
+        <div class="container v2-body">
+          <div id="veilleLoading" class="v2-loading-msg" style="display:none;">
+            <i class="fas fa-spinner fa-spin"></i> Synchronisation de la veille…
+          </div>
+          <div class="v2-cards" id="veilleCards"></div>
+          <div class="v2-empty" id="veilleEmpty" style="display:none;">
+            <i class="fas fa-satellite-dish"></i>
+            <p>Aucun article dans cette catégorie pour l'instant.</p>
+          </div>
+          <div class="v2-more-wrap" id="veilleMoreWrap" style="display:none;">
+            <button class="v2-more-btn" onclick="loadMoreVeille()">
+              <i class="fas fa-chevron-down"></i> Voir plus d'articles
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section Comparateur d'offres mobiles -->
+    <section id="reglementaireSection" style="display:none;"></section>
+
+    <section id="comparateurSection" style="display:none;"></section>
+
+    <!-- Section Revue de Presse -->
+    <section id="revueSection" class="container revue-wrapper" style="display:none; margin: 0 auto;">
+        <div class="revue-container" id="revueContent">
+            <div class="revue-loading">
+                <i class="fas fa-spinner fa-spin"></i>
+                <p>Chargement de la revue de presse...</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="article-page" id="articlePage" style="display:none;">
+        <div class="container">
+            <button class="back-btn" onclick="goHome()" data-i18n-ar="العودة إلى الرئيسية"><i class="fas fa-arrow-left"></i> Retour à l'accueil</button>
+            <div class="article-wrapper">
+                <div class="article-content" id="articleContent">
+                      <div class="share-buttons">
+                        <button class="share-btn youtube" onclick="window.open('https://www.youtube.com/@algeriatechbasta', '_blank')">
+                          <i class="fab fa-youtube"></i> YouTube
+                        </button>
+                      </div>
+                    </div>
+            </div>
+            <div class="related-articles" id="relatedArticles">
+                <h3 data-i18n-ar="قد يعجبك أيضاً">Vous pourriez aussi aimer</h3>
+                <div class="related-grid" id="relatedGrid"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:15px;">
+                        <img src="/images/logo_v2-256.webp" alt="Algeria Tech" class="logo-img">
+                        <div class="logo-text"><div class="logo-name" style="color:#fff;">Algeria <span style="color:var(--secondary);">Tech</span></div></div>
+                    </div>
+                    <p>Algeria Tech est votre source d'information de référence sur l'actualité tech en Algérie par Basta.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/algeriatechbasta/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@algeriatechbasta" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/?text=Algeria%20Tech%20%E2%80%94%20https%3A%2F%2Falgeriatechnews.com" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Rubriques</h3>
+                    <ul>
+                        <li><a href="#" onclick="filterByCategory('Algérie')"><i class="fas fa-chevron-right"></i> Algérie</a></li>
+                        <li><a href="#" onclick="filterByCategory('Télécoms')"><i class="fas fa-chevron-right"></i> Télécoms</a></li>
+                        <li><a href="#" onclick="filterByCategory('Startups')"><i class="fas fa-chevron-right"></i> Startups</a></li>
+                        <li><a href="#" onclick="filterByCategory('Entreprises')"><i class="fas fa-chevron-right"></i> Entreprises</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Newsletter</a></li>
+                        <li><a href="/rss.xml"><i class="fas fa-chevron-right"></i> Flux RSS</a></li>
+                        <li><a href="/actualites-tic"><i class="fas fa-share-alt"></i> Institutions &amp; médias</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Légal</h3>
+                    <ul>
+                        <li><a href="/mentions-legales"><i class="fas fa-chevron-right"></i> Mentions légales</a></li>
+                        <li><a href="/confidentialite"><i class="fas fa-chevron-right"></i> Confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 Algeria Tech — The Pulse of Algerian Innovation · <a href="/admin-login.html" id="atAdminLink" rel="nofollow" style="color:inherit;opacity:.7;text-decoration:none;white-space:nowrap"><i class="fas fa-lock"></i> Espace rédaction</a></div>
+        </div>
+    </footer>
+
+    <button class="admin-btn" id="adminBtn" aria-label="Ajouter un article" onclick="toggleAdminPanel()"><i class="fas fa-plus"></i></button>
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut" onclick="window.scrollTo({top:0, behavior:'smooth'})"><i class="fas fa-arrow-up"></i></button>
+
+    <div class="admin-modal" id="adminModal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fermer" onclick="closeAdminPanel()"><i class="fas fa-times"></i></button>
+            <h2><i class="fas fa-pen-nib"></i> Créer un nouvel article</h2>
+
+            <!-- ── ZONE SMART IA ─────────────────────────────── -->
+            <div class="hub-smart-zone">
+                <div class="hub-smart-header">
+                    <i class="fas fa-robot"></i> Assistant IA
+                    <span class="hub-smart-hint">Collez un texte source, importez un PDF ou entrez une URL — l'IA remplit le formulaire.</span>
+                </div>
+                <div class="form-group" style="margin-bottom:8px;">
+                    <label><i class="fas fa-link" style="color:#D21034"></i> URL source de l'article</label>
+                    <div class="hub-url-row">
+                        <input type="url" aria-label="URL de la source" id="sourceUrl" placeholder="https://site-source.com/article...">
+                        <button type="button" class="hub-btn hub-btn-web" id="hubUrlBtn" onclick="hubFetchFromUrl()">
+                            <i class="fas fa-globe"></i><span>Importer</span>
+                        </button>
+                    </div>
+                    <div id="hubSourceBadge" class="hub-source-badge hidden"></div>
+                </div>
+                <div class="form-group" style="margin-bottom:6px;">
+                    <label for="hubSmartBox"><i class="fas fa-paste" style="color:#D21034"></i> Texte brut à traiter</label>
+                    <textarea aria-label="Texte source" id="hubSmartBox" rows="4" placeholder="Collez ici le texte source (arabe, anglais, français)…"></textarea>
+                    <small id="hubCharCount" style="color:#888;font-size:0.75rem;">0 caractères</small>
+                </div>
+                <div class="hub-smart-actions">
+                    <button type="button" class="hub-btn" id="hubPdfBtn" onclick="document.getElementById('hub-pdf-input').click()">
+                        <i class="fas fa-file-pdf"></i><span>PDF</span>
+                    </button>
+                    <input type="file" aria-label="Fichier PDF" id="hub-pdf-input" accept=".pdf" style="display:none" onchange="hubTranscribePDF(this)">
+                    <button type="button" class="hub-btn" id="hubTranslateBtn" onclick="hubTranslate()">
+                        <i class="fas fa-language"></i><span>Traduire</span>
+                    </button>
+                    <div class="hub-gen-wrap" id="hubGenWrap">
+                        <button type="button" class="hub-btn hub-btn-generate" id="hubGenBtn">
+                            <i class="fas fa-pen-nib"></i><span>Générer</span> <i class="fas fa-caret-down"></i>
+                        </button>
+                        <div class="hub-gen-dropdown" id="hubGenDropdown">
+                            <button type="button" class="hub-gen-option" data-style="aps"><i class="fas fa-landmark"></i> APS <small>agence, factuel</small></button>
+                            <button type="button" class="hub-gen-option" data-style="pro"><i class="fas fa-feather-alt"></i> Pro étoffé <small>magazine, analyse</small></button>
+                            <button type="button" class="hub-gen-option" data-style="breve"><i class="fas fa-bolt"></i> Brève <small>3 paragraphes</small></button>
+                        </div>
+                    </div>
+                    <button type="button" class="hub-btn hub-btn-fill" id="hubFillBtn" onclick="hubFill()">
+                        <i class="fas fa-fill-drip"></i><span>Remplir</span>
+                    </button>
+                </div>
+            </div>
+            <!-- ── FIN ZONE SMART IA ─────────────────────────── -->
+
+            <form id="articleForm" onsubmit="submitArticle(event)">
+                <div class="form-group"><label for="titre">Titre <span class="required">*</span></label><input type="text" id="titre" required></div>
+                <div class="form-row">
+                    <div class="form-group"><label for="categorie">Catégorie <span class="required">*</span></label>
+                        <select id="categorie" required><option value="">-- Sélectionner --</option><option value="Algérie">Algérie</option><option value="Télécoms">Télécoms</option><option value="Mobile">Mobile</option><option value="Startups">Startups</option><option value="IA">IA</option><option value="Fintech">Fintech</option><option value="Univers Tech">Univers Tech</option><option value="Innovation">Innovation</option><option value="Monde">Monde</option><option value="Vidéo">Vidéo</option><option value="Infographies">Infographies</option><option value="Entreprises">Entreprises</option></select>
+                    </div>
+                    <div class="form-group"><label for="date">Date <span class="required">*</span></label><input type="date" id="date" required></div>
+                    <div class="form-group"><label for="heure">Heure <span class="required">*</span></label><input type="time" id="heure" required></div>
+                </div>
+                <div class="form-group"><label for="extrait">Extrait <span class="required">*</span></label><textarea id="extrait" rows="2" required></textarea></div>
+                <div class="form-group"><label for="tags">Tags (séparés par des virgules)</label><input type="text" id="tags"></div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="position"><i class="fas fa-thumbtack"></i> Position à la Une</label>
+                        <select id="position">
+                            <option value="">Automatique (par date)</option>
+                            <option value="1">Position 1 — Une principale</option>
+                            <option value="2">Position 2 — Une secondaire</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="display:flex;align-items:center;gap:8px;padding-top:22px;">
+                        <label style="display:flex;align-items:center;gap:6px;font-weight:normal;cursor:pointer;">
+                            <input type="checkbox" id="isBreve" style="width:auto;">
+                            <i class="fas fa-bolt"></i> Publier en Brèves (n'apparaît pas en Une)
+                        </label>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Image</label>
+                        <div class="file-input-wrapper">
+                            <input type="file" id="image" accept="image/*" onchange="previewImage(event)">
+                            <label for="image" class="file-label"><i class="fas fa-image"></i> Choisir une image</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="video">Vidéo YouTube (Lien)</label>
+                        <input type="url" id="video" placeholder="https://www.youtube.com/...">
+                    </div>
+                </div>
+                <div class="image-preview" id="imagePreview"></div>
+                <div class="form-group"><label for="contenu">Contenu <span class="required">*</span></label><textarea id="contenu" rows="8" required placeholder="Rédigez votre article ici (Markdown supporté)"></textarea></div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="closeAdminPanel()"><i class="fas fa-times"></i> Annuler</button>
+                    <button type="submit" class="btn-primary"><i class="fas fa-rocket"></i> Créer & Déployer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="admin-modal" id="veilleModal">
+        <div class="modal-content" style="max-width:500px;">
+            <button class="modal-close" aria-label="Fermer" onclick="closeVeilleModal()"><i class="fas fa-times"></i></button>
+            <h2 id="veilleModalTitle"><i class="fas fa-plus"></i> Ajouter un article de veille</h2>
+            <form id="veilleForm" onsubmit="handleVeilleSubmit(event)">
+                <input type="hidden" id="veilleEditId">
+                <div class="form-group"><label for="veilleTitle">Titre <span class="required">*</span></label><input type="text" id="veilleTitle" required></div>
+                <div class="form-group"><label for="veilleUrl">URL de l'article <span class="required">*</span></label><input type="url" id="veilleUrl" required></div>
+                <div class="form-group"><label for="veilleTags">Tags (séparés par des virgules)</label><input type="text" id="veilleTags"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="closeVeilleModal()">Annuler</button>
+                    <button type="submit" class="btn-primary"><i class="fas fa-check"></i> Enregistrer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="admin-modal" id="revueArticleModal">
+        <div class="modal-content revue-article-modal-content">
+            <button class="modal-close" aria-label="Fermer" onclick="closeRevueArticle()"><i class="fas fa-times"></i></button>
+            <div id="revueArticleBody"></div>
+        </div>
+    </div>
+
+    <!-- Mode Immersif : version interactive maison d'un article (contenu chargé depuis interactifs/<id>.html) -->
+    <div class="admin-modal at-immersive-modal" id="immersiveModal" onclick="if(event.target===this)closeImmersiveMode()">
+        <div class="modal-content" id="immersiveModalBody"></div>
+    </div>
+
+    <div class="admin-modal" id="revueAddModal">
+        <div class="modal-content" style="max-width:500px;">
+            <button class="modal-close" aria-label="Fermer" onclick="closeRevueAddModal()"><i class="fas fa-times"></i></button>
+            <h2><i class="fas fa-plus"></i> Ajouter un article à la revue de presse</h2>
+            <form id="revueAddForm" onsubmit="handleRevueAddSubmit(event)">
+                <div class="form-group"><label for="revueAddTitre">Titre <span class="required">*</span></label><input type="text" id="revueAddTitre" required></div>
+                <div class="form-group"><label for="revueAddUrl">URL de l'article <span class="required">*</span></label><input type="url" id="revueAddUrl" required></div>
+                <div class="form-group"><label for="revueAddSource">Source</label><input type="text" id="revueAddSource" placeholder="ex: Algérie Éco"></div>
+                <div class="form-group"><label for="revueAddCategorie">Catégorie</label>
+                    <select id="revueAddCategorie">
+                        <option>IA</option><option>Télécoms</option><option>Startups</option>
+                        <option selected>Innovation</option><option>Numérique</option>
+                        <option>Cybersécurité</option><option>Réseaux</option>
+                    </select>
+                </div>
+                <div class="form-group"><label for="revueAddPays">Pays</label>
+                    <select id="revueAddPays"><option value="DZ" selected>🇩🇿 Algérie</option><option value="FR">🌐 International</option></select>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="closeRevueAddModal()">Annuler</button>
+                    <button type="submit" class="btn-primary"><i class="fas fa-check"></i> Ajouter</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MENU MOBILE -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay" onclick="toggleMobileMenu()"></div>
+    <nav class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <img src="/images/logo_v2-256.webp" alt="Algeria Tech" class="logo-img">
+                <div class="logo-text"><div class="logo-name">Algeria <span>Tech</span></div><p>By Basta</p></div>
+            </div>
+            <button class="mobile-menu-close" aria-label="Fermer le menu" onclick="toggleMobileMenu()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="mobile-search">
+            <i class="fas fa-search"></i>
+            <input type="text" aria-label="Rechercher un article" placeholder="Rechercher un article..." oninput="document.getElementById('searchInput').value=this.value; document.getElementById('searchInput').dispatchEvent(new Event('input'))">
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#" onclick="goHome(); toggleMobileMenu()" data-i18n-ar="الرئيسية"><i class="fas fa-home"></i> Accueil</a></li>
+            <li class="mobile-nav-section-label" data-i18n-ar="الأخبار">ACTUALITÉS</li>
+            <li><a href="#" onclick="filterByCategory('Algérie'); toggleMobileMenu()" data-i18n-ar="الجزائر"><i class="fas fa-flag" style="color:#006233"></i> Algérie</a></li>
+            <li><a href="#" onclick="filterByCategory('Télécoms'); toggleMobileMenu()" data-i18n-ar="الاتصالات"><i class="fas fa-satellite-dish" style="color:#1565C0"></i> Télécoms</a></li>
+            <li><a href="#" onclick="filterByCategory('Mobile'); toggleMobileMenu()" data-i18n-ar="الهاتف المحمول"><i class="fas fa-mobile-alt" style="color:#1565C0"></i> Mobile</a></li>
+            <li><a href="#" onclick="filterByCategory('Startups'); toggleMobileMenu()" data-i18n-ar="الشركات الناشئة"><i class="fas fa-rocket" style="color:#D97706"></i> Startups</a></li>
+            <li><a href="#" onclick="filterByCategory('Univers Tech'); toggleMobileMenu()" data-i18n-ar="عالم التقنية"><i class="fas fa-layer-group" style="color:#8b5cf6"></i> Univers Tech</a></li>
+            <li><a href="#" onclick="filterByCategory('Innovation'); toggleMobileMenu()" data-i18n-ar="الابتكار"><i class="fas fa-lightbulb" style="color:#fbbf24"></i> Innovation</a></li>
+            <li><a href="#" onclick="filterByCategory('Entreprises'); toggleMobileMenu()" data-i18n-ar="المؤسسات"><i class="fas fa-building" style="color:#64748b"></i> Entreprises</a></li>
+            <li><a href="#" onclick="filterByCategory('Internationale'); toggleMobileMenu()" data-i18n-ar="دولي"><i class="fas fa-globe" style="color:#0ea5e9"></i> Internationale</a></li>
+            <li><a href="#" onclick="filterByCategory('IA'); toggleMobileMenu()" data-i18n-ar="الذكاء الاصطناعي"><i class="fas fa-robot" style="color:#a78bfa"></i> IA</a></li>
+            <li><a href="#" onclick="filterByCategory('Vidéo'); toggleMobileMenu()" data-i18n-ar="فيديو"><i class="fas fa-play-circle" style="color:#DC2626"></i> Vidéo</a></li>
+            <li class="mobile-nav-section-label" data-i18n-ar="الرصد والاستخبارات"><i class="fas fa-brain" style="color:#a78bfa;margin-right:5px;"></i>INTELLIGENCE</li>
+            <li><a href="#" onclick="showVeille(); toggleMobileMenu()" data-i18n-ar="المراقبة الذكية"><i class="fas fa-satellite-dish" style="color:#4a9eff"></i> Veille Intelligence <span style="font-size:0.6rem;background:#22c55e;color:#fff;padding:1px 5px;border-radius:8px;margin-left:4px;">LIVE</span></a></li>
+            <li><a href="#" onclick="showRevue(); toggleMobileMenu()" data-i18n-ar="مراجعة الصحافة"><i class="fas fa-newspaper" style="color:#4ade80"></i> Revue de Presse</a></li>
+            <li><a href="/actualites-tic" data-i18n-ar="مراقبة المؤسسات والإعلام"><i class="fas fa-share-alt" style="color:#fb7185"></i> Veille institutions &amp; médias <span style="font-size:0.6rem;background:#22c55e;color:#fff;padding:1px 5px;border-radius:8px;margin-left:4px;">LIVE</span></a></li>
+            <li class="mobile-nav-section-label" data-i18n-ar="أدوات المنصة">PLATEFORME — OUTILS</li>
+            <li class="at-local-only" hidden style="display:none"><a href="/studio" data-i18n-ar="الاستوديو"><i class="fas fa-layer-group" style="color:#e7c66b"></i> Studio <span style="font-size:0.6rem;background:#e7c66b;color:#1a1a2e;padding:1px 5px;border-radius:8px;margin-left:4px;">LOCAL</span></a></li>
+            <li><a href="/barometre" data-i18n-ar="مرصد الرقمنة"><i class="fas fa-chart-line" style="color:#a78bfa"></i> Observatoire du Numérique</a></li>
+            <li><a href="#" onclick="showComparateur(); toggleMobileMenu()" data-i18n-ar="مقارنة العروض"><i class="fas fa-mobile-alt" style="color:#fb923c"></i> Comparateur Mobile</a></li>
+            <li><a href="#" onclick="showReglementaire(); toggleMobileMenu()" data-i18n-ar="الإطار القانوني"><i class="fas fa-gavel" style="color:#818cf8"></i> Cadre légal</a></li>
+            <li><a href="/wiki" data-i18n-ar="قاموس التكنولوجيا"><i class="fas fa-book-open" style="color:#2dd4bf"></i> Lexique TIC</a></li>
+            <li><a href="/operateurs" data-i18n-ar="المشغّلون المحمولون"><i class="fas fa-signal" style="color:#34d399"></i> Opérateurs Mobiles</a></li>
+            <li><a href="/entreprises" data-i18n-ar="الشركات والعلامات"><i class="fas fa-building" style="color:#c8962e"></i> Entreprises &amp; Marques</a></li>
+            <li><a href="/infographies/index.html" data-i18n-ar="الإنفوغرافيك"><i class="fas fa-chart-pie" style="color:#f87171"></i> Infographies</a></li>
+            <li><a href="/ae-tech.html" data-i18n-ar="دليل المقاول الذاتي"><i class="fas fa-briefcase" style="color:#10b981"></i> AE Tech DZ</a></li>
+            <li><a href="/cv-massar/A-en-ligne/" data-i18n-ar="مسار المهني"><i class="fas fa-file-alt" style="color:#d4a017"></i> CV Massar El Mihani</a></li>
+            <li class="at-admin-only"><a href="/assistant-vocal" data-i18n-ar="المساعد الصوتي"><i class="fas fa-microphone-lines" style="color:#8b5cf6"></i> Basta Info (assistant vocal)</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <button class="mobile-theme-btn" onclick="toggleTheme()"><i class="fas fa-moon"></i> Changer le thème</button>
+            <button class="lang-toggle" style="display:inline-flex;margin-top:8px;" onclick="AT_LANG.cycle()" id="langToggleMobile" title="Changer de langue">
+                <span class="lt-opt lt-active" data-lang="fr">Français</span><span class="lt-opt" data-lang="ar">عربي</span><span class="lt-opt" data-lang="en">English</span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="loading-overlay" id="loader"><div class="loader"></div><div class="loading-text">Chargement...</div></div>
+    <div class="toast" id="toast"></div>
+
+    <!-- Bannière de mise à jour (masquée par défaut) -->
+    <div id="sw-update-banner" style="display:none;position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#006233;color:#fff;padding:10px 20px;border-radius:24px;font-size:14px;font-weight:600;z-index:9999;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer;white-space:nowrap;">
+      🔄 Nouvelle version disponible — Cliquer pour mettre à jour
+    </div>
+
+    <!-- marked.js chargé AVANT script.js (requis pour le rendu markdown des articles) -->
+    <script>if(window.AbortController&&!AbortSignal.timeout){AbortSignal.timeout=function(ms){var c=new AbortController();setTimeout(function(){c.abort()},ms);return c.signal}}</script>
+    <script src="/libs/marked/marked.min.js"></script>
+    <!-- vanilla-tilt.js : effet d'inclinaison 3D sur les cartes de la Une (hero) -->
+    <script src="/libs/vanilla-tilt/vanilla-tilt.min.js"></script>
+    <script src="/script.js?v=36"></script>
+    <!-- Insertion + aperçu visuel des photos dans le corps des articles (Hub éditeur) -->
+    <!-- Moteur i18n FR ↔ AR (chargé après script.js pour accéder aux grilles) -->
+    <script src="/i18n.js?v=8"></script>
+    <!-- jargon.js (dictionnaire télécom/tech) et comparateur.js (comparateur d'offres) : chargés À LA DEMANDE par
+         script.js (atLoadScript) à l'ouverture d'un article / de la route /comparateur — plus de 130 Ko évités à l'accueil. -->
+    <!-- Débat IA — chat contextuel par article -->
+    <script src="/debat.js"></script>
+
+    <!-- ★ Comportements du header refondu : réduction au scroll + recherche déployable -->
+    <script>
+    (function () {
+      var header = document.getElementById('siteHeader');
+      // 1) Sticky shrink : ajoute .at-scrolled dès qu'on défile (rAF throttlé, passif)
+      if (header) {
+        var ticking = false;
+        var onScroll = function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () {
+            header.classList.toggle('at-scrolled', window.scrollY > 40);
+            ticking = false;
+          });
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+      }
+
+      // 2) Recherche déployable : la loupe ouvre/ferme un champ flottant
+      var search    = document.getElementById('atSearch');
+      var toggleBtn = document.getElementById('searchToggle');
+      var input     = document.getElementById('searchInput');
+      if (search && toggleBtn && input) {
+        var openSearch = function () {
+          search.classList.add('open');
+          toggleBtn.setAttribute('aria-label', 'Fermer la recherche');
+          setTimeout(function () { input.focus(); }, 60);
+        };
+        var closeSearch = function () {
+          search.classList.remove('open');
+          toggleBtn.setAttribute('aria-label', 'Ouvrir la recherche');
+        };
+        toggleBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          search.classList.contains('open') ? closeSearch() : openSearch();
+        });
+        // Fermer si clic à l'extérieur (sauf si une recherche est en cours)
+        document.addEventListener('click', function (e) {
+          if (search.classList.contains('open') && !search.contains(e.target) && input.value.trim() === '') {
+            closeSearch();
+          }
+        });
+        // Échap referme le champ
+        input.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') { input.value = ''; input.dispatchEvent(new Event('input')); closeSearch(); input.blur(); }
+        });
+      }
+
+      // 3) Menu « Explorer » : panneau fixe positionné sous le bouton (non rogné par le hub)
+      var expBtn  = document.getElementById('exploreBtn');
+      var expMenu = document.getElementById('exploreMenu');
+      if (expBtn && expMenu) {
+        var positionMenu = function () {
+          var r = expBtn.getBoundingClientRect();
+          var w = expMenu.offsetWidth || 212;
+          var left = Math.min(r.right - w, window.innerWidth - w - 12);
+          expMenu.style.top  = (r.bottom + 7) + 'px';
+          expMenu.style.left = Math.max(12, left) + 'px';
+        };
+        var closeExp = function () {
+          expMenu.classList.remove('open');
+          expBtn.setAttribute('aria-expanded', 'false');
+        };
+        var openExp = function () {
+          expMenu.classList.add('open');
+          expBtn.setAttribute('aria-expanded', 'true');
+          positionMenu();
+        };
+        expBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          expMenu.classList.contains('open') ? closeExp() : openExp();
+        });
+        // Un clic sur un lien du menu le referme
+        expMenu.addEventListener('click', function (e) { if (e.target.closest('a')) closeExp(); });
+        // Clic extérieur → fermeture
+        document.addEventListener('click', function (e) {
+          if (expMenu.classList.contains('open') && !expMenu.contains(e.target) && !expBtn.contains(e.target)) closeExp();
+        });
+        // Échap → fermeture
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeExp(); });
+        // Le hub se replie au scroll → on ferme le menu
+        window.addEventListener('scroll', function () { if (expMenu.classList.contains('open')) closeExp(); }, { passive: true });
+        window.addEventListener('resize', function () { if (expMenu.classList.contains('open')) positionMenu(); });
+      }
+    })();
+    </script>
+
+    <!-- Enregistrement du Service Worker (désactivé en dev local) -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        // En dev local le SW est désactivé : sinon il sert des fichiers périmés
+        // et impose des Ctrl+Shift+R. En production il fonctionne normalement.
+        var _h = location.hostname;
+        // Dev = localhost, IPv6 loopback, OU toute IP privée LAN (192.168.*, 10.*,
+        // 172.16–31.*) et les hôtes *.local. Sinon le SW s'installe quand on ouvre
+        // le serveur local via l'IP de la machine et sert une version périmée en cache.
+        var IS_DEV = ['localhost', '127.0.0.1', '[::1]'].indexOf(_h) !== -1
+          || /^192\.168\./.test(_h)
+          || /^10\./.test(_h)
+          || /^172\.(1[6-9]|2[0-9]|3[0-1])\./.test(_h)
+          || /\.local$/.test(_h);
+
+        if (IS_DEV) {
+          // Désinstalle tout SW déjà installé + vide les caches (sinon il continue de servir)
+          navigator.serviceWorker.getRegistrations()
+            .then(function (regs) { regs.forEach(function (r) { r.unregister(); }); });
+          if (window.caches) {
+            caches.keys().then(function (keys) { keys.forEach(function (k) { caches.delete(k); }); });
+          }
+          console.info('[SW] Désactivé en environnement local (dev).');
+        } else {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js').then(reg => {
+              // Écoute les mises à jour du SW
+              reg.addEventListener('updatefound', () => {
+                const newWorker = reg.installing;
+                newWorker.addEventListener('statechange', () => {
+                  if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                    // Nouvelle version prête → affiche la bannière
+                    const banner = document.getElementById('sw-update-banner');
+                    if (banner) {
+                      banner.style.display = 'block';
+                      banner.addEventListener('click', () => {
+                        newWorker.postMessage('SKIP_WAITING');
+                        banner.style.display = 'none';
+                        window.location.reload();
+                      });
+                    }
+                  }
+                });
+              });
+            }).catch(err => console.warn('[SW] Enregistrement échoué :', err));
+
+            // Rechargement automatique quand le SW prend le contrôle
+            navigator.serviceWorker.addEventListener('controllerchange', () => {
+              if (window._swReloading) return;
+              window._swReloading = true;
+            });
+          });
+        }
+      }
+    </script>
+
+    <!-- Premium Audio Player -->
+    <div class="premium-reading-progress" id="premiumReadingProgress"></div>
+    <div class="premium-toast" id="premiumToast"></div>
+    <div class="premium-floating-controls" id="premiumFloatingControls">
+        <button class="premium-float-btn" id="zenToggleFloat" onclick="premiumToggleZen()" title="Mode Zen (Z)" aria-label="Mode sombre"><i class="fas fa-moon"></i></button>
+        <button class="premium-float-btn" onclick="premiumChangeFontSize(1)" title="Agrandir" aria-label="Ajouter"><i class="fas fa-plus"></i></button>
+        <button class="premium-float-btn" onclick="premiumChangeFontSize(-1)" title="Réduire"><i class="fas fa-minus"></i></button>
+        <button class="premium-float-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Haut de page"><i class="fas fa-chevron-up"></i></button>
+    </div>
+    <div class="premium-player-bar" id="premiumPlayerBar">
+        <div class="premium-progress-bar" id="premiumProgressBar" onclick="premiumSeekTo(event)">
+            <div class="premium-progress-fill" id="premiumProgressFill"></div>
+        </div>
+        <div class="premium-player-main">
+            <button class="premium-player-btn" onclick="premiumSkipParagraph(-1)" title="Précédent (←)"><i class="fas fa-step-backward"></i></button>
+            <button class="premium-player-btn premium-play-btn" id="premiumPlayPauseBtn" onclick="premiumTogglePlayPause()" title="Lecture/Pause (Espace)">
+                <i class="fas fa-play" id="premiumPlayIcon"></i>
+                <i class="fas fa-pause" id="premiumPauseIcon" style="display:none"></i>
+            </button>
+            <button class="premium-player-btn" onclick="premiumSkipParagraph(1)" title="Suivant (→)"><i class="fas fa-step-forward"></i></button>
+            <div class="premium-visualizer" id="premiumVisualizer"><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="premium-player-info">
+                <div class="premium-player-title" id="premiumPlayerTitle">Article</div>
+                <div class="premium-player-status"><span class="premium-status-dot" id="premiumStatusDot"></span><span id="premiumStatusText">Prêt</span></div>
+            </div>
+            <div class="premium-player-time" id="premiumPlayerTime">0:00 / 0:00</div>
+            <button class="premium-player-btn" id="premiumExpandBtn" onclick="premiumToggleExpand()" title="Paramètres"><i class="fas fa-sliders-h"></i></button>
+            <button class="premium-player-btn" id="premiumZenBtn" onclick="premiumToggleZen()" title="Mode Zen (Z)" aria-label="Mode sombre"><i class="fas fa-moon"></i></button>
+            <button class="premium-player-btn" onclick="premiumClosePlayer()" title="Fermer" aria-label="Fermer"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="premium-player-expanded" id="premiumPlayerExpanded">
+            <div class="premium-control-section">
+                <span class="premium-control-label">Vitesse</span>
+                <div class="premium-speed-btns">
+                    <button class="premium-speed-btn" onclick="premiumSetSpeed(0.5)">0.5×</button>
+                    <button class="premium-speed-btn" onclick="premiumSetSpeed(0.75)">0.75×</button>
+                    <button class="premium-speed-btn active" onclick="premiumSetSpeed(1)">1×</button>
+                    <button class="premium-speed-btn" onclick="premiumSetSpeed(1.25)">1.25×</button>
+                    <button class="premium-speed-btn" onclick="premiumSetSpeed(1.5)">1.5×</button>
+                    <button class="premium-speed-btn" onclick="premiumSetSpeed(2)">2×</button>
+                </div>
+            </div>
+            <div class="premium-control-section">
+                <span class="premium-control-label">Voix</span>
+                <select class="premium-voice-select" id="premiumVoiceSelect" aria-label="Voix de lecture" onchange="premiumChangeVoice()"><option>Chargement...</option></select>
+            </div>
+            <div class="premium-control-section">
+                <span class="premium-control-label">Tonalité</span>
+                <div class="premium-slider-row"><input type="range" aria-label="Tonalité de la voix" id="premiumPitchSlider" min="0.5" max="2" step="0.1" value="1" oninput="premiumChangePitch(this.value)"><span id="premiumPitchValue">1.0</span></div>
+            </div>
+            <div class="premium-control-section">
+                <span class="premium-control-label">Volume</span>
+                <div class="premium-slider-row"><input type="range" aria-label="Volume de la voix" id="premiumVolumeSlider" min="0" max="1" step="0.05" value="1" oninput="premiumChangeVolume(this.value)"><span id="premiumVolumeValue">100%</span></div>
+            </div>
+            <div class="premium-control-section">
+                <span class="premium-control-label">Options</span>
+                <div class="premium-toggles-row">
+                    <label class="premium-toggle-label"><div class="premium-toggle active" id="premiumHighlightToggle" onclick="premiumToggleHighlight()"></div>Suivi du texte</label>
+                    <label class="premium-toggle-label"><div class="premium-toggle active" id="premiumAutoScrollToggle" onclick="premiumToggleAutoScroll()"></div>Défilement auto</label>
+                </div>
+            </div>
+            <div class="premium-control-section premium-shortcuts-hint">
+                <kbd>Espace</kbd> Lecture &nbsp; <kbd>←</kbd><kbd>→</kbd> Naviguer &nbsp; <kbd>Z</kbd> Zen &nbsp; <kbd>M</kbd> Muet &nbsp; <kbd>+</kbd><kbd>-</kbd> Vitesse
+            </div>
+        </div>
+    </div>
+
+    <!-- Voice Mega Assistant v1.0 — Web Speech natif · ~130 commandes · wake-word · TTS feedback · visualizer -->
+    <!-- (remplace voice-control.js — pour revenir en arrière : réactiver la ligne ci-dessous) -->
+    <!-- <script src="/voice-control.js" defer></script> -->
+    <script src="/at-voice.js?v=2" defer></script>
+
+    <!-- Panneau de personnalisation / accessibilité (FAB ⚙️) -->
+    <script src="/at-personnalisation.js?v=1" defer></script>
+
+    <!-- Flash Info persistant (style BFM TV) — MP4 auto-hébergé, PiP natif -->
+    <link rel="stylesheet" href="/mobile-lite.css?v=11">
+    <script src="/mobile-lite.js?v=9" defer></script>
+    <script src="/mobile-a.js?v=5" defer></script>
+    <script src="/mobile-ui.js?v=3" defer></script>
+    <link rel="stylesheet" href="/desktop-home.css?v=6">
+    <script src="/desktop-home.js?v=12" defer></script>
+    <link rel="stylesheet" href="/flash-widget.css?v=4">
+    <script src="/flash-widget.js?v=3" defer></script>
+    <link rel="stylesheet" href="/podcast-widget.css?v=6">
+    <script src="/podcast-widget.js?v=9" defer></script>
+    <link rel="stylesheet" href="/express-widget.css?v=2">
+    <script src="/express-widget.js?v=2" defer></script>
+
+    <!-- Studio : révélé uniquement sur l'installation locale (jamais en production Cloudflare/GitHub Pages) -->
+    <script>
+    (function(){
+        var h = location.hostname || '';
+        var isLocal =
+            h === 'localhost' || h === '127.0.0.1' || h === '::1' || h === '' ||
+            /\.local$/i.test(h) ||
+            /^192\.168\./.test(h) || /^10\./.test(h) ||
+            /^172\.(1[6-9]|2\d|3[01])\./.test(h);
+        if (isLocal) {
+            document.querySelectorAll('.at-local-only').forEach(function(el){
+                el.hidden = false;
+                el.style.display = '';
+            });
+        }
+    })();
+    </script>
+<!-- Cloudflare Web Analytics : mesure d'audience sans cookies -->
+<script>if(!/^(localhost|127\.|192\.168\.|10\.)/.test(location.hostname)){var _cf=document.createElement('script');_cf.type='module';_cf.src='https://static.cloudflareinsights.com/beacon.min.js';_cf.setAttribute('data-cf-beacon','{"token": "b0b62e76bba94885ac225a63c5feb365"}');document.body.appendChild(_cf);}</script>
+</body>
+</html>
