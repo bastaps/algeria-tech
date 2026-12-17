@@ -1,0 +1,91 @@
+{
+  "_info": "Voix validées dans VoxStudio (rubrique Voix d'info). La première de chaque langue est la voix par défaut. speeds = facteur de vitesse (1.15 = 15 % plus rapide). fallbacks = voix Edge équivalentes si Gemini est indisponible.",
+  "publishedAt": "2026-12-17T10:03:57.982Z",
+  "validated": {
+    "fr": [
+      "radio-matin"
+    ],
+    "en": [],
+    "ar": [
+      "flash-urgent"
+    ],
+    "dz": [
+      "dz-charon"
+    ]
+  },
+  "speeds": {
+    "fr": 1.15,
+    "en": 1.15,
+    "ar": 1,
+    "dz": 1
+  },
+  "fallbacks": {
+    "fr": {
+      "radio-matin": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+8%",
+        "pitch": "+0Hz"
+      }
+    },
+    "en": {},
+    "ar": {
+      "flash-urgent": {
+        "voice": "ar-DZ-IsmaelNeural",
+        "rate": "+15%",
+        "pitch": "+2Hz"
+      }
+    },
+    "dz": {
+      "dz-charon": {
+        "voice": "ar-DZ-IsmaelNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz"
+      }
+    }
+  },
+  "presets": [
+    {
+      "id": "radio-matin",
+      "label": "Radio du matin — dynamique",
+      "genre": "Homme",
+      "famille": "Radio",
+      "engine": "gemini",
+      "langs": [
+        "fr",
+        "en",
+        "ar"
+      ],
+      "base": "Orus",
+      "description": "Flash radio du matin : énergie contrôlée, débit soutenu, ton « on se réveille avec l'info ».",
+      "style": "Morning radio news presenter. Upbeat but controlled, brisk pace, bright and engaging, crisp consonants, never shouting"
+    },
+    {
+      "id": "flash-urgent",
+      "label": "Flash urgent",
+      "genre": "Homme",
+      "famille": "Flash",
+      "engine": "gemini",
+      "langs": [
+        "fr",
+        "en",
+        "ar"
+      ],
+      "base": "Alnilam",
+      "description": "Bulletin « dernière minute » : tendu mais maîtrisé, débit rapide.",
+      "style": "Breaking news bulletin. Urgent and focused, fast pace, serious tone, controlled intensity, short crisp sentences"
+    },
+    {
+      "id": "dz-charon",
+      "label": "Darija — Charon (voix grave)",
+      "genre": "Homme",
+      "famille": "JT",
+      "engine": "gemini",
+      "langs": [
+        "dz"
+      ],
+      "base": "Charon",
+      "style": "Algerian Arabic dialect (Darija), Algiers accent. Fast-paced news bulletin presenter, clear, confident, natural Algerian pronunciation",
+      "description": "Voix masculine grave, accent algérois, ton bulletin d'info. Voix retenue."
+    }
+  ]
+}
