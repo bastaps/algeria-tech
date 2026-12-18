@@ -677,6 +677,12 @@ def ass(mots_par_scene: list, sortie: Path):
 TAGLINES = {"fr": "Culture, patrimoine et histoire de l'Algérie", "en": "Culture, heritage and history of Algeria",
             "ar": "ثقافة وتراث وتاريخ الجزائر", "dz": "ثقافة وتراث وتاريخ الجزائر"}
 MARGE = 0.6
+LIENS = {"mosaic": "▶️ YouTube : https://www.youtube.com/@algerianmosaic\n🎵 TikTok : https://www.tiktok.com/@bastaps\n👍 Facebook : https://www.facebook.com/algerianmosaic",
+         "babdjdid": "▶️ YouTube : https://www.youtube.com/@BabDjdid"}
+
+
+def canal_de(rubrique: str) -> str:
+    return "babdjdid" if rubrique.startswith("bab") else "mosaic"
 
 
 def un_clip(requete: str, dossier: Path):
@@ -696,6 +702,8 @@ def date_du_jour() -> str:
 
 def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     import flash_habillage as FH
+    canal = canal_de(e["rubrique"])
+    FH.CANAL["v"] = canal
     dossier.mkdir(parents=True, exist_ok=True)
     red = rediger(e)
     if LANGUE != "fr" and e.get("nom") and red.get("nom"):      # nom et badge du sujet dans la langue de la vidéo
@@ -707,15 +715,18 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     scenes = red["scenes"]
     X.journal("texte : " + " | ".join(s["texte"] for s in scenes))
     # ── illustrations : photos libres (Commons, Pexels, Pixabay) + un clip vidéo par scène d'après les requêtes de la rédaction
-    photos = commons_images(e.get("recherche_image", ""))
     requetes = list(e.get("recherche_image") or []) if isinstance(e.get("recherche_image"), list) else [e.get("recherche_image", "")]
-    requetes += [f"{e['nom']} Algeria"] if e.get("nom") else [f"{e['titre']}"]
-    if len(photos) < 3:
-        photos += pexels_images([q for q in requetes if q], 4 - len(photos))
-    if len(photos) < 3:
-        photos += pixabay_images([q for q in requetes if q], 4 - len(photos))
-    clips = [un_clip(q, dossier / f"clip{i}") for i, q in enumerate((red.get("videos") or [])[:len(scenes)])]
-    clips += [None] * (len(scenes) - len(clips))
+    requetes += [f"{e['nom']} Algérie", e["nom"]] if e.get("nom") else [f"{e['titre']}"]
+    requetes = [q for q in dict.fromkeys(requetes) if q]
+    photos = commons_images(requetes, len(scenes))               # vraies photos du lieu (Wikimedia Commons) en priorité
+    if len(photos) < 2:                                            # complément seulement si Commons est pauvre
+        photos += pexels_images(requetes, 3 - len(photos))
+    if len(photos) < 2:
+        photos += pixabay_images(requetes, 3 - len(photos))
+    clips = [None] * len(scenes)
+    for i, q in enumerate((red.get("videos") or [])[:len(scenes)]):
+        if i >= len(photos):                                       # clip d'ambiance seulement pour les scènes sans photo
+            clips[i] = un_clip(q, dossier / f"clip{i}")
     # ── voix : même fournisseur sur toute la vidéo, contrôlée par transcription, repères de mots exacts
     vs = V.synth_serie([s["texte"] for s in scenes], LANGUE, dossier, voix)
     fournisseurs = sorted({x["fournisseur"] for x in vs})
@@ -729,10 +740,10 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     for i, (sc, v) in enumerate(zip(scenes, vs)):
         f = dossier / f"plan{i}.mp4"
         a, b2 = bornes[i], bornes[i + 1]
-        if i == 0 and photos:
-            FH.plan_photo(photos[0]["img"], b2 - a, f, e["id"])
-            credit = photos[0]["credit"]
-            utilises.append(("photo", 0))
+        if i < len(photos):
+            FH.plan_photo(photos[i]["img"], b2 - a, f, e["id"] + str(i))
+            credit = photos[i]["credit"]
+            utilises.append(("photo", i))
         elif clips[i]:
             FH.plan_clip(clips[i]["fichier"], b2 - a, f)
             credit = clips[i]["credit"]
@@ -759,7 +770,7 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     corps = dossier / "corps.mp4"
     FH.monter_corps(plans, d_corps, titre, etiquette(e["rubrique"]), date_du_jour(), "Flash Culture", scenes_mots, dossier, corps)
     intro = X.sequence_animee(lambda t: FH.intro(t, "Flash Culture", etiquette(e["rubrique"]), date_du_jour()), X.INTRO, dossier, "intro")
-    fin = X.sequence_animee(lambda t: FH.fin(t, TAGLINES[LANGUE], "Algerian Mosaic"), X.FIN, dossier, "fin")
+    fin = X.sequence_animee(lambda t: FH.fin(t, TAGLINES[LANGUE], {"fr": "Abonne-toi", "en": "Subscribe", "ar": "اشترك", "dz": "اشترك"}[LANGUE]), X.FIN, dossier, "fin")
     total = round(X.INTRO + d_corps + X.FIN - 0.6, 2)
     sortie = dossier / "flash-culture.mp4"
     X.mixer_et_assembler(intro, corps, fin, dossier / "voix.wav", total, sortie)
@@ -770,7 +781,7 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
         "date_evenement": date_longue(e), "sensible": bool(e.get("sensible")),
         "duree_s": round(total, 1), "source": e["source"],
         "legende": f"{red['legende']}\n\nSource : {e['source']['nom']}.\n" + "".join(
-            f"{ph['credit']} — {ph['url']}\n" for ph in ph_util) + "".join(f"{c['credit']} — {c['url']}\n" for c in cl_util) + f"\n{HASHTAGS[e['rubrique']]}",
+            f"{ph['credit']} — {ph['url']}\n" for ph in ph_util) + "".join(f"{c['credit']} — {c['url']}\n" for c in cl_util) + f"\n{LIENS[canal]}\n\n{HASHTAGS[e['rubrique']]}",
         "photos": [{"auteur": ph["auteur"], "licence": ph["licence"], "url": ph["url"]} for ph in ph_util],
         "clips": [{"credit": c["credit"], "url": c["url"]} for c in cl_util],
         "photo_legende": e.get("photo_legende", ""),
