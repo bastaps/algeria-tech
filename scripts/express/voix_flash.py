@@ -13,6 +13,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.request
 from pathlib import Path
 
 import edge_tts
@@ -197,3 +198,210 @@ def _finaliser(wav: Path, texte: str, vit: float, dossier: Path, nom: str, etiqu
         X.ffmpeg("-i", wav, "-ar", 44100, "-ac", 2, final)
     wav.unlink(missing_ok=True)
     return final, repere_mots(texte, X.duree(final)), etiquette
+
+
+# ══ Série de scènes : une seule voix pour toute la vidéo, contrôle de qualité par transcription ═══════════════════
+import difflib
+import unicodedata
+
+_WHISPER = {}
+SEUIL_QUALITE = 0.55      # part des mots du texte retrouvés dans la transcription de la voix produite
+
+
+def _norme(t: str) -> str:
+    t = unicodedata.normalize("NFKD", t.lower())
+    t = re.sub("[ً-ْـ]", "", t)                        # voyelles brèves et tatwil arabes
+    t = re.sub("[أإآ]", "ا", t).replace("ى", "ي").replace("ة", "ه")
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^\w]", "", t)
+
+
+def _modele_whisper(langue: str):
+    taille = "small" if langue in ("ar", "dz") else "base"
+    if taille not in _WHISPER:
+        try:
+            from faster_whisper import WhisperModel
+            _WHISPER[taille] = WhisperModel(taille, device="cpu", compute_type="int8", cpu_threads=2)
+        except Exception as e:
+            X.journal(f"contrôle de la voix indisponible ({type(e).__name__}) : repères estimés")
+            _WHISPER[taille] = None
+    return _WHISPER[taille]
+
+
+def verifier(audio: Path, texte: str, langue: str):
+    """Transcrit la voix produite et la compare au texte. Retourne (score 0..1, repères de mots) ; (None, None) sans Whisper."""
+    modele = _modele_whisper(langue)
+    if modele is None:
+        return None, None
+    try:
+        segs, _ = modele.transcribe(str(audio), language={"dz": "ar"}.get(langue, langue), word_timestamps=True, vad_filter=False)
+        entendus = [(_norme(w.word), w.start, w.end) for s in segs for w in s.words if _norme(w.word)]
+    except Exception as e:
+        X.journal(f"transcription impossible ({type(e).__name__})")
+        return None, None
+    prevus = texte.split()
+    pn = [_norme(m) for m in prevus]
+    sm = difflib.SequenceMatcher(None, pn, [e[0] for e in entendus], autojunk=False)
+    ancres = {}
+    for bloc in sm.get_matching_blocks():
+        for k in range(bloc.size):
+            ancres[bloc.a + k] = entendus[bloc.b + k]
+    score = len(ancres) / max(1, len(prevus))
+    duree = X.duree(audio)
+    t_deb = entendus[0][1] if entendus else 0.0
+    t_fin = entendus[-1][2] if entendus else duree
+    mots, i = [], 0
+    while i < len(prevus):                       # repères : exacts pour les mots retrouvés, interpolés pour les autres
+        if i in ancres:
+            _, a, b = ancres[i]
+            mots.append({"mot": prevus[i], "debut": a, "fin": b})
+            i += 1
+            continue
+        j = i
+        while j < len(prevus) and j not in ancres:
+            j += 1
+        prec = mots[-1]["fin"] if mots else max(0.0, t_deb - 0.05)
+        suiv = ancres[j][1] if j < len(prevus) else t_fin
+        pas = max(0.05, (suiv - prec) / (j - i))
+        for k in range(i, j):
+            mots.append({"mot": prevus[k], "debut": prec + (k - i) * pas, "fin": prec + (k - i + 0.9) * pas})
+        i = j
+    return score, mots
+
+
+def _conditionner(src: Path, dst: Path, vit: float):
+    """Vitesse (sans changer la hauteur), fondus de 15 ms / 40 ms aux deux bouts (plus de claquements), 44,1 kHz stéréo."""
+    d = X.duree(src) / max(vit, 0.5)
+    af = ([f"atempo={vit:.3f}"] if abs(vit - 1.0) > 0.01 else []) + ["afade=t=in:d=0.015", f"afade=t=out:st={max(0.0, d - 0.04):.3f}:d=0.04"]
+    X.ffmpeg("-i", src, "-af", ",".join(af), "-ar", 44100, "-ac", 2, dst)
+
+
+class _Indisponible(Exception):
+    pass
+
+
+def _gemini_une(texte: str, preset: dict, essais_max: int = 2) -> bytes:
+    """Une scène Gemini : toutes les clés et tous les modèles ; si tout répond « quota », on attend 25 s puis on recommence."""
+    for tour in range(essais_max):
+        for cle in _cles("GEMINI_API_KEYS", "GEMINI_API_KEY"):
+            for modele in MODELES_GEMINI:
+                try:
+                    return _gemini(texte, preset, cle, modele)
+                except Exception as e:
+                    X.journal(f"Gemini (clé …{cle[-4:]}, {modele[-9:]}) : {e}")
+        if tour + 1 < essais_max:
+            X.journal("toutes les clés Gemini sont occupées : pause de 25 s puis nouvel essai")
+            time.sleep(25)
+    raise _Indisponible("Gemini")
+
+
+def _edge_choix(cfg: dict, preset: dict, langue: str) -> dict:
+    if preset.get("engine") == "edge" and preset.get("edgeVoice"):
+        return {"voice": preset["edgeVoice"], "rate": preset.get("rate", "+0%"), "pitch": preset.get("pitch", "+0Hz")}
+    return ((cfg.get("fallbacks") or {}).get(langue) or {}).get(preset.get("id", "")) or \
+        {"voice": {"fr": "fr-FR-HenriNeural", "en": "en-GB-RyanNeural", "ar": "ar-DZ-IsmaelNeural", "dz": "ar-DZ-IsmaelNeural"}[langue],
+         "rate": "+0%", "pitch": "+0Hz"}
+
+
+def _scene_edge(texte, i, langue, dossier, cfg, preset, vit):
+    e = _edge_choix(cfg, preset, langue)
+    brut = dossier / f"v{i}_brut.mp3"
+    mots_edge = _edge(texte, e["voice"], edge_rate(e["rate"], vit), e["pitch"], brut)
+    final = dossier / f"v{i}.wav"
+    _conditionner(brut, final, 1.0)
+    brut.unlink(missing_ok=True)
+    try:
+        mots = [{"mot": m.get("affiche", m["mot"]), "debut": m["debut"], "fin": m["fin"]} for m in X.ponctuer(texte, mots_edge)]
+    except Exception:
+        mots = repere_mots(texte, X.duree(final))
+    return {"fichier": final, "mots": mots, "duree": X.duree(final), "fournisseur": f"Edge {e['voice']}", "score": 1.0}
+
+
+def _serie_fournisseur(fournisseur: str, textes: list, langue: str, dossier: Path, cfg: dict, preset: dict, vit: float) -> list:
+    sortie = []
+    for i, texte in enumerate(textes):
+        if fournisseur == "edge":
+            sortie.append(_scene_edge(texte, i, langue, dossier, cfg, preset, vit))
+            continue
+        meilleur = None
+        for tentative in range(3):                       # relance si la voix est brouillée
+            brut = dossier / f"v{i}_brut.wav"
+            if fournisseur == "gemini":
+                brut.write_bytes(_gemini_une(texte, preset))
+                etiquette = f"Gemini {preset['base']}"
+            else:
+                ok = False
+                for cle in _cles("ELEVENLABS_API_KEYS"):
+                    try:
+                        brut.write_bytes(_eleven(texte, cfg, cle))
+                        ok = True
+                        break
+                    except Exception as e:
+                        X.journal(f"ElevenLabs (clé …{cle[-4:]}) : {e}")
+                if not ok:
+                    raise _Indisponible("ElevenLabs")
+                etiquette = "ElevenLabs"
+            final = dossier / f"v{i}.wav"
+            _conditionner(brut, final, vit)
+            brut.unlink(missing_ok=True)
+            score, mots = verifier(final, texte, langue)
+            if score is None:
+                mots, score = repere_mots(texte, X.duree(final)), 1.0
+            cand = {"fichier": final, "mots": mots, "duree": X.duree(final), "fournisseur": etiquette, "score": score}
+            if meilleur is None or score > meilleur["score"]:
+                meilleur = cand
+            X.journal(f"scène {i + 1} : qualité de la voix {score:.0%} (tentative {tentative + 1})")
+            if score >= SEUIL_QUALITE:
+                break
+        sortie.append(meilleur)
+    return sortie
+
+
+def synth_serie(textes: list, langue: str, dossier: Path, preset_id: str = "") -> list:
+    """Voix de TOUTES les scènes d'une vidéo avec le MÊME fournisseur (Gemini, sinon ElevenLabs, sinon Edge) : jamais de changement
+    de voix en cours de vidéo. Chaque scène est contrôlée par transcription et refaite si la parole est brouillée."""
+    cfg = charger()
+    preset = choisir_preset(cfg, langue, preset_id)
+    vit = vitesse(cfg, langue)
+    dossier.mkdir(parents=True, exist_ok=True)
+    ordre = (["gemini"] if preset.get("engine") == "gemini" else []) + \
+            (["elevenlabs"] if (cfg.get("elevenlabs") or {}).get("voiceId") and preset and preset.get("engine") != "edge" else []) + ["edge"]
+    if langue == "dz" and _kasbah_dispo():
+        try:
+            return _serie_kasbah(_kasbah_dispo(), textes, dossier, vit)
+        except Exception as e:
+            X.journal(f"Kasbah indisponible ({type(e).__name__}) : voix suivante")
+    for f in ordre:
+        try:
+            return _serie_fournisseur(f, textes, langue, dossier, cfg, preset, vit)
+        except _Indisponible as e:
+            X.journal(f"{e} indisponible : toute la vidéo passe au fournisseur suivant (voix cohérente)")
+    raise RuntimeError("aucune voix disponible")
+
+
+def _kasbah_dispo() -> str:
+    """Adresse du serveur Kasbah TTS local (darija) s'il répond, sinon chaîne vide."""
+    url = os.environ.get("KASBAH_URL", "http://127.0.0.1:8191")
+    try:
+        urllib.request.urlopen(url + "/health", timeout=3)
+        return url
+    except Exception:
+        return ""
+
+
+def _serie_kasbah(url: str, textes: list, dossier: Path, vit: float) -> list:
+    sortie = []
+    for i, texte in enumerate(textes):
+        t0 = time.time()
+        req = urllib.request.Request(url + "/tts", json.dumps({"text": texte, "speed": 1.0}).encode(), {"Content-Type": "application/json"})
+        brut = dossier / f"v{i}_brut.wav"
+        brut.write_bytes(urllib.request.urlopen(req, timeout=1800).read())
+        final = dossier / f"v{i}.wav"
+        _conditionner(brut, final, vit)
+        brut.unlink(missing_ok=True)
+        score, mots = verifier(final, texte, "dz")
+        if score is None:
+            mots, score = repere_mots(texte, X.duree(final)), 1.0
+        X.journal(f"scène {i + 1} : Kasbah {time.time() - t0:.0f} s pour {X.duree(final):.1f} s de voix, qualité {score:.0%}")
+        sortie.append({"fichier": final, "mots": mots, "duree": X.duree(final), "fournisseur": "Kasbah TTS", "score": score})
+    return sortie
