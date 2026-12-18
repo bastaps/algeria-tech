@@ -346,7 +346,10 @@ RÈGLES ABSOLUES :
 - Scène 1 : %(accroche)s
 - Dernière scène : une phrase de conclusion tirée des faits, puis « Source : %(source)s. »
 - Pour chaque scène, une « carte » : 2 à 5 mots à afficher en gros à l'écran.
-Réponds en JSON : {"scenes":[{"texte":"...","carte":"..."}],"legende":"une phrase de légende sans hashtag","nom":"nom court du sujet (%(nom)s) dans la langue","badge":"mention « %(badge)s » dans la langue"}
+- "titre" : un titre court affiché à l'écran (55 caractères maximum, sans point final), dans la langue de la vidéo.
+- "videos" : 4 requêtes EN ANGLAIS, une par scène, pour chercher des clips d'illustration dans une banque de vidéos : plans concrets et filmables
+  (ex. « ancient roman ruins aerial view », « musicians playing traditional drums »), sans nom de marque ni de personne.
+Réponds en JSON : {"scenes":[{"texte":"...","carte":"..."}],"legende":"une phrase de légende sans hashtag","nom":"nom court du sujet (%(nom)s) dans la langue","badge":"mention « %(badge)s » dans la langue","titre":"...","videos":["...","...","...","..."]}
 
 Événement : %(titre)s (%(date)s)
 Faits :
@@ -368,6 +371,8 @@ def rediger(e: dict) -> dict:
             mots = sum(len(s["texte"].split()) for s in sc)
             if len(sc) == 4 and 60 <= mots <= 115 and all(s.get("texte") and s.get("carte") for s in sc):
                 return {"nom": (r.get("nom") or "").strip(), "badge": (r.get("badge") or "").strip(),
+                        "titre": " ".join(str(r.get("titre") or "").split()).rstrip(".")[:60],
+                        "videos": [str(q) for q in (r.get("videos") or []) if str(q).strip()][:4],
                         "scenes": [{"texte": s["texte"].replace("‑", "-").replace(" ", " ").strip(), "carte": s["carte"].replace("‑", "-").strip()} for s in sc],
                         "legende": (r.get("legende") or e["titre"]).strip()}
         except Exception:
@@ -669,81 +674,110 @@ def ass(mots_par_scene: list, sortie: Path):
     sortie.write_text("\n".join(lignes), encoding="utf-8")
 
 
+TAGLINES = {"fr": "Culture, patrimoine et histoire de l'Algérie", "en": "Culture, heritage and history of Algeria",
+            "ar": "ثقافة وتراث وتاريخ الجزائر", "dz": "ثقافة وتراث وتاريخ الجزائر"}
+MARGE = 0.6
+
+
+def un_clip(requete: str, dossier: Path):
+    """Un clip vertical libre (Pexels puis Pixabay) pour la requête anglaise d'une scène, ou None."""
+    try:
+        c = clips_video([requete], dossier, 1)
+        return c[0] if c else None
+    except Exception as ex:
+        X.journal(f"clip ignoré ({type(ex).__name__})")
+        return None
+
+
+def date_du_jour() -> str:
+    n = aujourdhui_alger()
+    return f"{n.day} {MOIS_L[LANGUE][n.month - 1]} {n.year}"
+
+
 def produire(e: dict, dossier: Path, voix: str = "") -> Path:
+    import flash_habillage as FH
     dossier.mkdir(parents=True, exist_ok=True)
     red = rediger(e)
-    if LANGUE != "fr" and e.get("nom") and red.get("nom"):      # première carte dans la langue de la vidéo
+    if LANGUE != "fr" and e.get("nom") and red.get("nom"):      # nom et badge du sujet dans la langue de la vidéo
         badge = red.get("badge") or ""
-        if not badge or badge == e.get("badge", ""):             # l'IA n'a pas traduit : traduction de secours
+        if not badge or badge == e.get("badge", ""):
             r = appeler_gemini(f"Traduis en {LANGUES[LANGUE]}, sans commentaire ni guillemets : {e.get('badge', '')}", json_mode=False, temperature=0)
             badge = (r or "").strip().strip('"«» ') if isinstance(r, str) else ""
         e = dict(e, nom=red["nom"], badge=badge or e.get("badge", ""))
-    X.journal("texte : " + " | ".join(s["texte"] for s in red["scenes"]))
+    scenes = red["scenes"]
+    X.journal("texte : " + " | ".join(s["texte"] for s in scenes))
+    # ── illustrations : photos libres (Commons, Pexels, Pixabay) + un clip vidéo par scène d'après les requêtes de la rédaction
     photos = commons_images(e.get("recherche_image", ""))
-    if len(photos) < 3:        # peu de photos libres sur Commons : complément Pexels (requêtes anglaises + nom du sujet)
-        requetes = list(e.get("recherche_image") or []) if isinstance(e.get("recherche_image"), list) else [e.get("recherche_image", "")]
-        requetes += [f"{e['nom']} Algeria"] if e.get("nom") else [f"{e['titre']}"]
+    requetes = list(e.get("recherche_image") or []) if isinstance(e.get("recherche_image"), list) else [e.get("recherche_image", "")]
+    requetes += [f"{e['nom']} Algeria"] if e.get("nom") else [f"{e['titre']}"]
+    if len(photos) < 3:
         photos += pexels_images([q for q in requetes if q], 4 - len(photos))
     if len(photos) < 3:
         photos += pixabay_images([q for q in requetes if q], 4 - len(photos))
-    try:
-        fonds_video = clips_video([q for q in (e.get("recherche_clip") or e.get("recherche_image") or [e.get("titre", "")]) if q]
-                            if isinstance(e.get("recherche_clip") or e.get("recherche_image"), list) else [q for q in [e.get("recherche_image", ""), e.get("titre", "")] if q],
-                            dossier / "clips", 2)
-    except Exception as ex:
-        X.journal(f"clips vidéo ignorés ({type(ex).__name__})")
-        fonds_video = []
-    scenes_mp4, auds, mots_scenes, t = [], [], [], 0.0
-    fournisseurs = set()
-    for i, sc in enumerate(red["scenes"]):
-        mp3, mots, fournisseur = V.synth(sc["texte"], LANGUE, dossier, f"src{i}", voix)
-        fournisseurs.add(fournisseur)
-        d = X.duree(mp3) + PAUSE
-        png, mp4, wav = dossier / f"carte{i}.png", dossier / f"scene{i}.mp4", dossier / f"voix{i}.wav"
-        # scènes impaires : clip vidéo si disponible ; sinon photo ; sinon cartes typographiques
-        clip = fonds_video[(i // 2) % len(fonds_video)] if fonds_video and (i % 2 == 1 or not photos) else None
-        if clip:
-            carte(i, len(red["scenes"]), sc, e, None, clip["credit"]).save(png)
-            X.ffmpeg("-stream_loop", -1, "-i", clip["fichier"], "-loop", 1, "-i", png, "-filter_complex",
-                     f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1[v];[v][1:v]overlay=0:0:format=auto,format=yuv420p[o]",
-                     "-map", "[o]", "-t", f"{d:.3f}", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "21", mp4)
+    clips = [un_clip(q, dossier / f"clip{i}") for i, q in enumerate((red.get("videos") or [])[:len(scenes)])]
+    clips += [None] * (len(scenes) - len(clips))
+    # ── voix : même fournisseur sur toute la vidéo, contrôlée par transcription, repères de mots exacts
+    vs = V.synth_serie([s["texte"] for s in scenes], LANGUE, dossier, voix)
+    fournisseurs = sorted({x["fournisseur"] for x in vs})
+    # ── plans : un par scène, coupés sur les phrases (photo d'abord, puis clips)
+    durees = [x["duree"] + PAUSE for x in vs]
+    debuts = [sum(durees[:i]) for i in range(len(durees))]
+    d_voix = sum(durees)
+    d_corps = d_voix + MARGE + 0.3                         # 0,3 s absorbées par le fondu d'entrée (comme les flashs)
+    bornes = [0.0] + [debuts[i] + 0.15 for i in range(1, len(durees))] + [d_corps]
+    plans, scenes_mots, voix_wavs, utilises = [], [], [], []
+    for i, (sc, v) in enumerate(zip(scenes, vs)):
+        f = dossier / f"plan{i}.mp4"
+        a, b2 = bornes[i], bornes[i + 1]
+        if i == 0 and photos:
+            FH.plan_photo(photos[0]["img"], b2 - a, f, e["id"])
+            credit = photos[0]["credit"]
+            utilises.append(("photo", 0))
+        elif clips[i]:
+            FH.plan_clip(clips[i]["fichier"], b2 - a, f)
+            credit = clips[i]["credit"]
+            utilises.append(("clip", i))
+        elif photos:
+            k = i % len(photos)
+            FH.plan_photo(photos[k]["img"], b2 - a, f, e["id"] + str(i))
+            credit = photos[k]["credit"]
+            utilises.append(("photo", k))
         else:
-            carte(i, len(red["scenes"]), sc, e, photos[i % len(photos)] if photos else None).save(png)
-            X.ffmpeg("-loop", 1, "-i", png, "-vf",
-                     f"zoompan=z='min(zoom+0.0005,1.07)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(d * FPS) + 1}:s={W}x{H}:fps={FPS},format=yuv420p",
-                     "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", mp4)
-        X.ffmpeg("-i", mp3, "-af", f"apad=pad_dur={PAUSE}", "-ar", 44100, "-ac", 2, wav)
-        scenes_mp4.append(mp4)
-        auds.append(wav)
-        mots_scenes.append((mots, t))
-        t += d
-    liste_v, liste_a = dossier / "v.txt", dossier / "a.txt"
-    liste_v.write_text("".join(f"file '{c.name}'\n" for c in scenes_mp4), encoding="utf-8")
-    liste_a.write_text("".join(f"file '{a.name}'\n" for a in auds), encoding="utf-8")
-    X.ffmpeg("-f", "concat", "-safe", 0, "-i", "v.txt", "-c", "copy", "corps.mp4", cwd=dossier)
-    X.ffmpeg("-f", "concat", "-safe", 0, "-i", "a.txt", "-c", "copy", "voix.wav", cwd=dossier)
-    ass(mots_scenes, dossier / "sub.ass")
-    total = t
+            FH.plan_marque(b2 - a, f, e["id"] + str(i))
+            credit = ""
+        if e.get("photo_legende") and credit:
+            credit = e["photo_legende"] + " — " + credit
+        plans.append({"fichier": f, "debut": a, "duree": b2 - a, "credit": credit})
+        scenes_mots.append((v["mots"], debuts[i]))
+        wav = dossier / f"vp{i}.wav"
+        X.ffmpeg("-i", v["fichier"], "-af", f"apad=pad_dur={PAUSE}", "-ar", 44100, "-ac", 2, wav)
+        voix_wavs.append(wav)
+    (dossier / "a.txt").write_text("".join(f"file '{w.name}'\n" for w in voix_wavs), encoding="utf-8")
+    X.ffmpeg("-f", "concat", "-safe", 0, "-i", "a.txt", "-c", "copy", "voix_brute.wav", cwd=dossier)
+    X.ffmpeg("-i", dossier / "voix_brute.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", 44100, "-ac", 2, dossier / "voix.wav")
+    titre = red.get("titre") or e["titre"][:55]
+    corps = dossier / "corps.mp4"
+    FH.monter_corps(plans, d_corps, titre, etiquette(e["rubrique"]), date_du_jour(), "Flash Culture", scenes_mots, dossier, corps)
+    intro = X.sequence_animee(lambda t: FH.intro(t, "Flash Culture", etiquette(e["rubrique"]), date_du_jour()), X.INTRO, dossier, "intro")
+    fin = X.sequence_animee(lambda t: FH.fin(t, TAGLINES[LANGUE], "Algerian Mosaic"), X.FIN, dossier, "fin")
+    total = round(X.INTRO + d_corps + X.FIN - 0.6, 2)
     sortie = dossier / "flash-culture.mp4"
-    X.ffmpeg("-i", "corps.mp4", "-i", "voix.wav", "-stream_loop", -1, "-i", TAPIS,
-             "-filter_complex",
-             f"[0:v]ass=sub.ass[v];[2:a]volume=0.10,afade=t=out:st={total - 1.5:.2f}:d=1.5[m];"
-             f"[1:a][m]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-             "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium",
-             "-crf", "20", "-pix_fmt", "yuv420p", "-r", FPS, "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
-             sortie.name, cwd=dossier)
+    X.mixer_et_assembler(intro, corps, fin, dossier / "voix.wav", total, sortie)
+    ph_util = [photos[k] for kind, k in utilises if kind == "photo"]
+    cl_util = [clips[k] for kind, k in utilises if kind == "clip"]
     meta = {
         "rubrique": RUBRIQUES[e["rubrique"]], "id": e["id"], "titre": f"{etiquette(e['rubrique'])} · {e['titre']}",
         "date_evenement": date_longue(e), "sensible": bool(e.get("sensible")),
         "duree_s": round(total, 1), "source": e["source"],
         "legende": f"{red['legende']}\n\nSource : {e['source']['nom']}.\n" + "".join(
-            f"{ph['credit']} — {ph['url']}\n" for ph in photos) + "".join(f"{c['credit']} — {c['url']}\n" for c in fonds_video) + f"\n{HASHTAGS[e['rubrique']]}",
-        "photos": [{"auteur": ph["auteur"], "licence": ph["licence"], "url": ph["url"]} for ph in photos],
-        "clips": [{"credit": c["credit"], "url": c["url"]} for c in fonds_video],
+            f"{ph['credit']} — {ph['url']}\n" for ph in ph_util) + "".join(f"{c['credit']} — {c['url']}\n" for c in cl_util) + f"\n{HASHTAGS[e['rubrique']]}",
+        "photos": [{"auteur": ph["auteur"], "licence": ph["licence"], "url": ph["url"]} for ph in ph_util],
+        "clips": [{"credit": c["credit"], "url": c["url"]} for c in cl_util],
         "photo_legende": e.get("photo_legende", ""),
         "contenu_ia": True, "statut": "a_approuver" if (e["rubrique"] == "promotion" or e.get("sensible")) else "pret",
-        "creneau": CRENEAU, "langue": LANGUE, "voix": sorted(fournisseurs),
-        "texte": [s["texte"] for s in red["scenes"]],
+        "creneau": CRENEAU, "langue": LANGUE, "voix": fournisseurs,
+        "qualite_voix": [round(x.get("score", 1.0), 2) for x in vs],
+        "texte": [s["texte"] for s in scenes],
     }
     (dossier / "flash-culture.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     for p in dossier.glob("*"):
