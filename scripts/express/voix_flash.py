@@ -234,7 +234,10 @@ def verifier(audio: Path, texte: str, langue: str):
     if modele is None:
         return None, None
     try:
-        segs, _ = modele.transcribe(str(audio), language={"dz": "ar"}.get(langue, langue), word_timestamps=True, vad_filter=False)
+        import numpy as np                              # décodage par ffmpeg : évite PyAV (version incompatible sur certains environnements)
+        brut = subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
+        pcm = np.frombuffer(brut, dtype=np.float32)
+        segs, _ = modele.transcribe(pcm, language={"dz": "ar"}.get(langue, langue), word_timestamps=True, vad_filter=False)
         entendus = [(_norme(w.word), w.start, w.end) for s in segs for w in s.words if _norme(w.word)]
     except Exception as e:
         X.journal(f"transcription impossible ({type(e).__name__}: {str(e)[:160]} | ligne {e.__traceback__.tb_lineno})")
