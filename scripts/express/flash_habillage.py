@@ -182,9 +182,17 @@ def calque(titre: str, rubrique: str, date_txt: str, marque: str) -> Image.Image
 
 
 def credit_png(texte: str) -> Image.Image:
+    """Crédit en bas de l'image : nettoyé (dates, « Photographe ») et réduit pour tenir dans la largeur."""
+    texte = re.sub(r"\s*\([^)]*\)", "", texte)
+    texte = re.sub(r"\.\s*Photographe", "", texte)
     c = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(c)
-    d.text((W // 2, H - 118), arabe(texte), font=X.police(26, grasse=False), fill=(235, 235, 235, 225), anchor="mm")
+    taille = 26
+    f = X.police(taille, grasse=False)
+    while f.getlength(arabe(texte)) > W - 70 and taille > 16:
+        taille -= 1
+        f = X.police(taille, grasse=False)
+    d.text((W // 2, H - 118), arabe(texte), font=f, fill=(235, 235, 235, 225), anchor="mm")
     return c
 
 
