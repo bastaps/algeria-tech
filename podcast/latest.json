@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-18",
- "genere": "2026-12-18T17:44:41",
+ "genere": "2026-12-18T20:44:22",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-18T17:45:26",
+   "genere": "2026-12-18T20:44:59",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.1,
-    "texte": "Bonsoir et bienvenue dans votre rendez-vous Algeria Tech. Voici 10 informations à découvrir ce soir."
+    "duree": 6.9,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations tech et télécoms de votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.1,
-    "texte": "C'est la fin de ce bulletin Algeria Tech. Retrouvez-nous demain pour plus d'actualités."
+    "duree": 6.2,
+    "texte": "C'était l'essentiel de l'actualité tech sur Algeria Tech. Excellente soirée à tous."
    },
    "items": [
     {
-     "titre": "Football : l'O. Akbou rejoint la JSK",
-     "texte": "En Ligue 1 Mobilis, la 13ème journée a vu l'O. Akbou réaliser une nouvelle victoire. L'équipe consolide sa position et rejoint ainsi la JSK en tête du classement.",
+     "titre": "Football Ligue 1 : Constantine et Saoura gagnent",
+     "texte": "En football, la 13ème journée de la Ligue 1 Mobilis a vu deux victoires. Le CS Constantine et la JS Saoura ont tous deux remporté leurs matchs respectifs, se plaçant bien dans ce championnat.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.1,
+     "duree": 11.3,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Semi-marathon d'Alger : succès populaire",
-     "texte": "Le Semi-marathon international d'Alger a rassemblé treize mille coureurs. Cette grande fête populaire a connu une mobilisation remarquable avec des participants venant de trente-deux pays.",
+     "titre": "Algérie et peine de mort à l'ONU",
+     "texte": "L'Algérie a changé de position concernant la peine de mort. Lors d'un vote à l'Assemblée générale des Nations unies, le pays s'est abstenu, contrastant avec son précédent vote en faveur d'un moratoire.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.5,
+     "duree": 11.7,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "Maghreb Emergent"
     },
     {
-     "titre": "Planifier ses SMS sur smartphone",
-     "texte": "Il est possible de programmer vos SMS sur iPhone et Android. Cette fonction vous aide à ne plus jamais rater un anniversaire ou un autre événement important en envoyant vos messages à l'avance.",
+     "titre": "Mises à jour iOS : ne les ignorez pas",
+     "texte": "Il est crucial de ne pas repousser les mises à jour de votre appareil iOS. Celles-ci corrigent des failles de sécurité importantes et apportent de nouvelles fonctionnalités, protégeant ainsi vos données.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.5,
+     "duree": 10.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Optimiser l'usage des applications PC",
-     "texte": "Avant d'ajouter de la mémoire à votre PC, optimisez les applications existantes. Gérez leur lancement au démarrage et en arrière-plan pour libérer de la RAM et améliorer les performances.",
+     "titre": "Stellantis réduit sa production face à la crise",
+     "texte": "Le constructeur automobile Stellantis réduit ses capacités de production dans plusieurs usines. Cette décision intervient face à une baisse des ventes et des marges, suscitant des inquiétudes chez investisseurs et salariés.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Ligne minière Est : gros moyens",
-     "texte": "Pour la ligne minière Est, quatorze mille travailleurs et six mille engins sont mobilisés. Ils œuvrent sur un tronçon de soixante-douze kilomètres, démontrant l'ampleur des travaux ferroviaires.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.3,
+     "duree": 12.0,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "BDL finance les voitures à 100%",
-     "texte": "La BDL propose une offre de financement pour l'achat de voitures neuves. Son offre 'Mourabaha' permet une prise en charge jusqu'à cent pour cent du prix, facilitant l'acquisition.",
+     "titre": "Semi-marathon d'Alger : 13 000 coureurs",
+     "texte": "Le Semi-marathon international d'Alger a rassemblé une foule importante ce vendredi. Pas moins de 13 000 coureurs, venus de 32 pays, ont participé à cette grande fête populaire.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Olympique Akbou rejoint la JS Kabylie",
+     "texte": "Dans le championnat de Ligue 1 Mobilis, l'Olympique Akbou s'impose et rejoint la JS Kabylie en tête du classement. L'équipe a remporté son match contre l'ES Sétif sur le score de 2 à 1.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.6,
+     "duree": 10.7,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Documents numériques acceptés",
-     "texte": "Face aux refus fréquents au guichet, un nouveau mécanisme de l'État est mis en place. Il vise à garantir l'acceptation de vos documents numériques présentés via des plateformes officielles.",
+     "titre": "Programmer des SMS sur mobile",
+     "texte": "Pour ne plus rater d'anniversaires ou d'événements importants, sachez qu'il est possible de programmer l'envoi de SMS sur iPhone et Android. Cela permet d'envoyer des messages préparés à l'avance.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Smartphones Android similaires au Motorola",
-     "texte": "Si vous cherchez des smartphones Android ressemblant au Motorola Signature 27, l'Honor Magic 9 Pro Max est le plus proche sur le papier. Il est cependant fabriqué en Chine.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.4,
+     "duree": 10.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Chine : nouvelles règles export autos",
-     "texte": "La Chine renforce ses conditions d'exportation de véhicules dès 2027. Ces nouvelles règles, notamment sur le service après-vente, pourraient avoir un impact sur les importations algériennes.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.5,
+     "titre": "Optimiser les applications sur PC",
+     "texte": "Améliorez les performances de votre PC sans acheter de matériel supplémentaire. Il est possible d'exécuter plus d'applications en gérant les programmes qui se lancent au démarrage et ceux qui tournent en arrière-plan.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.2,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "AGIS Alger : IA et souveraineté",
-     "texte": "La quatrième édition de l'AGIS à Alger a abordé la souveraineté numérique et l'intelligence artificielle. Ces enjeux cruciaux pour l'Afrique étaient au cœur des discussions de ce sommet.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.2,
+     "titre": "Ligne minière Est : 20 000 mobilisés",
+     "texte": "La ligne minière ferroviaire Est mobilise d'importantes ressources. Sur les chantiers, 14 000 travailleurs et 6 000 engins sont actuellement sur le terrain pour suivre l'avancement des travaux.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 10.7,
      "pays": "DZ",
-     "source": "Algeria Tech"
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "BDL : offre 'Mourabaha' pour voitures",
+     "texte": "La BDL propose une nouvelle offre baptisée 'Mourabaha' pour financer l'achat de voitures neuves. Ce financement peut couvrir jusqu'à 100 % du prix du véhicule pour les particuliers.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "Algérie360"
     }
    ]
   },
