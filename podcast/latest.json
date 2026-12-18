@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-18",
- "genere": "2026-12-18T13:33:11",
+ "genere": "2026-12-18T17:44:41",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-18T13:33:46",
+   "creneau": "soir",
+   "genere": "2026-12-18T17:45:26",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.6,
-    "texte": "Bonjour, bon après-midi et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms du moment."
+    "duree": 7.1,
+    "texte": "Bonsoir et bienvenue dans votre rendez-vous Algeria Tech. Voici 10 informations à découvrir ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.0,
-    "texte": "C'était tout pour l'instant. Retrouvez-nous bientôt pour d'autres nouvelles sur Algeria Tech."
+    "duree": 6.1,
+    "texte": "C'est la fin de ce bulletin Algeria Tech. Retrouvez-nous demain pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Documents numériques acceptés",
-     "texte": "Les administrations algériennes adoptent un nouveau mécanisme pour faciliter l'acceptation des documents numériques. Cette initiative vise à écarter toute excuse concernant le refus des pièces téléchargées depuis le portail national Dzair Digital Services.",
+     "titre": "Football : l'O. Akbou rejoint la JSK",
+     "texte": "En Ligue 1 Mobilis, la 13ème journée a vu l'O. Akbou réaliser une nouvelle victoire. L'équipe consolide sa position et rejoint ainsi la JSK en tête du classement.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.9,
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Semi-marathon d'Alger : succès populaire",
+     "texte": "Le Semi-marathon international d'Alger a rassemblé treize mille coureurs. Cette grande fête populaire a connu une mobilisation remarquable avec des participants venant de trente-deux pays.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 10.5,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Planifier ses SMS sur smartphone",
+     "texte": "Il est possible de programmer vos SMS sur iPhone et Android. Cette fonction vous aide à ne plus jamais rater un anniversaire ou un autre événement important en envoyant vos messages à l'avance.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 10.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Optimiser l'usage des applications PC",
+     "texte": "Avant d'ajouter de la mémoire à votre PC, optimisez les applications existantes. Gérez leur lancement au démarrage et en arrière-plan pour libérer de la RAM et améliorer les performances.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 10.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Ligne minière Est : gros moyens",
+     "texte": "Pour la ligne minière Est, quatorze mille travailleurs et six mille engins sont mobilisés. Ils œuvrent sur un tronçon de soixante-douze kilomètres, démontrant l'ampleur des travaux ferroviaires.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.3,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "BDL finance les voitures à 100%",
+     "texte": "La BDL propose une offre de financement pour l'achat de voitures neuves. Son offre 'Mourabaha' permet une prise en charge jusqu'à cent pour cent du prix, facilitant l'acquisition.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 10.6,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Smartphones similaires au Motorola 27",
-     "texte": "Pour ceux qui cherchent des alternatives au Motorola Signature 27, l'Honor Magic 9 Pro Max chinois est cité comme le smartphone Android le plus proche sur le papier. Motorola domine en Amérique, mais le marché mondial est plus diversifié.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Chine durcit conditions export autos",
-     "texte": "La Chine impose de nouvelles règles d'exportation de véhicules dès 2027, renforçant les exigences de service après-vente. Ces changements pourraient avoir un impact sur les importations algériennes, qui dépendent fortement des véhicules chinois.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.8,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Laser et objectif smartphone, danger",
-     "texte": "Attention, les pointeurs laser, souvent considérés comme de simples jouets, peuvent causer des dommages irréversibles à l'objectif photo de votre smartphone. Il est fortement déconseillé de viser l'appareil avec ce type de dispositif.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Gros chantier ferroviaire minier",
-     "texte": "L'Algérie mobilise 14 000 travailleurs, dont 6 000 Algériens, pour le chantier de la ligne minière de l'Est. Ce projet d'infrastructure ferroviaire stratégique vise à exploiter le gisement de phosphate de Bled el Hadba.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.7,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "ChatGPT arrive sur Apple Watch",
-     "texte": "OpenAI étend ses services avec l'intégration de ses agents personnels, les Dots, sur l'Apple Watch. Une première application pour la montre connectée permet désormais d'accéder à ces intelligences artificielles directement au poignet.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.1,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Google et Gemini chez les enfants",
-     "texte": "Selon un rapport, Google était conscient que l'imposition de Gemini aux enfants susciterait le mécontentement des parents et des établissements scolaires. Des documents internes révèlent cette préoccupation avant le déploiement de l'outil.",
+     "titre": "Documents numériques acceptés",
+     "texte": "Face aux refus fréquents au guichet, un nouveau mécanisme de l'État est mis en place. Il vise à garantir l'acceptation de vos documents numériques présentés via des plateformes officielles.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.2,
+     "duree": 10.6,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie360"
     },
     {
-     "titre": "Câble HDMI : pas toujours idéal",
-     "texte": "Bien que le HDMI soit courant, il n'est pas toujours la meilleure option. Sur de longues distances, il montre ses limites, suggérant que d'autres technologies pourraient être plus appropriées pour votre PC ou ordinateur portable.",
+     "titre": "Smartphones Android similaires au Motorola",
+     "texte": "Si vous cherchez des smartphones Android ressemblant au Motorola Signature 27, l'Honor Magic 9 Pro Max est le plus proche sur le papier. Il est cependant fabriqué en Chine.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.7,
+     "duree": 10.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Motorola prépare un smartphone pliable",
-     "texte": "Motorola continue d'innover dans les smartphones pliables. Après ses modèles Razr, la marque tease un nouveau téléphone pliable de type passeport, prévu pour le lancement le 6 janvier au CES 2027.",
+     "titre": "Chine : nouvelles règles export autos",
+     "texte": "La Chine renforce ses conditions d'exportation de véhicules dès 2027. Ces nouvelles règles, notamment sur le service après-vente, pourraient avoir un impact sur les importations algériennes.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.0,
+     "duree": 11.5,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Sri Lanka : prêt pour l'économie numérique",
-     "texte": "Le Sri Lanka a approuvé un prêt de 98 millions de dollars auprès de la Banque Asiatique de Développement. Ces fonds serviront à renforcer l'infrastructure numérique, la cybersécurité et les services publics du pays.",
+     "titre": "AGIS Alger : IA et souveraineté",
+     "texte": "La quatrième édition de l'AGIS à Alger a abordé la souveraineté numérique et l'intelligence artificielle. Ces enjeux cruciaux pour l'Afrique étaient au cœur des discussions de ce sommet.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.5,
-     "pays": "INT",
-     "source": "Developing Telecoms"
+     "duree": 10.2,
+     "pays": "DZ",
+     "source": "Algeria Tech"
     }
    ]
   },
