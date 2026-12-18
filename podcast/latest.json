@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2026-12-17",
- "genere": "2026-12-17T20:42:48",
+ "creneau": "midi",
+ "date": "2026-12-18",
+ "genere": "2026-12-18T13:33:11",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-17T20:43:44",
+   "creneau": "midi",
+   "genere": "2026-12-18T13:33:46",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.7,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici ce qui fait l'actualité tech et télécoms ce soir, avec dix informations à ne pas manquer."
+    "duree": 7.6,
+    "texte": "Bonjour, bon après-midi et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms du moment."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.1,
-    "texte": "C'était l'essentiel de l'actu tech et télécoms ce soir. Merci de nous avoir écoutés."
+    "duree": 6.0,
+    "texte": "C'était tout pour l'instant. Retrouvez-nous bientôt pour d'autres nouvelles sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "IA en santé : nouveau comité",
-     "texte": "Le ministre de la Santé a officiellement installé le Comité national de l'intelligence artificielle en santé. Une étape importante pour encadrer et développer l'usage de l'IA dans le secteur de la santé en Algérie.",
+     "titre": "Documents numériques acceptés",
+     "texte": "Les administrations algériennes adoptent un nouveau mécanisme pour faciliter l'acceptation des documents numériques. Cette initiative vise à écarter toute excuse concernant le refus des pièces téléchargées depuis le portail national Dzair Digital Services.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.7,
+     "duree": 13.9,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "Algérie360"
     },
     {
-     "titre": "IA : le coût pour l'Afrique",
-     "texte": "L'intelligence artificielle représente-t-elle un levier de développement ou une nouvelle source de dépendance pour l'Afrique ? Des experts se sont penchés à Alger sur le coût réel de l'IA, notamment en termes de données et d'énergie.",
+     "titre": "Smartphones similaires au Motorola 27",
+     "texte": "Pour ceux qui cherchent des alternatives au Motorola Signature 27, l'Honor Magic 9 Pro Max chinois est cité comme le smartphone Android le plus proche sur le papier. Motorola domine en Amérique, mais le marché mondial est plus diversifié.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.0,
+     "duree": 13.8,
      "pays": "DZ",
-     "source": "Maghreb Emergent"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Photoshop désactive l'IA",
-     "texte": "Adobe Photoshop intègre désormais une option pour désactiver complètement l'IA générative. Cette fonctionnalité s'adresse aux créatifs souhaitant travailler sans l'assistance de ces technologies, via un simple réglage dans les paramètres.",
+     "titre": "Chine durcit conditions export autos",
+     "texte": "La Chine impose de nouvelles règles d'exportation de véhicules dès 2027, renforçant les exigences de service après-vente. Ces changements pourraient avoir un impact sur les importations algériennes, qui dépendent fortement des véhicules chinois.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Air Algérie Cargo s'agrandit",
-     "texte": "La flotte d'Air Algérie Cargo sera renforcée d'ici 2027 avec trois nouveaux appareils. Cette expansion vise à accroître les capacités opérationnelles et à améliorer les services de fret aérien pour les entreprises.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.4,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "iPad prend une leçon d'iPhone",
-     "texte": "iPadOS évolue discrètement avec une nouvelle configuration en écran partagé. Cette mise à jour offre une expérience multitâche inspirée de l'iPhone, potentiellement transformatrice pour le flux de travail des utilisateurs.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Numérisation : blocages administratifs",
-     "texte": "La numérisation en Algérie rencontre des résistances. Certaines administrations refusent encore les documents officiels délivrés électroniquement via le portail national des services numériques, malgré les efforts du Haut-commissariat.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.9,
+     "duree": 13.8,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Spotify lit vos fichiers locaux",
-     "texte": "Spotify facilite à nouveau la lecture des fichiers audio importés par les utilisateurs. La plateforme permet d'accéder à ces contenus locaux sur plusieurs appareils, comme elle le faisait à ses débuts.",
+     "titre": "Laser et objectif smartphone, danger",
+     "texte": "Attention, les pointeurs laser, souvent considérés comme de simples jouets, peuvent causer des dommages irréversibles à l'objectif photo de votre smartphone. Il est fortement déconseillé de viser l'appareil avec ce type de dispositif.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Gros chantier ferroviaire minier",
+     "texte": "L'Algérie mobilise 14 000 travailleurs, dont 6 000 Algériens, pour le chantier de la ligne minière de l'Est. Ce projet d'infrastructure ferroviaire stratégique vise à exploiter le gisement de phosphate de Bled el Hadba.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.7,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "ChatGPT arrive sur Apple Watch",
+     "texte": "OpenAI étend ses services avec l'intégration de ses agents personnels, les Dots, sur l'Apple Watch. Une première application pour la montre connectée permet désormais d'accéder à ces intelligences artificielles directement au poignet.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 13.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Google et Gemini chez les enfants",
+     "texte": "Selon un rapport, Google était conscient que l'imposition de Gemini aux enfants susciterait le mécontentement des parents et des établissements scolaires. Des documents internes révèlent cette préoccupation avant le déploiement de l'outil.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.3,
+     "duree": 12.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Foncier de l'État : nouvelle voie",
-     "texte": "Une nouvelle approche pour l'accès au foncier de l'État destiné à la promotion immobilière a été publiée. Les promoteurs bénéficieront d'une plateforme numérique pour identifier les terrains disponibles.",
+     "titre": "Câble HDMI : pas toujours idéal",
+     "texte": "Bien que le HDMI soit courant, il n'est pas toujours la meilleure option. Sur de longues distances, il montre ses limites, suggérant que d'autres technologies pourraient être plus appropriées pour votre PC ou ordinateur portable.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.0,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Marche en Tunisie : économie",
-     "texte": "Des milliers de Tunisiens ont manifesté contre la dégradation des conditions de vie et les restrictions des libertés. La marche dénonce une situation économique difficile et réclame la libération de détenus.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.3,
-     "pays": "DZ",
-     "source": "Maghreb Emergent"
-    },
-    {
-     "titre": "Samsung : optimiser vos photos",
-     "texte": "Pour améliorer la qualité des photos prises avec votre smartphone Samsung, ajustez certains réglages. Augmenter la résolution et réduire le traitement peut libérer le plein potentiel de votre appareil.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.4,
+     "duree": 12.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Motorola prépare un smartphone pliable",
+     "texte": "Motorola continue d'innover dans les smartphones pliables. Après ses modèles Razr, la marque tease un nouveau téléphone pliable de type passeport, prévu pour le lancement le 6 janvier au CES 2027.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Sri Lanka : prêt pour l'économie numérique",
+     "texte": "Le Sri Lanka a approuvé un prêt de 98 millions de dollars auprès de la Banque Asiatique de Développement. Ces fonds serviront à renforcer l'infrastructure numérique, la cybersécurité et les services publics du pays.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 12.5,
+     "pays": "INT",
+     "source": "Developing Telecoms"
     }
    ]
   },
