@@ -16,7 +16,16 @@ import express as X  # noqa: E402
 W, H = 1080, 1920
 FPS = X.FPS
 VERT, ROUGE, JAUNE = X.VERT, X.ROUGE, X.JAUNE
-LOGO = X.RACINE / "assets" / "culture" / "logo-algerian-mosaic.png"
+LOGOS = {"mosaic": X.RACINE / "assets" / "culture" / "logo-algerian-mosaic-rond.png",
+         "babdjdid": X.RACINE / "assets" / "culture" / "logo-bab-djdid-rond.png"}
+NOMS = {"mosaic": "Algerian Mosaic", "babdjdid": "Bab Djdid"}
+RESEAUX = {"mosaic": ["YouTube @algerianmosaic", "TikTok @bastaps", "Facebook /algerianmosaic"],
+           "babdjdid": ["YouTube @BabDjdid"]}
+CANAL = {"v": "mosaic"}                                   # chaîne qui publie la vidéo (logo principal)
+
+
+def autre_canal() -> str:
+    return "babdjdid" if CANAL["v"] == "mosaic" else "mosaic"
 INTRO, FIN = X.INTRO, X.FIN
 
 
@@ -32,7 +41,8 @@ def arabe(texte: str) -> str:
     return get_display(reshape(texte))
 
 
-def _logo(cote: int):
+def _logo(cote: int, canal: str = ""):
+    LOGO = LOGOS[canal or CANAL["v"]]
     if not LOGO.is_file():
         return None
     return Image.open(LOGO).convert("RGBA").resize((cote, cote), Image.LANCZOS)
@@ -109,23 +119,27 @@ def intro(t: float, nom: str, rubrique: str, date_txt: str) -> Image.Image:
 
 
 def fin(t: float, tagline: str, pastille: str) -> Image.Image:
-    """Fin animée : logo, phrase de renvoi, pastille jaune."""
+    """Fin animée : logo de la chaîne et de l'autre chaîne, phrase de renvoi, réseaux de la chaîne."""
     img = fond_marque(1 - t / FIN)
     d = ImageDraw.Draw(img, "RGBA")
     e = _ease(t / 0.7)
-    cote = 340
-    logo = _logo(cote)
-    if logo:
-        logo.putalpha(logo.getchannel("A").point(lambda a: int(a * e)))
-        img.paste(logo, (W // 2 - cote // 2, 520 - int((1 - e) * 40)), logo)
+    for canal, cote, cx, haut in ((CANAL["v"], 360, W // 2 - 250, 440), (autre_canal(), 280, W // 2 + 270, 480)):
+        logo = _logo(cote, canal)
+        if logo:
+            logo.putalpha(logo.getchannel("A").point(lambda a: int(a * e)))
+            img.paste(logo, (cx - cote // 2, haut - int((1 - e) * 40)), logo)
+        d.text((cx, haut + cote + 44), NOMS[canal], font=X.police(40), fill=(255, 255, 255, int(255 * e)), anchor="mm")
     e2 = _ease((t - 0.4) / 0.7)
-    f = X.police(46)
+    f = X.police(44)
     for i, l in enumerate(_lignes(f, tagline, 900)):
-        d.text((W // 2, 960 + i * 64), arabe(l), font=f, fill=(255, 255, 255, int(255 * e2)), anchor="mm")
+        d.text((W // 2, 990 + i * 60), arabe(l), font=f, fill=(255, 255, 255, int(255 * e2)), anchor="mm")
     fp = X.police(54)
     wp = int(fp.getlength(arabe(pastille))) + 80
-    d.rounded_rectangle((W // 2 - wp // 2, 1140, W // 2 + wp // 2, 1230), radius=16, fill=(*JAUNE, int(255 * e2)))
-    d.text((W // 2, 1185), arabe(pastille), font=fp, fill=(20, 20, 20, int(255 * e2)), anchor="mm")
+    d.rounded_rectangle((W // 2 - wp // 2, 1120, W // 2 + wp // 2, 1210), radius=16, fill=(*JAUNE, int(255 * e2)))
+    d.text((W // 2, 1165), arabe(pastille), font=fp, fill=(20, 20, 20, int(255 * e2)), anchor="mm")
+    fr = X.police(38, grasse=False)
+    for i, ligne in enumerate(RESEAUX[CANAL["v"]]):
+        d.text((W // 2, 1300 + i * 58), ligne, font=fr, fill=(255, 255, 255, int(235 * e2)), anchor="mm")
     return img
 
 
@@ -140,10 +154,10 @@ def calque(titre: str, rubrique: str, date_txt: str, marque: str) -> Image.Image
     c.paste(Image.new("RGBA", (W, H), (0, 0, 0, 255)), (0, 0), grad.resize((W, H)))
     d = ImageDraw.Draw(c)
     x0, y0 = 40, 56
-    logo = _logo(96)
+    logo = _logo(110)
     if logo:
-        c.paste(logo, (x0, y0), logo)
-        xb = x0 + 112
+        c.paste(logo, (x0, y0 - 6), logo)
+        xb = x0 + 128
     else:
         xb = x0
     fm = X.police(30)
@@ -158,6 +172,12 @@ def calque(titre: str, rubrique: str, date_txt: str, marque: str) -> Image.Image
         yy = 210 + i * 70
         d.rectangle((x0, yy - 8, x0 + 9, yy + 52), fill=JAUNE)
         d.text((x0 + 28, yy + 48), arabe(ligne), font=ft, fill="white", anchor="ls")
+    autre = _logo(84, autre_canal())
+    if autre:
+        c.paste(autre, (W - 124, H - 430), autre)
+        fs = X.police(24)
+        d.text((W - 82, H - 330), "À voir aussi", font=fs, fill="white", anchor="mm")
+        d.text((W - 82, H - 300), NOMS[autre_canal()], font=X.police(22), fill=JAUNE, anchor="mm")
     return c
 
 
