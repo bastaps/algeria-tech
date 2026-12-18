@@ -237,7 +237,7 @@ def verifier(audio: Path, texte: str, langue: str):
         segs, _ = modele.transcribe(str(audio), language={"dz": "ar"}.get(langue, langue), word_timestamps=True, vad_filter=False)
         entendus = [(_norme(w.word), w.start, w.end) for s in segs for w in s.words if _norme(w.word)]
     except Exception as e:
-        X.journal(f"transcription impossible ({type(e).__name__})")
+        X.journal(f"transcription impossible ({type(e).__name__}: {str(e)[:160]} | ligne {e.__traceback__.tb_lineno})")
         return None, None
     prevus = texte.split()
     pn = [_norme(m) for m in prevus]
