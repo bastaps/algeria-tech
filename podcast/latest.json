@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-19",
- "genere": "2026-12-19T12:55:15",
+ "genere": "2026-12-19T16:50:32",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-19T12:56:04",
+   "creneau": "soir",
+   "genere": "2026-12-19T16:51:22",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 5.9,
-    "texte": "Bonjour après-midi et bienvenue sur Algeria Tech pour votre résumé des informations tech et télécoms."
+    "duree": 7.0,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 infos tech et business pour éclairer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.2,
-    "texte": "C'est tout pour ce midi sur Algeria Tech. Retrouvez-nous bientôt pour d'autres actualités."
+    "duree": 6.0,
+    "texte": "C'est la fin de ce bulletin. Restez connectés sur Algeria Tech pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "SSD 512 Go : prix d'hier et de demain",
-     "texte": "En 2016, un SSD de 512 Go coûtait environ 250 dollars. Les prévisions pour 2026 suggèrent une baisse significative des prix, rendant cette technologie plus accessible à tous.",
+     "titre": "Innovation technologique saluée",
+     "texte": "Le Président de la République a mis en avant les avancées significatives de l'Algérie dans les filières industrielles et l'innovation technologique. Il souligne le niveau atteint et les capacités nationales dans ces domaines clés pour le développement.",
      "mp3": "/podcast/fr/01.mp3",
+     "duree": 12.6,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Football : Khenchela sort de la zone rouge",
+     "texte": "Dans le championnat de Ligue 1 Mobilis, l’USM Khenchela s’est imposée à l’extérieur, quittant ainsi la zone de relégation. Cette victoire a eu lieu lors de la 13ème journée du championnat national.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Contrôle technique véhicules 2025",
+     "texte": "L’ENACTA informe les propriétaires de véhicules de tourisme immatriculés en 2025. Le premier contrôle technique périodique sera obligatoire à partir de janvier 2027, soit deux ans après leur mise en circulation.",
+     "mp3": "/podcast/fr/03.mp3",
      "duree": 12.9,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Accidents de la route : un bilan alarmant",
-     "texte": "Les accidents de la route continuent de causer un décès toutes les deux heures en Algérie. Face à ce drame, les autorités comptent renforcer les mesures de prévention et l'application du code de la route.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "IA et biologie : 100 millions pour la recherche",
-     "texte": "Anthropic investit 100 millions de dollars pour aider les chercheurs à explorer des découvertes potentielles à l'intersection de l'intelligence artificielle et de la biologie, notamment dans l'analyse génomique.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Android Auto : déplacez votre barre des tâches",
-     "texte": "Il est désormais possible de personnaliser l'emplacement de la barre des tâches sur Android Auto. Un simple réglage dans les paramètres de votre appareil connectés permet de la positionner où vous le souhaitez.",
+     "titre": "Fonds des startups augmente son capital",
+     "texte": "Le Fonds algérien des startups va bientôt voir son capital passer de 2,4 à 7 milliards de dinars. Cet accroissement vise à renforcer son financement et à mieux accompagner les jeunes entreprises ambitieuses.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.8,
+     "duree": 12.0,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie Éco"
     },
     {
-     "titre": "Ligue 1 : Akbou rejoint la JSK en tête",
-     "texte": "L'Olympique Akbou s'impose et rejoint la JS Kabylie en tête du classement de la Ligue 1 Mobilis. Le CS Constantine et la JS Saoura confirment leur bonne forme actuelle.",
+     "titre": "Priorité à la production nationale",
+     "texte": "Le Président Tebboune a insisté sur l'importance de privilégier la production nationale avant toute décision d'importation. Il salue les progrès industriels et technologiques de l'Algérie pour un développement accru.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 9.9,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Industrie auto Maroc et Tunisie dans le flou",
-     "texte": "Le nouveau projet européen 'Made in Europe' suscite des incertitudes pour les industries automobiles marocaines et tunisiennes. L'Union Européenne a entériné ce projet qui pourrait impacter leur activité.",
-     "mp3": "/podcast/fr/06.mp3",
      "duree": 11.4,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Algérie Éco"
     },
     {
-     "titre": "Greffe d'organes : un appel à sauver des vies",
-     "texte": "Le Dr Khelifa Ait Saïd plaide pour le développement du don et de la greffe d'organes en Algérie à partir de morts cérébraux, afin de sauver davantage de vies.",
+     "titre": "SSD 512 Go : comparaison prix",
+     "texte": "Un retour sur le coût des SSD de 512 Go. En 2016, ces composants étaient onéreux, coûtant près de 250 dollars en moyenne. On peut s'attendre à une baisse significative pour 2026.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 13.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Accidents de la route : bilan lourd",
+     "texte": "Les accidents de la route continuent de causer des décès toutes les deux heures en Algérie. Face à ce bilan préoccupant, les autorités cherchent à renforcer les mesures de prévention et l'application du code de la route.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 8.5,
+     "duree": 11.3,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Visa Portugal : refus en hausse, frais à 90 €",
-     "texte": "Le taux de refus des visas Schengen pour le Portugal atteint 53% en 2025. Le dépôt des dossiers pour courts séjours se fait chez TLScontact avec des frais de 90 euros.",
+     "titre": "IA : Anthropic soutient la recherche",
+     "texte": "La société Anthropic a alloué cent millions de dollars pour la recherche en IA et biologie. L'objectif est de tester des découvertes scientifiques potentielles grâce à des agents intelligents et des biologistes.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.2,
+     "duree": 11.1,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "ChatGPT : le mode voix voit aussi",
-     "texte": "Le mode vocal de ChatGPT s'enrichit. Grâce au nouveau modèle GPT-Live-1.2, il peut désormais écouter, parler et observer, facilitant par exemple les traductions ou les instructions visuelles.",
+     "titre": "Malware via faux correctifs GitHub",
+     "texte": "Des cybercriminels proposent de faux correctifs sur GitHub pour des projets comme OpenAI Codex. Ces réponses malveillantes incitent les utilisateurs à exécuter des commandes qui installent des logiciels malveillants.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "duree": 11.5,
+     "pays": "INT",
+     "source": "BleepingComputer"
     },
     {
-     "titre": "Apple fabrique des Mac mini au Texas",
-     "texte": "Apple a commencé à expédier des Mac mini assemblés dans sa nouvelle usine de Houston au Texas. Cette production locale est destinée au marché américain.",
+     "titre": "Mistral 5 Flash : l'IA française",
+     "texte": "Nous avons testé Mistral 5 Flash en local. Cette IA française montre des performances surprenantes face aux modèles américains et chinois, suite à un benchmark dédié. Elle est très prometteuse.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 9.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "duree": 12.0,
+     "pays": "INT",
+     "source": "Frandroid"
     }
    ]
   },
