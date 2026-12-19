@@ -369,14 +369,26 @@ def synth_serie(textes: list, langue: str, dossier: Path, preset_id: str = "") -
     dossier.mkdir(parents=True, exist_ok=True)
     ordre = (["gemini"] if preset.get("engine") == "gemini" else []) + \
             (["elevenlabs"] if (cfg.get("elevenlabs") or {}).get("voiceId") and preset and preset.get("engine") != "edge" else []) + ["edge"]
+    if langue == "fr":
+        paires = [normaliser_fr(t) for t in textes]
+        a_dire, comptes = [p[0] for p in paires], [p[1] for p in paires]
+    else:
+        a_dire, comptes = textes, None
+
+    def _remettre(res: list) -> list:
+        if comptes:
+            for r, c, t in zip(res, comptes, textes):
+                r["mots"] = _fusionner(r["mots"], c, t.split())
+        return res
+
     if langue == "dz" and _kasbah_dispo():
         try:
-            return _serie_kasbah(_kasbah_dispo(), textes, dossier, vit)
+            return _serie_kasbah(_kasbah_dispo(), a_dire, dossier, vit)
         except Exception as e:
             X.journal(f"Kasbah indisponible ({type(e).__name__}) : voix suivante")
     for f in ordre:
         try:
-            return _serie_fournisseur(f, textes, langue, dossier, cfg, preset, vit)
+            return _remettre(_serie_fournisseur(f, a_dire, langue, dossier, cfg, preset, vit))
         except _Indisponible as e:
             X.journal(f"{e} indisponible : toute la vidéo passe au fournisseur suivant (voix cohérente)")
     raise RuntimeError("aucune voix disponible")
@@ -407,4 +419,107 @@ def _serie_kasbah(url: str, textes: list, dossier: Path, vit: float) -> list:
             mots, score = repere_mots(texte, X.duree(final)), 1.0
         X.journal(f"scène {i + 1} : Kasbah {time.time() - t0:.0f} s pour {X.duree(final):.1f} s de voix, qualité {score:.0%}")
         sortie.append({"fichier": final, "mots": mots, "duree": X.duree(final), "fournisseur": "Kasbah TTS", "score": score})
+    return sortie
+
+
+# ══ Chiffres, années et siècles lus en français de France (« quatre-vingt-dix », jamais « nonante ») ══════════════════
+_U = ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix", "onze", "douze", "treize",
+      "quatorze", "quinze", "seize", "dix-sept", "dix-huit", "dix-neuf"]
+_D = {2: "vingt", 3: "trente", 4: "quarante", 5: "cinquante", 6: "soixante"}
+
+
+def _fr_99(n: int) -> str:
+    if n < 20:
+        return _U[n]
+    d, u = divmod(n, 10)
+    if d in _D:
+        return _D[d] + (" et un" if u == 1 else ("-" + _U[u] if u else ""))
+    if d == 7:                                   # soixante-dix … soixante-dix-neuf
+        return "soixante et onze" if u == 1 else "soixante-" + _U[10 + u]
+    if d == 8:
+        return "quatre-vingts" if u == 0 else "quatre-vingt-" + _U[u]
+    return "quatre-vingt-" + _U[10 + u]
+
+
+def _fr_nombre(n: int) -> str:
+    if n < 100:
+        return _fr_99(n)
+    if n < 1000:
+        c, r = divmod(n, 100)
+        tete = "cent" if c == 1 else _U[c] + " cent" + ("s" if r == 0 else "")
+        return tete if r == 0 else tete + " " + _fr_99(r)
+    if n < 1_000_000:
+        m, r = divmod(n, 1000)
+        tete = "mille" if m == 1 else _fr_nombre(m) + " mille"
+        if m > 1 and tete.endswith("cents mille"):
+            tete = tete.replace("cents mille", "cent mille")
+        return tete if r == 0 else tete + " " + _fr_nombre(r)
+    m, r = divmod(n, 1_000_000)
+    tete = ("un million" if m == 1 else _fr_nombre(m) + " millions")
+    return tete if r == 0 else tete + " " + _fr_nombre(r)
+
+
+def _fr_annee(n: int) -> str:
+    """Années : « mille neuf cent quatre-vingt » (pas de s à vingt et cent en fin d'année)."""
+    mot = _fr_nombre(n)
+    for fin, rempl in (("quatre-vingts", "quatre-vingt"), (" cents", " cent")):
+        if mot.endswith(fin):
+            mot = mot[:-len(fin)] + rempl
+    return mot
+
+
+def _romain(t: str) -> int:
+    v = {"I": 1, "V": 5, "X": 10}
+    tot = 0
+    for i, c in enumerate(t):
+        tot += -v[c] if i + 1 < len(t) and v[c] < v[t[i + 1]] else v[c]
+    return tot
+
+
+def _ordinal(n: int) -> str:
+    if n == 1:
+        return "premier"
+    mot = _fr_nombre(n)
+    if mot.endswith("s") and n != 3:
+        mot = mot[:-1] if not mot.endswith("trois") else mot
+    if mot.endswith("e"):
+        mot = mot[:-1]
+    if mot.endswith("q"):
+        mot += "u"
+    if mot.endswith("f"):
+        mot = mot[:-1] + "v"
+    return mot + "ième"
+
+
+def normaliser_fr(texte: str):
+    """(texte à dire, nombre de mots dits pour chaque mot écrit) : chiffres → lettres, siècles, « J.-C. », « % »."""
+    sortie, comptes = [], []
+    texte = re.sub(r"(?<=\d)[ \u202f\u00a0](?=\d{3}(?!\d))", "", texte)          # « 2 400 000 » → « 2400000 »
+    for mot in texte.split():
+        nv = mot
+        m = re.fullmatch(r"([«(\"']*)([IVX]+)(e|er|ère)?([.,;:!?»)\"']*)", mot)
+        if m and m.group(3) and _romain(m.group(2)) > 0:                         # VIe, XIXe, Ier
+            n = _romain(m.group(2))
+            nv = m.group(1) + ("premier" if m.group(3) in ("er", "ère") and n == 1 else _ordinal(n)) + m.group(4)
+        else:
+            nv = re.sub(r"(\d+)(er|ère|e|ème)\b", lambda k: ("premier" if k.group(1) == "1" else _ordinal(int(k.group(1)))), nv)
+            nv = re.sub(r"(\d+),(\d+)", lambda k: _fr_nombre(int(k.group(1))) + " virgule " + " ".join(_fr_nombre(int(c)) if c != "0" else "zéro" for c in k.group(2)) if len(k.group(2)) <= 1 else _fr_nombre(int(k.group(1))) + " virgule " + _fr_nombre(int(k.group(2))), nv)
+            nv = re.sub(r"(?<!\d)(1\d{3}|20\d{2})(?!\d)", lambda k: _fr_annee(int(k.group(1))), nv)          # années
+            nv = re.sub(r"\d+", lambda k: _fr_nombre(int(k.group(0))), nv)
+            nv = nv.replace("%", " pour cent").replace("J.-C.", "Jésus-Christ").replace("J.-C", "Jésus-Christ")
+        nv = nv.strip()
+        sortie.append(nv)
+        comptes.append(max(1, len(nv.split())))
+    return " ".join(sortie), comptes
+
+
+def _fusionner(mots: list, comptes: list, originaux: list) -> list:
+    """Remet les mots écrits d'origine (« 1992 ») sur les repères de temps des mots dits (« mille neuf cent… »)."""
+    if sum(comptes) != len(mots) or len(comptes) != len(originaux):
+        return mots
+    sortie, i = [], 0
+    for n, orig in zip(comptes, originaux):
+        groupe = mots[i:i + n]
+        sortie.append({"mot": orig, "debut": groupe[0]["debut"], "fin": groupe[-1]["fin"]})
+        i += n
     return sortie
