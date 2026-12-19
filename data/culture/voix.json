@@ -118,6 +118,20 @@
       "base": "Charon",
       "style": "Algerian Arabic dialect (Darija), Algiers accent. Fast-paced news bulletin presenter, clear, confident, natural Algerian pronunciation",
       "description": "Voix masculine grave, accent algérois, ton bulletin d'info. Voix retenue."
+    },
+    {
+      "id": "edge-fr-gerard",
+      "label": "Gérard (fr-BE) — essai",
+      "genre": "Homme",
+      "famille": "JT",
+      "engine": "edge",
+      "langs": [
+        "fr"
+      ],
+      "edgeVoice": "fr-BE-GerardNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "description": "Voix Edge belge, essai demandé par l'utilisateur (non validée)."
     }
   ]
 }
