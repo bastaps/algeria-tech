@@ -32,7 +32,6 @@ FLUX_DZ = {
     "El Watan": "https://elwatan.dz/feed/",
     "Horizons": "https://www.horizons.dz/feed/",
     "Le Soir d'Algérie": "https://www.lesoirdalgerie.com/feed",
-    "Maghreb Emergent": "https://maghrebemergent.news/fr/feed/",
     "24H Algérie": "https://www.24hdz.dz/feed/",
     "La Patrie News": "https://lapatrienews.dz/feed/",
     "Le Jeune Indépendant": "https://www.jeune-independant.net/feed/",

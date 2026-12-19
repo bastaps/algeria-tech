@@ -24,7 +24,7 @@ import urllib.request
 SOURCES_DZ = [
     "aps", "itmag", "ntic", "tsa", "algerie360", "algerie eco", "algerieeco",
     "geekyalgeria", "ecomnewsmed", "arpce", "joradp", "algeriatech", "algeria tech",
-    "el moudjahid", "el watan", "horizons", "soir d'algerie", "maghreb emergent", "24h algerie",
+    "el moudjahid", "el watan", "horizons", "soir d'algerie", "24h algerie",
     "patrie news", "jeune independant", "cresus", "radio algerie",
 ]
 SOURCES_INTL = [

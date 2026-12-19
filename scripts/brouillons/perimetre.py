@@ -51,8 +51,18 @@ Extrait : {extrait}
 Cet article est-il DANS le périmètre ? Réponds UNIQUEMENT par un JSON : {{"pertinent": true|false, "raison": "une phrase"}}"""
 
 
+# Sources exclues par l'éditeur (2026-12-19) : jamais reprises, ni comme source ni comme relais, quel que soit le circuit
+SOURCES_EXCLUES = re.compile(r"maghreb[-_. ]?[ée]?mergent", re.I)
+
+
+def source_exclue(url="", nom=""):
+    return bool(SOURCES_EXCLUES.search(f"{url or ''} {nom or ''}"))
+
+
 def hors_perimetre(titre, texte="", url=""):
     """(True, raison) si le sujet sort du périmètre (filtre déterministe), sinon (False, '')."""
+    if source_exclue(url):
+        return True, "source exclue par l'éditeur (Maghreb Émergent) : jamais reprise"
     t = f"{titre or ''}"
     debut = f"{t} {(texte or '')[:500]}"
     if URL_BONS_PLANS.search(url or ""):
