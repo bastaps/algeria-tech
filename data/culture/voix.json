@@ -3,6 +3,7 @@
   "publishedAt": "2026-12-17T10:50:38.072Z",
   "validated": {
     "fr": [
+      "edge-fr-gerard",
       "radio-matin"
     ],
     "en": [
@@ -17,7 +18,7 @@
     ]
   },
   "speeds": {
-    "fr": 1.15,
+    "fr": 0.92,
     "en": 1.15,
     "ar": 1,
     "dz": 1
@@ -121,7 +122,7 @@
     },
     {
       "id": "edge-fr-gerard",
-      "label": "Gérard (fr-BE) — essai",
+      "label": "Gérard (fr-BE) — voix française choisie",
       "genre": "Homme",
       "famille": "JT",
       "engine": "edge",
@@ -131,7 +132,7 @@
       "edgeVoice": "fr-BE-GerardNeural",
       "rate": "+0%",
       "pitch": "+0Hz",
-      "description": "Voix Edge belge, essai demandé par l'utilisateur (non validée)."
+      "description": "Voix Edge belge choisie par l'utilisateur le 19/12/2026."
     }
   ]
 }
