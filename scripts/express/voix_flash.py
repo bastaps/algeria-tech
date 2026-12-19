@@ -507,7 +507,7 @@ def normaliser_fr(texte: str):
             nv = re.sub(r"(?<!\d)(1\d{3}|20\d{2})(?!\d)", lambda k: _fr_annee(int(k.group(1))), nv)          # années
             nv = re.sub(r"\d+", lambda k: _fr_nombre(int(k.group(0))), nv)
             nv = nv.replace("%", " pour cent").replace("J.-C.", "Jésus-Christ").replace("J.-C", "Jésus-Christ")
-        nv = nv.strip()
+        nv = re.sub(r"\bTimgad\b", "Tiimgad", nv).strip()                 # prononciation : le I long
         sortie.append(nv)
         comptes.append(max(1, len(nv.split())))
     return " ".join(sortie), comptes
