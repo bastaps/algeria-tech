@@ -393,7 +393,7 @@ def rediger(e: dict) -> dict:
 
 
 LICENCE_OK = re.compile(r"^(CC0|Public domain|PD[- ]|CC BY(-SA)? \d)", re.I)
-TITRE_KO = re.compile(r"(map|carte|plan[ _]|logo|flag|drapeau|sch[eé]ma|diagram|stamp|timbre|coat|blason|panorama\.svg|portrait)", re.I)
+TITRE_KO = re.compile(r"(map|carte|plan[ _]|logo|flag|drapeau|sch[eé]ma|diagram|stamp|timbre|coat|blason|panorama\.svg|portrait|foot|match|stade|stadium|sierra|supporter|fifa|coupe[ _]du[ _]monde|\bcan[ _]?20|vs[ _])", re.I)
 
 
 def commons_images(requete, n: int = 3) -> list:
