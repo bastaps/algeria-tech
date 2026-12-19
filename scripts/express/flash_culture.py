@@ -357,6 +357,9 @@ Faits :
 """
 
 
+INTERDITS = re.compile(r"\b(maroc|marocain(?:e|es|s)?|mauritanie|mauritanien(?:ne|nes|s)?)\b", re.I)
+
+
 def rediger(e: dict) -> dict:
     if e.get("nom"):
         accroche = (f"accroche qui annonce le sujet « {e['nom']} » " + ("et le situe (région, ville proche)." if e["rubrique"] == "patrimoine" else "dès les premiers mots."))
@@ -364,10 +367,17 @@ def rediger(e: dict) -> dict:
         accroche = f"accroche qui commence par « {etiquette(e['rubrique'])} » et donne la date."
     prompt = CONSIGNE % {"nom": e.get("nom", ""), "badge": e.get("badge", ""), "langue_nom": LANGUES[LANGUE], "accroche": accroche, "rubrique": etiquette(e["rubrique"]), "source": e["source"]["nom"].split(" (")[0], "titre": e["titre"], "date": date_longue(e),
                          "faits": "\n".join("- " + f for f in e["faits"])}
+    prompt += (" RÈGLES ABSOLUES : tous les lieux et sujets de ce flash sont en Algérie. N'écris JAMAIS « Maroc », « marocain » ni « marocaine », "
+               "et n'attribue jamais un site ou une tradition algérienne à un autre pays. La Maurétanie est un royaume antique berbère "
+               "(le Mausolée royal de Maurétanie est en Algérie) : ne la confonds pas avec le Maroc ni avec la Mauritanie actuelle. "
+               "N'ajoute aucun fait absent de la liste ci-dessus.")
     for essai in range(4):
         r = appeler_gemini(prompt, json_mode=True, temperature=0.2)
         try:
             sc = r["scenes"]
+            ensemble = " ".join(str(x.get("texte", "")) + " " + str(x.get("carte", "")) for x in sc) + " " + str(r.get("legende", "")) + " " + str(r.get("titre", ""))
+            if INTERDITS.search(ensemble):
+                raise ValueError("terme interdit dans le texte")
             mots = sum(len(s["texte"].split()) for s in sc)
             if len(sc) == 4 and 60 <= mots <= 115 and all(s.get("texte") and s.get("carte") for s in sc):
                 return {"nom": (r.get("nom") or "").strip(), "badge": (r.get("badge") or "").strip(),
