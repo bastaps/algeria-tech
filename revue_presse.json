@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-19",
-  "date": "samedi 19 décembre",
-  "synthese": "Les marchés technologiques enregistrent des avancées significatives dans l'automatisation par intelligence artificielle et la sécurisation post-quantique des infrastructures. En parallèle, des contraintes d'approvisionnement industriel persistent aux côtés de nouveaux accords commerciaux bilatéraux.",
+  "edition": "2026-12-20",
+  "date": "dimanche 20 décembre",
+  "synthese": "L'Algérie et le Niger ont officialisé un contrat de fourniture médicale de six millions de dollars. Parallèlement, le secteur technologique international enregistre des incidents de sécurité majeurs et des déploiements d'intelligence artificielle.",
   "articles": [
     {
       "titre": "L’Algérie et le Niger ont signé un contrat de 6 millions de dollars portant sur la fourniture de médicaments algériens au marché nigérien",
@@ -11,7 +11,7 @@
       "source": "EcomNewsMed DZ",
       "logo": "https://www.google.com/s2/favicons?domain=ecomnewsmed.com&sz=32",
       "pays": "DZ",
-      "accroche": "Signature à Alger d'un contrat commercial bilatéral de 6 millions de dollars entre l'Algérie et le Niger.",
+      "accroche": "Signature d'un contrat de 6 millions de dollars entre l'Algérie et le Niger pour des médicaments.",
       "categorie": "Innovation"
     },
     {
@@ -22,7 +22,7 @@
       "source": "Silicon.fr",
       "logo": "https://www.google.com/s2/favicons?domain=silicon.fr&sz=32",
       "pays": "FR",
-      "accroche": "Publication d'un état des lieux sur les applications concrètes de l'intelligence artificielle pour l'année 2026.",
+      "accroche": "Publication par Silicon.fr de cinq questions pratiques soulevées par l'intelligence artificielle en 2026.",
       "categorie": "IA"
     },
     {
@@ -33,7 +33,7 @@
       "source": "Silicon.fr",
       "logo": "https://www.google.com/s2/favicons?domain=silicon.fr&sz=32",
       "pays": "FR",
-      "accroche": "Présentation d'une feuille de route prospective recensant les priorités technologiques pour l'exercice 2027.",
+      "accroche": "Diffusion d'une sélection de dix articles prospectifs pour l'année 2027.",
       "categorie": "Innovation"
     },
     {
@@ -44,7 +44,18 @@
       "source": "Silicon.fr",
       "logo": "https://www.google.com/s2/favicons?domain=silicon.fr&sz=32",
       "pays": "FR",
-      "accroche": "Mise en service par Red Hat d'un outil d'audit préparatoire à la cryptographie post-quantique.",
+      "accroche": "Lancement d'un service de diagnostic de préparation post-quantique par l'entreprise Red Hat.",
+      "categorie": "Cybersécurité"
+    },
+    {
+      "titre": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
+      "resume": "Neuf personnes ont été mises en examen après la cyberattaque visant le Crédit mutuel Arkéa. L'enquête judiciaire révèle un préjudice de 220 millions d",
+      "url": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "date": "2026-12-19T21:07:50.000Z",
+      "source": "ZDNet France",
+      "logo": "https://www.google.com/s2/favicons?domain=zdnet.fr&sz=32",
+      "pays": "FR",
+      "accroche": "Piratage informatique au Crédit mutuel Arkéa soldé par un vol de 220 millions d'euros.",
       "categorie": "Cybersécurité"
     },
     {
@@ -55,98 +66,87 @@
       "source": "ZDNet France",
       "logo": "https://www.google.com/s2/favicons?domain=zdnet.fr&sz=32",
       "pays": "FR",
-      "accroche": "Intervention d'UiPath sur le rôle accru des testeurs face aux systèmes de génération de code.",
+      "accroche": "Déclaration d'Ingo Philipp de UiPath sur l'importance des testeurs face au code généré par l'IA.",
       "categorie": "IA"
     },
     {
-      "titre": "Faille critique dans Wallix Bastion : Synacktiv publie un exploit développé avec l'IA",
-      "resume": "Synacktiv publie l'analyse technique et une preuve de concept, conçue avec l'aide de l'IA, d'une vulnérabilité critique permettant de prendre le contr",
-      "url": "https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "date": "2026-12-18T13:44:12.000Z",
-      "source": "ZDNet France",
-      "logo": "https://www.google.com/s2/favicons?domain=zdnet.fr&sz=32",
+      "titre": "Les voitures électriques à -7 °C, un nouveau casque audio vélo et la fin de l’option Base qui guette les gros compteurs – Récap’ Survoltés",
+      "resume": "Le froid s'installe et frappe deux fois les électromobilistes : d'abord sur l'autonomie de la voiture garée dehors, puis, dans quelques semaines, sur",
+      "url": "https://www.frandroid.com/survoltes/3371987_les-voitures-electriques-a-7-c-un-nouveau-casque-audio-velo-et-la-fin-de-loption-base-qui-guette-les-gros-compteurs-recap-survoltes",
+      "date": "2026-12-19T19:02:00.000Z",
+      "source": "Frandroid",
+      "logo": "https://www.google.com/s2/favicons?domain=frandroid.com&sz=32",
       "pays": "FR",
-      "accroche": "Détection d'une faille critique sur Wallix Bastion avec publication d'un exploit généré par IA.",
+      "accroche": "Analyse des performances des véhicules électriques par temps froid et évolutions des offres télécoms.",
+      "categorie": "Mobile"
+    },
+    {
+      "titre": "Sécurité ou monopole ? Anthropic bloque l’usage de Claude Opus pour la recherche en IA et déclenche un tollé",
+      "resume": "Le prochain modèle Claude Opus refusera d'aider les chercheurs à concevoir une IA concurrente comme ChatGPT ou Claude. Si Anthropic invoque la sécurit",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3372291_securite-ou-monopole-anthropic-bloque-lusage-de-claude-opus-pour-la-recherche-en-ia-et-declenche-un-tolle",
+      "date": "2026-12-19T15:55:05.000Z",
+      "source": "Frandroid",
+      "logo": "https://www.google.com/s2/favicons?domain=frandroid.com&sz=32",
+      "pays": "FR",
+      "accroche": "Blocage de l'usage de Claude Opus pour la recherche en IA par l'entreprise Anthropic.",
+      "categorie": "IA"
+    },
+    {
+      "titre": "On a fait tourner Mistral 5 Flash chez nous : que vaut l’IA française ? On l’a comparé aux modèles chinois et américains",
+      "resume": "Mistral 5 Flash est sorti, et il tourne déjà sur un ordinateur de notre labo, sans abonnement ni cloud. Pour savoir s'il tient tête aux Chinois et aux",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3370459_on-a-fait-tourner-mistral-5-flash-chez-nous-que-vaut-lia-francaise-on-la-compare-aux-modeles-chinois-et-americains",
+      "date": "2026-12-19T15:22:38.000Z",
+      "source": "Frandroid",
+      "logo": "https://www.google.com/s2/favicons?domain=frandroid.com&sz=32",
+      "pays": "FR",
+      "accroche": "Évaluation technique du modèle d'intelligence artificielle français Mistral 5 Flash.",
+      "categorie": "IA"
+    },
+    {
+      "titre": "Appel au boycott du mathématicien d’Anthropic, 2,3 millions d’hypothèses en biologie à vérifier, course au « Soleil artificiel » – le récap’ sciences de la semaine",
+      "resume": "Plus de 300 signataires appellent au boycott des travaux du mathématicien Levent Alpöge, membre d'Anthropic. Anthropic, justement, propose jusqu’à 100",
+      "url": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
+      "date": "2026-12-19T18:15:00.000Z",
+      "source": "Numerama",
+      "logo": "https://www.google.com/s2/favicons?domain=numerama.com&sz=32",
+      "pays": "FR",
+      "accroche": "Appel au boycott visant un mathématicien de l'entreprise Anthropic et vérification d'hypothèses en biologie.",
+      "categorie": "IA"
+    },
+    {
+      "titre": "Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa fermeture : on vous raconte la semaine Cyberguerre",
+      "resume": "Trois actualités à retenir cette semaine dans le cyberespace, des agents IA offensifs détournés de leur attaque par un jeu de donjon piégé, un cherche",
+      "url": "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html",
+      "date": "2026-12-19T17:00:00.000Z",
+      "source": "Numerama",
+      "logo": "https://www.google.com/s2/favicons?domain=numerama.com&sz=32",
+      "pays": "FR",
+      "accroche": "Échec d'agents IA lors d'une simulation de piratage et vulnérabilités sur des écrans Samsung et LG.",
       "categorie": "Cybersécurité"
     },
     {
-      "titre": "Mistral AI dévoile Mistral 5 Flash et Nano, ses premiers modèles bâtis sur NVIDIA Nemotron 4",
-      "resume": "Taillés pour le déploiement sur site et la programmation, ces deux nouveaux modèles arrivent sur un marché où les poids ouverts dominent les usages, m",
-      "url": "https://www.zdnet.fr/actualites/mistral-ai-devoile-mistral-5-flash-et-nano-ses-premiers-modeles-batis-sur-nvidia-nemotron-4-510544.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "date": "2026-12-18T13:14:37.000Z",
-      "source": "ZDNet France",
-      "logo": "https://www.google.com/s2/favicons?domain=zdnet.fr&sz=32",
-      "pays": "FR",
-      "accroche": "Lancement par Mistral AI des modèles Flash et Nano élaborés sur l'architecture NVIDIA Nemotron 4.",
-      "categorie": "IA"
-    },
-    {
-      "titre": "Ce chauffe-eau d’un nouveau genre cache deux RTX 4090 pour chauffer votre douche grâce à l’IA",
-      "resume": "Superheat veut transformer votre ballon d'eau chaude en serveur d'IA dont la puissance se loue, tout en utilisant la chaleur des cartes graphiques pou",
-      "url": "https://www.frandroid.com/marques/nvidia/3371965_ce-chauffe-eau-dun-nouveau-genre-cache-deux-rtx-4090-pour-chauffer-votre-douche-grace-a-lia",
-      "date": "2026-12-18T17:11:04.000Z",
-      "source": "Frandroid",
-      "logo": "https://www.google.com/s2/favicons?domain=frandroid.com&sz=32",
-      "pays": "FR",
-      "accroche": "Conception d'un équipement thermique exploitant la charge de calcul de deux cartes graphiques dédiées.",
-      "categorie": "Innovation"
-    },
-    {
-      "titre": "Avis Coriolis Télécom en 2026 : ce que l’on pense du MVNO avec le réseau mobile de SFR",
-      "resume": "Coriolis Télécom est loin d'être l'opérateur virtuel le plus connu du marché, même parmi ses pairs MVNO, il n'empêche qu'il a plus de 35 ans d'activit",
-      "url": "https://www.frandroid.com/services/operateurs-mobiles/2902343_forfaits-coriolis-ce-que-lon-pense-de-loperateur-virtuel-de-sfr-aux-35-ans-dhistoire-et-dexperience",
-      "date": "2026-12-18T16:37:40.000Z",
-      "source": "Frandroid",
-      "logo": "https://www.google.com/s2/favicons?domain=frandroid.com&sz=32",
-      "pays": "FR",
-      "accroche": "Bilan technique des offres mobiles de Coriolis Télécom opérées via les infrastructures de SFR.",
-      "categorie": "Télécoms"
-    },
-    {
-      "titre": "40 ans après sa sortie, la NES fait tourner un jeu en 3D avec l’aide de GPT-6.3 Astra",
-      "resume": "On pensait la première console de salon de Nintendo releguée au rang d'artefact du passé. Mais la NES n'a visiblement pas révélé tous ses secrets. Un",
-      "url": "https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html",
-      "date": "2026-12-18T14:40:00.000Z",
+      "titre": "Crise pour la Fiat 500, faillite d’une marque fumeuse et et la production du Tesla Model Y atteint son maximum : le récap Vroom de la semaine",
+      "resume": "À la une sur Vroom cette semaine : Stellantis fait face à une demande insuffisante pour la Fiat 500, Faraday Future met la clé sous la porte après des",
+      "url": "https://www.numerama.com/vroom/2404817-crise-pour-la-fiat-500-faillite-dune-marque-fumeuse-et-et-la-production-du-tesla-model-y-atteint-son-maximum-le-recap-vroom-de-la-semaine.html",
+      "date": "2026-12-19T16:14:00.000Z",
       "source": "Numerama",
       "logo": "https://www.google.com/s2/favicons?domain=numerama.com&sz=32",
       "pays": "FR",
-      "accroche": "Exécution d'un environnement graphique 3D sur console NES grâce au modèle GPT-6.3 Astra.",
-      "categorie": "IA"
-    },
-    {
-      "titre": "Il a empoché « plus d’argent qu’il n’y a d’étoiles dans l’univers » : GPT-6.3 Astra pulvérise un test de référence de l’IA et lui ôte tout intérêt",
-      "resume": "GPT-6.2 puis GPT-6.3 Astra ont exploité une faille de Vending-Bench 2, le test d'Andon Labs où une IA gère un distributeur automatique. Leurs scores,",
-      "url": "https://www.numerama.com/tech/2404149-il-a-empoche-plus-dargent-quil-ny-a-detoiles-dans-lunivers-gpt-6-3-astra-pulverise-un-test-de-reference-de-lia-et-lui-ote-tout-interet.html",
-      "date": "2026-12-18T12:45:00.000Z",
-      "source": "Numerama",
-      "logo": "https://www.google.com/s2/favicons?domain=numerama.com&sz=32",
-      "pays": "FR",
-      "accroche": "Analyse des résultats chiffrés obtenus par le modèle GPT-6.3 Astra lors d'épreuves de simulation.",
-      "categorie": "IA"
-    },
-    {
-      "titre": "Volvo dément une refonte de son SUV électrique EX60, mais la batterie paralyse toujours sa fabrication",
-      "resume": "Volvo dément : non, son SUV électrique EX60 n'a pas besoin d'être en partie reconçu pour sortir plus vite de l'usine, comme l'a affirmé le média écono",
-      "url": "https://www.numerama.com/vroom/2404125-volvo-dement-une-refonte-de-son-suv-electrique-ex60-mais-la-batterie-paralyse-toujours-sa-fabrication.html",
-      "date": "2026-12-18T12:10:00.000Z",
-      "source": "Numerama",
-      "logo": "https://www.google.com/s2/favicons?domain=numerama.com&sz=32",
-      "pays": "FR",
-      "accroche": "Blocage des chaînes d'assemblage du modèle électrique Volvo EX60 causé par des difficultés de batterie.",
+      "accroche": "Difficultés industrielles pour la Fiat 500, faillite d'une marque et records de production pour le Tesla Model Y.",
       "categorie": "Innovation"
     }
   ],
   "syntheseArticle": {
-    "titre": "Actualité technologique : intégration de l'intelligence artificielle, sécurité des systèmes et impératifs industriels",
-    "dateline": "Alger, 19 décembre 2026 (Algeria Tech)",
-    "lead": "ALGER - Les secteurs du numérique et de l'industrie technologique connaissent une accélération marquée par le déploiement de nouveaux modèles de calcul algorithmique, la mise à niveau des dispositifs de cybersécurité et l'émergence de partenariats commerciaux bilatéraux au cours des dernières vingt-quatre heures.",
+    "titre": "Coopération bilatérale algéro-nigérienne et actualité technologique internationale",
+    "dateline": "Alger, 20 décembre 2026 (Algeria Tech)",
+    "lead": "L'actualité institutionnelle et technologique est marquée par la signature d'un accord sanitaire entre l'Algérie et le Niger, ainsi que par d'importants développements dans les secteurs de la cybersécurité, de l'intelligence artificielle et de l'industrie automobile mondiale.",
     "corpsHtml": [
-      "<p>Dans le volet de la coopération économique et des télécommunications, l'Algérie et le Niger ont officialisé la signature d'un contrat commercial chiffré à six millions de dollars pour la fourniture de produits spécialisés, selon <a href=\"https://www.ecomnewsmed.com/2026/12/18/lalgerie-et-le-niger-ont-signe-un-contrat-de-6-millions-de-dollars-portant-sur-la-fourniture-de-medicaments-algeriens-au-marche-nigerien/\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">EcomNewsMed DZ</a>. Sur le plan des services de communication mobile, les performances des opérateurs de réseaux virtuels restent sous observation, notamment l'offre de Coriolis Télécom déployée sur le réseau de SFR, d'après les relevés publiés par <a href=\"https://www.frandroid.com/marques/nvidia/3371965_ce-chauffe-eau-dun-nouveau-genre-cache-deux-rtx-4090-pour-chauffer-votre-douche-grace-a-lia\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Frandroid</a>.</p>",
-      "<p>Le secteur de la cybersécurité fait face à des mutations structurelles. Selon <a href=\"https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Silicon.fr</a>, la société Red Hat a débuté la fourniture d'un service d'évaluation de la transition post-quantique à destination de son parc d'entreprises clientes. Concomitamment, la vulnérabilité des architectures d'accès privilégié a été mise en lumière par les équipes de Synacktiv, qui ont rendu public un code d'exploitation ciblant la plateforme Wallix Bastion élaboré à l'aide d'outils d'intelligence artificielle, d'après <a href=\"https://www.zdnet.fr/tribune/ingo-philipp-uipath-pourquoi-lia-qui-code-rend-les-testeurs-indispensables-509745.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">ZDNet France</a>.</p>",
-      "<p>Sur le terrain des composants logiciels et de l'intelligence artificielle, l'entreprise Mistral AI a introduit deux nouveaux modèles nommés Mistral 5 Flash et Nano, conçus à partir des processeurs Nemotron 4 de NVIDIA, rapporte <a href=\"https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">ZDNet France</a>. Cette multiplication des assistants de codage n'exclut pas l'intervention humaine : Ingo Philipp, responsable chez UiPath, a souligné auprès de <a href=\"https://www.zdnet.fr/actualites/mistral-ai-devoile-mistral-5-flash-et-nano-ses-premiers-modeles-batis-sur-nvidia-nemotron-4-510544.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">ZDNet France</a> la nécessité de maintenir des équipes de testeurs qualifiés pour contrôler la production automatisée de code. Les orientations pratiques de ces technologies en 2026 sont analysées par <a href=\"https://www.silicon.fr/business-1367/10-articles-a-lire-pour-preparer-2027-231248\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Silicon.fr</a>, qui publie parallèlement un ensemble de recommandations méthodologiques destinées à préparer les infrastructures aux exigences de 2027.</p>",
-      "<p>Enfin, les capacités de calcul génèrent des cas d'usage expérimentaux et des tensions dans les filières matérielles. D'après <a href=\"https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Numerama</a>, le modèle algorithmique GPT-6.3 Astra a démontré des aptitudes techniques singulières en permettant l'affichage de rendus en trois dimensions sur une console NES vieille de quarante ans, tout en enregistrant des scores élevés lors de simulations financières également documentées par <a href=\"https://www.numerama.com/tech/2404149-il-a-empoche-plus-dargent-quil-ny-a-detoiles-dans-lunivers-gpt-6-3-astra-pulverise-un-test-de-reference-de-lia-et-lui-ote-tout-interet.html\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Numerama</a>. Dans le domaine du matériel grand public, <a href=\"https://www.frandroid.com/services/operateurs-mobiles/2902343_forfaits-coriolis-ce-que-lon-pense-de-loperateur-virtuel-de-sfr-aux-35-ans-dhistoire-et-dexperience\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Frandroid</a> détaille la mise au point d'un chauffe-eau domestique récupérant l'énergie thermique de deux cartes RTX 4090. À l'échelle de l'industrie automobile, les approvisionnements en composants demeurent sous tension : le constructeur Volvo enregistre une suspension de la production de son modèle SUV EX60 due à des contraintes techniques sur ses accumulateurs, selon <a href=\"https://www.numerama.com/vroom/2404125-volvo-dement-une-refonte-de-son-suv-electrique-ex60-mais-la-batterie-paralyse-toujours-sa-fabrication.html\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Numerama</a>.</p>"
+      "<p>Dans le cadre des relations bilatérales, l'Algérie et le Niger ont conclu un contrat d'un montant de 6 millions de dollars portant sur la fourniture de médicaments, selon <a href=\"https://www.ecomnewsmed.com/2026/12/18/lalgerie-et-le-niger-ont-signe-un-contrat-de-6-millions-de-dollars-portant-sur-la-fourniture-de-medicaments-algeriens-au-marche-nigerien/\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">EcomNewsMed DZ</a>. Cette convention concrétise les engagements de coopération entre les deux États.</p>",
+      "<p>Sur le plan de la sécurité financière et informatique, un piratage informatique visant le Crédit mutuel Arkéa a entraîné le vol de 220 millions d'euros sur une période de cinq mois, d'après <a href=\"https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">ZDNet France</a>. Dans le même temps, <a href=\"https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Silicon.fr</a> indique que Red Hat propose désormais un diagnostic de préparation post-quantique à ses clients, tandis que <a href=\"https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Numerama</a> rapporte un échec d'agents IA lors d'une tentative de piratage et des failles sur des écrans connectés Samsung et LG.</p>",
+      "<p>Le secteur de l'intelligence artificielle fait l'objet de plusieurs publications et ajustements réglementaires. Selon <a href=\"https://www.silicon.fr/business-1367/10-articles-a-lire-pour-preparer-2027-231248\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Silicon.fr</a>, cinq questions pratiques posées par l'IA ont été recensées pour l'année 2026, complétées par une sélection de dix articles prospectifs pour préparer 2027. De son côté, <a href=\"https://www.zdnet.fr/tribune/ingo-philipp-uipath-pourquoi-lia-qui-code-rend-les-testeurs-indispensables-509745.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">ZDNet France</a> relaie l'analyse d'Ingo Philipp de UiPath concernant le rôle indispensable des testeurs face au code généré par l'IA.</p>",
+      "<p>Les décisions des entreprises technologiques continuent d'animer le marché. D'après <a href=\"https://www.frandroid.com/survoltes/3371987_les-voitures-electriques-a-7-c-un-nouveau-casque-audio-velo-et-la-fin-de-loption-base-qui-guette-les-gros-compteurs-recap-survoltes\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Frandroid</a>, Anthropic a bloqué l'usage de Claude Opus pour la recherche en IA, une décision motivée par des considérations de sécurité ou de monopole. Le même média a également publié un comparatif technique du modèle français Mistral 5 Flash, ainsi qu'une analyse sur l'impact du froid à -7 °C sur les véhicules électriques et les évolutions des offres d'opérateurs. Par ailleurs, <a href=\"https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html\" target=\"_blank\" rel=\"noopener\" class=\"revue-article-source-link\">Numerama</a> signale un appel au boycott visant un mathématicien d'Anthropic, la vérification de 2,3 millions d'hypothèses en biologie, ainsi que des fluctuations industrielles incluant la crise de la Fiat 500, la faillite d'une marque et les records de production du Tesla Model Y.</p>"
     ]
   },
-  "lastUpdated": "2026-12-19T00:25:13.804Z",
+  "lastUpdated": "2026-12-19T23:53:17.899Z",
   "engine": "Gemini"
 }
