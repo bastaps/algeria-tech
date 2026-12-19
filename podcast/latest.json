@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-19",
- "genere": "2026-12-19T16:50:32",
+ "genere": "2026-12-19T20:05:38",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-19T16:51:22",
+   "genere": "2026-12-19T20:06:24",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.0,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 infos tech et business pour éclairer votre soirée."
+    "duree": 7.6,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez ici dix brèves d'actualité pour rester informé de l'essentiel."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.0,
-    "texte": "C'est la fin de ce bulletin. Restez connectés sur Algeria Tech pour plus d'actualités."
+    "duree": 5.6,
+    "texte": "C'était l'essentiel de l'actu tech et télécoms. Merci de nous avoir écoutés."
    },
    "items": [
     {
-     "titre": "Innovation technologique saluée",
-     "texte": "Le Président de la République a mis en avant les avancées significatives de l'Algérie dans les filières industrielles et l'innovation technologique. Il souligne le niveau atteint et les capacités nationales dans ces domaines clés pour le développement.",
+     "titre": "Tebboune salue l'innovation technologique algérienne",
+     "texte": "Le Président de la République a mis en avant le niveau d'excellence atteint par l'Algérie dans les secteurs industriels et l'innovation technologique. Il souligne les progrès notables et les capacités nationales dans ces domaines porteurs d'avenir.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.6,
+     "duree": 12.5,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Football : Khenchela sort de la zone rouge",
-     "texte": "Dans le championnat de Ligue 1 Mobilis, l’USM Khenchela s’est imposée à l’extérieur, quittant ainsi la zone de relégation. Cette victoire a eu lieu lors de la 13ème journée du championnat national.",
+     "titre": "France : mobilisations sociales persistantes",
+     "texte": "Pour le dixième samedi consécutif, les citoyens français sont descendus dans la rue. La mobilisation exceptionnelle vise à protester contre la vie chère, témoignant d'une préoccupation sociale toujours vive dans le pays.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.3,
+     "duree": 12.4,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "Radio Algérie"
     },
     {
-     "titre": "Contrôle technique véhicules 2025",
-     "texte": "L’ENACTA informe les propriétaires de véhicules de tourisme immatriculés en 2025. Le premier contrôle technique périodique sera obligatoire à partir de janvier 2027, soit deux ans après leur mise en circulation.",
+     "titre": "Contrôle technique : nouvelles échéances véhicules",
+     "texte": "L'ENACTA informe que les véhicules de tourisme immatriculés en 2025 devront subir leur premier contrôle technique à partir de janvier 2027. Cette mesure s'applique deux ans après leur mise en circulation.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.9,
+     "duree": 12.1,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "Algérie Éco"
     },
     {
-     "titre": "Fonds des startups augmente son capital",
-     "texte": "Le Fonds algérien des startups va bientôt voir son capital passer de 2,4 à 7 milliards de dinars. Cet accroissement vise à renforcer son financement et à mieux accompagner les jeunes entreprises ambitieuses.",
+     "titre": "Accidents de la route : un bilan lourd",
+     "texte": "Les routes algériennes continuent de coûter des vies. Entre janvier et octobre, 3236 personnes sont décédées et plus de 31 000 ont été blessées. Les autorités rappellent l'importance du respect du code.",
      "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.0,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Hydraulique : dessalement et distribution",
+     "texte": "Un projet stratégique est lancé pour acheminer l'eau dessalée de Cap Djinet vers le barrage de Koudiet Acerdoune. Ce chantier d'envergure mobilisera 34 milliards de dinars pour renforcer l'approvisionnement en eau potable.",
+     "mp3": "/podcast/fr/05.mp3",
      "duree": 12.0,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Fonds des startups : capital renforcé",
+     "texte": "Le Fonds algérien des startups va bientôt augmenter son capital pour atteindre 7 milliards de dinars. Cet investissement vise à soutenir davantage les jeunes entreprises innovantes dans leur croissance et leur expansion internationale.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.6,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
      "titre": "Priorité à la production nationale",
-     "texte": "Le Président Tebboune a insisté sur l'importance de privilégier la production nationale avant toute décision d'importation. Il salue les progrès industriels et technologiques de l'Algérie pour un développement accru.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.4,
+     "texte": "Le Président Tebboune insiste sur la nécessité de privilégier la production nationale avant toute importation. Il salue les capacités industrielles et d'innovation du pays pour répondre aux besoins du marché.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.5,
      "pays": "DZ",
      "source": "Algérie Éco"
     },
     {
-     "titre": "SSD 512 Go : comparaison prix",
-     "texte": "Un retour sur le coût des SSD de 512 Go. En 2016, ces composants étaient onéreux, coûtant près de 250 dollars en moyenne. On peut s'attendre à une baisse significative pour 2026.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Accidents de la route : bilan lourd",
-     "texte": "Les accidents de la route continuent de causer des décès toutes les deux heures en Algérie. Face à ce bilan préoccupant, les autorités cherchent à renforcer les mesures de prévention et l'application du code de la route.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.3,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "IA : Anthropic soutient la recherche",
-     "texte": "La société Anthropic a alloué cent millions de dollars pour la recherche en IA et biologie. L'objectif est de tester des découvertes scientifiques potentielles grâce à des agents intelligents et des biologistes.",
+     "titre": "Taïwan dément les propos sur ses puces",
+     "texte": "Le ministère taïwanais des Affaires étrangères a fermement démenti les affirmations selon lesquelles les puces fabriquées à Taïwan seraient d'origine chinoise. Une mise au point suite à des déclarations américaines.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.1,
+     "duree": 11.4,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Malware via faux correctifs GitHub",
-     "texte": "Des cybercriminels proposent de faux correctifs sur GitHub pour des projets comme OpenAI Codex. Ces réponses malveillantes incitent les utilisateurs à exécuter des commandes qui installent des logiciels malveillants.",
+     "titre": "Auto : froid, casques vélo, avenir électricité",
+     "texte": "Le froid réduit l'autonomie des voitures électriques. Le récap' Survoltés évoque aussi des écouteurs pour cyclistes et des inquiétudes sur les contrats d'électricité pour les foyers les plus gourmands.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.5,
-     "pays": "INT",
-     "source": "BleepingComputer"
-    },
-    {
-     "titre": "Mistral 5 Flash : l'IA française",
-     "texte": "Nous avons testé Mistral 5 Flash en local. Cette IA française montre des performances surprenantes face aux modèles américains et chinois, suite à un benchmark dédié. Elle est très prometteuse.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.0,
+     "duree": 10.5,
      "pays": "INT",
      "source": "Frandroid"
+    },
+    {
+     "titre": "Ice Watch : montre connectée discrète",
+     "texte": "La nouvelle génération de montres Ice Watch allie élégance traditionnelle et technologie connectée. Discrète et légère, elle se synchronise au smartphone et connaît un grand succès commercial.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 10.7,
+     "pays": "INT",
+     "source": "BFM Tech"
     }
    ]
   },
