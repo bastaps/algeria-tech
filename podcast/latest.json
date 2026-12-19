@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2026-12-18",
- "genere": "2026-12-18T20:44:22",
+ "creneau": "midi",
+ "date": "2026-12-19",
+ "genere": "2026-12-19T12:55:15",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-18T20:44:59",
+   "creneau": "midi",
+   "genere": "2026-12-19T12:56:04",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.9,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations tech et télécoms de votre soirée."
+    "duree": 5.9,
+    "texte": "Bonjour après-midi et bienvenue sur Algeria Tech pour votre résumé des informations tech et télécoms."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
     "duree": 6.2,
-    "texte": "C'était l'essentiel de l'actualité tech sur Algeria Tech. Excellente soirée à tous."
+    "texte": "C'est tout pour ce midi sur Algeria Tech. Retrouvez-nous bientôt pour d'autres actualités."
    },
    "items": [
     {
-     "titre": "Football Ligue 1 : Constantine et Saoura gagnent",
-     "texte": "En football, la 13ème journée de la Ligue 1 Mobilis a vu deux victoires. Le CS Constantine et la JS Saoura ont tous deux remporté leurs matchs respectifs, se plaçant bien dans ce championnat.",
+     "titre": "SSD 512 Go : prix d'hier et de demain",
+     "texte": "En 2016, un SSD de 512 Go coûtait environ 250 dollars. Les prévisions pour 2026 suggèrent une baisse significative des prix, rendant cette technologie plus accessible à tous.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.3,
+     "duree": 12.9,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Algérie et peine de mort à l'ONU",
-     "texte": "L'Algérie a changé de position concernant la peine de mort. Lors d'un vote à l'Assemblée générale des Nations unies, le pays s'est abstenu, contrastant avec son précédent vote en faveur d'un moratoire.",
+     "titre": "Accidents de la route : un bilan alarmant",
+     "texte": "Les accidents de la route continuent de causer un décès toutes les deux heures en Algérie. Face à ce drame, les autorités comptent renforcer les mesures de prévention et l'application du code de la route.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.7,
+     "duree": 10.6,
      "pays": "DZ",
-     "source": "Maghreb Emergent"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Mises à jour iOS : ne les ignorez pas",
-     "texte": "Il est crucial de ne pas repousser les mises à jour de votre appareil iOS. Celles-ci corrigent des failles de sécurité importantes et apportent de nouvelles fonctionnalités, protégeant ainsi vos données.",
+     "titre": "IA et biologie : 100 millions pour la recherche",
+     "texte": "Anthropic investit 100 millions de dollars pour aider les chercheurs à explorer des découvertes potentielles à l'intersection de l'intelligence artificielle et de la biologie, notamment dans l'analyse génomique.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.7,
+     "duree": 10.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Stellantis réduit sa production face à la crise",
-     "texte": "Le constructeur automobile Stellantis réduit ses capacités de production dans plusieurs usines. Cette décision intervient face à une baisse des ventes et des marges, suscitant des inquiétudes chez investisseurs et salariés.",
+     "titre": "Android Auto : déplacez votre barre des tâches",
+     "texte": "Il est désormais possible de personnaliser l'emplacement de la barre des tâches sur Android Auto. Un simple réglage dans les paramètres de votre appareil connectés permet de la positionner où vous le souhaitez.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Semi-marathon d'Alger : 13 000 coureurs",
-     "texte": "Le Semi-marathon international d'Alger a rassemblé une foule importante ce vendredi. Pas moins de 13 000 coureurs, venus de 32 pays, ont participé à cette grande fête populaire.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.1,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Olympique Akbou rejoint la JS Kabylie",
-     "texte": "Dans le championnat de Ligue 1 Mobilis, l'Olympique Akbou s'impose et rejoint la JS Kabylie en tête du classement. L'équipe a remporté son match contre l'ES Sétif sur le score de 2 à 1.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.7,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Programmer des SMS sur mobile",
-     "texte": "Pour ne plus rater d'anniversaires ou d'événements importants, sachez qu'il est possible de programmer l'envoi de SMS sur iPhone et Android. Cela permet d'envoyer des messages préparés à l'avance.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.9,
+     "duree": 10.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Optimiser les applications sur PC",
-     "texte": "Améliorez les performances de votre PC sans acheter de matériel supplémentaire. Il est possible d'exécuter plus d'applications en gérant les programmes qui se lancent au démarrage et ceux qui tournent en arrière-plan.",
+     "titre": "Ligue 1 : Akbou rejoint la JSK en tête",
+     "texte": "L'Olympique Akbou s'impose et rejoint la JS Kabylie en tête du classement de la Ligue 1 Mobilis. Le CS Constantine et la JS Saoura confirment leur bonne forme actuelle.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 9.9,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Industrie auto Maroc et Tunisie dans le flou",
+     "texte": "Le nouveau projet européen 'Made in Europe' suscite des incertitudes pour les industries automobiles marocaines et tunisiennes. L'Union Européenne a entériné ce projet qui pourrait impacter leur activité.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Greffe d'organes : un appel à sauver des vies",
+     "texte": "Le Dr Khelifa Ait Saïd plaide pour le développement du don et de la greffe d'organes en Algérie à partir de morts cérébraux, afin de sauver davantage de vies.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 8.5,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Visa Portugal : refus en hausse, frais à 90 €",
+     "texte": "Le taux de refus des visas Schengen pour le Portugal atteint 53% en 2025. Le dépôt des dossiers pour courts séjours se fait chez TLScontact avec des frais de 90 euros.",
      "mp3": "/podcast/fr/08.mp3",
      "duree": 11.2,
      "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "ChatGPT : le mode voix voit aussi",
+     "texte": "Le mode vocal de ChatGPT s'enrichit. Grâce au nouveau modèle GPT-Live-1.2, il peut désormais écouter, parler et observer, facilitant par exemple les traductions ou les instructions visuelles.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.5,
+     "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Ligne minière Est : 20 000 mobilisés",
-     "texte": "La ligne minière ferroviaire Est mobilise d'importantes ressources. Sur les chantiers, 14 000 travailleurs et 6 000 engins sont actuellement sur le terrain pour suivre l'avancement des travaux.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.7,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "BDL : offre 'Mourabaha' pour voitures",
-     "texte": "La BDL propose une nouvelle offre baptisée 'Mourabaha' pour financer l'achat de voitures neuves. Ce financement peut couvrir jusqu'à 100 % du prix du véhicule pour les particuliers.",
+     "titre": "Apple fabrique des Mac mini au Texas",
+     "texte": "Apple a commencé à expédier des Mac mini assemblés dans sa nouvelle usine de Houston au Texas. Cette production locale est destinée au marché américain.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.8,
+     "duree": 9.2,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "GeekyAlgeria"
     }
    ]
   },
