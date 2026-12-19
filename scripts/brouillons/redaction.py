@@ -323,7 +323,9 @@ def _og_image(soup):
 def _texte_page(soup):
     """Texte des paragraphes de la page (corps de l'article), pour rédiger directement depuis la source."""
     paras = [" ".join(p.get_text(" ").split()) for p in soup.find_all("p")]
-    return "\n\n".join(p for p in paras if len(p) > 60)[:6000]
+    # bandeaux de cookies / mentions de site : jamais dans un article (celui du 2026-12-19 en parlait comme d'une fonction du produit)
+    parasite = re.compile(r"cookies?|politique de confidentialit|tous droits r[ée]serv|accepter (?:tout|les)|consentement|abonnez-vous", re.I)
+    return "\n\n".join(p for p in paras if len(p) > 60 and not parasite.search(p))[:6000]
 
 
 def aller_a_la_source(titre, texte_relais, url_relais, nom_relais):
