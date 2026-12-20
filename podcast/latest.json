@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-20",
- "genere": "2026-12-20T17:04:48",
+ "genere": "2026-12-20T20:16:57",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-20T17:05:36",
+   "genere": "2026-12-20T20:17:38",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.5,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech, votre rendez-vous quotidien. Voici 10 informations tech et économiques à suivre ce soir."
+    "duree": 6.5,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations pour éclairer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.6,
-    "texte": "C'était l'essentiel de l'actualité tech et économique. Merci de nous avoir suivis, à demain."
+    "duree": 4.5,
+    "texte": "C'était Algeria Tech. Passez une excellente soirée."
    },
    "items": [
     {
-     "titre": "Innovation technologique algérienne saluée",
-     "texte": "Le Président de la République a mis en avant le progrès significatif de l'Algérie dans les domaines industriels et de l'innovation technologique. Cette reconnaissance souligne les avancées réalisées sur le territoire national dans ces secteurs clés pour l'avenir.",
+     "titre": "Tebboune salue l'innovation",
+     "texte": "Le président de la République a souligné le niveau élevé atteint par l'Algérie dans les filières industrielles et l'innovation technologique. Une reconnaissance des efforts nationaux dans ces secteurs clés pour le développement futur du pays.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.6,
+     "duree": 12.3,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Opel : fabrication de moteurs en Algérie",
-     "texte": "Le président Tebboune a confirmé le projet de fabrication de moteurs Opel en Algérie. Cette annonce a été faite lors de l'inauguration de la Foire de la Production Nationale, marquant une étape importante pour l'industrie automobile locale.",
+     "titre": "Restrictions sur les puces US",
+     "texte": "Le Sénat américain a adopté des restrictions d'exportations de puces après le scandale Nvidia. Ces mesures visent à contrôler davantage les ventes et pourraient raviver le conflit commercial avec Pékin.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.0,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Apple retarde des fonctions Siri",
-     "texte": "Apple a annoncé le report de deux fonctionnalités attendues, Siri Récap et Rembobinage en direct. Ces nouveautés ne seront pas disponibles pour les derniers modèles d'Apple Watch, suite à la dernière mise à jour logicielle.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Optimiser le clavier sur Apple TV",
-     "texte": "Pour une saisie plus rapide sur votre Apple TV 4K, ajustez vos réglages. Le passage à une disposition de clavier en grille peut fluidifier la recherche de contenu et rendre votre expérience utilisateur plus efficace.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "LG certifié pour son IA robotique",
-     "texte": "LG Electronics reçoit la première certification mondiale UL 3115 pour son logiciel d'intelligence artificielle destiné aux robots. Cette reconnaissance atteste de la sécurité et de la fiabilité de son modèle Vision-Language-Action.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 13.6,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Joueur du MC Oran blessé",
-     "texte": "Le joueur Ismaël Saâdi, du MC Oran, sera indisponible plusieurs semaines. Une blessure à la main contractée lors d'une rencontre du championnat de Ligue 1 Mobilis l'éloigne des terrains pour une période indéterminée.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.3,
+     "duree": 11.0,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Soutien aux start-up algériennes",
-     "texte": "Algeria Venture et Asec ont signé une convention pour renforcer l'accompagnement des start-up. L'objectif est de faciliter leur intégration dans le tissu économique national et de stimuler l'innovation en Algérie.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.8,
+     "titre": "Bénéficiaire effectif en ligne",
+     "texte": "La déclaration du bénéficiaire effectif est désormais accessible en ligne sur SIDJILCOM. Cette digitalisation renforce la lutte contre le blanchiment d'argent et le financement du terrorisme en Algérie.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.3,
      "pays": "DZ",
-     "source": "Algérie Éco"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Pluies : repli de 74% inquiète",
-     "texte": "Un repli des pluies de 74%, inédit depuis trente ans, suscite des inquiétudes dans le secteur agricole algérien. Cette situation préoccupe particulièrement les agriculteurs engagés dans les semis de céréales pour la prochaine campagne.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.7,
+     "titre": "Opel produira des moteurs",
+     "texte": "Le président Tebboune a confirmé la fabrication de moteurs Opel en Algérie. Cet accord renforce la présence de l'industrie automobile dans le pays et crée de nouvelles opportunités.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 10.3,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Meta veut acheter des livres pour l'IA",
-     "texte": "Des documents judiciaires révèlent les ambitions de Meta d'acquérir des millions de livres. Ces ouvrages serviront à entraîner ses modèles d'intelligence artificielle dans le cadre du projet nommé 'Project Vellum'.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.4,
+     "titre": "Siri : fonctionnalités retardées",
+     "texte": "Apple retarde certaines fonctionnalités de Siri sur les Apple Watch plus récentes. Siri Récap et Rembobinage en direct ne seront pas immédiatement disponibles, malgré la sortie de nouvelles mises à jour.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Communiqué de presse ATM Mobilis",
-     "texte": "ATM Mobilis a diffusé un communiqué de presse ce 20 décembre. Les détails de cette annonce concernant l'opérateur télécoms algérien sont à découvrir dans les prochaines heures.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.2,
+     "titre": "Clavier Apple TV optimisé",
+     "texte": "Pour une saisie plus rapide sur Apple TV 4K, ajustez vos réglages clavier. Une disposition en grille, différente du linéaire habituel, peut fluidifier votre expérience de navigation.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.7,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "IA robotique : certification LG",
+     "texte": "LG Electronics obtient la première certification mondiale UL 3115 pour son logiciel d'IA destiné aux robots. Une avancée majeure pour une intelligence artificielle physique sûre et fiable.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Soutien aux start-up algériennes",
+     "texte": "Algeria Venture et Asec signent une convention pour renforcer l'accompagnement des start-up. L'objectif est de faciliter leur intégration et leur contribution au tissu économique national.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 10.7,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "ATM Mobilis communique",
+     "texte": "ATM Mobilis a diffusé un communiqué officiel ce 20 décembre. Les détails de cette annonce concernent les orientations et projets de l'opérateur télécom algérien.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 9.8,
      "pays": "DZ",
      "source": "Algeria Tech"
+    },
+    {
+     "titre": "Revolut Metal : les abonnements",
+     "texte": "Regrouper vos abonnements peut être avantageux. Revolut Metal propose plusieurs services inclus, potentiellement intéressants pour optimiser votre budget mensuel face aux dépenses récurrentes.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 10.8,
+     "pays": "INT",
+     "source": "BFM Tech"
     }
    ]
   },
