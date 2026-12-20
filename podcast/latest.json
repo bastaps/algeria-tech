@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2026-12-19",
- "genere": "2026-12-19T20:05:38",
+ "creneau": "midi",
+ "date": "2026-12-20",
+ "genere": "2026-12-20T13:01:04",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-19T20:06:24",
+   "creneau": "midi",
+   "genere": "2026-12-20T13:01:38",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.6,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez ici dix brèves d'actualité pour rester informé de l'essentiel."
+    "duree": 6.0,
+    "texte": "Bon après-midi et bienvenue sur Algeria Tech, voici les 10 infos tech et télécoms de votre après-midi."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.6,
-    "texte": "C'était l'essentiel de l'actu tech et télécoms. Merci de nous avoir écoutés."
+    "duree": 5.8,
+    "texte": "C'était votre résumé de l'actualité tech. À très bientôt sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Tebboune salue l'innovation technologique algérienne",
-     "texte": "Le Président de la République a mis en avant le niveau d'excellence atteint par l'Algérie dans les secteurs industriels et l'innovation technologique. Il souligne les progrès notables et les capacités nationales dans ces domaines porteurs d'avenir.",
+     "titre": "Innovation algérienne saluée par la présidence",
+     "texte": "Le Président de la République a souligné les progrès significatifs de l'Algérie dans les secteurs industriels et l'innovation technologique. Une reconnaissance de l'effort national dans ces domaines stratégiques pour le développement du pays.",
      "mp3": "/podcast/fr/01.mp3",
      "duree": 12.5,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "France : mobilisations sociales persistantes",
-     "texte": "Pour le dixième samedi consécutif, les citoyens français sont descendus dans la rue. La mobilisation exceptionnelle vise à protester contre la vie chère, témoignant d'une préoccupation sociale toujours vive dans le pays.",
+     "titre": "Pluies inquiétantes pour l'agriculture",
+     "texte": "Le secteur agricole algérien s'inquiète d'une sécheresse sans précédent depuis trente ans. La baisse de 74% des précipitations pose un défi majeur pour la campagne de semis des céréales, menaçant les récoltes futures.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.4,
+     "duree": 12.9,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "Algérie360"
     },
     {
-     "titre": "Contrôle technique : nouvelles échéances véhicules",
-     "texte": "L'ENACTA informe que les véhicules de tourisme immatriculés en 2025 devront subir leur premier contrôle technique à partir de janvier 2027. Cette mesure s'applique deux ans après leur mise en circulation.",
+     "titre": "Campagne de rattrapage vaccinal",
+     "texte": "Une campagne nationale de rattrapage vaccinal est lancée jusqu'au 31 décembre. Elle vise à protéger les enfants contre les maladies infectieuses évitables par la vaccination, renforçant ainsi la santé publique.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.1,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Accidents de la route : un bilan lourd",
-     "texte": "Les routes algériennes continuent de coûter des vies. Entre janvier et octobre, 3236 personnes sont décédées et plus de 31 000 ont été blessées. Les autorités rappellent l'importance du respect du code.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.0,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Hydraulique : dessalement et distribution",
-     "texte": "Un projet stratégique est lancé pour acheminer l'eau dessalée de Cap Djinet vers le barrage de Koudiet Acerdoune. Ce chantier d'envergure mobilisera 34 milliards de dinars pour renforcer l'approvisionnement en eau potable.",
-     "mp3": "/podcast/fr/05.mp3",
      "duree": 12.0,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Fonds des startups : capital renforcé",
-     "texte": "Le Fonds algérien des startups va bientôt augmenter son capital pour atteindre 7 milliards de dinars. Cet investissement vise à soutenir davantage les jeunes entreprises innovantes dans leur croissance et leur expansion internationale.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Priorité à la production nationale",
-     "texte": "Le Président Tebboune insiste sur la nécessité de privilégier la production nationale avant toute importation. Il salue les capacités industrielles et d'innovation du pays pour répondre aux besoins du marché.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Taïwan dément les propos sur ses puces",
-     "texte": "Le ministère taïwanais des Affaires étrangères a fermement démenti les affirmations selon lesquelles les puces fabriquées à Taïwan seraient d'origine chinoise. Une mise au point suite à des déclarations américaines.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.4,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Auto : froid, casques vélo, avenir électricité",
-     "texte": "Le froid réduit l'autonomie des voitures électriques. Le récap' Survoltés évoque aussi des écouteurs pour cyclistes et des inquiétudes sur les contrats d'électricité pour les foyers les plus gourmands.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.5,
-     "pays": "INT",
-     "source": "Frandroid"
+     "titre": "Meta et les livres pour l'IA",
+     "texte": "Des documents judiciaires révèlent que Meta prévoit d'acquérir des millions de livres. L'objectif est de les utiliser pour entraîner ses modèles d'intelligence artificielle, dans le cadre d'un projet interne ambitieux.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Ice Watch : montre connectée discrète",
-     "texte": "La nouvelle génération de montres Ice Watch allie élégance traditionnelle et technologie connectée. Discrète et légère, elle se synchronise au smartphone et connaît un grand succès commercial.",
+     "titre": "Transformez un lecteur DVD avec Raspberry Pi",
+     "texte": "Un projet DIY astucieux permet de transformer un vieux lecteur DVD en centre multimédia grâce à un Raspberry Pi. Une manière de donner une seconde vie à vos appareils obsolètes.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Le made in Algeria en offensive",
+     "texte": "Le Président de la République met l'accent sur la production nationale. L'objectif est de renforcer la souveraineté économique, de réduire la dépendance aux importations et de stimuler la croissance à travers l'industrie locale.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.3,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Mobilisation sociale en France",
+     "texte": "En France, une journée de mobilisation sociale a entraîné 662 interpellations et plusieurs blessures parmi les forces de l'ordre. Des heurts ont éclaté dans plusieurs grandes villes du pays.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Les mariages algériens se réinventent",
+     "texte": "Les traditions de mariage en Algérie évoluent. Influencées par la pandémie et les réseaux sociaux, les nouvelles générations adaptent les célébrations, tout en conservant l'essence de ces moments importants.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Évolution des ordinateurs personnels",
+     "texte": "Retour sur les années 80 : les ordinateurs personnels ont radicalement changé. Leurs prix, leur puissance et leur esthétique d'époque sont très éloignés des standards actuels, illustrant une évolution technologique majeure.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "IA : métiers menacés et émergents",
+     "texte": "L'intelligence artificielle redéfinit le marché du travail. D'ici 2032, certains métiers seront menacés, tandis que d'autres, liés à l'IA, connaîtront une croissance exponentielle selon le Forum économique mondial.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.7,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 13.4,
+     "pays": "DZ",
+     "source": "TSA Algérie"
     }
    ]
   },
