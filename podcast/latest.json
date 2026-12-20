@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-20",
- "genere": "2026-12-20T13:01:04",
+ "genere": "2026-12-20T17:04:48",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-20T13:01:38",
+   "creneau": "soir",
+   "genere": "2026-12-20T17:05:36",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.0,
-    "texte": "Bon après-midi et bienvenue sur Algeria Tech, voici les 10 infos tech et télécoms de votre après-midi."
+    "duree": 8.5,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech, votre rendez-vous quotidien. Voici 10 informations tech et économiques à suivre ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.8,
-    "texte": "C'était votre résumé de l'actualité tech. À très bientôt sur Algeria Tech."
+    "duree": 6.6,
+    "texte": "C'était l'essentiel de l'actualité tech et économique. Merci de nous avoir suivis, à demain."
    },
    "items": [
     {
-     "titre": "Innovation algérienne saluée par la présidence",
-     "texte": "Le Président de la République a souligné les progrès significatifs de l'Algérie dans les secteurs industriels et l'innovation technologique. Une reconnaissance de l'effort national dans ces domaines stratégiques pour le développement du pays.",
+     "titre": "Innovation technologique algérienne saluée",
+     "texte": "Le Président de la République a mis en avant le progrès significatif de l'Algérie dans les domaines industriels et de l'innovation technologique. Cette reconnaissance souligne les avancées réalisées sur le territoire national dans ces secteurs clés pour l'avenir.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.5,
+     "duree": 13.6,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Pluies inquiétantes pour l'agriculture",
-     "texte": "Le secteur agricole algérien s'inquiète d'une sécheresse sans précédent depuis trente ans. La baisse de 74% des précipitations pose un défi majeur pour la campagne de semis des céréales, menaçant les récoltes futures.",
+     "titre": "Opel : fabrication de moteurs en Algérie",
+     "texte": "Le président Tebboune a confirmé le projet de fabrication de moteurs Opel en Algérie. Cette annonce a été faite lors de l'inauguration de la Foire de la Production Nationale, marquant une étape importante pour l'industrie automobile locale.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.9,
+     "duree": 13.0,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Campagne de rattrapage vaccinal",
-     "texte": "Une campagne nationale de rattrapage vaccinal est lancée jusqu'au 31 décembre. Elle vise à protéger les enfants contre les maladies infectieuses évitables par la vaccination, renforçant ainsi la santé publique.",
+     "titre": "Apple retarde des fonctions Siri",
+     "texte": "Apple a annoncé le report de deux fonctionnalités attendues, Siri Récap et Rembobinage en direct. Ces nouveautés ne seront pas disponibles pour les derniers modèles d'Apple Watch, suite à la dernière mise à jour logicielle.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.0,
+     "duree": 12.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Optimiser le clavier sur Apple TV",
+     "texte": "Pour une saisie plus rapide sur votre Apple TV 4K, ajustez vos réglages. Le passage à une disposition de clavier en grille peut fluidifier la recherche de contenu et rendre votre expérience utilisateur plus efficace.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "LG certifié pour son IA robotique",
+     "texte": "LG Electronics reçoit la première certification mondiale UL 3115 pour son logiciel d'intelligence artificielle destiné aux robots. Cette reconnaissance atteste de la sécurité et de la fiabilité de son modèle Vision-Language-Action.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 13.6,
+     "pays": "DZ",
+     "source": "Algérie Éco"
+    },
+    {
+     "titre": "Joueur du MC Oran blessé",
+     "texte": "Le joueur Ismaël Saâdi, du MC Oran, sera indisponible plusieurs semaines. Une blessure à la main contractée lors d'une rencontre du championnat de Ligue 1 Mobilis l'éloigne des terrains pour une période indéterminée.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.3,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Meta et les livres pour l'IA",
-     "texte": "Des documents judiciaires révèlent que Meta prévoit d'acquérir des millions de livres. L'objectif est de les utiliser pour entraîner ses modèles d'intelligence artificielle, dans le cadre d'un projet interne ambitieux.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Transformez un lecteur DVD avec Raspberry Pi",
-     "texte": "Un projet DIY astucieux permet de transformer un vieux lecteur DVD en centre multimédia grâce à un Raspberry Pi. Une manière de donner une seconde vie à vos appareils obsolètes.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Le made in Algeria en offensive",
-     "texte": "Le Président de la République met l'accent sur la production nationale. L'objectif est de renforcer la souveraineté économique, de réduire la dépendance aux importations et de stimuler la croissance à travers l'industrie locale.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.3,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Mobilisation sociale en France",
-     "texte": "En France, une journée de mobilisation sociale a entraîné 662 interpellations et plusieurs blessures parmi les forces de l'ordre. Des heurts ont éclaté dans plusieurs grandes villes du pays.",
+     "titre": "Soutien aux start-up algériennes",
+     "texte": "Algeria Venture et Asec ont signé une convention pour renforcer l'accompagnement des start-up. L'objectif est de faciliter leur intégration dans le tissu économique national et de stimuler l'innovation en Algérie.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.1,
+     "duree": 11.8,
      "pays": "DZ",
-     "source": "Crésus"
+     "source": "Algérie Éco"
     },
     {
-     "titre": "Les mariages algériens se réinventent",
-     "texte": "Les traditions de mariage en Algérie évoluent. Influencées par la pandémie et les réseaux sociaux, les nouvelles générations adaptent les célébrations, tout en conservant l'essence de ces moments importants.",
+     "titre": "Pluies : repli de 74% inquiète",
+     "texte": "Un repli des pluies de 74%, inédit depuis trente ans, suscite des inquiétudes dans le secteur agricole algérien. Cette situation préoccupe particulièrement les agriculteurs engagés dans les semis de céréales pour la prochaine campagne.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.3,
+     "duree": 13.7,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Algérie360"
     },
     {
-     "titre": "Évolution des ordinateurs personnels",
-     "texte": "Retour sur les années 80 : les ordinateurs personnels ont radicalement changé. Leurs prix, leur puissance et leur esthétique d'époque sont très éloignés des standards actuels, illustrant une évolution technologique majeure.",
+     "titre": "Meta veut acheter des livres pour l'IA",
+     "texte": "Des documents judiciaires révèlent les ambitions de Meta d'acquérir des millions de livres. Ces ouvrages serviront à entraîner ses modèles d'intelligence artificielle dans le cadre du projet nommé 'Project Vellum'.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.8,
+     "duree": 11.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "IA : métiers menacés et émergents",
-     "texte": "L'intelligence artificielle redéfinit le marché du travail. D'ici 2032, certains métiers seront menacés, tandis que d'autres, liés à l'IA, connaîtront une croissance exponentielle selon le Forum économique mondial.",
+     "titre": "Communiqué de presse ATM Mobilis",
+     "texte": "ATM Mobilis a diffusé un communiqué de presse ce 20 décembre. Les détails de cette annonce concernant l'opérateur télécoms algérien sont à découvrir dans les prochaines heures.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 13.4,
+     "duree": 10.2,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Algeria Tech"
     }
    ]
   },
