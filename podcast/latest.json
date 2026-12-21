@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-12-20",
- "genere": "2026-12-20T20:16:57",
+ "date": "2026-12-21",
+ "genere": "2026-12-21T16:20:04",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-20T20:17:38",
+   "genere": "2026-12-21T16:21:11",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.5,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations pour éclairer votre soirée."
+    "duree": 6.0,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici dix informations de votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 4.5,
-    "texte": "C'était Algeria Tech. Passez une excellente soirée."
+    "duree": 4.6,
+    "texte": "C'était votre résumé de l'actualité tech et télécoms sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Tebboune salue l'innovation",
-     "texte": "Le président de la République a souligné le niveau élevé atteint par l'Algérie dans les filières industrielles et l'innovation technologique. Une reconnaissance des efforts nationaux dans ces secteurs clés pour le développement futur du pays.",
+     "titre": "Réseau criminel démantelé",
+     "texte": "Lundi, les services de sécurité ont réussi à démanteler un important réseau criminel organisé transfrontalier. D'importantes quantités de drogues et de substances psychotropes ont été saisies lors de cette opération.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.3,
+     "duree": 12.4,
+     "pays": "DZ",
+     "source": "APS"
+    },
+    {
+     "titre": "Bus supporters MCA Tunisie",
+     "texte": "Un bus transportant des supporters du MCA a été victime d'un accident en Tunisie. Sur instruction du président de la République, la DGPC mobilise ses moyens pour rapatrier les victimes et les blessés.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 11.9,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Restrictions sur les puces US",
-     "texte": "Le Sénat américain a adopté des restrictions d'exportations de puces après le scandale Nvidia. Ces mesures visent à contrôler davantage les ventes et pourraient raviver le conflit commercial avec Pékin.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.0,
+     "titre": "Prise en charge des blessés",
+     "texte": "Suite à l'accident du bus de supporters du MC Alger en Tunisie, des mesures ont été prises pour évacuer et prendre en charge les blessés. Le président de la République a donné des instructions claires.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Foire production algérienne",
+     "texte": "La Foire de la production algérienne a vu ses passerelles renforcées. L'objectif est de mieux connecter les travaux d'innovation issus de la recherche à la sphère économique nationale.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 9.9,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Restrictions exportations puces US",
+     "texte": "Le Sénat américain a adopté des restrictions sur l'exportation de puces, suite à l'affaire Nvidia. Ces mesures pourraient entraîner une riposte de Pékin et raviver les tensions commerciales.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.9,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Bénéficiaire effectif en ligne",
-     "texte": "La déclaration du bénéficiaire effectif est désormais accessible en ligne sur SIDJILCOM. Cette digitalisation renforce la lutte contre le blanchiment d'argent et le financement du terrorisme en Algérie.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.3,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Opel produira des moteurs",
-     "texte": "Le président Tebboune a confirmé la fabrication de moteurs Opel en Algérie. Cet accord renforce la présence de l'industrie automobile dans le pays et crée de nouvelles opportunités.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.3,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Siri : fonctionnalités retardées",
-     "texte": "Apple retarde certaines fonctionnalités de Siri sur les Apple Watch plus récentes. Siri Récap et Rembobinage en direct ne seront pas immédiatement disponibles, malgré la sortie de nouvelles mises à jour.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Clavier Apple TV optimisé",
-     "texte": "Pour une saisie plus rapide sur Apple TV 4K, ajustez vos réglages clavier. Une disposition en grille, différente du linéaire habituel, peut fluidifier votre expérience de navigation.",
+     "titre": "Atelier pâtisserie clandestin",
+     "texte": "À Médéa, une descente a révélé un atelier clandestin de pâtisseries traditionnelles. Les conditions d'hygiène déplorables découvertes ont suscité l'intervention des autorités locales compétentes.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.7,
+     "duree": 11.2,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Soins des blessés MCA",
+     "texte": "Les blessés de l'accident du bus des supporters du MCA en Tunisie font l'objet d'une prise en charge totale. Des dispositions ont été prises pour leur évacuation et leurs soins médicaux.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.4,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Voyant orange Ethernet",
+     "texte": "Un voyant orange clignotant sur votre port Ethernet pourrait indiquer une connexion lente. Avant de changer de matériel, il est conseillé de vérifier la vitesse réelle de votre connexion.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 10.5,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "IA robotique : certification LG",
-     "texte": "LG Electronics obtient la première certification mondiale UL 3115 pour son logiciel d'IA destiné aux robots. Une avancée majeure pour une intelligence artificielle physique sûre et fiable.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "Soutien aux start-up algériennes",
-     "texte": "Algeria Venture et Asec signent une convention pour renforcer l'accompagnement des start-up. L'objectif est de faciliter leur intégration et leur contribution au tissu économique national.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.7,
-     "pays": "DZ",
-     "source": "Algérie Éco"
-    },
-    {
-     "titre": "ATM Mobilis communique",
-     "texte": "ATM Mobilis a diffusé un communiqué officiel ce 20 décembre. Les détails de cette annonce concernent les orientations et projets de l'opérateur télécom algérien.",
+     "titre": "Sanctions opérateurs téléphonie",
+     "texte": "L'ARPCE a annoncé des sanctions financières à l'encontre des trois opérateurs de téléphonie mobile en Algérie. Mobilis, Ooredoo et Djezzy ont été sanctionnés, avec des montants révélés.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 9.8,
+     "duree": 10.9,
      "pays": "DZ",
-     "source": "Algeria Tech"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Revolut Metal : les abonnements",
-     "texte": "Regrouper vos abonnements peut être avantageux. Revolut Metal propose plusieurs services inclus, potentiellement intéressants pour optimiser votre budget mensuel face aux dépenses récurrentes.",
+     "titre": "Facture sinistres assurances",
+     "texte": "Le marché algérien des assurances progresse, mais la facture des sinistres à payer atteint des sommes colossales. Le stock des sinistres a fortement augmenté, atteignant 149,5 milliards de dinars.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.8,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 12.1,
+     "pays": "DZ",
+     "source": "TSA Algérie"
     }
    ]
   },
