@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-21",
- "genere": "2026-12-21T16:20:04",
+ "genere": "2026-12-21T21:11:58",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-21T16:21:11",
+   "genere": "2026-12-21T21:12:28",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.0,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici dix informations de votre soirée."
+    "duree": 8.0,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez votre rendez-vous tech et télécoms avec 10 infos à ne pas manquer ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 4.6,
-    "texte": "C'était votre résumé de l'actualité tech et télécoms sur Algeria Tech."
+    "duree": 6.6,
+    "texte": "C'était votre récap' Algérie Tech. Rendez-vous demain pour une nouvelle salve d'informations tech."
    },
    "items": [
     {
-     "titre": "Réseau criminel démantelé",
-     "texte": "Lundi, les services de sécurité ont réussi à démanteler un important réseau criminel organisé transfrontalier. D'importantes quantités de drogues et de substances psychotropes ont été saisies lors de cette opération.",
+     "titre": "Bus supporters MCA Tunisie",
+     "texte": "Suite à l'accident d'un bus de supporters du MCA en Tunisie, le président de la République a instruit la DGPC de mobiliser ses moyens pour le rapatriement des victimes.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.4,
+     "duree": 9.3,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Prise en charge blessés supporters",
+     "texte": "En application des instructions présidentielles, des mesures ont été prises pour l'évacuation et la prise en charge des supporters algériens blessés dans l'accident en Tunisie.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 9.0,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Réseau criminel démantelé",
+     "texte": "Un important réseau criminel organisé transfrontalier a été démantelé. D'importantes quantités de drogues et de psychotropes ont été saisies lors de cette opération.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 9.7,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Bus supporters MCA Tunisie",
-     "texte": "Un bus transportant des supporters du MCA a été victime d'un accident en Tunisie. Sur instruction du président de la République, la DGPC mobilise ses moyens pour rapatrier les victimes et les blessés.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.9,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
-     "titre": "Prise en charge des blessés",
-     "texte": "Suite à l'accident du bus de supporters du MC Alger en Tunisie, des mesures ont été prises pour évacuer et prendre en charge les blessés. Le président de la République a donné des instructions claires.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.3,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
-     "titre": "Foire production algérienne",
-     "texte": "La Foire de la production algérienne a vu ses passerelles renforcées. L'objectif est de mieux connecter les travaux d'innovation issus de la recherche à la sphère économique nationale.",
+     "titre": "USA restreignent exportations puces",
+     "texte": "Le Sénat américain a adopté des projets de loi pour restreindre les exportations de puces après le scandale Nvidia, risquant une riposte de Pékin.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 9.9,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
-     "titre": "Restrictions exportations puces US",
-     "texte": "Le Sénat américain a adopté des restrictions sur l'exportation de puces, suite à l'affaire Nvidia. Ces mesures pourraient entraîner une riposte de Pékin et raviver les tensions commerciales.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.9,
+     "duree": 8.2,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Atelier pâtisserie clandestin",
-     "texte": "À Médéa, une descente a révélé un atelier clandestin de pâtisseries traditionnelles. Les conditions d'hygiène déplorables découvertes ont suscité l'intervention des autorités locales compétentes.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.2,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Soins des blessés MCA",
-     "texte": "Les blessés de l'accident du bus des supporters du MCA en Tunisie font l'objet d'une prise en charge totale. Des dispositions ont été prises pour leur évacuation et leurs soins médicaux.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Voyant orange Ethernet",
-     "texte": "Un voyant orange clignotant sur votre port Ethernet pourrait indiquer une connexion lente. Avant de changer de matériel, il est conseillé de vérifier la vitesse réelle de votre connexion.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.5,
+     "titre": "OpenAI partage ses modèles",
+     "texte": "OpenAI lance un programme nommé Voyager. Il accordera à certaines entreprises et chercheurs un accès privilégié à ses modèles d'intelligence artificielle les plus avancés.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 9.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Sanctions opérateurs téléphonie",
-     "texte": "L'ARPCE a annoncé des sanctions financières à l'encontre des trois opérateurs de téléphonie mobile en Algérie. Mobilis, Ooredoo et Djezzy ont été sanctionnés, avec des montants révélés.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.9,
+     "titre": "Inscriptions BEM et BAC 2027",
+     "texte": "Le ministère de l'Éducation nationale a dévoilé les dates et modalités d'inscription pour le BEM et le BAC 2027. Les candidats libres pourront s'inscrire en ligne.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 9.9,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Facture sinistres assurances",
-     "texte": "Le marché algérien des assurances progresse, mais la facture des sinistres à payer atteint des sommes colossales. Le stock des sinistres a fortement augmenté, atteignant 149,5 milliards de dinars.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.1,
+     "titre": "Atelier pâtisserie clandestin",
+     "texte": "À Médéa, un atelier clandestin de fabrication de pâtisseries traditionnelles a été découvert dans des conditions d'hygiène déplorables par les autorités locales.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 8.6,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Prise en charge victimes accident",
+     "texte": "Les blessés de l'accident du bus de supporters du MCA en Tunisie bénéficient d'une prise en charge totale, suite aux instructions du président de la République.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 8.6,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Notes Samsung Galaxy A",
+     "texte": "Le nouveau Samsung Galaxy A18 4G obtient une note de 5 sur 10 dans un test Frandroid. Le modèle A17 5G précédent obtient quant à lui 7 sur 10.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 10.6,
+     "pays": "DZ",
+     "source": "Algeria Tech"
+    },
+    {
+     "titre": "IA et biologie",
+     "texte": "Les biologistes anticipent une révolution apportée par l'intelligence artificielle. Anthropic a récemment partagé des milliers de conjectures scientifiques générées par IA.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 9.7,
+     "pays": "INT",
+     "source": "MIT Tech Review"
     }
    ]
   },
