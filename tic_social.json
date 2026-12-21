@@ -721,6 +721,24 @@
       "source_type": "rss"
     },
     {
+      "id": "42fddc81a2fcb974",
+      "source_name": "Algérie Poste",
+      "source_short": "AP",
+      "source_color": "#F9A825",
+      "category": "Infrastructure",
+      "category_icon": "✉️",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQak5aTFhxNG0zdXpWZ01CbTgyMDlwLTFUVUJ0NVYzT3ZMU2Q3LUlfVW1abWxhSkVjN0luUTd0QW1JN09xUlJlLWl1Q3d3M2J0Y011azVlV1VZMUdwRG92b25Fd0wtMHlpczNMU2M5ZXp4cFlNeUNJWnBZV3V6MlVua2tRSnRqQUJnWGFzVWQ2b3hxUQ?oc=5",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 16:08:17 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Algérie Poste : paiement TPE échoué ? Ce qu’il faut vérifier avant de réessayer - Algérie Zoom — Algérie Poste : paiement TPE échoué ? Ce qu’il faut vérifier avant de réessayer Algérie Zoom",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
       "id": "ac54bada79200385",
       "source_name": "Algérie Poste",
       "source_short": "AP",
@@ -1063,22 +1081,22 @@
       "source_type": "rss"
     },
     {
-      "id": "a8495e1576736bc0",
-      "source_name": "Algérie Télécom",
-      "source_short": "AT",
-      "source_color": "#0055A4",
-      "category": "Infrastructure",
-      "category_icon": "📡",
-      "url": "https://www.youtube.com/watch?v=ENDS4P4awJ0",
+      "id": "90f7ff398a540825",
+      "source_name": "Huawei Global",
+      "source_short": "HW",
+      "source_color": "#B71C1C",
+      "category": "Équipementiers",
+      "category_icon": "🔧",
+      "url": "https://www.huawei.com/au/",
       "image": "",
-      "date": "2026-11-20T17:30:01+00:00",
-      "lang_source": "ar",
+      "date": "2026-12-21T16:47:25.543740+00:00",
+      "lang_source": "fr",
       "text": {
-        "ar": "حسّن تغطية Wi-Fi واستمتع بإنترنت أفضل في كل أرجاء منزلك!",
-        "fr": "",
+        "fr": "Select a Country or Region",
+        "ar": "",
         "en": ""
       },
-      "source_type": "youtube"
+      "source_type": "web"
     },
     {
       "id": "9bb2fe53ca355269",
@@ -1423,22 +1441,166 @@
       "source_type": "web"
     },
     {
-      "id": "c1733719c1ea6f38",
-      "source_name": "Huawei Global",
-      "source_short": "HW",
-      "source_color": "#B71C1C",
-      "category": "Équipementiers",
-      "category_icon": "🔧",
-      "url": "https://www.huawei.com/en/media-center",
+      "id": "536853e275e98932",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "image": "",
-      "date": "2026-12-09T22:14:35.019738+00:00",
+      "date": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence. — OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "19b3ab44ebec6810",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/actualites/eviter-de-cramer-du-token-pour-rien-dans-les-coulisses-du-rationnement-ia-des-esn-510687.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 16:36:26 +0000",
       "lang_source": "fr",
       "text": {
-        "fr": "News & Events",
+        "fr": "« Éviter de cramer du token pour rien » : dans les coulisses du rationnement IA des ESN — Face à l'explosion des coûts d'inférence et à des marges qui restent introuvables, Capgemini, IBM et Sopra Steria serrent la vis sur la consommation d'IA en interne. Croisés avec l'étude Grand Angle d'octobre 2026, leurs arbitrages révèlent une mue brutale du modèle des ESN.",
         "ar": "",
         "en": ""
       },
-      "source_type": "web"
+      "source_type": "rss"
+    },
+    {
+      "id": "6ebfb7ae5613a47e",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 16:00:57 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA — Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des entreprises, tout en évitant que la protection de leurs systèmes ne",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "d9b8c8dc21af2777",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 15:37:27 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés — OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle commercialisation. Les premières expérimentations de GPT-Ada dans la conception de processeurs, l'optimisation des infrastructures de calcu",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "4801b6ad628467db",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/tribune/bruno-durand-sophos-la-fiabilite-des-fournisseurs-de-cybersecurite-doit-devenir-une-priorite-pour-les-entreprises-509988.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 15:33:55 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Bruno Durand, Sophos : La fiabilité des fournisseurs de cybersécurité doit devenir une priorité pour les entreprises — Accès privilégiés, maintenance à distance, obligations issues de NIS2 : confier sa cybersécurité à un prestataire engage bien plus que l'informatique. Bruno Durand, vice-président des Ventes Europe du Sud chez Sophos, plaide pour des critères de confiance vérifiables tout au long de la relation comm",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "91d6d3dbd783efea",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 15:31:28 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées — Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "eab851fcf27d9bc2",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 14:56:40 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data — Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "242699c14347e8ec",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 14:52:36 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out — Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "5a202657d887f34a",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/actualites/google-deepmind-tempere-linquietude-sur-lauto-amelioration-recursive-de-lia-les-humains-gardent-lidee-et-le-controle-510675.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Mon, 21 Dec 2026 14:39:15 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Google DeepMind tempère l'inquiétude sur l'auto-amélioration récursive de l'IA : « Les humains gardent l'idée et le contrôle » — Alors que le secteur s'alarme du risque de perte de contrôle lié au « Recursive Self-Improvement » (RSI), Google DeepMind précise la réalité de cette pratique. L'heure reste à la supervision humaine.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
     },
     {
       "id": "6c602677ac5db2bb",
@@ -5237,178 +5399,16 @@
         "en": ""
       },
       "source_type": "rss"
-    },
-    {
-      "id": "97720ae4b6ed143a",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/actualites/cloudflare-coupe-son-dns-1-1-1-1-en-belgique-apres-le-retrait-de-quad9-en-france-509957.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 18:22:11 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Cloudflare coupe son DNS 1.1.1.1 en Belgique, après le retrait de Quad9 en France — Contraint par la justice belge de filtrer des sites de streaming sportif sous peine de 100 000 € d'astreinte par jour, Cloudflare suspendra son résolveur DNS public 1.1.1.1 en Belgique le 2 janvier prochain. Une décision qui fait écho au retrait de Quad9 en France.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "d6cab344bb10af78",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/12/10/saidal-decroche-le-quality-choice-prize-a-vienne/",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 18:18:44 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Saidal décroche le « Quality Choice Prize » à Vienne — Le groupe pharmaceutique public Saidal a obtenu le « Quality Choice Prize », une distinction internationale décernée par la Société européenne pour la recherche de la qualité (ESQR), en reconnaissance de son engagement en faveur de l’excellence et de la qualité, indique ce jeudi 10 décembre un commu",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "2713c01054d76f31",
-      "source_name": "Silicon.fr",
-      "source_short": "SI",
-      "source_color": "#558B2F",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.silicon.fr/business-1367/dario-amodei-personnalite-de-lannee-2026-de-time-231070",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 16:07:54 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Dario Amodeï , personnalité de l’année 2026 de TIME — Dario Amodeï est la personnalité de l'année 2026 du magazine TIME. Un titre qui couronne le succès de l'IPO d'Anthropic et son influence mondiale sur le secteur de l'IA. The post Dario Amodeï , personnalité de l’année 2026 de TIME appeared first on Silicon.fr .",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "c16a8d2917b1733e",
-      "source_name": "Le Monde Informatique",
-      "source_short": "LMI",
-      "source_color": "#1565C0",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 15:18:32 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy — L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "69ff83a29b3a6139",
-      "source_name": "Le Monde Informatique",
-      "source_short": "LMI",
-      "source_color": "#1565C0",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 14:41:46 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Datacenters IA : le MIT mesure une pollution 19 fois supérieure aux niveaux attendus — À partir d'observations satellitaires, des chercheurs du MIT ont estimé les émissions d'oxydes d'azote de la centrale à gaz alimentant Colossus 2, le datacenter IA de SpaceXAI. Les rejets atteignent en moyenne 870 kg par heure, soit 19 fois le niveau attendu pour des turbines équipées des dispositif",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "a51ba5ec0d523811",
-      "source_name": "Silicon.fr",
-      "source_short": "SI",
-      "source_color": "#558B2F",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.silicon.fr/emploi-formation-1373/deeptech-l-ens-psl-et-mines-paris-psl-creent-le-hub-iminens-231059",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 14:24:54 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Deeptech : l’ENS-PSL et Mines Paris-PSL créent le hub iMinEns — L'ENS-PSL et Mines Paris-PSL ouvriront en 2027 iMinEns, un hub deeptech commun. Il doit faire mûrir les idées de leurs laboratoires, de l'IA au quantique, avant le stade du contrat ou de la start-up. The post Deeptech : l’ENS-PSL et Mines Paris-PSL créent le hub iMinEns appeared first on Silicon.fr",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "61a3bfee5ffb91fe",
-      "source_name": "Le Monde Informatique",
-      "source_short": "LMI",
-      "source_color": "#1565C0",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 13:28:19 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "IA : les modèles à poids ouverts captent 78 % des tokens sur OpenRouter — Portés par la montée en puissance de l'IA agentique et la percée des fournisseurs chinois, les modèles à poids ouverts concentrent désormais 78 % des tokens traités sur OpenRouter. Les modèles propriétaires conservent toutefois près des trois quarts des dépenses. Un écart qui illustre l'évolution de",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "5c996b348c30d813",
-      "source_name": "Silicon.fr",
-      "source_short": "SI",
-      "source_color": "#558B2F",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.silicon.fr/workspace-1376/shadow-ia-un-utilisateur-sur-deux-hors-cadre-selon-ipsos-bva-231033",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 12:45:52 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Shadow IA : un utilisateur sur deux opère encore hors cadre — Selon le premier Baromètre AI-HR d'Ipsos bva, 68 % des salariés ont recourt à des outils IA choisis hors de l'entreprise. The post Shadow IA : un utilisateur sur deux opère encore hors cadre appeared first on Silicon.fr .",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "298f37ab68cf6d3e",
-      "source_name": "Algérie 360",
-      "source_short": "A360",
-      "source_color": "#1565C0",
-      "category": "Médias TIC",
-      "category_icon": "📰",
-      "url": "https://www.algerie360.com/mobilis-5gmark-classement-reseaux-mobiles-algerie/",
-      "image": "",
-      "date": "Thu, 10 Dec 2026 11:57:08 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Mobilis en tête sur 5GMARK : quel classement pour les réseaux mobiles en Algérie ? — La plateforme internationale 5GMARK publie son rapport mensuel sur la qualité des réseaux mobiles en Algérie pour novembre 2026. Ce classement évalue la performance réelle […] L’article Mobilis en tête sur 5GMARK : quel classement pour les réseaux mobiles en Algérie ? est apparu en premier sur .",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
     }
   ],
-  "lastUpdated": "2026-12-20T22:16:25.556243+00:00",
+  "lastUpdated": "2026-12-21T16:48:38.753605+00:00",
   "stats": {
     "Ministère": 20,
     "Opérateurs": 20,
     "Infrastructure": 20,
     "Équipementiers": 20,
-    "Tech International": 164,
-    "Médias TIC": 56
+    "Tech International": 166,
+    "Médias TIC": 54
   },
   "total": 300
 }
