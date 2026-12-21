@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-21",
- "genere": "2026-12-21T21:11:58",
+ "genere": "2026-12-21T23:34:46",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-21T21:12:28",
+   "genere": "2026-12-21T23:35:40",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.0,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez votre rendez-vous tech et télécoms avec 10 infos à ne pas manquer ce soir."
+    "duree": 7.3,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour éclairer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.6,
-    "texte": "C'était votre récap' Algérie Tech. Rendez-vous demain pour une nouvelle salve d'informations tech."
+    "duree": 6.0,
+    "texte": "C'était l'essentiel de l'actu tech. Merci de nous avoir suivis sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Bus supporters MCA Tunisie",
-     "texte": "Suite à l'accident d'un bus de supporters du MCA en Tunisie, le président de la République a instruit la DGPC de mobiliser ses moyens pour le rapatriement des victimes.",
-     "mp3": "/podcast/fr/01.mp3",
-     "duree": 9.3,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
-     "titre": "Prise en charge blessés supporters",
-     "texte": "En application des instructions présidentielles, des mesures ont été prises pour l'évacuation et la prise en charge des supporters algériens blessés dans l'accident en Tunisie.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 9.0,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
      "titre": "Réseau criminel démantelé",
-     "texte": "Un important réseau criminel organisé transfrontalier a été démantelé. D'importantes quantités de drogues et de psychotropes ont été saisies lors de cette opération.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 9.7,
+     "texte": "Les services de sécurité ont réussi lundi un coup de filet majeur en démantelant un réseau criminel organisé transfrontalier. D'importantes quantités de drogues et de psychotropes ont été saisies lors de cette opération.",
+     "mp3": "/podcast/fr/01.mp3",
+     "duree": 12.0,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "USA restreignent exportations puces",
-     "texte": "Le Sénat américain a adopté des projets de loi pour restreindre les exportations de puces après le scandale Nvidia, risquant une riposte de Pékin.",
+     "titre": "Soutien aux supporters du MCA",
+     "texte": "Suite à l'accident d'un bus de supporters du MCA en Tunisie, le président de la République a instruit la DGPC. Les moyens sont mobilisés pour le rapatriement des victimes.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 10.5,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Prise en charge des blessés",
+     "texte": "Des mesures sont prises pour évacuer et prendre en charge les supporters du MC Alger blessés lors de leur accident en Tunisie. La décision fait suite aux instructions du président de la République.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 10.6,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Blanchiment via véhicules",
+     "texte": "En France, l'argent du blanchiment, notamment issu du trafic de drogue, transite par l'exportation de véhicules vers l'Algérie. Un réseau récemment démantelé utilisait cette méthode.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 8.2,
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Restrictions sur les puces",
+     "texte": "Le Sénat américain a adopté des restrictions à l'exportation de puces high-tech, suite à l'affaire Nvidia. Ces mesures pourraient relancer les tensions commerciales avec la Chine.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.1,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "OpenAI partage ses modèles",
-     "texte": "OpenAI lance un programme nommé Voyager. Il accordera à certaines entreprises et chercheurs un accès privilégié à ses modèles d'intelligence artificielle les plus avancés.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 9.8,
+     "titre": "OpenAI donne accès à ses modèles",
+     "texte": "OpenAI lance le programme Voyager. Il offre à certaines entreprises et chercheurs un accès privilégié à ses modèles d'IA les plus avancés pour résoudre des problèmes complexes.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 9.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
      "titre": "Inscriptions BEM et BAC 2027",
-     "texte": "Le ministère de l'Éducation nationale a dévoilé les dates et modalités d'inscription pour le BEM et le BAC 2027. Les candidats libres pourront s'inscrire en ligne.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 9.9,
+     "texte": "Les inscriptions pour le BEM et le BAC 2027 débutent en Algérie. Les candidats libres pourront désormais s'inscrire via le portail national des services numériques.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 9.8,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Atelier pâtisserie clandestin",
-     "texte": "À Médéa, un atelier clandestin de fabrication de pâtisseries traditionnelles a été découvert dans des conditions d'hygiène déplorables par les autorités locales.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 8.6,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Prise en charge victimes accident",
-     "texte": "Les blessés de l'accident du bus de supporters du MCA en Tunisie bénéficient d'une prise en charge totale, suite aux instructions du président de la République.",
+     "titre": "Extension pour recherche web",
+     "texte": "Une nouvelle extension de navigateur proposée par l'EFF permet de simplifier les résultats de recherche sur Google et Bing. Elle supprime les résumés IA tout en gardant les liens.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 8.6,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Notes Samsung Galaxy A",
-     "texte": "Le nouveau Samsung Galaxy A18 4G obtient une note de 5 sur 10 dans un test Frandroid. Le modèle A17 5G précédent obtient quant à lui 7 sur 10.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "Algeria Tech"
-    },
-    {
-     "titre": "IA et biologie",
-     "texte": "Les biologistes anticipent une révolution apportée par l'intelligence artificielle. Anthropic a récemment partagé des milliers de conjectures scientifiques générées par IA.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 9.7,
+     "duree": 10.2,
      "pays": "INT",
-     "source": "MIT Tech Review"
+     "source": "Ars Technica"
+    },
+    {
+     "titre": "Microsoft critique les labos IA",
+     "texte": "Le PDG de Microsoft, Satya Nadella, déplore que certains laboratoires d'IA créent des crises de cybersécurité pour ensuite en tirer profit. Il appelle à une plus grande responsabilité.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 11.3,
+     "pays": "INT",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "IA et guerre des puces",
+     "texte": "Le Congrès américain prend en main la guerre des puces pour l'IA. Les mesures adoptées visent à freiner le développement de l'IA avancée en Chine.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 8.1,
+     "pays": "INT",
+     "source": "Wired"
     }
    ]
   },
