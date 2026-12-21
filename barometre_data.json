@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T13:02:04.996Z",
+  "generated": "2026-12-21T16:35:47.844Z",
   "mode": "monthly",
   "period": "2026-12",
   "period_label": "Décembre 2026",
@@ -8,48 +8,48 @@
     "veille_articles": 150,
     "social_posts": 300,
     "presse_articles": 12,
-    "sources_count": 32
+    "sources_count": 31
   },
   "top_topics": [
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 107,
-      "prev_count": 116,
-      "trend": -9,
-      "trend_pct": -8
+      "count": 103,
+      "prev_count": 107,
+      "trend": -4,
+      "trend_pct": -4
     },
     {
       "key": "Operateurs & Telecom",
       "emoji": "📶",
-      "count": 38,
-      "prev_count": 37,
-      "trend": 1,
-      "trend_pct": 3
+      "count": 36,
+      "prev_count": 38,
+      "trend": -2,
+      "trend_pct": -5
     },
     {
       "key": "5G & Reseaux Mobiles",
       "emoji": "📡",
-      "count": 27,
-      "prev_count": 31,
-      "trend": -4,
-      "trend_pct": -13
+      "count": 29,
+      "prev_count": 27,
+      "trend": 2,
+      "trend_pct": 7
     },
     {
       "key": "Cybersecurite",
       "emoji": "🔒",
       "count": 25,
-      "prev_count": 23,
-      "trend": 2,
-      "trend_pct": 9
+      "prev_count": 25,
+      "trend": 0,
+      "trend_pct": 0
     },
     {
       "key": "Cloud & Data Center",
       "emoji": "☁️",
-      "count": 21,
-      "prev_count": 26,
-      "trend": -5,
-      "trend_pct": -19
+      "count": 20,
+      "prev_count": 21,
+      "trend": -1,
+      "trend_pct": -5
     },
     {
       "key": "Startups & Innovation",
@@ -62,70 +62,69 @@
     {
       "key": "Regulation & Politique",
       "emoji": "⚖️",
-      "count": 11,
+      "count": 10,
       "prev_count": 11,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -1,
+      "trend_pct": -9
     },
     {
       "key": "E-commerce & Paiement",
       "emoji": "🛒",
+      "count": 8,
+      "prev_count": 7,
+      "trend": 1,
+      "trend_pct": 14
+    },
+    {
+      "key": "Formation & Emploi TIC",
+      "emoji": "🎓",
       "count": 7,
       "prev_count": 7,
       "trend": 0,
       "trend_pct": 0
     },
     {
-      "key": "Formation & Emploi TIC",
-      "emoji": "🎓",
-      "count": 7,
-      "prev_count": 8,
-      "trend": -1,
-      "trend_pct": -12
-    },
-    {
       "key": "Fibre Optique",
       "emoji": "🔌",
       "count": 6,
-      "prev_count": 5,
-      "trend": 1,
-      "trend_pct": 20
+      "prev_count": 6,
+      "trend": 0,
+      "trend_pct": 0
     }
   ],
   "sentiment": {
-    "positive": 110,
-    "negative": 39,
-    "neutral": 313,
-    "positive_pct": 24,
+    "positive": 117,
+    "negative": 38,
+    "neutral": 307,
+    "positive_pct": 25,
     "negative_pct": 8,
-    "neutral_pct": 68
+    "neutral_pct": 66
   },
   "top_sources": [
     {
       "source": "TechCrunch",
-      "count": 56
-    },
-    {
-      "source": "Silicon.fr",
-      "count": 53
+      "count": 54
     },
     {
       "source": "Wired",
-      "count": 47
+      "count": 49
     },
     {
       "source": "ZDNet FR",
-      "count": 45
+      "count": 48
     },
     {
       "source": "ZDNet France",
-      "count": 42
+      "count": 48
+    },
+    {
+      "source": "Le Monde Informatique",
+      "count": 43
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 107 occurrences dans les publications.",
-    "\"Fibre Optique\" en forte hausse : +20% par rapport a le mois precedent.",
-    "Sentiment equilibre ce mois : 24% positif, 8% negatif sur 462 publications."
+    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 103 occurrences dans les publications.",
+    "Sentiment equilibre ce mois : 25% positif, 8% negatif sur 462 publications."
   ],
   "previous_period": {
     "period": "2026-12",
