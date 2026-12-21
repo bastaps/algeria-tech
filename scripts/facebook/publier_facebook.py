@@ -231,7 +231,18 @@ def main():
 
     extra = {"published": "false"} if args.brouillon else {}
     if genre == "video":
-        r = graph("POST", f"{page}/videos", file_url=url_media, description=legende, access_token=jeton, **extra)
+        try:
+            r = graph("POST", f"{page}/videos", file_url=url_media, description=legende, access_token=jeton, **extra)
+        except SystemExit:
+            # Facebook refuse parfois le fichier vidéo d'un article (erreur 351) : repli sur l'image de l'article, sinon on laissait l'article en échec à chaque passage.
+            art = locals().get("a")
+            img = ((art or {}).get("image") or "").strip() if isinstance(art, dict) else ""
+            img = img if img.startswith("http") else (SITE + "/" + img.lstrip("/") if img else "")
+            if not (args.type == "article" and img and en_ligne(img)):
+                raise
+            print("Repli : vidéo refusée par Facebook, publication de l'image de l'article.")
+            genre, url_media = "photo", img
+            r = graph("POST", f"{page}/photos", url=url_media, caption=legende, access_token=jeton, **extra)
     else:
         r = graph("POST", f"{page}/photos", url=url_media, caption=legende, access_token=jeton, **extra)
     pid = r.get("post_id") or r["id"]
