@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-22",
- "genere": "2026-12-22T14:53:35",
+ "genere": "2026-12-22T18:57:15",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-22T14:54:27",
+   "creneau": "soir",
+   "genere": "2026-12-22T18:58:04",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.8,
-    "texte": "Bon après-midi à toutes et à tous, bienvenue sur Algeria Tech. Voici 10 informations pour votre milieu de journée."
+    "duree": 6.9,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations tech et télécoms de votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.5,
-    "texte": "C'est tout pour ce point d'actualité. Rendez-vous bientôt sur Algeria Tech."
+    "duree": 5.4,
+    "texte": "C'était l'essentiel de l'actualité tech. Merci de nous avoir écoutés."
    },
    "items": [
     {
-     "titre": "Bus supporters MCA Tunisie",
-     "texte": "Suite à l'accident d'un bus de supporters du MCA en Tunisie, le président de la République a instruit la DGPC de mobiliser ses moyens pour rapatrier les victimes. Les secours sont activés pour prendre en charge les blessés.",
+     "titre": "Soutien aux blessés MC Alger",
+     "texte": "Suite à l'accident des supporters du MC Alger en Tunisie, des mesures ont été prises pour leur prise en charge. Ces actions s'inscrivent dans le cadre des instructions directes du président de la République, visant à assurer l'évacuation et les soins nécessaires aux blessés.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.9,
+     "duree": 14.4,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Prise en charge blessés MCA",
-     "texte": "Des mesures sont prises pour évacuer et prendre en charge les supporters du MC Alger accidentés en Tunisie. Ces actions font suite aux instructions du président de la République suite à ce tragique événement.",
+     "titre": "Médecins et réseaux sociaux",
+     "texte": "L'Ordre des médecins d'Alger a fixé un ultimatum concernant la communication des praticiens sur les réseaux sociaux. Face à certaines dérives, des limites claires sont établies pour réguler les publications et garantir le respect de l'éthique professionnelle en ligne.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.0,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
-     "titre": "Démantèlement réseau drogue Chlef",
-     "texte": "Les services de la Sûreté de Chlef ont démantelé un réseau criminel transnational. Plus de deux quintaux de drogue de synthèse, de type ecstasy, ont été saisis lors de cette opération.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.8,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
-     "titre": "Réseau ecstasy piloté à l'étranger",
-     "texte": "Un important réseau criminel transnational, dirigé par des barons basés à l'étranger, a été démantelé à Chlef. Les autorités ont saisi plus de deux quintaux de drogue ecstasy.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.8,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Saisie réseau drogue Alger",
-     "texte": "La police algérienne a démantelé un réseau de trafic de drogues dures et de blanchiment d'argent à Alger. Des voitures de luxe, un jet-ski et de l'argent ont été saisis.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 9.8,
+     "duree": 14.0,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Samsung présente ses barres sonores",
-     "texte": "Avant le CES, Samsung dévoile sa nouvelle gamme de barres de son 2027. Le modèle phare HW-Q1000J, un système 13.2.4 canaux, promet des basses profondes et des fonctionnalités innovantes.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.5,
+     "titre": "Al Salam Bank à Expo Finances",
+     "texte": "Al Salam Bank participe à Expo Finances 2026 à Alger. La banque y présente ses offres de financement et d'épargne islamiques, ainsi que ses services numériques. L'événement se tient jusqu'au 26 décembre au Palais des expositions.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 14.3,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "LG certifie son IA pour robots",
-     "texte": "LG Electronics obtient la première certification mondiale UL 3115 pour son logiciel d'intelligence artificielle destiné aux robots. Cette norme valide son modèle Vision-Language-Action pour les applications industrielles.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 13.0,
-     "pays": "DZ",
-     "source": "NTIC.dz"
-    },
-    {
-     "titre": "Plus de 2 quintaux d'ecstasy saisis",
-     "texte": "Un réseau criminel, piloté depuis l'étranger, a été neutralisé à Chlef. Les services de la sûreté ont réussi à saisir plus de deux quintaux de drogues de type ecstasy.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.3,
+     "titre": "Nouveau système d'alerte mobile",
+     "texte": "D'ici 2027, les téléphones mobiles en Algérie intégreront un système d'alerte d'urgence. Ce dispositif, finalisé par le ministère de la Poste et des Télécommunications, vise à renforcer la sécurité des citoyens en cas de situation critique.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 15.0,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Epic Games limite l'usage IA",
-     "texte": "Epic Games interdit l'utilisation de son code et de son contenu pour l'entraînement de l'intelligence artificielle. Malgré son intérêt pour l'IA, l'entreprise fixe des limites claires à son exploitation.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.4,
+     "titre": "CNRC: confirmation bénéficiaires",
+     "texte": "Le Centre national du registre du commerce innove avec une nouvelle fonctionnalité numérique. Sur le portail SIDJILCOM, les entreprises peuvent désormais confirmer l'authenticité des informations relatives à leurs bénéficiaires effectifs, simplifiant la procédure.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 14.8,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Nouveau DG chez Stellantis Algérie",
+     "texte": "Mohamed Salim Ramdani est nommé nouveau directeur général de Stellantis Production Algérie. Il prendra ses fonctions le 1er janvier 2027, apportant plus de 27 ans d'expérience dans le secteur automobile pour diriger l'usine Fiat.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 13.7,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Alliance numérique Algérie-Chine",
+     "texte": "L'Algérie et la Chine explorent une alliance numérique. Une délégation chinoise a rencontré les autorités algériennes pour discuter de l'intégration de l'IA dans les services publics et de l'alignement avec la stratégie 'Algérie numérique 2030'.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 13.9,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Smartphones: L'innovation chinoise",
+     "texte": "Les entreprises chinoises comme Oppo et Vivo prouvent que les smartphones n'ont pas besoin d'être pliables pour innover. Leurs nouveaux modèles se distinguent par de grands objectifs téléobjectifs, offrant des performances photographiques avancées.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 12.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Apple corrige une faille sécurité",
-     "texte": "Apple a publié des mises à jour critiques pour ses systèmes d'exploitation, iOS et iPadOS. Ces versions corrigent une importante faille de sécurité qui aurait pu être exploitée par des tiers.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.2,
+     "titre": "Annulation consultation ARPCE",
+     "texte": "L'Autorité de régulation de la poste et des communications électroniques annonce l'annulation de la consultation ouverte numéro 012/dam/arpce/2026. L'avis officiel détaille les raisons de cette décision administrative.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 13.2,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "ARPCE"
+    },
+    {
+     "titre": "Drogue saisie à Chlef",
+     "texte": "Un réseau criminel transnational a été démantelé à Chlef. Les services de sécurité ont saisi plus de deux quintaux d'ecstasy, une drogue de synthèse, et procédé à l'arrestation de trois membres de cette organisation dirigée depuis l'étranger.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 13.9,
+     "pays": "DZ",
+     "source": "Crésus"
     }
    ]
   },
