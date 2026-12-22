@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2026-12-21",
- "genere": "2026-12-21T23:34:46",
+ "creneau": "midi",
+ "date": "2026-12-22",
+ "genere": "2026-12-22T14:53:35",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-21T23:35:40",
+   "creneau": "midi",
+   "genere": "2026-12-22T14:54:27",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.3,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour éclairer votre soirée."
+    "duree": 7.8,
+    "texte": "Bon après-midi à toutes et à tous, bienvenue sur Algeria Tech. Voici 10 informations pour votre milieu de journée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.0,
-    "texte": "C'était l'essentiel de l'actu tech. Merci de nous avoir suivis sur Algeria Tech."
+    "duree": 5.5,
+    "texte": "C'est tout pour ce point d'actualité. Rendez-vous bientôt sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Réseau criminel démantelé",
-     "texte": "Les services de sécurité ont réussi lundi un coup de filet majeur en démantelant un réseau criminel organisé transfrontalier. D'importantes quantités de drogues et de psychotropes ont été saisies lors de cette opération.",
+     "titre": "Bus supporters MCA Tunisie",
+     "texte": "Suite à l'accident d'un bus de supporters du MCA en Tunisie, le président de la République a instruit la DGPC de mobiliser ses moyens pour rapatrier les victimes. Les secours sont activés pour prendre en charge les blessés.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.0,
+     "duree": 12.9,
      "pays": "DZ",
-     "source": "APS"
+     "source": "Radio Algérie"
     },
     {
-     "titre": "Soutien aux supporters du MCA",
-     "texte": "Suite à l'accident d'un bus de supporters du MCA en Tunisie, le président de la République a instruit la DGPC. Les moyens sont mobilisés pour le rapatriement des victimes.",
+     "titre": "Prise en charge blessés MCA",
+     "texte": "Des mesures sont prises pour évacuer et prendre en charge les supporters du MC Alger accidentés en Tunisie. Ces actions font suite aux instructions du président de la République suite à ce tragique événement.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.5,
+     "duree": 11.0,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Prise en charge des blessés",
-     "texte": "Des mesures sont prises pour évacuer et prendre en charge les supporters du MC Alger blessés lors de leur accident en Tunisie. La décision fait suite aux instructions du président de la République.",
+     "titre": "Démantèlement réseau drogue Chlef",
+     "texte": "Les services de la Sûreté de Chlef ont démantelé un réseau criminel transnational. Plus de deux quintaux de drogue de synthèse, de type ecstasy, ont été saisis lors de cette opération.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.6,
+     "duree": 10.8,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Blanchiment via véhicules",
-     "texte": "En France, l'argent du blanchiment, notamment issu du trafic de drogue, transite par l'exportation de véhicules vers l'Algérie. Un réseau récemment démantelé utilisait cette méthode.",
+     "titre": "Réseau ecstasy piloté à l'étranger",
+     "texte": "Un important réseau criminel transnational, dirigé par des barons basés à l'étranger, a été démantelé à Chlef. Les autorités ont saisi plus de deux quintaux de drogue ecstasy.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.3,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Restrictions sur les puces",
-     "texte": "Le Sénat américain a adopté des restrictions à l'exportation de puces high-tech, suite à l'affaire Nvidia. Ces mesures pourraient relancer les tensions commerciales avec la Chine.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.1,
+     "duree": 10.8,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "OpenAI donne accès à ses modèles",
-     "texte": "OpenAI lance le programme Voyager. Il offre à certaines entreprises et chercheurs un accès privilégié à ses modèles d'IA les plus avancés pour résoudre des problèmes complexes.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 9.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Inscriptions BEM et BAC 2027",
-     "texte": "Les inscriptions pour le BEM et le BAC 2027 débutent en Algérie. Les candidats libres pourront désormais s'inscrire via le portail national des services numériques.",
-     "mp3": "/podcast/fr/07.mp3",
+     "titre": "Saisie réseau drogue Alger",
+     "texte": "La police algérienne a démantelé un réseau de trafic de drogues dures et de blanchiment d'argent à Alger. Des voitures de luxe, un jet-ski et de l'argent ont été saisis.",
+     "mp3": "/podcast/fr/05.mp3",
      "duree": 9.8,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Extension pour recherche web",
-     "texte": "Une nouvelle extension de navigateur proposée par l'EFF permet de simplifier les résultats de recherche sur Google et Bing. Elle supprime les résumés IA tout en gardant les liens.",
+     "titre": "Samsung présente ses barres sonores",
+     "texte": "Avant le CES, Samsung dévoile sa nouvelle gamme de barres de son 2027. Le modèle phare HW-Q1000J, un système 13.2.4 canaux, promet des basses profondes et des fonctionnalités innovantes.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 13.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "LG certifie son IA pour robots",
+     "texte": "LG Electronics obtient la première certification mondiale UL 3115 pour son logiciel d'intelligence artificielle destiné aux robots. Cette norme valide son modèle Vision-Language-Action pour les applications industrielles.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 13.0,
+     "pays": "DZ",
+     "source": "NTIC.dz"
+    },
+    {
+     "titre": "Plus de 2 quintaux d'ecstasy saisis",
+     "texte": "Un réseau criminel, piloté depuis l'étranger, a été neutralisé à Chlef. Les services de la sûreté ont réussi à saisir plus de deux quintaux de drogues de type ecstasy.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.2,
-     "pays": "INT",
-     "source": "Ars Technica"
+     "duree": 10.3,
+     "pays": "DZ",
+     "source": "Algérie360"
     },
     {
-     "titre": "Microsoft critique les labos IA",
-     "texte": "Le PDG de Microsoft, Satya Nadella, déplore que certains laboratoires d'IA créent des crises de cybersécurité pour ensuite en tirer profit. Il appelle à une plus grande responsabilité.",
+     "titre": "Epic Games limite l'usage IA",
+     "texte": "Epic Games interdit l'utilisation de son code et de son contenu pour l'entraînement de l'intelligence artificielle. Malgré son intérêt pour l'IA, l'entreprise fixe des limites claires à son exploitation.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.3,
-     "pays": "INT",
-     "source": "TechCrunch"
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "IA et guerre des puces",
-     "texte": "Le Congrès américain prend en main la guerre des puces pour l'IA. Les mesures adoptées visent à freiner le développement de l'IA avancée en Chine.",
+     "titre": "Apple corrige une faille sécurité",
+     "texte": "Apple a publié des mises à jour critiques pour ses systèmes d'exploitation, iOS et iPadOS. Ces versions corrigent une importante faille de sécurité qui aurait pu être exploitée par des tiers.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 8.1,
-     "pays": "INT",
-     "source": "Wired"
+     "duree": 11.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     }
    ]
   },
