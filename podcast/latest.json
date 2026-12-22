@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-22",
- "genere": "2026-12-22T18:57:15",
+ "genere": "2026-12-22T21:51:13",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-22T18:58:04",
+   "genere": "2026-12-22T21:52:00",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.9,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations tech et télécoms de votre soirée."
+    "duree": 7.3,
+    "texte": "Bonsoir à tous et bienvenue sur Algeria Tech. Voici les 10 infos tech et télécoms qui ont marqué la soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.4,
-    "texte": "C'était l'essentiel de l'actualité tech. Merci de nous avoir écoutés."
+    "duree": 5.6,
+    "texte": "C'était votre tour d'actualité Algeria Tech. Merci de nous avoir écoutés."
    },
    "items": [
     {
-     "titre": "Soutien aux blessés MC Alger",
-     "texte": "Suite à l'accident des supporters du MC Alger en Tunisie, des mesures ont été prises pour leur prise en charge. Ces actions s'inscrivent dans le cadre des instructions directes du président de la République, visant à assurer l'évacuation et les soins nécessaires aux blessés.",
+     "titre": "Prise en charge des supporters du MCA",
+     "texte": "Suite à l'accident des supporters du MC Alger en Tunisie, des mesures importantes ont été prises pour leur évacuation et leur prise en charge, conformément aux instructions du président de la République.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.4,
+     "duree": 10.6,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Médecins et réseaux sociaux",
-     "texte": "L'Ordre des médecins d'Alger a fixé un ultimatum concernant la communication des praticiens sur les réseaux sociaux. Face à certaines dérives, des limites claires sont établies pour réguler les publications et garantir le respect de l'éthique professionnelle en ligne.",
+     "titre": "Couverture mobile étendue",
+     "texte": "Un nouveau projet ambitieux est lancé dans le secteur de la téléphonie mobile. Il vise à étendre la couverture réseau pour atteindre 3 000 nouvelles zones réparties sur l'ensemble du territoire national.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 14.0,
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Ordinateurs portables fins : quels compromis ?",
+     "texte": "Avant d'acheter un ordinateur portable fin, il est bon de connaître les compromis modernes. Les anciennes inquiétudes sur l'autonomie et les ports ont évolué, offrant de nouvelles considérations pour votre choix.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "L'IA élucide une énigme artistique",
+     "texte": "Une intelligence artificielle d'OpenAI a résolu en moins de 30 minutes une énigme artistique vieille de deux siècles. Elle a permis d'identifier l'artiste probable d'un cahier de croquis non signé datant de 1808.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Air Algérie augmente ses vols",
+     "texte": "Air Algérie prévoit de renforcer son réseau domestique. Dès le 15 janvier 2027, 64 vols hebdomadaires supplémentaires seront déployés, une partie assurée par sa filiale dédiée.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Médecins et réseaux sociaux : l'Ordre fixe des limites",
+     "texte": "Face aux dérives constatées, le Conseil de l'Ordre des médecins d'Alger a fixé des limites claires pour la communication des praticiens sur les plateformes numériques. Un ultimatum a été annoncé.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 10.9,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
      "titre": "Al Salam Bank à Expo Finances",
-     "texte": "Al Salam Bank participe à Expo Finances 2026 à Alger. La banque y présente ses offres de financement et d'épargne islamiques, ainsi que ses services numériques. L'événement se tient jusqu'au 26 décembre au Palais des expositions.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 14.3,
+     "texte": "Al Salam Bank Algeria présente ses offres à Expo Finances. La banque met en avant ses solutions d'épargne, de financement et d'investissement conformes à la finance islamique.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.5,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Nouveau système d'alerte mobile",
-     "texte": "D'ici 2027, les téléphones mobiles en Algérie intégreront un système d'alerte d'urgence. Ce dispositif, finalisé par le ministère de la Poste et des Télécommunications, vise à renforcer la sécurité des citoyens en cas de situation critique.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 15.0,
+     "titre": "Nouveau système d'alerte d'urgence",
+     "texte": "D'ici 2027, les téléphones mobiles en Algérie deviendront des outils de survie. Le ministère finalise un dispositif avancé capable d'envoyer des alertes d'urgence directement sur les appareils.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 11.9,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "CNRC: confirmation bénéficiaires",
-     "texte": "Le Centre national du registre du commerce innove avec une nouvelle fonctionnalité numérique. Sur le portail SIDJILCOM, les entreprises peuvent désormais confirmer l'authenticité des informations relatives à leurs bénéficiaires effectifs, simplifiant la procédure.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 14.8,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
      "titre": "Nouveau DG chez Stellantis Algérie",
-     "texte": "Mohamed Salim Ramdani est nommé nouveau directeur général de Stellantis Production Algérie. Il prendra ses fonctions le 1er janvier 2027, apportant plus de 27 ans d'expérience dans le secteur automobile pour diriger l'usine Fiat.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.7,
+     "texte": "Mohamed Salim Ramdani a été nommé nouveau directeur général de Stellantis Production Algérie. Il prendra ses fonctions le 1er janvier prochain, succédant à la direction de l'usine Fiat.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 11.3,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Alliance numérique Algérie-Chine",
-     "texte": "L'Algérie et la Chine explorent une alliance numérique. Une délégation chinoise a rencontré les autorités algériennes pour discuter de l'intégration de l'IA dans les services publics et de l'alignement avec la stratégie 'Algérie numérique 2030'.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 13.9,
-     "pays": "DZ",
-     "source": "Le Jeune Indépendant"
-    },
-    {
-     "titre": "Smartphones: L'innovation chinoise",
-     "texte": "Les entreprises chinoises comme Oppo et Vivo prouvent que les smartphones n'ont pas besoin d'être pliables pour innover. Leurs nouveaux modèles se distinguent par de grands objectifs téléobjectifs, offrant des performances photographiques avancées.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.7,
+     "titre": "Smartphones : le grand format sans pliage",
+     "texte": "Les entreprises chinoises Oppo et Vivo démontrent que les smartphones n'ont pas besoin d'être pliables. Leurs modèles récents mettent en avant de grands objectifs téléphotos pour des performances accrues.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 10.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Annulation consultation ARPCE",
-     "texte": "L'Autorité de régulation de la poste et des communications électroniques annonce l'annulation de la consultation ouverte numéro 012/dam/arpce/2026. L'avis officiel détaille les raisons de cette décision administrative.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "ARPCE"
-    },
-    {
-     "titre": "Drogue saisie à Chlef",
-     "texte": "Un réseau criminel transnational a été démantelé à Chlef. Les services de sécurité ont saisi plus de deux quintaux d'ecstasy, une drogue de synthèse, et procédé à l'arrestation de trois membres de cette organisation dirigée depuis l'étranger.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 13.9,
-     "pays": "DZ",
-     "source": "Crésus"
     }
    ]
   },
