@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-23",
- "genere": "2026-12-23T14:37:46",
+ "genere": "2026-12-23T18:53:37",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-23T14:39:11",
+   "creneau": "soir",
+   "genere": "2026-12-23T18:54:25",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.5,
-    "texte": "Bon après-midi à toutes et à tous, bienvenue sur Algeria Tech. Voici dix informations essentielles pour rythmer votre mi-journée."
+    "duree": 7.0,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 4.8,
-    "texte": "Merci de votre écoute, restez connectés sur Algeria Tech pour la suite."
+    "duree": 5.2,
+    "texte": "C'était Algeria Tech. Retrouvez-nous bientôt pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Libération des otages chinois au Mali",
-     "texte": "Six ressortissants chinois, retenus en otage au Mali depuis un an, ont été libérés le 20 décembre par l'armée algérienne. Ils ont été officiellement remis à l'ambassade de Chine à Alger ce mercredi. À cette occasion, Alger a rappelé son refus catégorique de payer la moindre rançon aux ravisseurs.",
+     "titre": "Vider le cache Apple TV facilement",
+     "texte": "Votre Apple TV présente des signes de fatigue, comme des lenteurs ou des saccades ? Sachez qu'un simple redémarrage suffit généralement à vider son cache, résolvant ainsi de nombreux petits soucis techniques et améliorant sa fluidité.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 17.4,
+     "duree": 12.9,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Investissement massif dans le secteur hydraulique",
-     "texte": "Pour contrer les effets du changement climatique, l'Algérie débloque 894 milliards de dinars dédiés à l'eau. Le ministre de l'Hydraulique, Lounès Bouzegza, a présenté devant les députés cette stratégie ambitieuse. L'objectif est de renforcer les infrastructures de dessalement et les barrages afin de sécuriser l'approvisionnement en eau sur tout le territoire national.",
+     "titre": "Comprendre la vitesse d'horloge CPU",
+     "texte": "La vitesse d'horloge n'est qu'une partie de la performance de votre processeur. Pour évaluer la rapidité réelle d'un ordinateur, il faut aussi considérer le nombre de cœurs disponibles, chacun capable de traiter des données indépendamment.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 20.4,
+     "duree": 13.0,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Justice française contre la haine en ligne",
-     "texte": "La justice française a ordonné le blocage du site et de l'application Où va ma France. Ces plateformes, signalées par une députée écologiste, cartographiaient les musulmans et diffusaient des contenus ouvertement racistes. Cette décision met fin à une pratique jugée dangereuse et discriminatoire par les autorités compétentes au sein de l'Hexagone.",
+     "titre": "Applications MacBook inutiles",
+     "texte": "Attention aux applications que vous téléchargez sur votre Mac. Certaines, comme les utilitaires de nettoyage ou les antivirus, sont souvent superflues car macOS intègre déjà des protections. Méfiez-vous également des VPN gratuits.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 19.2,
+     "duree": 14.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Algérie et rançons : position ferme",
+     "texte": "L'Algérie réitère son refus catégorique de payer des rançons. Cette position a été confirmée lors de la remise des six ressortissants chinois, enlevés au Mali et secourus par les services algériens.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.2,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Polémique arbitrale lors du match CRB-JSK",
-     "texte": "La direction de la Jeunesse Sportive de Kabylie exprime son indignation suite au match contre le CR Belouizdad. Les responsables du club pointent du doigt des décisions arbitrales controversées lors de cette rencontre au stade Nelson Mandela. Ces incidents suscitent de sérieuses interrogations sur le déroulement de la treizième journée du championnat.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 18.4,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Comprendre les catégories de câbles Ethernet",
-     "texte": "Choisir le bon câble Ethernet reste crucial pour optimiser ses connexions réseau. Les catégories de câbles, comme le Cat 6 en cuivre, possèdent des spécificités techniques bien précises. Depuis les années quatre-vingt-dix, l'évolution de ces technologies permet d'améliorer considérablement la vitesse et la stabilité des échanges de données dans nos systèmes.",
+     "titre": "Investissements massifs pour l'eau",
+     "texte": "Face au changement climatique, l'Algérie débloque 894 milliards de dinars pour sa stratégie hydraulique. Ce plan vise à renforcer les capacités de dessalement, de transferts d'eau et de gestion des barrages.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 19.9,
+     "duree": 12.7,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Guerre contre la contrebande des produits subventionnés",
-     "texte": "Le président Abdelmadjid Tebboune a ordonné une riposte ferme contre les réseaux de contrebande. Ces derniers détournent des produits essentiels comme le carburant, l'huile ou les céréales, portant atteinte aux subventions sociales. L'État renforce désormais sa coordination pour stopper l'hémorragie de ces ressources vitales destinées à la population algérienne au quotidien.",
+     "titre": "Nathalie Yamb sous enquête",
+     "texte": "La figure médiatique Nathalie Yamb, conseillère des dirigeants sahéliens et voix critique envers l'Occident, est au cœur d'une enquête de Jeune Afrique concernant ses réseaux et ses soutiens.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 19.9,
-     "pays": "DZ",
-     "source": "Crésus"
+     "duree": 9.3,
+     "pays": "INT",
+     "source": "Jeune Afrique"
     },
     {
-     "titre": "La JS Kabylie nouveau leader du championnat",
-     "texte": "Au terme de la treizième journée de Ligue 1 Mobilis, la JS Kabylie s'empare de la première place du classement. Malgré un match nul face au CR Belouizdad au stade Nelson Mandela, les Canaris profitent des résultats globaux pour prendre le fauteuil de leader. Le suspense reste entier pour la suite du championnat national.",
+     "titre": "Sites web piratés pour voler cartes",
+     "texte": "Des hackers ont compromis des scripts utilisés par DigiCert et Barnes & Noble. Ils ont ainsi réussi à subtiliser des données de cartes bancaires directement sur la page de paiement des clients.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 18.3,
-     "pays": "DZ",
-     "source": "Crésus"
+     "duree": 10.5,
+     "pays": "INT",
+     "source": "BleepingComputer"
     },
     {
-     "titre": "Air Algérie transporte neuf millions de passagers",
-     "texte": "Le groupe Air Algérie affiche un bilan robuste pour l'année 2026. La compagnie a transporté près de 9,2 millions de passagers et réceptionné 13 nouveaux appareils. Grâce à l'élargissement de son réseau aérien et le renforcement de ses services de fret, la compagnie nationale consolide ses capacités opérationnelles et sa position sur le marché.",
+     "titre": "Succès prédit pour l'iPhone 18",
+     "texte": "Malgré une fiche technique allégée pour réduire les coûts, l'iPhone 18 standard devrait connaître un grand succès commercial. C'est la prédiction d'un analyste chinois réputé dans le secteur.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 20.1,
-     "pays": "DZ",
-     "source": "Crésus"
+     "duree": 11.1,
+     "pays": "INT",
+     "source": "Frandroid"
     },
     {
-     "titre": "Grammarly règle un litige sur l'IA",
-     "texte": "La société mère de Grammarly, Superhuman, a accepté de payer entre 3 et 3,5 millions de dollars. Ce montant solde une action de groupe concernant l'outil d'IA baptisé Expert Review. Les plaignants contestaient le fonctionnement de ce service de révision automatique introduit l'an dernier par l'assistant d'écriture sur les plateformes numériques.",
+     "titre": "Semi-conducteurs : la Chine s'oppose aux USA",
+     "texte": "La Chine, l'Europe et le Japon manifestent leur désaccord face aux nouvelles mesures américaines dans le secteur des semi-conducteurs, jugées trop agressives et potentiellement dommageables pour leurs industries.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 19.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "duree": 10.7,
+     "pays": "INT",
+     "source": "BFM Tech"
     },
     {
-     "titre": "Nouvelles règles pour les médecins sur internet",
-     "texte": "Le Conseil national de l'Ordre des médecins resserre les vis sur les réseaux sociaux. Les praticiens algériens sont désormais soumis à de nouvelles règles encadrant leur présence en ligne. Ces mesures visent à professionnaliser la communication des professionnels de santé sur les plateformes numériques tout en préservant le respect du code déontologique médical.",
+     "titre": "Lunettes connectées Meta : décision aux Pays-Bas",
+     "texte": "Le sort des lunettes connectées de Meta en Europe pourrait se jouer aux Pays-Bas. Un tribunal rendra sa décision le 24 décembre sur leur commercialisation dans ce pays pionnier sur le sujet.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 18.6,
-     "pays": "DZ",
-     "source": "Algérie360"
+     "duree": 10.6,
+     "pays": "INT",
+     "source": "Frandroid"
     }
    ]
   },
