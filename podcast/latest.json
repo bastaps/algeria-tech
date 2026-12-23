@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-23",
- "genere": "2026-12-23T18:53:37",
+ "genere": "2026-12-23T21:38:55",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-23T18:54:25",
+   "genere": "2026-12-23T21:39:59",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.0,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour votre soirée."
+    "duree": 7.5,
+    "texte": "Bonsoir à tous et bienvenue sur Algeria Tech. Voici 10 infos qui ont marqué l'actualité tech et télécoms."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.2,
-    "texte": "C'était Algeria Tech. Retrouvez-nous bientôt pour plus d'actualités."
+    "duree": 5.9,
+    "texte": "C'était votre briefing tech de la soirée. Retrouvez-nous demain pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Vider le cache Apple TV facilement",
-     "texte": "Votre Apple TV présente des signes de fatigue, comme des lenteurs ou des saccades ? Sachez qu'un simple redémarrage suffit généralement à vider son cache, résolvant ainsi de nombreux petits soucis techniques et améliorant sa fluidité.",
+     "titre": "Cybermenaces : 7 risques majeurs pour 2027",
+     "texte": "Kaspersky a identifié les principales menaces en cybersécurité pour 2027. Parmi elles, les attaques autonomes, l'usage croissant de l'IA pour générer du code malveillant et une réévaluation des programmes de récompenses pour les chercheurs en sécurité.",
      "mp3": "/podcast/fr/01.mp3",
+     "duree": 14.5,
+     "pays": "DZ",
+     "source": "Algérie360 Tech"
+    },
+    {
+     "titre": "Penditif connecté à prix exorbitant",
+     "texte": "La startup Friend, connue pour sa publicité dans le métro new-yorkais, revoit son modèle économique pour son pendentif connecté. L'appareil coûtera désormais 999 dollars américains par mois, un tarif prohibitif pour la plupart des utilisateurs.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 15.0,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "AirPods et Siri IA sous iOS 27",
+     "texte": "iOS 27 apporte des nouveautés pour vos AirPods, notamment Siri IA. Cette version améliorée de l'assistant vocal sera plus contextuelle et consciente de ce qui se passe à l'écran pour une meilleure interaction.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "IA : les faux outils doublent les cyberattaques",
+     "texte": "L'intelligence artificielle est une arme à double tranchant en cybersécurité. Kaspersky alerte que les cyberattaques utilisant de faux outils basés sur l'IA ont triplé en 2026, soulignant la nécessité d'une vigilance accrue.",
+     "mp3": "/podcast/fr/04.mp3",
      "duree": 12.9,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie360 Tech"
     },
     {
-     "titre": "Comprendre la vitesse d'horloge CPU",
-     "texte": "La vitesse d'horloge n'est qu'une partie de la performance de votre processeur. Pour évaluer la rapidité réelle d'un ordinateur, il faut aussi considérer le nombre de cœurs disponibles, chacun capable de traiter des données indépendamment.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Applications MacBook inutiles",
-     "texte": "Attention aux applications que vous téléchargez sur votre Mac. Certaines, comme les utilitaires de nettoyage ou les antivirus, sont souvent superflues car macOS intègre déjà des protections. Méfiez-vous également des VPN gratuits.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 14.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Algérie et rançons : position ferme",
-     "texte": "L'Algérie réitère son refus catégorique de payer des rançons. Cette position a été confirmée lors de la remise des six ressortissants chinois, enlevés au Mali et secourus par les services algériens.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.2,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Investissements massifs pour l'eau",
-     "texte": "Face au changement climatique, l'Algérie débloque 894 milliards de dinars pour sa stratégie hydraulique. Ce plan vise à renforcer les capacités de dessalement, de transferts d'eau et de gestion des barrages.",
+     "titre": "Vider le cache de l'Apple TV",
+     "texte": "Pour améliorer les performances de votre Apple TV et corriger les ralentissements, un simple redémarrage suffit. L'appareil efface automatiquement son cache, contrairement à d'autres dispositifs de streaming, résolvant ainsi de nombreux bugs.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.7,
+     "duree": 13.6,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Nathalie Yamb sous enquête",
-     "texte": "La figure médiatique Nathalie Yamb, conseillère des dirigeants sahéliens et voix critique envers l'Occident, est au cœur d'une enquête de Jeune Afrique concernant ses réseaux et ses soutiens.",
+     "titre": "La CNEP-Banque étend la finance islamique",
+     "texte": "La CNEP-Banque renforce son offre de finance islamique avec l'ouverture de deux nouveaux guichets. Ces agences sont désormais disponibles à Béni Saf et Hammam Bouhdjer, relevant de la Direction du Réseau Commercial de Sidi Bel Abbès.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 9.3,
-     "pays": "INT",
-     "source": "Jeune Afrique"
+     "duree": 12.5,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Sites web piratés pour voler cartes",
-     "texte": "Des hackers ont compromis des scripts utilisés par DigiCert et Barnes & Noble. Ils ont ainsi réussi à subtiliser des données de cartes bancaires directement sur la page de paiement des clients.",
+     "titre": "Mobilisation face aux intempéries",
+     "texte": "Suite aux fortes précipitations et aux chutes de neige à Chréa, les services concernés dans la wilaya de Blida sont pleinement mobilisés. Les moyens ont été déployés pour faire face aux perturbations météorologiques.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.5,
-     "pays": "INT",
-     "source": "BleepingComputer"
+     "duree": 11.9,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Succès prédit pour l'iPhone 18",
-     "texte": "Malgré une fiche technique allégée pour réduire les coûts, l'iPhone 18 standard devrait connaître un grand succès commercial. C'est la prédiction d'un analyste chinois réputé dans le secteur.",
+     "titre": "Vitesse d'horloge CPU : tout comprendre",
+     "texte": "La vitesse d'horloge du CPU est un élément clé, mais elle seule ne détermine pas les performances réelles d'un ordinateur. Le nombre de cœurs joue également un rôle essentiel dans le traitement des données.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.1,
-     "pays": "INT",
-     "source": "Frandroid"
+     "duree": 10.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Semi-conducteurs : la Chine s'oppose aux USA",
-     "texte": "La Chine, l'Europe et le Japon manifestent leur désaccord face aux nouvelles mesures américaines dans le secteur des semi-conducteurs, jugées trop agressives et potentiellement dommageables pour leurs industries.",
+     "titre": "Gouvernement : arts, routes et infrastructures",
+     "texte": "Le Premier ministre a présidé une réunion du Gouvernement axée sur la stratégie de développement du théâtre et des arts vivants. L'examen des dossiers des réseaux routiers et des infrastructures de base était également au programme.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.7,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 11.9,
+     "pays": "DZ",
+     "source": "Crésus"
     },
     {
-     "titre": "Lunettes connectées Meta : décision aux Pays-Bas",
-     "texte": "Le sort des lunettes connectées de Meta en Europe pourrait se jouer aux Pays-Bas. Un tribunal rendra sa décision le 24 décembre sur leur commercialisation dans ce pays pionnier sur le sujet.",
+     "titre": "Performance des PME aux Émirats Arabes Unis",
+     "texte": "Une étude Ziina révèle une amélioration des performances des PME aux Émirats Arabes Unis en 2026. 62% des entreprises interrogées ont vu leur activité progresser, et 57% utilisent déjà l'IA.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.6,
+     "duree": 13.1,
      "pays": "INT",
-     "source": "Frandroid"
+     "source": "Wamda"
     }
    ]
   },
