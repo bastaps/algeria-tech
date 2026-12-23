@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2026-12-22",
- "genere": "2026-12-22T21:51:13",
+ "creneau": "midi",
+ "date": "2026-12-23",
+ "genere": "2026-12-23T14:37:46",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-22T21:52:00",
+   "creneau": "midi",
+   "genere": "2026-12-23T14:39:11",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.3,
-    "texte": "Bonsoir à tous et bienvenue sur Algeria Tech. Voici les 10 infos tech et télécoms qui ont marqué la soirée."
+    "duree": 8.5,
+    "texte": "Bon après-midi à toutes et à tous, bienvenue sur Algeria Tech. Voici dix informations essentielles pour rythmer votre mi-journée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.6,
-    "texte": "C'était votre tour d'actualité Algeria Tech. Merci de nous avoir écoutés."
+    "duree": 4.8,
+    "texte": "Merci de votre écoute, restez connectés sur Algeria Tech pour la suite."
    },
    "items": [
     {
-     "titre": "Prise en charge des supporters du MCA",
-     "texte": "Suite à l'accident des supporters du MC Alger en Tunisie, des mesures importantes ont été prises pour leur évacuation et leur prise en charge, conformément aux instructions du président de la République.",
+     "titre": "Libération des otages chinois au Mali",
+     "texte": "Six ressortissants chinois, retenus en otage au Mali depuis un an, ont été libérés le 20 décembre par l'armée algérienne. Ils ont été officiellement remis à l'ambassade de Chine à Alger ce mercredi. À cette occasion, Alger a rappelé son refus catégorique de payer la moindre rançon aux ravisseurs.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 10.6,
+     "duree": 17.4,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Couverture mobile étendue",
-     "texte": "Un nouveau projet ambitieux est lancé dans le secteur de la téléphonie mobile. Il vise à étendre la couverture réseau pour atteindre 3 000 nouvelles zones réparties sur l'ensemble du territoire national.",
+     "titre": "Investissement massif dans le secteur hydraulique",
+     "texte": "Pour contrer les effets du changement climatique, l'Algérie débloque 894 milliards de dinars dédiés à l'eau. Le ministre de l'Hydraulique, Lounès Bouzegza, a présenté devant les députés cette stratégie ambitieuse. L'objectif est de renforcer les infrastructures de dessalement et les barrages afin de sécuriser l'approvisionnement en eau sur tout le territoire national.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.1,
+     "duree": 20.4,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Ordinateurs portables fins : quels compromis ?",
-     "texte": "Avant d'acheter un ordinateur portable fin, il est bon de connaître les compromis modernes. Les anciennes inquiétudes sur l'autonomie et les ports ont évolué, offrant de nouvelles considérations pour votre choix.",
+     "titre": "Justice française contre la haine en ligne",
+     "texte": "La justice française a ordonné le blocage du site et de l'application Où va ma France. Ces plateformes, signalées par une députée écologiste, cartographiaient les musulmans et diffusaient des contenus ouvertement racistes. Cette décision met fin à une pratique jugée dangereuse et discriminatoire par les autorités compétentes au sein de l'Hexagone.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.5,
+     "duree": 19.2,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "L'IA élucide une énigme artistique",
-     "texte": "Une intelligence artificielle d'OpenAI a résolu en moins de 30 minutes une énigme artistique vieille de deux siècles. Elle a permis d'identifier l'artiste probable d'un cahier de croquis non signé datant de 1808.",
+     "titre": "Polémique arbitrale lors du match CRB-JSK",
+     "texte": "La direction de la Jeunesse Sportive de Kabylie exprime son indignation suite au match contre le CR Belouizdad. Les responsables du club pointent du doigt des décisions arbitrales controversées lors de cette rencontre au stade Nelson Mandela. Ces incidents suscitent de sérieuses interrogations sur le déroulement de la treizième journée du championnat.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.8,
+     "duree": 18.4,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Comprendre les catégories de câbles Ethernet",
+     "texte": "Choisir le bon câble Ethernet reste crucial pour optimiser ses connexions réseau. Les catégories de câbles, comme le Cat 6 en cuivre, possèdent des spécificités techniques bien précises. Depuis les années quatre-vingt-dix, l'évolution de ces technologies permet d'améliorer considérablement la vitesse et la stabilité des échanges de données dans nos systèmes.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 19.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Air Algérie augmente ses vols",
-     "texte": "Air Algérie prévoit de renforcer son réseau domestique. Dès le 15 janvier 2027, 64 vols hebdomadaires supplémentaires seront déployés, une partie assurée par sa filiale dédiée.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.8,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Médecins et réseaux sociaux : l'Ordre fixe des limites",
-     "texte": "Face aux dérives constatées, le Conseil de l'Ordre des médecins d'Alger a fixé des limites claires pour la communication des praticiens sur les plateformes numériques. Un ultimatum a été annoncé.",
+     "titre": "Guerre contre la contrebande des produits subventionnés",
+     "texte": "Le président Abdelmadjid Tebboune a ordonné une riposte ferme contre les réseaux de contrebande. Ces derniers détournent des produits essentiels comme le carburant, l'huile ou les céréales, portant atteinte aux subventions sociales. L'État renforce désormais sa coordination pour stopper l'hémorragie de ces ressources vitales destinées à la population algérienne au quotidien.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.9,
+     "duree": 19.9,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Crésus"
     },
     {
-     "titre": "Al Salam Bank à Expo Finances",
-     "texte": "Al Salam Bank Algeria présente ses offres à Expo Finances. La banque met en avant ses solutions d'épargne, de financement et d'investissement conformes à la finance islamique.",
+     "titre": "La JS Kabylie nouveau leader du championnat",
+     "texte": "Au terme de la treizième journée de Ligue 1 Mobilis, la JS Kabylie s'empare de la première place du classement. Malgré un match nul face au CR Belouizdad au stade Nelson Mandela, les Canaris profitent des résultats globaux pour prendre le fauteuil de leader. Le suspense reste entier pour la suite du championnat national.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.5,
+     "duree": 18.3,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "Crésus"
     },
     {
-     "titre": "Nouveau système d'alerte d'urgence",
-     "texte": "D'ici 2027, les téléphones mobiles en Algérie deviendront des outils de survie. Le ministère finalise un dispositif avancé capable d'envoyer des alertes d'urgence directement sur les appareils.",
+     "titre": "Air Algérie transporte neuf millions de passagers",
+     "texte": "Le groupe Air Algérie affiche un bilan robuste pour l'année 2026. La compagnie a transporté près de 9,2 millions de passagers et réceptionné 13 nouveaux appareils. Grâce à l'élargissement de son réseau aérien et le renforcement de ses services de fret, la compagnie nationale consolide ses capacités opérationnelles et sa position sur le marché.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.9,
+     "duree": 20.1,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Grammarly règle un litige sur l'IA",
+     "texte": "La société mère de Grammarly, Superhuman, a accepté de payer entre 3 et 3,5 millions de dollars. Ce montant solde une action de groupe concernant l'outil d'IA baptisé Expert Review. Les plaignants contestaient le fonctionnement de ce service de révision automatique introduit l'an dernier par l'assistant d'écriture sur les plateformes numériques.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 19.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Nouvelles règles pour les médecins sur internet",
+     "texte": "Le Conseil national de l'Ordre des médecins resserre les vis sur les réseaux sociaux. Les praticiens algériens sont désormais soumis à de nouvelles règles encadrant leur présence en ligne. Ces mesures visent à professionnaliser la communication des professionnels de santé sur les plateformes numériques tout en préservant le respect du code déontologique médical.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 18.6,
      "pays": "DZ",
      "source": "Algérie360"
-    },
-    {
-     "titre": "Nouveau DG chez Stellantis Algérie",
-     "texte": "Mohamed Salim Ramdani a été nommé nouveau directeur général de Stellantis Production Algérie. Il prendra ses fonctions le 1er janvier prochain, succédant à la direction de l'usine Fiat.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.3,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Smartphones : le grand format sans pliage",
-     "texte": "Les entreprises chinoises Oppo et Vivo démontrent que les smartphones n'ont pas besoin d'être pliables. Leurs modèles récents mettent en avant de grands objectifs téléphotos pour des performances accrues.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
     }
    ]
   },
