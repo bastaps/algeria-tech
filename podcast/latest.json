@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-24",
- "genere": "2026-12-24T18:41:37",
+ "genere": "2026-12-24T21:37:07",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-24T18:42:18",
+   "genere": "2026-12-24T21:37:56",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.9,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Voici dix infos tech et télécoms qui ont marqué la soirée."
+    "duree": 7.2,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms qui ont marqué la semaine."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.2,
-    "texte": "C'est tout pour ce soir. Retrouvez-nous demain pour plus d'actualités sur Algeria Tech."
+    "duree": 5.4,
+    "texte": "C'est tout pour ce soir. Merci de nous avoir suivis sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Air Algérie relie Alger et Athènes",
-     "texte": "Air Algérie inaugure une nouvelle liaison aérienne directe entre Alger et la capitale grecque, Athènes. Une expansion européenne qui s'ajoute à une commande d'avions historique.",
+     "titre": "Le Cerist booste l'IA",
+     "texte": "Le ministre Kamel Baddari a inauguré une nouvelle infrastructure de calcul scientifique au Cerist. Équipée de 16 GPU, elle vise à soutenir 150 étudiants et start-up dans leurs projets d'intelligence artificielle.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 10.0,
+     "duree": 12.6,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "ITMAG"
     },
     {
-     "titre": "Scandale d'arbitrage en Algérie",
-     "texte": "Un match de football entre le CRB et la JSK suscite la polémique suite à des décisions arbitrales jugées partielles. L'affaire prend de l'ampleur et dépasse les frontières.",
+     "titre": "Donnez une seconde vie à votre Apple Watch",
+     "texte": "Votre ancienne Apple Watch dort peut-être au fond d'un tiroir. Découvrez des astuces créatives pour lui donner une nouvelle utilité à la maison, plutôt que de la laisser prendre la poussière.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 9.9,
+     "duree": 10.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Djezzy et BNA facilitent le paiement",
+     "texte": "Djezzy et la Banque Nationale d'Algérie s'associent pour promouvoir le paiement électronique. Un accord vise à équiper davantage de commerçants en terminaux de paiement électronique, simplifiant les transactions.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.4,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Djezzy et la BNA s'unissent",
-     "texte": "L'opérateur mobile Djezzy et la Banque Nationale d'Algérie s'allient pour équiper les points de vente du réseau Djezzy de terminaux de paiement électronique, facilitant ainsi les transactions.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 9.5,
-     "pays": "DZ",
-     "source": "Algeria Tech"
-    },
-    {
-     "titre": "Batterie externe Ugreen Uno en promo",
-     "texte": "La batterie externe Ugreen Uno, capable de recharger trois appareils simultanément avec sa puissance de 45 Watts, est actuellement disponible avec une réduction intéressante sur Amazon.",
+     "titre": "Le point bleu sur Android expliqué",
+     "texte": "Sur Android, le point bleu à côté d'un message texte indique l'utilisation du protocole RCS. Cette technologie offre des fonctionnalités améliorées par rapport aux SMS classiques.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.7,
-     "pays": "INT",
-     "source": "Frandroid"
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Jameel Motors au Maroc pour pros",
-     "texte": "Jameel Motors lance sa nouvelle marque JMC au Maroc, proposant une gamme complète de véhicules utilitaires et de camions spécialement conçus pour les professionnels.",
+     "titre": "Air Algérie dessert Athènes",
+     "texte": "Air Algérie inaugure une nouvelle liaison directe entre Alger et Athènes. Cette nouvelle destination européenne s'inscrit dans le développement continu du réseau international de la compagnie aérienne.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 9.0,
-     "pays": "INT",
-     "source": "Hespress FR"
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Samsung prépare 'Hey ChatGPT'",
-     "texte": "Le code de l'application ChatGPT révèle l'intention de Samsung d'intégrer un nouveau mot d'activation, 'Hey ChatGPT', pour ses futurs appareils de la gamme Galaxy.",
+     "titre": "Accessoires Apple exclusifs",
+     "texte": "Le site AppleUnsold propose des articles Apple difficiles à trouver, comme des présentoirs ou des chargeurs utilisés en magasin. Une opportunité pour acquérir des produits uniques.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 9.2,
-     "pays": "INT",
-     "source": "ZDNet FR"
+     "duree": 10.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Anthropic : l'IA au cœur du travail",
-     "texte": "La startup Anthropic se distingue par un modèle où les agents d'intelligence artificielle effectuent la majeure partie du travail, les humains supervisant le processus.",
+     "titre": "Piratage de données de santé à Singapour",
+     "texte": "Une cyberattaque à Singapour a compromis les données de 1,1 million de personnes. Les autorités suspectent l'utilisation d'outils d'intelligence artificielle par les pirates.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 9.0,
+     "duree": 10.1,
      "pays": "INT",
-     "source": "Clubic"
+     "source": "BleepingComputer"
     },
     {
-     "titre": "Orange partage ses data centers",
-     "texte": "Orange ne sera plus seul aux commandes de cinq de ses data centers en France. Un accord de coentreprise a été signé avec Morrison.",
+     "titre": "Piratages au ministère de l'Intérieur",
+     "texte": "Le ministère de l'Intérieur français a été victime de deux piratages informatiques. L'un d'eux visait les téléphones professionnels des agents et pourrait avoir des motivations étrangères.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 8.3,
+     "duree": 10.2,
      "pays": "INT",
-     "source": "Clubic"
+     "source": "Le Monde Pixels"
     },
     {
-     "titre": "Maven Pet : suivez les données de votre chien",
-     "texte": "Maven Pet transforme le collier de votre chien en un appareil de suivi des données vitales, avec une fonction chatbot pour analyser ces informations.",
+     "titre": "Transférer ses données vers un nouveau smartphone",
+     "texte": "Recevoir un nouveau téléphone à Noël est l'occasion idéale pour transférer ses données. Les méthodes de migration entre iPhone et Android sont aujourd'hui plus simples que jamais.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 8.0,
+     "duree": 9.8,
      "pays": "INT",
-     "source": "TechCrunch"
+     "source": "Numerama"
     },
     {
-     "titre": "Le Maroc avance dans le numérique",
-     "texte": "Le Maroc souligne ses progrès en matière de transformation numérique et affirme ses ambitions régionales, notamment grâce à des plateformes de services publics en ligne.",
+     "titre": "SK Hynix investit 10 milliards pour l'IA",
+     "texte": "Le géant sud-coréen SK Hynix prévoit d'investir dix milliards de dollars dans le développement de ses activités liées à l'intelligence artificielle. Une expansion majeure attendue.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 8.6,
+     "duree": 10.2,
      "pays": "INT",
-     "source": "Hespress FR"
+     "source": "The Register"
     }
    ]
   },
