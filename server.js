@@ -1819,7 +1819,7 @@ SOURCE :
 ${text.substring(0, 4000)}`;
 
     const prompts = { breve: PROMPT_BREVE, pro: PROMPT_PRO, aps: PROMPT_APS };
-    const prompt = (prompts[effectiveStyle] || PROMPT_APS) + blocGlossaire(text);   // traduction professionnelle : fonctions, institutions et noms en forme officielle
+    const prompt = (prompts[effectiveStyle] || PROMPT_APS) + blocGlossaire(text) + "\n\nRÈGLE PRODUITS : quand l'article décrit un appareil (téléviseur, smartphone, montre, dongle, ordinateur, box…), cite TOUJOURS la marque, le fabricant et le modèle exacts tels qu'ils figurent dans la source, dès le titre et le premier paragraphe. Si la source ne les donne pas, n'écris pas l'article. N'écris jamais « le fabricant » ou « l'appareil » sans l'avoir nommé. Ignore les textes de bandeau de cookies ou de navigation.";   // traduction professionnelle : fonctions, institutions et noms en forme officielle
 
     const payload = JSON.stringify({
         model: "ministral-8b-latest",

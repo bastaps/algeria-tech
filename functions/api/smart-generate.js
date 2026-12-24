@@ -411,6 +411,7 @@ ${text.substring(0, 4000)}`;
 
     const prompts = { breve: PROMPT_BREVE, pro: PROMPT_PRO, aps: PROMPT_APS };
     const prompt = (prompts[effectiveStyle] || PROMPT_APS) + blocGlossaire(text) +
+        "\n\nRÈGLE PRODUITS : quand l'article décrit un appareil (téléviseur, smartphone, montre, dongle, ordinateur, box…), cite TOUJOURS la marque, le fabricant et le modèle exacts tels qu'ils figurent dans la source, dès le titre et le premier paragraphe. Si la source ne les donne pas, n'écris pas l'article. N'écris jamais « le fabricant » ou « l'appareil » sans l'avoir nommé. Ignore les textes de bandeau de cookies ou de navigation." +
         '\n\nFORMAT STRICT : réponds par UN objet JSON dont les champs titre, lead, contenu, categorie sont des CHAÎNES de texte ; '
         + '"contenu" est UNE SEULE chaîne Markdown (intertitres « ## », paragraphes séparés par une ligne vide, tableau Markdown, puis « ## À retenir » avec des puces « - »). '
         + 'Jamais d\'objet ni de liste JSON dans "contenu".';

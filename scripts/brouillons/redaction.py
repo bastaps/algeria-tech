@@ -177,6 +177,7 @@ def rediger(source, titre, corps, officiel=None):
     base = PROMPT_REDACTION.format(officiel=bloc, source=source, titre=titre, corps=corps[:7000],
                                    categories=", ".join(CATEGORIES))
     base += _GL.bloc(f"{titre}\n{corps}")
+    base += "\n\nRÈGLE PRODUITS : quand l'article décrit un appareil (téléviseur, smartphone, montre, dongle, ordinateur, box…), cite TOUJOURS la marque, le fabricant et le modèle exacts tels qu'ils figurent dans la source, dès le titre et le premier paragraphe. Si la source ne les donne pas, n'écris pas l'article. N'écris jamais « le fabricant » ou « l'appareil » sans l'avoir nommé. Ignore les textes de bandeau de cookies ou de navigation."
     red = None
     tableau_demande = False
     for essai in range(5):

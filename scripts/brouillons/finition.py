@@ -48,6 +48,24 @@ def corps_utile(corps):
     return t
 
 
+PRODUIT = re.compile(r"t[ée]l[ée]viseur|\btv\b|smartphone|t[ée]l[ée]phone|montre|dongle|ordinateur|portable|tablette|box\b|casque|enceinte|routeur|imprimante|cam[ée]ra|console", re.I)
+TECH_NON_MARQUE = {"android", "google", "mini", "led", "oled", "qled", "dolby", "atmos", "hdr", "hdr10", "wifi", "wi-fi", "bluetooth", "hdmi", "usb", "ethernet", "quantum", "dot", "pure", "sound", "far-field",
+                   "alger", "algérie", "algeria", "tech", "le", "la", "les", "un", "une", "des", "cet", "cette", "ce", "il", "elle", "dans", "pour", "avec", "sur", "selon", "ios", "windows", "linux", "chromecast", "cast", "tv", "uhd", "ultra", "hd", "4k", "8k", "ia", "gps", "nfc", "5g", "4g", "lte", "amoled", "lcd", "dts", "mpeg", "av1", "hevc"}
+
+
+def _nom_de_marque(texte):
+    """Vrai si un nom propre (marque, fabricant, modèle) autre qu'une technologie courante figure dans le texte (hors premier mot de phrase)."""
+    mots = re.findall(r"[A-Za-zÀ-ÿ0-9][A-Za-zÀ-ÿ0-9\-\.]*", texte)
+    for i, m in enumerate(mots):
+        if i == 0 or not (m[0].isupper() or (any(c.isdigit() for c in m) and any(c.isalpha() for c in m))):
+            continue
+        base = m.lower().strip(".-")
+        if base in TECH_NON_MARQUE or re.fullmatch(r"\d+(?:hz|k|go|gb|mo|w|nits|pouces)?", base):
+            continue
+        return True
+    return False
+
+
 def defauts(entete, corps):
     """(liste de défauts bloquants, liste de défauts réparables automatiquement)."""
     bloquants, reparables = [], []
@@ -59,6 +77,10 @@ def defauts(entete, corps):
     mots = len(re.findall(r"\w+", " ".join(paras)))
     if len(paras) < MIN_PARAGRAPHES or mots < MIN_MOTS:
         bloquants.append(f"texte trop pauvre : {len(paras)} paragraphe(s), {mots} mots (minimum {MIN_PARAGRAPHES} et {MIN_MOTS})")
+    # Un article sur un appareil doit nommer sa marque (2026-12-24 : « un téléviseur 4K… » sans le nom du fabricant) : un nom propre qui n'est ni
+    # une technologie ni un standard doit figurer dans le titre ou le premier paragraphe.
+    if PRODUIT.search(titre) and not _nom_de_marque(titre + " " + corps[:600]):
+        bloquants.append(f"produit sans marque : le titre parle d'un appareil mais ni la marque ni le fabricant ne sont nommés (« {titre[:70]} »)")
     if champ(entete, "type") == "communique_officiel":
         bloquants = [b for b in bloquants if not b.startswith("texte")]   # un communiqué officiel reste le texte brut de l'émetteur
     if "�" in entete + corps:
