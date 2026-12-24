@@ -91,6 +91,24 @@
       "source_type": "web"
     },
     {
+      "id": "8d7312132e0c4f00",
+      "source_name": "DGRSDT",
+      "source_short": "DGRS",
+      "source_color": "#1A237E",
+      "category": "Ministère",
+      "category_icon": "🔬",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQRHIwcHNFN1BaS0NBX1ZaOGg2RllEN2ZrbjZVekg5dmlockJnVFAza0Rra1U2Z2FpNDlXSWtFWTQ0REFMS1lsTWpUVV9NNS03SDhucmRSc090WFhQRGtJazJqZWpCdjJpWi1KZGRtcDg4S1VhUHNxZG1GcXVJZERYeUpiMm5iNm5mLWM3MjlXWUdMc0dXNEVZM18za2UxYjFPYXd4Smx4NmZJdkN4TzZ6OExoX3ZpcXAxU0puNlVvYk9xdHAwYm5naU9JTElvbHNrOHlIaXk2QjhQRGVLY3l4cHIybm5TUzRCVExmcDZrWnl5U05BN0tJQUFUejJwNC1Lc08td2RrY0Y3WnJwbG5Xdm9YUnlmek1DT1UzbkRKTXVMUFBIZzhkZ2dveHFLdXVwSWZ6RHdyX2laMTBjekMyd1huT1hYNndCeUc5cjItdDVCUQ?oc=5",
+      "image": "",
+      "date": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Réunion de suivi de la mise en œuvre de la feuille de route nationale pour le développement des systèmes microélectroniques et de leurs applications technologiques - وكالة الأنباء الجزائرية — Réunion de suivi de la mise en œuvre de la feuille de route nationale pour le développement des systèmes microélectroniques et de leurs applications technologiques وكالة الأنباء الجزائرية",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
       "id": "28cf5af2b4a80ef2",
       "source_name": "Ministère de l'Économie de la Connaissance & Startups",
       "source_short": "MKESME",
@@ -343,18 +361,18 @@
       "source_type": "rss"
     },
     {
-      "id": "e9718c53f3ba9b38",
-      "source_name": "Ministère de l'Économie de la Connaissance & Startups",
-      "source_short": "MKESME",
-      "source_color": "#0D47A1",
-      "category": "Ministère",
-      "category_icon": "🚀",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc082S01oNUpZZ05sei1IaXBiR0ZhX0RDZ28zWld4clVrR2FKTWpIWHlNWGo4dlg3eWo0QWgtR2JyRVpjUm95aE0xVzJWQWhKUS02ZzY3UzM3NmhZbkl4NmdwQ29DbXd6bElMa1ozOTJTSVE4dEw1OWx5bjNHNHE0Q1JTT1pqMDJTZGI0SVBWRDNKT0FBSFJTR29uWE0?oc=5",
+      "id": "0226ff97b3cafa18",
+      "source_name": "Mobilis",
+      "source_short": "MB",
+      "source_color": "#00A651",
+      "category": "Opérateurs",
+      "category_icon": "📱",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWFRanVWMHRqZEJIX1FEejJOSDF0TlVHNzZSdGtYTGtvVWpkZzRPWVlzZ3M3eTZ4UXgwNHVOOU5xY2lSQ01ldHVnNGFTSzRocnlVOExKRzZRX0VZY2hrRXFrdjJ4M2paN2ZmTFFPVXRsTDBua2V3WVlaOUpTSm1US0VUNTRvZG1NOUQzN2FMcVRNRDlOZ3VrRXdGMG1wSFZyZE1DNThYTER1dFpqMGF1a2s5SHVIUnZvSGhIR2V2eTlyVGVBSmlORUZ6NEJyZEd3TnhHUVZnRk5uaU0?oc=5",
       "image": "",
-      "date": "Fri, 16 Oct 2026 20:09:30 GMT",
+      "date": "Thu, 24 Dec 2026 00:01:00 GMT",
       "lang_source": "fr",
       "text": {
-        "fr": "Startups algériennes : une délégation reçue au consulat d’Algérie à Montréal - Voyagerdz — Startups algériennes : une délégation reçue au consulat d’Algérie à Montréal Voyagerdz",
+        "fr": "Football | Ligue 1 Mobilis : Quatre matchs en retard au programme de ce week-end, la course au podium relancée - lavoiedalgerie.dz — Football | Ligue 1 Mobilis : Quatre matchs en retard au programme de ce week-end, la course au podium relancée lavoiedalgerie.dz",
         "ar": "",
         "en": ""
       },
@@ -703,18 +721,36 @@
       "source_type": "rss"
     },
     {
-      "id": "28498614b8a6e300",
-      "source_name": "Djezzy",
-      "source_short": "DJ",
-      "source_color": "#FF6B00",
-      "category": "Opérateurs",
-      "category_icon": "📱",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZUtMRnlGR0Q3SjJpTlo2ZW5iQ0dTWWI5X3piTGdXdUFvaTM1d05UeS1aSnNIWDFiRFlyWEN1d1F3cWpHd0tyMzVsMmJPaEFhZnZGVDJhYnZ4aXllWlVLcDA0TVhXQmx6dWJrNlE5N01PSTFHSEFreWZHakZDSWhncUJvWG8xU2Rja3Z0TUxDX09IVndETnM5WHJkS2NRc3kzeEpjU1ZPakpUZGlsamY2ZGVNZURoU2drWXVBeEpZRW9uWXBHVEEwaHN0aDR0TkRYMzFqeExNXzI4RXNiVTFrNWxPVG1uOE5jUktrNTVrU3JuQzRX?oc=5",
+      "id": "b305914a28ad3996",
+      "source_name": "Algérie Poste",
+      "source_short": "AP",
+      "source_color": "#F9A825",
+      "category": "Infrastructure",
+      "category_icon": "✉️",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORXZORjBrLXdxUXBWNEdMaVM3U19vOFJmMVQ5TXYxbHFNVzJDZlF1SXdMbV94UkFLeG5rMDFuMG5EMWdVd1NNNlI4Mk5mZXlWZTFGSlVpNVFfOUd2d0FWNXVDcVhKZktDVVFDZmNHazBOMUFrVDAxbXQ2WXdsV3daRWdDZ21TTjNDLXJWZl9jck41SXFyX3AwSjhVZTJPa3Q2UkZuN2ZNU2p5MFBPZy1hMjMwVzJDc3V4SWQ2T0duLU1TRXVLRUxTek1fWnlXQUxlbkdxaklXaXE?oc=5",
       "image": "",
-      "date": "Thu, 10 Dec 2026 12:48:49 GMT",
+      "date": "Thu, 24 Dec 2026 10:20:17 GMT",
       "lang_source": "fr",
       "text": {
-        "fr": "Air Algérie : signature de 3 accords de partenariat pour renforcer la coopération et développer les services - Économie - El Moudjahid — Air Algérie : signature de 3 accords de partenariat pour renforcer la coopération et développer les services - Économie El Moudjahid",
+        "fr": "Algérie Poste met en garde contre une nouvelle vague d’escroqueries utilisant de fausses notifications BaridiMob - دزاير تيوب — Algérie Poste met en garde contre une nouvelle vague d’escroqueries utilisant de fausses notifications BaridiMob دزاير تيوب",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "7e281fbc9e46242f",
+      "source_name": "Algérie Poste",
+      "source_short": "AP",
+      "source_color": "#F9A825",
+      "category": "Infrastructure",
+      "category_icon": "✉️",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNjRGVXNkUno3dDdWOGNFLWR3WXlqenkySnpLX085dGt4YVRaOTBEdldNRDUwSzA5RVI1ZDUtVHhYUWJUNGlJYTRVWjJwRlJJZXJ0WjJwcF9oM0x1OGlqSG9OQlZmYThNeWJGYUJyVks0Vm5CanAyQWFsWVN1YU8tWWdFSzJGQ2ZQUTFoZWRTVnE?oc=5",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 08:33:52 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "BaridiMob : Algérie Poste alerte ses clients contre une nouvelle arnaque - Algérie Zoom — BaridiMob : Algérie Poste alerte ses clients contre une nouvelle arnaque Algérie Zoom",
         "ar": "",
         "en": ""
       },
@@ -1045,40 +1081,22 @@
       "source_type": "rss"
     },
     {
-      "id": "2199176d6249e112",
-      "source_name": "Algérie Poste",
-      "source_short": "AP",
-      "source_color": "#F9A825",
-      "category": "Infrastructure",
-      "category_icon": "✉️",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakNnVUJENkJFOWtfdkt5YUxOOW1TNjk2Ry1xUjR5QjJ6NFJ5alJYX0h2OWNTbVhaaXZVWlhjZzMtVFF2MWZ2ZW9lNW5fNmU3dVRsNnNhOGVsNEFYbVFXSXZhZGR4N2xjNWtTaW1lczkyb2xWeXFmX0tBX1dfM21ObWlJOWx5SmdQNWRKVVRjSWNhVkYzOXktVFgxc3prZlZkcW5zS0xaTG9xSmZPMjhQREFLS1hOcXpNZjZQZWlkMkJBQ1U?oc=5",
+      "id": "0df78b9ee93ac4cf",
+      "source_name": "Stream System",
+      "source_short": "SS",
+      "source_color": "#37474F",
+      "category": "Équipementiers",
+      "category_icon": "💻",
+      "url": "https://www.streamsystem.com/smart-easy",
       "image": "",
-      "date": "Tue, 24 Nov 2026 18:29:21 GMT",
+      "date": "2026-12-24T14:45:22.394801+00:00",
       "lang_source": "fr",
       "text": {
-        "fr": "CNAS–Algérie Poste : un nouveau partenariat pour accélérer la digitalisation des services sociaux - دزاير تيوب — CNAS–Algérie Poste : un nouveau partenariat pour accélérer la digitalisation des services sociaux دزاير تيوب",
+        "fr": "Simply Smart. Simply Better.",
         "ar": "",
         "en": ""
       },
-      "source_type": "rss"
-    },
-    {
-      "id": "5d8c1b171f0aa177",
-      "source_name": "Algérie Poste",
-      "source_short": "AP",
-      "source_color": "#F9A825",
-      "category": "Infrastructure",
-      "category_icon": "✉️",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDI0UWs4cnY2cy13c3hxS1lSTnFrcHlrZGpramdjUTF6bXNkcEtrZ3pMcWxXX01mZm9INUFJTVhwTzZBLXZaeWtqbm9nSXNXdGNuMW85MTU4N3YwbUstODNIZVJsMS0xZUpzb1l0NU1Nb1Z6WU9tbFVHYUVNRFRCenNzZ2xMcVp2QmFLVWRCXzJ3clBwQkN1cl9n?oc=5",
-      "image": "",
-      "date": "Tue, 24 Nov 2026 17:53:49 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "CNAS-Algérie Poste: De nouveaux services au profit des assurés - www.horizons.dz — CNAS-Algérie Poste: De nouveaux services au profit des assurés www.horizons.dz",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
+      "source_type": "web"
     },
     {
       "id": "1a63556f138e5d33",
@@ -1423,22 +1441,202 @@
       "source_type": "web"
     },
     {
-      "id": "5e8be3d77932b838",
-      "source_name": "Stream System",
-      "source_short": "SS",
-      "source_color": "#37474F",
-      "category": "Équipementiers",
-      "category_icon": "💻",
-      "url": "https://www.streamsystem.com/android-14",
+      "id": "b7a9d7bcd58bee95",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/24/air-algerie-les-agences-de-voyages-soumises-a-de-nouvelles-regles-pour-la-reservation-des-billets/",
       "image": "",
-      "date": "2026-12-16T17:54:17.011145+00:00",
+      "date": "Thu, 24 Dec 2026 14:43:43 +0000",
       "lang_source": "fr",
       "text": {
-        "fr": "Android 14 update now available on our Google TVs!",
+        "fr": "Air Algérie : les agences de voyages soumises à de nouvelles règles pour la réservation des billets — Air Algérie renforce les exigences imposées aux agences de voyages partenaires concernant la saisie des informations relatives aux passagers. À compter du 29 décembre 2026, toute erreur ou omission dans le renseignement des données APIS pourra entraîner le blocage de l’émission des billets électroni",
         "ar": "",
         "en": ""
       },
-      "source_type": "web"
+      "source_type": "rss"
+    },
+    {
+      "id": "e9d1336db7a3e4ae",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/24/djezzy-et-la-bna-sallient-pour-equiper-les-points-de-vente-en-tpe/",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 14:33:22 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Djezzy et la BNA s’allient pour équiper les points de vente en TPE — A travers un parcours d’adhésion entièrement digitalisé conçu par Djezzy Solutions. Djezzy et la Banque Nationale d’Algérie (BNA) ont signé, ce jeudi 24 décembre, une convention portant sur l’équipement en terminaux de paiement électronique (TPE) les points de vente du réseau de distribution de l’op",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "f809c04e2c83d011",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/actualites/les-avatars-ia-pourraient-permettre-aux-managers-surmenes-de-souffler-un-peu-mais-a-quel-prix-510949.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 14:23:26 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Les avatars IA pourraient permettre aux managers surmenés de souffler un peu… mais à quel prix ? — J'ai discuté avec Peter Hill, directeur technique de Synthesia, des formations basées sur l'IA et de ce à quoi ressemblera l'avenir du monde du travail.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "1cc5630c912616e9",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 14:17:25 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées — Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de performance. Le directeur général d'OpenAI souhaite également soumettre leurs activités de recherche à des inspections fédérales.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "38177acc68fdcc54",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/publicite/norton-vpn-standard-2499-e-la-premiere-annee-pour-preparer-ses-deplacements-de-noel-510881.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 14:00:57 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Norton VPN Standard : 24,99 € la première année pour préparer ses déplacements de Noël — Avec son tarif de lancement à 24,99 € la première année, Norton VPN Standard propose une solution pour sécuriser les connexions pendant les vacances, avec un essai préalable de 7 jours.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "3d04d1d6c5ec61b1",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 13:45:26 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks — A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "67a34a4703f1829b",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 13:30:00 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel — À compter du 15 janvier 2027, OpenAI ne garantira plus la compatibilité de ses logiciels avec les Mac Intel ni la correction des anomalies. Même les entreprises ayant achevé leur migration vers Apple Silicon peuvent être concernées, notamment dans leurs chaînes d'intégration continue.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "9bd14e426f5132ea",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 12:30:00 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Cohere finalise sa fusion avec l'allemand Aleph Alpha — Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de recherche en Allemagne et prévoit de déployer ses modèles sur le cloud de Schwarz Digits pour répondre aux besoins des administration",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "a6b52a1a2fcc60fa",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/pratique/pc-bloque-sous-windows-10-chez-vos-parents-sdesk-la-distro-linux-ultra-legere-qui-va-le-sauver-pendant-les-fetes-509659.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 12:10:18 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "PC bloqué sous Windows 10 chez vos parents ? SDesk, la distro Linux ultra-légère qui va le sauver pendant les fêtes — C'est l'un des grands classiques du SAV familial cette année : le PC de vos parents tourne toujours sous Windows 10, impossible de le passer sous Windows 11 faute de compatibilité matérielle, et il n'est pas question de racheter un ordinateur neuf juste après les dépenses de Noël.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "73ae6fcc4f2cdad7",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/24/saidal-signe-un-accord-avec-une-entreprise-chinoise-pour-la-production-de-vaccins-a-annaba/",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 11:54:15 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Saidal signe un accord avec une entreprise chinoise pour la production de vaccins à Annaba — Le groupe pharmaceutique public Saidal a signé, mercredi à Alger, un accord de partenariat avec l’entreprise chinoise Walvax Biotechnology Co, Ltd, spécialisée dans la recherche, le développement, la fabrication et la distribution de vaccins à usage humain, visant la localisation de la production d’",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "344080c9f77c4391",
+      "source_name": "Algérie 360",
+      "source_short": "A360",
+      "source_color": "#1565C0",
+      "category": "Médias TIC",
+      "category_icon": "📰",
+      "url": "https://www.algerie360.com/condor-four-encastrable-acacia/",
+      "image": "",
+      "date": "Thu, 24 Dec 2026 09:37:46 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Condor lance sa nouvelle gamme de fours encastrables « Acacia » : technologie 100 % « Made in Algeria » — Le géant algérien de l’électroménager, Condor, frappe un grand coup sur le marché des équipements de cuisine en dévoilant officiellement sa toute nouvelle gamme de […] L’article Condor lance sa nouvelle gamme de fours encastrables « Acacia » : technologie 100 % « Made in Algeria » est apparu en prem",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
     },
     {
       "id": "624ad9a827dbfa1b",
@@ -1585,6 +1783,24 @@
       "source_type": "rss"
     },
     {
+      "id": "e3406e4f99daf192",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "image": "",
+      "date": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off — AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
       "id": "92cb65f54aa7a6ec",
       "source_name": "Le Monde Informatique",
       "source_short": "LMI",
@@ -1597,6 +1813,24 @@
       "lang_source": "fr",
       "text": {
         "fr": "Nvidia prépare une direction collégiale en cas de départ de Jensen Huang — La démission temporaire de Jensen Huang en novembre a conduit Nvidia à revoir son plan de succession. Une équipe de dirigeants assurera la continuité des activités en cas de départ soudain de son cofondateur. Le fabricant précise également son projet de conserver la propriété de ses systèmes d'IA fo",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "3889df843698a960",
+      "source_name": "NTIC-DZ",
+      "source_short": "NTC",
+      "source_color": "#01579B",
+      "category": "Médias TIC",
+      "category_icon": "🌐",
+      "url": "https://www.ntic-dz.com/indrive-sassocie-a-diar-dzair-pour-offrir-aux-chauffeurs-a-travers-lalgerie-des-remises-exclusives-allant-jusqua-15/?utm_source=rss&utm_medium=rss&utm_campaign=indrive-sassocie-a-diar-dzair-pour-offrir-aux-chauffeurs-a-travers-lalgerie-des-remises-exclusives-allant-jusqua-15",
+      "image": "",
+      "date": "Wed, 23 Dec 2026 15:48:13 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "inDrive s’associe à Diar Dzair pour offrir aux chauffeurs à travers l’Algérie des remises exclusives allant jusqu’à 15 % — feed inDrive, plateforme mondiale de mobilité et de livraison, annonce un nouveau partenariat avec Diar Dzair, enseigne algérienne spécialisée dans l’électroménager, les équipements de bureau et le mobilier. Cette initiative s’inscrit dans le cadre d’un programme de soutien aux chauffeurs visant à l",
         "ar": "",
         "en": ""
       },
@@ -4717,6 +4951,24 @@
       "source_type": "rss"
     },
     {
+      "id": "5e8be3d77932b838",
+      "source_name": "Stream System",
+      "source_short": "SS",
+      "source_color": "#37474F",
+      "category": "Équipementiers",
+      "category_icon": "💻",
+      "url": "https://www.streamsystem.com/android-14",
+      "image": "",
+      "date": "2026-12-16T17:54:17.011145+00:00",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Android 14 update now available on our Google TVs!",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "web"
+    },
+    {
       "id": "1cd82eb598ba9e1a",
       "source_name": "ZDNet France",
       "source_short": "ZD",
@@ -5147,268 +5399,16 @@
         "en": ""
       },
       "source_type": "rss"
-    },
-    {
-      "id": "8046d1d97e599481",
-      "source_name": "Stream System",
-      "source_short": "SS",
-      "source_color": "#37474F",
-      "category": "Équipementiers",
-      "category_icon": "💻",
-      "url": "https://www.streamsystem.com/gaming-zone",
-      "image": "",
-      "date": "2026-12-16T02:55:09.686694+00:00",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Join us in our gaming space",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "web"
-    },
-    {
-      "id": "01a7540f591b07e6",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "image": "",
-      "date": "Wed, 16 Dec 2026 00:30:00 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders — The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "72b30ea2f630dffc",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "image": "",
-      "date": "Wed, 16 Dec 2026 00:28:40 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "Cash cow? Halter’s smart collars now have it valued at $5.3B — Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "8c5b946b8242a9a6",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 23:48:41 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks — The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "40a01e018b7f6ab1",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/guide-achat/mibro-gs-explorer-s-une-montre-outdoor-a-150-euros-peut-elle-remplacer-lapple-watch-509979.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 21:02:14 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Mibro GS Explorer S : une montre outdoor à 150 euros peut-elle remplacer l'Apple Watch ? — La GS Explorer S surpasse l'Apple Watch SE 3 en autonomie, en GPS et en étanchéité, mais n'offre pas l'expérience aboutie d'Apple.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "3a61a25d6c91cccf",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/12/15/lalgerie-achete-entre-600-000-et-800-000-tonnes-de-ble-tendre/",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 20:21:37 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "L’Algérie achète entre 600 000 et 800 000 tonnes de blé tendre — De retour cette semaine sur le marché international des céréales, l’Algérie, à travers l’Office algérien interprofessionnel des céréales (OAIC), a procédé à un nouvel achat de blé tendre dans le cadre d’un appel d’offres international qui s’est clôturé ce mardi 15 décembre, selon des négociants euro",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "3eccf810bdffd599",
-      "source_name": "NTIC-DZ",
-      "source_short": "NTC",
-      "source_color": "#01579B",
-      "category": "Médias TIC",
-      "category_icon": "🌐",
-      "url": "https://www.ntic-dz.com/huawei-algerie-et-le-gaan-signent-une-convention-de-partenariat/?utm_source=rss&utm_medium=rss&utm_campaign=huawei-algerie-et-le-gaan-signent-une-convention-de-partenariat",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 18:54:30 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Huawei Algérie et le GAAN signent une convention de partenariat — feed L’entreprise de télécommunications chinoise, Huawei Algérie, et le Groupement algérien des acteurs du numérique (GAAN) ont signé, ce mardi à Alger, une convention de partenariat visant à renforcer leur coopération dans plusieurs domaines stratégiques, notamment le transfert de compétences, l’éc",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "90634b9232630335",
-      "source_name": "Huawei Mobile DZ",
-      "source_short": "HMD",
-      "source_color": "#CF0A2C",
-      "category": "Équipementiers",
-      "category_icon": "📲",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3JQMjV1eXBRS0R5NUVoOU9MTlNpOENCdmtHR0hhektuV3hnSlhaYS03WnFyYUFuR2R1eEYxLVdTVmh3NGRHTHNTSkhoX25sc3MzZnhfUTZfbkVQbkt0ekFLVmdJOFlPRTVSYXYxa2FhWlNQTzRlNFdIRWM0bGpQc1hyaEp4aXJNYmhzY2NWZ1QyTmcxWTNzQXQ1eHppZFdZSGc1OHpOM3FKTkk3cnl0TnNNZEVYdm1jNUVEZ3AyRDU0Q1VOZHc?oc=5",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 18:38:00 GMT",
-      "lang_source": "ar",
-      "text": {
-        "ar": "Huawei Algérie et le GAAN signent une convention de partenariat - وكالة الأنباء الجزائرية — Huawei Algérie et le GAAN signent une convention de partenariat وكالة الأنباء الجزائرية",
-        "fr": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "72a5f4b2f73d980e",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/12/15/ligne-ferroviaire-laghouat-tamanrasset-un-comite-de-pilotage-installe-pour-suivre-la-realisation-du-projet-de-1-575-km/",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 18:30:18 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Ligne ferroviaire Laghouat-Tamanrasset : un comité de pilotage installé pour suivre la réalisation du projet de 1 575 km — Le ministre des Travaux publics et des Infrastructures de base, Abdelkader Djellaoui, a présidé ce mardi à Alger la cérémonie d’installation d’un comité de pilotage chargé de superviser et de suivre la réalisation du projet de ligne ferroviaire Laghouat-Ghardaïa-El Meniaa-In Salah-Tamanrasset, sur u",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "44836d3739e55099",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/actualites/meta-275-millions-deuros-damende-pour-avoir-tenu-un-concurrent-a-lecart-510232.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 17:25:27 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Publicité en ligne : Meta écope de 275 millions d'euros d'amende en France — L'autorité de la concurrence a infligé une lourde amende à Meta, qu'elle estime coupable d'abus de position dominante sur le marché de la publicité en ligne. L'enquête portait notamment sur la place laissée aux vérificateurs publicitaires tiers.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "26d849eac116a87f",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/12/15/algerie-tunisie-un-projet-dune-centrale-electrique-de-1-400-mw-au-menu-des-discussions/",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 17:24:09 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Algérie-Tunisie : un projet d’une centrale électrique de 1 400 MW au menu des discussions — Le ministre de l’Énergie et des Énergies renouvelables, Mourad Adjal, et son homologue tunisien chargé de l’Industrie, des Mines et de l’Énergie, Salah Zouari, ont examiné, ce mardi à Tunis, les perspectives de renforcement de la coopération énergétique entre les deux pays. Cette réunion s’est tenue",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "67f4f656067820a0",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/actualites/liannee-5-sera-celle-de-lentreprise-agentique-et-aussi-du-roi-et-de-la-maitrise-510219.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 17:15:12 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "\"L’IAnnée 5\" sera celle de l’entreprise agentique. Et aussi du ROI et de la maîtrise ? — Entrées dans la 5ème année de l'IA, 94% des entreprises l'ont déjà déployé. Mais seule une sur trois parvient à en mesurer les gains. Pour transformer, le cap est celui de l’entreprise agentique, prophétise Orange Business.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "38578c375876dc1d",
-      "source_name": "Silicon.fr",
-      "source_short": "SI",
-      "source_color": "#558B2F",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.silicon.fr/business-1367/l-autorite-de-la-concurrence-inflige-275-millions-e-a-meta-231171",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 16:37:38 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Abus de position dominante :  Meta condamné à 275 millions € — L'Autorité de la concurrence condamne Meta à une amende de 275 millions € pour avoir verrouillé l'accès des vérificateurs indépendants à ses données publicitaires. The post Abus de position dominante : Meta condamné à 275 millions € appeared first on Silicon.fr .",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "e0798235c72e7022",
-      "source_name": "Silicon.fr",
-      "source_short": "SI",
-      "source_color": "#558B2F",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
-      "image": "",
-      "date": "Tue, 15 Dec 2026 16:19:43 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Cybersécurité : le Parlement adopte la transposition de NIS 2 — Après le vote favorable de l'Assemblée puis du Sénat, la France adopte enfin la loi transposant NIS 2, DORA et REC. Reste à publier les décrets d'application. The post Cybersécurité : le Parlement adopte la transposition de NIS 2 appeared first on Silicon.fr .",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
     }
   ],
-  "lastUpdated": "2026-12-23T23:45:27.717727+00:00",
+  "lastUpdated": "2026-12-24T14:45:48.420697+00:00",
   "stats": {
     "Ministère": 20,
     "Opérateurs": 20,
     "Infrastructure": 20,
-    "Équipementiers": 23,
-    "Tech International": 158,
-    "Médias TIC": 59
+    "Équipementiers": 22,
+    "Médias TIC": 60,
+    "Tech International": 158
   },
   "total": 300
 }
