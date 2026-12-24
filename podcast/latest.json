@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2026-12-23",
- "genere": "2026-12-23T21:38:55",
+ "creneau": "midi",
+ "date": "2026-12-24",
+ "genere": "2026-12-24T14:42:56",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-23T21:39:59",
+   "creneau": "midi",
+   "genere": "2026-12-24T14:44:04",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.5,
-    "texte": "Bonsoir à tous et bienvenue sur Algeria Tech. Voici 10 infos qui ont marqué l'actualité tech et télécoms."
+    "duree": 7.0,
+    "texte": "Bon après-midi, bienvenue sur Algeria Tech pour votre flash info de la mi-journée, voici les 10 brèves du jour."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.9,
-    "texte": "C'était votre briefing tech de la soirée. Retrouvez-nous demain pour plus d'actualités."
+    "duree": 6.9,
+    "texte": "C'était votre flash info de la mi-journée sur Algeria Tech. Retrouvez-nous plus tard pour d'autres nouvelles."
    },
    "items": [
     {
-     "titre": "Cybermenaces : 7 risques majeurs pour 2027",
-     "texte": "Kaspersky a identifié les principales menaces en cybersécurité pour 2027. Parmi elles, les attaques autonomes, l'usage croissant de l'IA pour générer du code malveillant et une réévaluation des programmes de récompenses pour les chercheurs en sécurité.",
+     "titre": "Djezzy et BNA s'unissent",
+     "texte": "Djezzy et la Banque Nationale d'Algérie signent une convention. L'objectif est d'équiper les points de vente de terminaux de paiement électronique, simplifiant ainsi les transactions commerciales pour de nombreux commerçants à travers le pays.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.5,
-     "pays": "DZ",
-     "source": "Algérie360 Tech"
-    },
-    {
-     "titre": "Penditif connecté à prix exorbitant",
-     "texte": "La startup Friend, connue pour sa publicité dans le métro new-yorkais, revoit son modèle économique pour son pendentif connecté. L'appareil coûtera désormais 999 dollars américains par mois, un tarif prohibitif pour la plupart des utilisateurs.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 15.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "AirPods et Siri IA sous iOS 27",
-     "texte": "iOS 27 apporte des nouveautés pour vos AirPods, notamment Siri IA. Cette version améliorée de l'assistant vocal sera plus contextuelle et consciente de ce qui se passe à l'écran pour une meilleure interaction.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "IA : les faux outils doublent les cyberattaques",
-     "texte": "L'intelligence artificielle est une arme à double tranchant en cybersécurité. Kaspersky alerte que les cyberattaques utilisant de faux outils basés sur l'IA ont triplé en 2026, soulignant la nécessité d'une vigilance accrue.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.9,
-     "pays": "DZ",
-     "source": "Algérie360 Tech"
-    },
-    {
-     "titre": "Vider le cache de l'Apple TV",
-     "texte": "Pour améliorer les performances de votre Apple TV et corriger les ralentissements, un simple redémarrage suffit. L'appareil efface automatiquement son cache, contrairement à d'autres dispositifs de streaming, résolvant ainsi de nombreux bugs.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 13.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "La CNEP-Banque étend la finance islamique",
-     "texte": "La CNEP-Banque renforce son offre de finance islamique avec l'ouverture de deux nouveaux guichets. Ces agences sont désormais disponibles à Béni Saf et Hammam Bouhdjer, relevant de la Direction du Réseau Commercial de Sidi Bel Abbès.",
-     "mp3": "/podcast/fr/06.mp3",
      "duree": 12.5,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Mobilisation face aux intempéries",
-     "texte": "Suite aux fortes précipitations et aux chutes de neige à Chréa, les services concernés dans la wilaya de Blida sont pleinement mobilisés. Les moyens ont été déployés pour faire face aux perturbations météorologiques.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.9,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Vitesse d'horloge CPU : tout comprendre",
-     "texte": "La vitesse d'horloge du CPU est un élément clé, mais elle seule ne détermine pas les performances réelles d'un ordinateur. Le nombre de cœurs joue également un rôle essentiel dans le traitement des données.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.9,
+     "titre": "Partage de localisation sur mobile",
+     "texte": "Votre téléphone conserve-t-il l'historique des partages de localisation ? Bien que les systèmes iOS et Android n'enregistrent pas les destinataires passés, les conversations antérieures peuvent laisser une trace des endroits partagés.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 12.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Gouvernement : arts, routes et infrastructures",
-     "texte": "Le Premier ministre a présidé une réunion du Gouvernement axée sur la stratégie de développement du théâtre et des arts vivants. L'examen des dossiers des réseaux routiers et des infrastructures de base était également au programme.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.9,
+     "titre": "Programme Maouada pour le mariage",
+     "texte": "Une initiative pour anticiper le mariage et assurer sa réussite. Les inscriptions au programme gratuit Maouada sont désormais ouvertes. L'objectif est de mieux préparer les couples aux aspects pratiques et émotionnels de leur union.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 13.2,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Vaccins : Saidal et la Chine",
+     "texte": "Saidal conclut un accord avec une entreprise chinoise pour la production locale de vaccins. Cet partenariat vise à renforcer la capacité de production nationale de vaccins essentiels à Annaba.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.1,
      "pays": "DZ",
      "source": "Crésus"
     },
     {
-     "titre": "Performance des PME aux Émirats Arabes Unis",
-     "texte": "Une étude Ziina révèle une amélioration des performances des PME aux Émirats Arabes Unis en 2026. 62% des entreprises interrogées ont vu leur activité progresser, et 57% utilisent déjà l'IA.",
-     "mp3": "/podcast/fr/10.mp3",
+     "titre": "Arnaque BaridiMob",
+     "texte": "Un réseau a été démantelé pour détournement de fonds publics. Treize suspects sont impliqués dans une escroquerie massive utilisant le service BaridiMob, causant un préjudice de seize milliards de centimes aux victimes.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.1,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Mise en garde de la CASNOS",
+     "texte": "La CASNOS appelle ses affiliés à la vigilance. La caisse met en garde contre les fausses informations circulant sur les réseaux sociaux qui pourraient induire les assurés en erreur sur leurs droits.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 10.4,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Hezbollah et Noël",
+     "texte": "Le Hezbollah a décidé de suspendre ses mobilisations populaires prévues pour les 24 et 25 décembre. Cette décision intervient suite à une journée marquée par une forte actualité dans la région.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Sécurité Microsoft 365",
+     "texte": "Cinq paramètres essentiels pour sécuriser votre environnement Microsoft 365. Il est crucial d'ajuster ces configurations pour empêcher les cybercriminels d'exploiter les méthodes de connexion obsolètes et les vulnérabilités.",
+     "mp3": "/podcast/fr/08.mp3",
      "duree": 13.1,
-     "pays": "INT",
-     "source": "Wamda"
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Nouveaux fours Condor",
+     "texte": "Condor lance sa nouvelle gamme de fours encastrables 'Acacia'. Ces appareils conçus avec une technologie 100% made in Algeria visent à renforcer la présence du groupe sur le marché de l'électroménager.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "Algérie360 Tech"
+    },
+    {
+     "titre": "Blanchiment d'argent en France",
+     "texte": "Un réseau soupçonné de blanchiment d'environ 192 millions d'euros a été démantelé en France. Ce réseau acheminait des véhicules vers l'Algérie, impliquant des transactions financières importantes.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "Algérie360"
     }
    ]
   },
