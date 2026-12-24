@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-24",
- "genere": "2026-12-24T14:42:56",
+ "genere": "2026-12-24T18:41:37",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-24T14:44:04",
+   "creneau": "soir",
+   "genere": "2026-12-24T18:42:18",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.0,
-    "texte": "Bon après-midi, bienvenue sur Algeria Tech pour votre flash info de la mi-journée, voici les 10 brèves du jour."
+    "duree": 6.9,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Voici dix infos tech et télécoms qui ont marqué la soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.9,
-    "texte": "C'était votre flash info de la mi-journée sur Algeria Tech. Retrouvez-nous plus tard pour d'autres nouvelles."
+    "duree": 6.2,
+    "texte": "C'est tout pour ce soir. Retrouvez-nous demain pour plus d'actualités sur Algeria Tech."
    },
    "items": [
     {
-     "titre": "Djezzy et BNA s'unissent",
-     "texte": "Djezzy et la Banque Nationale d'Algérie signent une convention. L'objectif est d'équiper les points de vente de terminaux de paiement électronique, simplifiant ainsi les transactions commerciales pour de nombreux commerçants à travers le pays.",
+     "titre": "Air Algérie relie Alger et Athènes",
+     "texte": "Air Algérie inaugure une nouvelle liaison aérienne directe entre Alger et la capitale grecque, Athènes. Une expansion européenne qui s'ajoute à une commande d'avions historique.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.5,
+     "duree": 10.0,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Partage de localisation sur mobile",
-     "texte": "Votre téléphone conserve-t-il l'historique des partages de localisation ? Bien que les systèmes iOS et Android n'enregistrent pas les destinataires passés, les conversations antérieures peuvent laisser une trace des endroits partagés.",
+     "titre": "Scandale d'arbitrage en Algérie",
+     "texte": "Un match de football entre le CRB et la JSK suscite la polémique suite à des décisions arbitrales jugées partielles. L'affaire prend de l'ampleur et dépasse les frontières.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.4,
+     "duree": 9.9,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Programme Maouada pour le mariage",
-     "texte": "Une initiative pour anticiper le mariage et assurer sa réussite. Les inscriptions au programme gratuit Maouada sont désormais ouvertes. L'objectif est de mieux préparer les couples aux aspects pratiques et émotionnels de leur union.",
+     "titre": "Djezzy et la BNA s'unissent",
+     "texte": "L'opérateur mobile Djezzy et la Banque Nationale d'Algérie s'allient pour équiper les points de vente du réseau Djezzy de terminaux de paiement électronique, facilitant ainsi les transactions.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.2,
+     "duree": 9.5,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "Algeria Tech"
     },
     {
-     "titre": "Vaccins : Saidal et la Chine",
-     "texte": "Saidal conclut un accord avec une entreprise chinoise pour la production locale de vaccins. Cet partenariat vise à renforcer la capacité de production nationale de vaccins essentiels à Annaba.",
+     "titre": "Batterie externe Ugreen Uno en promo",
+     "texte": "La batterie externe Ugreen Uno, capable de recharger trois appareils simultanément avec sa puissance de 45 Watts, est actuellement disponible avec une réduction intéressante sur Amazon.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.1,
-     "pays": "DZ",
-     "source": "Crésus"
+     "duree": 10.7,
+     "pays": "INT",
+     "source": "Frandroid"
     },
     {
-     "titre": "Arnaque BaridiMob",
-     "texte": "Un réseau a été démantelé pour détournement de fonds publics. Treize suspects sont impliqués dans une escroquerie massive utilisant le service BaridiMob, causant un préjudice de seize milliards de centimes aux victimes.",
+     "titre": "Jameel Motors au Maroc pour pros",
+     "texte": "Jameel Motors lance sa nouvelle marque JMC au Maroc, proposant une gamme complète de véhicules utilitaires et de camions spécialement conçus pour les professionnels.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.1,
-     "pays": "DZ",
-     "source": "Algérie360"
+     "duree": 9.0,
+     "pays": "INT",
+     "source": "Hespress FR"
     },
     {
-     "titre": "Mise en garde de la CASNOS",
-     "texte": "La CASNOS appelle ses affiliés à la vigilance. La caisse met en garde contre les fausses informations circulant sur les réseaux sociaux qui pourraient induire les assurés en erreur sur leurs droits.",
+     "titre": "Samsung prépare 'Hey ChatGPT'",
+     "texte": "Le code de l'application ChatGPT révèle l'intention de Samsung d'intégrer un nouveau mot d'activation, 'Hey ChatGPT', pour ses futurs appareils de la gamme Galaxy.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "Algérie360"
+     "duree": 9.2,
+     "pays": "INT",
+     "source": "ZDNet FR"
     },
     {
-     "titre": "Hezbollah et Noël",
-     "texte": "Le Hezbollah a décidé de suspendre ses mobilisations populaires prévues pour les 24 et 25 décembre. Cette décision intervient suite à une journée marquée par une forte actualité dans la région.",
+     "titre": "Anthropic : l'IA au cœur du travail",
+     "texte": "La startup Anthropic se distingue par un modèle où les agents d'intelligence artificielle effectuent la majeure partie du travail, les humains supervisant le processus.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.1,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "duree": 9.0,
+     "pays": "INT",
+     "source": "Clubic"
     },
     {
-     "titre": "Sécurité Microsoft 365",
-     "texte": "Cinq paramètres essentiels pour sécuriser votre environnement Microsoft 365. Il est crucial d'ajuster ces configurations pour empêcher les cybercriminels d'exploiter les méthodes de connexion obsolètes et les vulnérabilités.",
+     "titre": "Orange partage ses data centers",
+     "texte": "Orange ne sera plus seul aux commandes de cinq de ses data centers en France. Un accord de coentreprise a été signé avec Morrison.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.1,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "duree": 8.3,
+     "pays": "INT",
+     "source": "Clubic"
     },
     {
-     "titre": "Nouveaux fours Condor",
-     "texte": "Condor lance sa nouvelle gamme de fours encastrables 'Acacia'. Ces appareils conçus avec une technologie 100% made in Algeria visent à renforcer la présence du groupe sur le marché de l'électroménager.",
+     "titre": "Maven Pet : suivez les données de votre chien",
+     "texte": "Maven Pet transforme le collier de votre chien en un appareil de suivi des données vitales, avec une fonction chatbot pour analyser ces informations.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "Algérie360 Tech"
+     "duree": 8.0,
+     "pays": "INT",
+     "source": "TechCrunch"
     },
     {
-     "titre": "Blanchiment d'argent en France",
-     "texte": "Un réseau soupçonné de blanchiment d'environ 192 millions d'euros a été démantelé en France. Ce réseau acheminait des véhicules vers l'Algérie, impliquant des transactions financières importantes.",
+     "titre": "Le Maroc avance dans le numérique",
+     "texte": "Le Maroc souligne ses progrès en matière de transformation numérique et affirme ses ambitions régionales, notamment grâce à des plateformes de services publics en ligne.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "Algérie360"
+     "duree": 8.6,
+     "pays": "INT",
+     "source": "Hespress FR"
     }
    ]
   },
