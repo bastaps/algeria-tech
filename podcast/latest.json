@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-25",
- "genere": "2026-12-25T14:37:10",
+ "genere": "2026-12-25T18:39:30",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-25T14:37:50",
+   "creneau": "soir",
+   "genere": "2026-12-25T18:40:30",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.1,
-    "texte": "Bon après-midi à tous, bienvenue sur Algeria Tech. Voici 10 informations clés pour faire le point."
+    "duree": 7.4,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations tech et télécoms à ne pas manquer ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.5,
-    "texte": "C'est tout pour aujourd'hui. Retrouvez-nous bientôt pour plus d'actualités tech."
+    "duree": 6.0,
+    "texte": "C'était votre dose d'actualité tech sur Algeria Tech. Très bonne soirée à tous."
    },
    "items": [
     {
-     "titre": "Saisie de drogue au port d'Alger",
-     "texte": "Plus de 139 000 comprimés d'ecstasy ont été saisis en provenance de France au port d'Alger. Une opération a permis de démanteler un réseau criminel organisé et d'arrêter dix personnes.",
+     "titre": "Pourquoi iOS n'autocorrigé pas certains mots",
+     "texte": "L'autocorrection d'iOS d'Apple a ses limites. Selon une découverte, elle ne corrige pas certains mots et expressions spécifiques, une liste qui compte déjà environ cent mille entrées et continue de s'allonger. La raison de cette particularité fait débat.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 10.8,
+     "duree": 14.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Amende de 10 000 DA pour un changement de direction",
+     "texte": "Au volant en Algérie, une infraction au code de la route peut coûter cher. Un changement de direction mal exécuté peut désormais entraîner une amende de 10 000 dinars. Les automobilistes sont appelés à une vigilance accrue.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 13.2,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Financement participatif Algérie augmenté",
-     "texte": "L'Algérie augmente le plafond du financement participatif pour les startups et projets innovants. La COSOB relève les montants autorisés à 50 millions de dinars pour faciliter la levée de fonds.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.2,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Figue algérienne : partenariat Turquie",
-     "texte": "L'Algérie mise sur le savoir-faire turc pour développer sa filière figue. Un partenariat vise le transfert de technologies et l'amélioration des pratiques agricoles pour une meilleure compétitivité.",
+     "titre": "Drogue interceptée au port d'Alger",
+     "texte": "Une opération antidrogue a permis une saisie importante au port d'Alger. Des comprimés d'ecstasy en provenance de France ont été découverts. Un réseau de trafic de stupéfiants a été démantelé, menant à l'interpellation de dix personnes.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.0,
+     "duree": 14.1,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Stellantis face à des défis",
-     "texte": "Le groupe Stellantis rencontre des difficultés avec trop de marques et d'usines en Europe, et une forte concurrence chinoise. La Chine est désormais considérée comme une dernière bouée de sauvetage.",
+     "titre": "139 000 comprimés d'ecstasy saisis",
+     "texte": "Plus de cent trente-neuf mille comprimés d'ecstasy, importés de Marseille, ont été saisis au port d'Alger. Ce coup de filet, réalisé en coordination avec l'ANP, a permis l'arrestation de dix individus impliqués dans un trafic transnational.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.6,
+     "duree": 14.3,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Quand les ingénieurs quittent Google",
+     "texte": "Deux ingénieurs ont récemment quitté Google, mais pas pour des raisons habituelles de salaire ou de concurrence. Ils ont évoqué des dangers potentiels, soulevant des questions sur les orientations futures de l'entreprise et la sécurité technologique.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 13.3,
+     "pays": "DZ",
+     "source": "ITMAG"
+    },
+    {
+     "titre": "Chine : course aux robots humanoïdes",
+     "texte": "La Chine accélère dans le développement de robots humanoïdes. Des milliers d'unités sortent des chaînes de production, mais si le déploiement est rapide, l'autonomie et la dextérité restent encore des défis à relever pour ces machines.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.6,
+     "pays": "DZ",
+     "source": "ITMAG"
+    },
+    {
+     "titre": "Routes fermées: la Gendarmerie alerte",
+     "texte": "La Gendarmerie nationale alerte sur les conditions routières difficiles. Brouillard dense et chutes de neige entraînent une visibilité réduite et la fermeture de plusieurs axes dans différentes wilayas. La vigilance est de mise pour les automobilistes.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 13.7,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Optimiser votre TV Samsung pour le cinéma",
+     "texte": "Pour une image de qualité sur votre téléviseur Samsung, six réglages simples sont recommandés. Mode Éco, réglages d'image, luminosité, Local Dimming et lissage de mouvement peuvent transformer votre expérience visuelle.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 13.4,
+     "pays": "DZ",
+     "source": "Algeria Tech"
+    },
+    {
+     "titre": "Conduite assistée Volkswagen en Chine",
+     "texte": "Testée en Chine, la conduite assistée de Volkswagen se montre audacieuse. Si les démarrages peuvent être capricieux, le système ose même forcer le passage comme un conducteur local, offrant une expérience surprenante sur certains parcours.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 13.6,
+     "pays": "INT",
+     "source": "Numerama"
+    },
+    {
+     "titre": "Test JBL Cove M1 vs Sonos Era 100",
+     "texte": "La nouvelle enceinte JBL Cove M1, vendue à prix compétitif, se positionne face à la Sonos Era 100. Elle mise sur la puissance et la simplicité. Nous l'avons comparée à la référence de Sonos pour évaluer ses performances.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 13.8,
      "pays": "INT",
      "source": "Frandroid"
-    },
-    {
-     "titre": "IA et retour des discussions",
-     "texte": "L'intelligence artificielle a un effet inattendu : elle incite les employés à reprendre les discussions et à échanger davantage au sein des entreprises. Une analyse sur ce phénomène.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.4,
-     "pays": "INT",
-     "source": "ZDNet FR"
-    },
-    {
-     "titre": "Recette Negroni d'Adam Mosseri",
-     "texte": "Adam Mosseri, le patron d'Instagram, a partagé sa recette de Negroni. Ce cocktail simple, préparé avec des amis, a surpris par sa qualité gustative.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.6,
-     "pays": "INT",
-     "source": "The Verge"
-    },
-    {
-     "titre": "NVIDIA App ralentit les PC",
-     "texte": "L'application NVIDIA sollicite fortement le processeur et le SSD au démarrage de Windows après une capture d'écran. Jusqu'à 30 Go pourraient être écrits sur le SSD.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.5,
-     "pays": "INT",
-     "source": "Clubic"
-    },
-    {
-     "titre": "Sécurité iPhone : fonction anti-arnaques",
-     "texte": "Avec iOS 27, activez cette fonction anti-arnaques cachée sur l'iPhone et l'iPad de vos proches. Elle protège contre les tentatives de piratage fréquentes en période de fêtes.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.6,
-     "pays": "INT",
-     "source": "ZDNet FR"
-    },
-    {
-     "titre": "iPhone 17 en promotion chez Amazon",
-     "texte": "Amazon propose l'iPhone 17 à un prix exceptionnel pour Noël. Une remise inattendue qui permet aux fans de la marque de s'offrir le dernier modèle.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 9.1,
-     "pays": "INT",
-     "source": "BFM Tech"
-    },
-    {
-     "titre": "Optimiser le MacBook Pro OLED",
-     "texte": "Découvrez quatre astuces pour tirer le meilleur parti de votre nouveau MacBook Pro avec écran OLED tactile. Personnalisez son fonctionnement et même l'éclairage du logo Apple.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.2,
-     "pays": "INT",
-     "source": "Wired"
     }
    ]
   },
