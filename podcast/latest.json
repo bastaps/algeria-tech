@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2026-12-24",
- "genere": "2026-12-24T21:37:07",
+ "creneau": "midi",
+ "date": "2026-12-25",
+ "genere": "2026-12-25T14:37:10",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-24T21:37:56",
+   "creneau": "midi",
+   "genere": "2026-12-25T14:37:50",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.2,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms qui ont marqué la semaine."
+    "duree": 7.1,
+    "texte": "Bon après-midi à tous, bienvenue sur Algeria Tech. Voici 10 informations clés pour faire le point."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.4,
-    "texte": "C'est tout pour ce soir. Merci de nous avoir suivis sur Algeria Tech."
+    "duree": 5.5,
+    "texte": "C'est tout pour aujourd'hui. Retrouvez-nous bientôt pour plus d'actualités tech."
    },
    "items": [
     {
-     "titre": "Le Cerist booste l'IA",
-     "texte": "Le ministre Kamel Baddari a inauguré une nouvelle infrastructure de calcul scientifique au Cerist. Équipée de 16 GPU, elle vise à soutenir 150 étudiants et start-up dans leurs projets d'intelligence artificielle.",
+     "titre": "Saisie de drogue au port d'Alger",
+     "texte": "Plus de 139 000 comprimés d'ecstasy ont été saisis en provenance de France au port d'Alger. Une opération a permis de démanteler un réseau criminel organisé et d'arrêter dix personnes.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "ITMAG"
-    },
-    {
-     "titre": "Donnez une seconde vie à votre Apple Watch",
-     "texte": "Votre ancienne Apple Watch dort peut-être au fond d'un tiroir. Découvrez des astuces créatives pour lui donner une nouvelle utilité à la maison, plutôt que de la laisser prendre la poussière.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Djezzy et BNA facilitent le paiement",
-     "texte": "Djezzy et la Banque Nationale d'Algérie s'associent pour promouvoir le paiement électronique. Un accord vise à équiper davantage de commerçants en terminaux de paiement électronique, simplifiant les transactions.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Le point bleu sur Android expliqué",
-     "texte": "Sur Android, le point bleu à côté d'un message texte indique l'utilisation du protocole RCS. Cette technologie offre des fonctionnalités améliorées par rapport aux SMS classiques.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.1,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Air Algérie dessert Athènes",
-     "texte": "Air Algérie inaugure une nouvelle liaison directe entre Alger et Athènes. Cette nouvelle destination européenne s'inscrit dans le développement continu du réseau international de la compagnie aérienne.",
-     "mp3": "/podcast/fr/05.mp3",
      "duree": 10.8,
      "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Financement participatif Algérie augmenté",
+     "texte": "L'Algérie augmente le plafond du financement participatif pour les startups et projets innovants. La COSOB relève les montants autorisés à 50 millions de dinars pour faciliter la levée de fonds.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 11.2,
+     "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Accessoires Apple exclusifs",
-     "texte": "Le site AppleUnsold propose des articles Apple difficiles à trouver, comme des présentoirs ou des chargeurs utilisés en magasin. Une opportunité pour acquérir des produits uniques.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 10.5,
+     "titre": "Figue algérienne : partenariat Turquie",
+     "texte": "L'Algérie mise sur le savoir-faire turc pour développer sa filière figue. Un partenariat vise le transfert de technologies et l'amélioration des pratiques agricoles pour une meilleure compétitivité.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.0,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Piratage de données de santé à Singapour",
-     "texte": "Une cyberattaque à Singapour a compromis les données de 1,1 million de personnes. Les autorités suspectent l'utilisation d'outils d'intelligence artificielle par les pirates.",
+     "titre": "Stellantis face à des défis",
+     "texte": "Le groupe Stellantis rencontre des difficultés avec trop de marques et d'usines en Europe, et une forte concurrence chinoise. La Chine est désormais considérée comme une dernière bouée de sauvetage.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 10.6,
+     "pays": "INT",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "IA et retour des discussions",
+     "texte": "L'intelligence artificielle a un effet inattendu : elle incite les employés à reprendre les discussions et à échanger davantage au sein des entreprises. Une analyse sur ce phénomène.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.4,
+     "pays": "INT",
+     "source": "ZDNet FR"
+    },
+    {
+     "titre": "Recette Negroni d'Adam Mosseri",
+     "texte": "Adam Mosseri, le patron d'Instagram, a partagé sa recette de Negroni. Ce cocktail simple, préparé avec des amis, a surpris par sa qualité gustative.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 10.6,
+     "pays": "INT",
+     "source": "The Verge"
+    },
+    {
+     "titre": "NVIDIA App ralentit les PC",
+     "texte": "L'application NVIDIA sollicite fortement le processeur et le SSD au démarrage de Windows après une capture d'écran. Jusqu'à 30 Go pourraient être écrits sur le SSD.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.1,
+     "duree": 10.5,
      "pays": "INT",
-     "source": "BleepingComputer"
+     "source": "Clubic"
     },
     {
-     "titre": "Piratages au ministère de l'Intérieur",
-     "texte": "Le ministère de l'Intérieur français a été victime de deux piratages informatiques. L'un d'eux visait les téléphones professionnels des agents et pourrait avoir des motivations étrangères.",
+     "titre": "Sécurité iPhone : fonction anti-arnaques",
+     "texte": "Avec iOS 27, activez cette fonction anti-arnaques cachée sur l'iPhone et l'iPad de vos proches. Elle protège contre les tentatives de piratage fréquentes en période de fêtes.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.2,
+     "duree": 10.6,
      "pays": "INT",
-     "source": "Le Monde Pixels"
+     "source": "ZDNet FR"
     },
     {
-     "titre": "Transférer ses données vers un nouveau smartphone",
-     "texte": "Recevoir un nouveau téléphone à Noël est l'occasion idéale pour transférer ses données. Les méthodes de migration entre iPhone et Android sont aujourd'hui plus simples que jamais.",
+     "titre": "iPhone 17 en promotion chez Amazon",
+     "texte": "Amazon propose l'iPhone 17 à un prix exceptionnel pour Noël. Une remise inattendue qui permet aux fans de la marque de s'offrir le dernier modèle.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 9.8,
+     "duree": 9.1,
      "pays": "INT",
-     "source": "Numerama"
+     "source": "BFM Tech"
     },
     {
-     "titre": "SK Hynix investit 10 milliards pour l'IA",
-     "texte": "Le géant sud-coréen SK Hynix prévoit d'investir dix milliards de dollars dans le développement de ses activités liées à l'intelligence artificielle. Une expansion majeure attendue.",
+     "titre": "Optimiser le MacBook Pro OLED",
+     "texte": "Découvrez quatre astuces pour tirer le meilleur parti de votre nouveau MacBook Pro avec écran OLED tactile. Personnalisez son fonctionnement et même l'éclairage du logo Apple.",
      "mp3": "/podcast/fr/10.mp3",
      "duree": 10.2,
      "pays": "INT",
-     "source": "The Register"
+     "source": "Wired"
     }
    ]
   },
