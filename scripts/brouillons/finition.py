@@ -66,6 +66,38 @@ def _nom_de_marque(texte):
     return False
 
 
+
+def tableaux_defauts(corps):
+    """Anomalies des tableaux Markdown : caractère parasite après la ligne de séparation, nombre de colonnes incohérent, séparation absente."""
+    pb = []
+    bloc = []
+    for l in corps.split("\n") + [""]:
+        if l.lstrip().startswith("|"):
+            bloc.append(l)
+            continue
+        if bloc:
+            sep = [x for x in bloc if re.match(r"^\|[\s:\-|]+\|\S?\s*$", x)]
+            if any(not x.rstrip().endswith("|") for x in bloc):
+                pb.append("tableau mal formé : ligne qui ne se termine pas par « | » (caractère parasite)")
+            n = {x.rstrip().rstrip(">").count("|") for x in bloc}
+            if len(n) > 1:
+                pb.append("tableau mal formé : nombre de colonnes différent selon les lignes")
+            if not sep:
+                pb.append("tableau mal formé : ligne de séparation absente")
+            bloc = []
+    return pb
+
+
+def reparer_tableaux(corps):
+    """Supprime le caractère parasite après une ligne de tableau (ex. « |---|---|> ») et les espaces en fin de ligne."""
+    out = []
+    for l in corps.split("\n"):
+        if l.lstrip().startswith("|"):
+            l = re.sub(r"(\|)\s*[>\])]+\s*$", r"\1", l).rstrip()
+        out.append(l)
+    return "\n".join(out)
+
+
 def defauts(entete, corps):
     """(liste de défauts bloquants, liste de défauts réparables automatiquement)."""
     bloquants, reparables = [], []
@@ -83,6 +115,7 @@ def defauts(entete, corps):
         bloquants.append(f"produit sans marque : le titre parle d'un appareil mais ni la marque ni le fabricant ne sont nommés (« {titre[:70]} »)")
     if champ(entete, "type") == "communique_officiel":
         bloquants = [b for b in bloquants if not b.startswith("texte")]   # un communiqué officiel reste le texte brut de l'émetteur
+    reparables += tableaux_defauts(corps)
     if "�" in entete + corps:
         reparables.append("caractère corrompu (�) dans le texte")
     if len(RETENIR.findall(corps)) > 1:
@@ -265,6 +298,7 @@ def reparer(chemin, interactif=True):
     if puces:
         corps += "\n\n## À retenir\n\n" + "\n".join(f"- {p}" for p in puces) + "\n"
         notes.append("rubrique « À retenir » unique")
+    corps = reparer_tableaux(corps)   # tableau Markdown : caractère parasite après la séparation
     # 2) caractères corrompus : on retire le symbole (il ne peut pas être deviné)
     if "�" in corps or "�" in entete:
         corps, entete = corps.replace("�", ""), entete.replace("�", "")

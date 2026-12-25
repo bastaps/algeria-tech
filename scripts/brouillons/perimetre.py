@@ -110,7 +110,7 @@ def est_jeu(titre, extrait=""):
 # ── « Univers Tech » (2026-12-14) : ce qui n'est PAS une nouveauté — guides, tests, fiches produit, explications, gadgets, jeux, concours ─────────
 # Ces articles n'ont jamais la Une : rubrique « Univers Tech » (visible, avec espaces partenaires). Les annonces des institutions et des opérateurs restent des nouveautés.
 EVERGREEN = re.compile(
-    r"caract[ée]ristiques|sp[ée]cifications?|fiche technique|prise en main|\bavis\b|\btest\b|comparatif|comparaison de|meilleurs? (?:smartphones?|applications?|[a-zé]+ )|"
+    r"caract[ée]ristiques|sp[ée]cifications?|fiche technique|r[ée]glages?|param[èe]tres? (?:[àa] |du |de |pour )|optimis(?:er|ez)|sublim(?:er|ez)|prise en main|\bavis\b|\btest\b|comparatif|comparaison de|meilleurs? (?:smartphones?|applications?|[a-zé]+ )|"
     r"\bguide\b|tutoriel|\btuto\b|astuces?|conseils?\b|comment (?:[a-zéèêàç']+ ){0,4}(?:choisir|utiliser|activer|installer|configurer|savoir|fonctionne|faire)|"
     r"c'est quoi|qu'est-ce (?:que|qu')|r[ôo]les? et|fonctionnement d[eu]|tout savoir|pourquoi (?:les?|la|vos?|votre) |top ?\d+|"
     r"[àa] gagner|jeu[- ]concours|offre[- ]moi|concours (?:photo|vid[ée]o|de dessin)|gadgets?|montres? connect[ée]es?|objets? connect[ée]s?", re.I)
