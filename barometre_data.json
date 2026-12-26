@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T14:30:31.949Z",
+  "generated": "2026-12-26T13:57:54.453Z",
   "mode": "monthly",
   "period": "2026-12",
   "period_label": "Décembre 2026",
@@ -8,124 +8,123 @@
     "veille_articles": 150,
     "social_posts": 300,
     "presse_articles": 10,
-    "sources_count": 35
+    "sources_count": 34
   },
   "top_topics": [
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 125,
-      "prev_count": 127,
-      "trend": -2,
+      "count": 122,
+      "prev_count": 125,
+      "trend": -3,
       "trend_pct": -2
-    },
-    {
-      "key": "5G & Reseaux Mobiles",
-      "emoji": "📡",
-      "count": 29,
-      "prev_count": 28,
-      "trend": 1,
-      "trend_pct": 4
-    },
-    {
-      "key": "Cybersecurite",
-      "emoji": "🔒",
-      "count": 29,
-      "prev_count": 31,
-      "trend": -2,
-      "trend_pct": -6
     },
     {
       "key": "Operateurs & Telecom",
       "emoji": "📶",
-      "count": 29,
+      "count": 33,
       "prev_count": 29,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 4,
+      "trend_pct": 14
+    },
+    {
+      "key": "Cybersecurite",
+      "emoji": "🔒",
+      "count": 32,
+      "prev_count": 29,
+      "trend": 3,
+      "trend_pct": 10
+    },
+    {
+      "key": "5G & Reseaux Mobiles",
+      "emoji": "📡",
+      "count": 26,
+      "prev_count": 29,
+      "trend": -3,
+      "trend_pct": -10
     },
     {
       "key": "Cloud & Data Center",
       "emoji": "☁️",
-      "count": 21,
-      "prev_count": 25,
+      "count": 17,
+      "prev_count": 21,
       "trend": -4,
-      "trend_pct": -16
+      "trend_pct": -19
     },
     {
       "key": "Formation & Emploi TIC",
       "emoji": "🎓",
       "count": 16,
-      "prev_count": 13,
-      "trend": 3,
-      "trend_pct": 23
+      "prev_count": 16,
+      "trend": 0,
+      "trend_pct": 0
+    },
+    {
+      "key": "E-commerce & Paiement",
+      "emoji": "🛒",
+      "count": 13,
+      "prev_count": 11,
+      "trend": 2,
+      "trend_pct": 18
     },
     {
       "key": "Startups & Innovation",
       "emoji": "🚀",
       "count": 12,
-      "prev_count": 14,
-      "trend": -2,
-      "trend_pct": -14
-    },
-    {
-      "key": "E-commerce & Paiement",
-      "emoji": "🛒",
-      "count": 11,
-      "prev_count": 6,
-      "trend": 5,
-      "trend_pct": 83
+      "prev_count": 12,
+      "trend": 0,
+      "trend_pct": 0
     },
     {
       "key": "Regulation & Politique",
       "emoji": "⚖️",
       "count": 9,
-      "prev_count": 11,
-      "trend": -2,
-      "trend_pct": -18
+      "prev_count": 9,
+      "trend": 0,
+      "trend_pct": 0
     },
     {
       "key": "Satellite & Spatial",
       "emoji": "🛰️",
       "count": 3,
-      "prev_count": null,
-      "trend": null,
-      "trend_pct": null
+      "prev_count": 3,
+      "trend": 0,
+      "trend_pct": 0
     }
   ],
   "sentiment": {
-    "positive": 112,
-    "negative": 39,
-    "neutral": 309,
+    "positive": 111,
+    "negative": 42,
+    "neutral": 307,
     "positive_pct": 24,
-    "negative_pct": 8,
+    "negative_pct": 9,
     "neutral_pct": 67
   },
   "top_sources": [
     {
       "source": "ZDNet FR",
-      "count": 56
-    },
-    {
-      "source": "TechCrunch",
       "count": 55
     },
     {
       "source": "ZDNet France",
-      "count": 50
+      "count": 54
+    },
+    {
+      "source": "TechCrunch",
+      "count": 48
     },
     {
       "source": "Le Monde Informatique",
-      "count": 45
+      "count": 48
     },
     {
       "source": "Algérie Éco",
-      "count": 37
+      "count": 46
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 125 occurrences dans les publications.",
-    "\"Formation & Emploi TIC\" en forte hausse : +23% par rapport a le mois precedent.",
-    "Sentiment equilibre ce mois : 24% positif, 8% negatif sur 460 publications."
+    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 122 occurrences dans les publications.",
+    "Sentiment equilibre ce mois : 24% positif, 9% negatif sur 460 publications."
   ],
   "previous_period": {
     "period": "2026-12",
