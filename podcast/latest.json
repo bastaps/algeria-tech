@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2026-12-25",
- "genere": "2026-12-25T21:31:32",
+ "creneau": "midi",
+ "date": "2026-12-26",
+ "genere": "2026-12-26T13:53:28",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-25T21:32:21",
+   "creneau": "midi",
+   "genere": "2026-12-26T13:54:30",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.6,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 infos tech et télécoms de votre soirée."
+    "duree": 8.0,
+    "texte": "Bon après-midi à tous et bienvenue sur Algeria Tech. Voici dix infos tech et télécoms pour bien commencer votre journée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.1,
-    "texte": "C'était votre dose d'actualités tech. Retrouvez-nous demain pour de nouvelles informations."
+    "duree": 6.3,
+    "texte": "C'était votre résumé de l'actualité tech. Rendez-vous très bientôt pour plus d'informations."
    },
    "items": [
     {
-     "titre": "Vigilance routière accrue",
-     "texte": "La Gendarmerie nationale appelle à une grande vigilance sur les routes. La circulation est rendue difficile par la neige et le brouillard dans plusieurs régions. Les automobilistes sont priés d'adapter leur conduite aux conditions météorologiques.",
+     "titre": "Ligue 1 Mobilis: L'USMA prend la deuxième place",
+     "texte": "En football, l'USMA a remporté une victoire éclatante contre le MCA lors de la Ligue 1 Mobilis. Ce succès leur permet d'atteindre la deuxième place du classement, égalant ainsi l'O Akbou.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.5,
+     "duree": 11.1,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Carte Edahabia : conseils de dépannage",
-     "texte": "Un paiement par carte Edahabia refusé ? Algérie Poste suggère quatre vérifications essentielles avant de réessayer. Ces démarches rapides peuvent résoudre les problèmes courants liés aux transactions.",
+     "titre": "Appel à la prudence pour les randonneurs",
+     "texte": "La Protection civile alerte les amateurs de randonnée et de camping en montagne. Face aux chutes de neige et aux conditions hivernales rigoureuses dans plusieurs régions, elle appelle à une vigilance accrue.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.6,
+     "duree": 11.0,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Samsung : priorité aux Galaxy",
-     "texte": "Le nouveau directeur mobile de Samsung promet de mieux servir les utilisateurs existants de Galaxy. L'objectif est de redonner un élan à l'enthousiasme pour la mise à niveau des appareils.",
+     "titre": "Libérez de l'espace sur votre MacBook",
+     "texte": "Votre MacBook pourrait perdre des gigaoctets précieux à cause d'une erreur courante. Vérifiez vos anciennes sauvegardes d'iPhone sur votre Mac dans les paramètres système pour libérer de l'espace de stockage utile.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Nouveau moniteur LG OLED gaming",
-     "texte": "LG lance un moniteur de jeu OLED de 45 pouces en 5K2K. Ce nouvel écran UltraGear evo GX9 offre une luminosité impressionnante et intègre un assistant IA pour des conseils personnalisés.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "iOS et ses mots ignorés",
-     "texte": "Saviez-vous qu'iOS d'Apple ignore certains mots et expressions lors de la correction automatique ? Une découverte due à une analyse technologique pointue révèle les raisons de cette particularité.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Infraction au code de la route",
-     "texte": "Attention aux changements de direction au volant. Une nouvelle mesure du code de la route en Algérie prévoit une amende de 10 000 dinars pour cette infraction spécifique.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 9.4,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Drogue interceptée au port d'Alger",
-     "texte": "La police a saisi une importante cargaison d'ecstasy au port d'Alger. Le véhicule, en provenance de Marseille, était rempli de stupéfiants. Dix personnes ont été arrêtées.",
-     "mp3": "/podcast/fr/07.mp3",
      "duree": 11.5,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Gestionnaire de mots de passe NordPass",
-     "texte": "Profitez d'une offre exclusive sur NordPass, le gestionnaire de mots de passe de Nord Security. Il est proposé à un tarif réduit, permettant une économie significative sur l'abonnement.",
+     "titre": "Sonelgaz anticipe les intempéries à Alger",
+     "texte": "Face aux intempéries annoncées à Alger, Sonelgaz a déployé un dispositif d'urgence. L'objectif est de mobiliser tous les moyens humains et matériels afin d'éviter toute coupure d'électricité dans la région.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.9,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Masquer les aperçus de notifications sur Mac",
+     "texte": "Vous souhaitez plus de confidentialité sur votre Mac ? Il est possible de masquer les aperçus des notifications sans les désactiver complètement. Ajustez simplement les paramètres système de votre ordinateur.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Enceinte Sony ULT Tower 7 en promotion",
+     "texte": "L'enceinte de soirée Sony ULT Tower 7, primée par Frandroid, est actuellement bradée. Élue meilleure de son année, elle passe de 799 euros à seulement 499 euros sur Amazon.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.8,
+     "pays": "INT",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Cyberattaque sur le stationnement résidentiel de Lyon",
+     "texte": "Une cyberattaque a touché le stationnement résidentiel de Lyon. Des données personnelles comme le nom et les coordonnées ont pu être compromises, mais les données bancaires sont sécurisées.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.1,
+     "pays": "INT",
+     "source": "Clubic"
+    },
+    {
+     "titre": "Transformez Google Drive en service streaming",
+     "texte": "Redonnez vie à vos DVD grâce à Google Drive. Vous pouvez créer votre propre service de streaming personnel et regarder vos films préférés à la demande sans aucune publicité.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.1,
+     "duree": 10.2,
      "pays": "INT",
-     "source": "Frandroid"
+     "source": "ZDNet FR"
     },
     {
-     "titre": "Conduite assistée Volkswagen en Chine",
-     "texte": "Volkswagen teste sa conduite assistée en Chine. Les nouveaux modèles font preuve d'audace, allant même jusqu'à forcer le passage, dans des conditions de circulation locales parfois intenses.",
+     "titre": "Vérifier le service SafetyCore sur Android",
+     "texte": "Vous avez un nouveau smartphone Android ? Pensez à vérifier et désactiver SafetyCore, ce service discret qui analyse vos photos et peut soulever des questions de confidentialité.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.0,
+     "duree": 10.4,
      "pays": "INT",
-     "source": "Numerama"
+     "source": "ZDNet FR"
     },
     {
-     "titre": "Test : JBL Cove M1 vs Sonos Era 100",
-     "texte": "La nouvelle enceinte JBL Cove M1 est mise à l'épreuve face à la Sonos Era 100. Plus puissante mais moins raffinée, elle se positionne comme une alternative audacieuse.",
+     "titre": "Agent IA français qui inquiète Meta",
+     "texte": "Un agent IA français, nommé Twin, effraie le géant Meta. Cet outil autonome et gratuit automatise des tâches via WhatsApp, ce qui suscite des inquiétudes chez le groupe.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 9.8,
+     "duree": 10.4,
      "pays": "INT",
-     "source": "Frandroid"
+     "source": "BFM Tech"
     }
    ]
   },
