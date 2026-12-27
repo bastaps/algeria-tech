@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-27",
- "genere": "2026-12-27T18:21:20",
+ "genere": "2026-12-27T20:41:26",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-27T18:22:28",
+   "genere": "2026-12-27T20:42:04",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.9,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech, votre rendez-vous quotidien. Voici 10 informations pour éclairer votre soirée."
+    "duree": 7.3,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour éclairer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.6,
-    "texte": "C'était l'essentiel de l'actualité tech et télécoms. Merci de nous avoir suivis, à demain."
+    "duree": 4.4,
+    "texte": "C'était Algeria Tech, restez connectés pour plus d'informations."
    },
    "items": [
     {
-     "titre": "iOS 27 : découvrez les nouveautés",
-     "texte": "Les premières fuites sur iOS 27, attendu pour 2026, révèlent des fonctionnalités étonnantes au-delà de l'IA. Une option discrète permettrait de copier et coller n'importe quoi en un seul geste, simplifiant grandement l'utilisation quotidienne.",
+     "titre": "Clubs interdits de recrutement",
+     "texte": "La Fédération algérienne de football a annoncé l'interdiction de recrutement pour six clubs de la Ligue 1 Mobilis lors du prochain mercato d'hiver. Cette décision fait suite à des contentieux financiers et des arriérés de salaires.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.2,
+     "duree": 12.3,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Radio Algérie"
     },
     {
-     "titre": "Premier quai électrifié à Alger",
-     "texte": "L'Entreprise Portuaire d'Alger a signé un contrat pour électrifier le quai numéro 11. Ce projet permettra aux navires de s'alimenter directement sur le réseau terrestre, réduisant ainsi la pollution dans le port.",
+     "titre": "Attaque sur la RN5",
+     "texte": "Un fait divers choquant sur la route nationale n°5 à hauteur de Chelghoum Laïd. Un automobiliste a été attaqué et dépouillé d'une somme d'argent dépassant les sept milliards de centimes.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.0,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Présidentielle en Serbie : faible participation",
-     "texte": "En Serbie, l'élection présidentielle connaît une faible participation. Ce scrutin est un test pour la jeune majorité parlementaire, dans un contexte marqué par des explosions tragiques dans une usine d'armement.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.1,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Protestations sociales persistantes en France",
-     "texte": "Les mouvements de protestation et les grèves se poursuivent dans plusieurs secteurs en France. Les salariés demandent de meilleures conditions salariales et s'inquiètent de l'augmentation du coût de la vie.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "IA pour la sécurité régionale",
-     "texte": "L'Algérie, la Tunisie et la Libye unissent leurs forces pour renforcer leur sécurité collective. Un sommet régional à Hammamet abordera l'utilisation de l'intelligence artificielle face aux nouvelles menaces transnationales.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.5,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "SiriusXM : augmentation des prix",
-     "texte": "Depuis 2020, le coût de SiriusXM a augmenté. De nombreux contenus premium, autrefois inclus, nécessitent désormais des suppléments, bien que des moyens d'économiser existent encore.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Perpétuité pour trafic d'armes et stupéfiants",
-     "texte": "La cour d'appel d'Alger a prononcé la réclusion à perpétuité contre les membres d'un réseau international. Ils étaient impliqués dans la contrebande d'armes et de psychotropes venant du Sahel.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.4,
+     "duree": 10.6,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Jeune Algérienne primée en robotique",
-     "texte": "Ania Timsit, une Algérienne de seulement sept ans, a remporté la première place d'un concours international de robotique en Chine. Elle confirme le talent des jeunes Algériens dans les compétitions technologiques.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.9,
+     "titre": "Claude et ChatGPT",
+     "texte": "Faut-il choisir entre Claude et ChatGPT ? Ce texte explore pourquoi il pourrait être avantageux d'utiliser ces deux intelligences artificielles simultanément, chaque modèle ayant ses propres forces.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.3,
      "pays": "DZ",
-     "source": "Algeria Tech"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Vodafone victime d'une cyberattaque",
-     "texte": "Le fournisseur de téléphonie mobile Vodafone a annoncé avoir subi une cyberattaque le 22 décembre. Des informations limitées concernant certains clients auraient été compromises lors de cet incident.",
-     "mp3": "/podcast/fr/09.mp3",
+     "titre": "Solidarité pour une R4",
+     "texte": "À Mascara, une jeune femme recherchant des pièces pour sa vieille Renault 4 a reçu une magnifique surprise. Les internautes se sont mobilisés pour lui offrir une voiture neuve.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 10.1,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "FAF et mercato hivernal",
+     "texte": "Six clubs de la Ligue 1 Mobilis sont visés par une interdiction de recrutement pour le mercato d'hiver. La FAF a pris cette mesure en raison de litiges financiers et d'impayés.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 9.9,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Fonctionnalités iOS 27",
+     "texte": "Au-delà de l'IA de Siri, iOS 27, attendu pour 2026, promet des nouveautés intrigantes. L'une d'elles permettrait de copier-coller n'importe quel contenu en un seul geste.",
+     "mp3": "/podcast/fr/06.mp3",
      "duree": 11.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Google et la cryptographie",
+     "texte": "Google annonce l'intégration de nouvelles protections au sein de son IA Gemini. L'objectif est d'empêcher l'affaiblissement des mécanismes de cryptographie pour renforcer la sécurité.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.2,
      "pays": "INT",
      "source": "TechCrunch"
     },
     {
-     "titre": "Sécurisez votre iPhone avec le DNS privé",
-     "texte": "Pour renforcer la sécurité des nouveaux iPhones, notamment lors des connexions Wi-Fi publiques, pensez à activer le DNS privé. Cette manipulation simple et gratuite prend seulement deux minutes.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.5,
+     "titre": "Intrusion chez Mistral AI",
+     "texte": "Mistral AI confirme une intrusion dans ses systèmes. L'entreprise française reconnaît ignorer la nature exacte des données potentiellement compromises et recommande des mesures de sécurité.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 10.5,
      "pays": "INT",
-     "source": "ZDNet FR"
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Test enceinte JBL Cove P1",
+     "texte": "Nous avons testé la JBL Cove P1, une enceinte Wi-Fi nomade et étanche. Capable de passer du salon à la terrasse sans reconfiguration, elle promet une qualité sonore surprenante.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 11.2,
+     "pays": "INT",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Amendes.gouv.fr toujours hors service",
+     "texte": "Le site Amendes.gouv.fr est toujours inaccessible suite à un piratage. Trois jours après, aucun report des délais de paiement n'a été annoncé, malgré la continuité des sanctions.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 11.2,
+     "pays": "INT",
+     "source": "Frandroid"
     }
    ]
   },
