@@ -1,55 +1,71 @@
 {
-  "generated": "2026-12-26T13:57:54.453Z",
+  "generated": "2026-12-27T14:12:30.913Z",
   "mode": "monthly",
   "period": "2026-12",
   "period_label": "Décembre 2026",
   "stats": {
-    "articles_total": 460,
+    "articles_total": 462,
     "veille_articles": 150,
     "social_posts": 300,
-    "presse_articles": 10,
-    "sources_count": 34
+    "presse_articles": 12,
+    "sources_count": 35
   },
   "top_topics": [
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 122,
-      "prev_count": 125,
-      "trend": -3,
-      "trend_pct": -2
+      "count": 121,
+      "prev_count": 122,
+      "trend": -1,
+      "trend_pct": -1
+    },
+    {
+      "key": "Cybersecurite",
+      "emoji": "🔒",
+      "count": 33,
+      "prev_count": 32,
+      "trend": 1,
+      "trend_pct": 3
     },
     {
       "key": "Operateurs & Telecom",
       "emoji": "📶",
       "count": 33,
-      "prev_count": 29,
-      "trend": 4,
-      "trend_pct": 14
-    },
-    {
-      "key": "Cybersecurite",
-      "emoji": "🔒",
-      "count": 32,
-      "prev_count": 29,
-      "trend": 3,
-      "trend_pct": 10
+      "prev_count": 33,
+      "trend": 0,
+      "trend_pct": 0
     },
     {
       "key": "5G & Reseaux Mobiles",
       "emoji": "📡",
       "count": 26,
-      "prev_count": 29,
-      "trend": -3,
-      "trend_pct": -10
+      "prev_count": 26,
+      "trend": 0,
+      "trend_pct": 0
+    },
+    {
+      "key": "Startups & Innovation",
+      "emoji": "🚀",
+      "count": 18,
+      "prev_count": 12,
+      "trend": 6,
+      "trend_pct": 50
     },
     {
       "key": "Cloud & Data Center",
       "emoji": "☁️",
       "count": 17,
-      "prev_count": 21,
-      "trend": -4,
-      "trend_pct": -19
+      "prev_count": 17,
+      "trend": 0,
+      "trend_pct": 0
+    },
+    {
+      "key": "E-commerce & Paiement",
+      "emoji": "🛒",
+      "count": 16,
+      "prev_count": 13,
+      "trend": 3,
+      "trend_pct": 23
     },
     {
       "key": "Formation & Emploi TIC",
@@ -60,42 +76,26 @@
       "trend_pct": 0
     },
     {
-      "key": "E-commerce & Paiement",
-      "emoji": "🛒",
-      "count": 13,
-      "prev_count": 11,
-      "trend": 2,
-      "trend_pct": 18
-    },
-    {
-      "key": "Startups & Innovation",
-      "emoji": "🚀",
-      "count": 12,
-      "prev_count": 12,
-      "trend": 0,
-      "trend_pct": 0
-    },
-    {
       "key": "Regulation & Politique",
       "emoji": "⚖️",
-      "count": 9,
+      "count": 8,
       "prev_count": 9,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -1,
+      "trend_pct": -11
     },
     {
       "key": "Satellite & Spatial",
       "emoji": "🛰️",
-      "count": 3,
+      "count": 2,
       "prev_count": 3,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -1,
+      "trend_pct": -33
     }
   ],
   "sentiment": {
-    "positive": 111,
-    "negative": 42,
-    "neutral": 307,
+    "positive": 112,
+    "negative": 40,
+    "neutral": 310,
     "positive_pct": 24,
     "negative_pct": 9,
     "neutral_pct": 67
@@ -107,24 +107,26 @@
     },
     {
       "source": "ZDNet France",
-      "count": 54
+      "count": 55
     },
     {
       "source": "TechCrunch",
-      "count": 48
-    },
-    {
-      "source": "Le Monde Informatique",
-      "count": 48
+      "count": 53
     },
     {
       "source": "Algérie Éco",
+      "count": 47
+    },
+    {
+      "source": "Le Monde Informatique",
       "count": 46
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 122 occurrences dans les publications.",
-    "Sentiment equilibre ce mois : 24% positif, 9% negatif sur 460 publications."
+    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 121 occurrences dans les publications.",
+    "\"Startups & Innovation\" en forte hausse : +50% par rapport a le mois precedent.",
+    "\"Satellite & Spatial\" en recul : -33% par rapport a le mois precedent.",
+    "Sentiment equilibre ce mois : 24% positif, 9% negatif sur 462 publications."
   ],
   "previous_period": {
     "period": "2026-12",
