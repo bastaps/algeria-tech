@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2026-12-27",
- "genere": "2026-12-27T14:04:18",
+ "genere": "2026-12-27T18:21:20",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2026-12-27T14:05:15",
+   "creneau": "soir",
+   "genere": "2026-12-27T18:22:28",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 5.0,
-    "texte": "Bonjour et bienvenue dans votre rendez-vous tech de l'après-midi, c'est Algeria Tech."
+    "duree": 7.9,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech, votre rendez-vous quotidien. Voici 10 informations pour éclairer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.9,
-    "texte": "C'était Algeria Tech, votre dose d'actualités numériques. À très bientôt."
+    "duree": 6.6,
+    "texte": "C'était l'essentiel de l'actualité tech et télécoms. Merci de nous avoir suivis, à demain."
    },
    "items": [
     {
-     "titre": "SiriusXM : prix et compléments",
-     "texte": "Le coût de SiriusXM en 2020 comparé à 2026 montre une augmentation. De nombreux forfaits de base excluent désormais les contenus premium, nécessitant des compléments pour y accéder. L'application smartphone reste une option pratique.",
+     "titre": "iOS 27 : découvrez les nouveautés",
+     "texte": "Les premières fuites sur iOS 27, attendu pour 2026, révèlent des fonctionnalités étonnantes au-delà de l'IA. Une option discrète permettrait de copier et coller n'importe quoi en un seul geste, simplifiant grandement l'utilisation quotidienne.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.6,
+     "duree": 14.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Justice : réseau d'armes et psychotropes",
-     "texte": "La cour criminelle d'appel d'Alger a prononcé la réclusion à perpétuité. Cette peine vise les membres d'une filière internationale spécialisée dans la vente d'armes et de psychotropes, démantelée récemment.",
+     "titre": "Premier quai électrifié à Alger",
+     "texte": "L'Entreprise Portuaire d'Alger a signé un contrat pour électrifier le quai numéro 11. Ce projet permettra aux navires de s'alimenter directement sur le réseau terrestre, réduisant ainsi la pollution dans le port.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.4,
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Présidentielle en Serbie : faible participation",
+     "texte": "En Serbie, l'élection présidentielle connaît une faible participation. Ce scrutin est un test pour la jeune majorité parlementaire, dans un contexte marqué par des explosions tragiques dans une usine d'armement.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 12.1,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Protestations sociales persistantes en France",
+     "texte": "Les mouvements de protestation et les grèves se poursuivent dans plusieurs secteurs en France. Les salariés demandent de meilleures conditions salariales et s'inquiètent de l'augmentation du coût de la vie.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 10.4,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "IA pour la sécurité régionale",
+     "texte": "L'Algérie, la Tunisie et la Libye unissent leurs forces pour renforcer leur sécurité collective. Un sommet régional à Hammamet abordera l'utilisation de l'intelligence artificielle face aux nouvelles menaces transnationales.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.5,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "SiriusXM : augmentation des prix",
+     "texte": "Depuis 2020, le coût de SiriusXM a augmenté. De nombreux contenus premium, autrefois inclus, nécessitent désormais des suppléments, bien que des moyens d'économiser existent encore.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Perpétuité pour trafic d'armes et stupéfiants",
+     "texte": "La cour d'appel d'Alger a prononcé la réclusion à perpétuité contre les membres d'un réseau international. Ils étaient impliqués dans la contrebande d'armes et de psychotropes venant du Sahel.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.4,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Ania Timsit : jeune prodige algérienne",
-     "texte": "À seulement sept ans, la jeune Algérienne Ania Timsit a brillé en Chine. Elle a remporté la première place lors d'une compétition internationale de robotique, mettant en lumière le talent algérien à l'étranger.",
-     "mp3": "/podcast/fr/03.mp3",
+     "titre": "Jeune Algérienne primée en robotique",
+     "texte": "Ania Timsit, une Algérienne de seulement sept ans, a remporté la première place d'un concours international de robotique en Chine. Elle confirme le talent des jeunes Algériens dans les compétitions technologiques.",
+     "mp3": "/podcast/fr/08.mp3",
      "duree": 11.9,
      "pays": "DZ",
-     "source": "Algérie360 Tech"
+     "source": "Algeria Tech"
     },
     {
-     "titre": "Code QR Wi-Fi sur smartphones",
-     "texte": "Une fonctionnalité méconnue sur iPhone et Android concerne les codes QR Wi-Fi. Elle permet d'accéder aux informations de connexion, évitant de les retaper, notamment avec l'application Mots de passe sur iOS 18.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Icône satellite sur iPhone expliquée",
-     "texte": "L'icône satellite sur iPhone, visible à partir du modèle 14, indique une fonctionnalité de secours gratuite. Elle est conçue pour les situations d'urgence, mais ses capacités restent limitées, ne permettant pas de diffuser de vidéos par exemple.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 14.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Mises à jour PS5 : lutte contre la triche",
-     "texte": "Les mises à jour du firmware de la PS5 visent souvent à contrer les tentatives de piratage. Sony cherche à empêcher le jailbreak de la console, limitant ainsi l'exécution de jeux non autorisés ou de logiciels modifiés.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Bloquer données mobiles sur Android",
-     "texte": "Sur Android, il est possible de bloquer l'utilisation des données mobiles par certaines applications en arrière-plan. L'Économiseur de données permet de limiter la synchronisation et les mises à jour pour éviter de dépasser votre forfait.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Transfert technologique en Algérie",
-     "texte": "L'Algérie souhaite rapprocher les inventions universitaires du monde de l'entreprise. Le ministre de l'Enseignement supérieur a inauguré des infrastructures, dont l'accélérateur Connect ONE, pour faciliter le transfert de technologies.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.1,
-     "pays": "DZ",
-     "source": "EcomNewsMed DZ"
-    },
-    {
-     "titre": "Comparatif smartphones pliants : iPhone vs Samsung",
-     "texte": "L'iPhone Duo d'Apple et le Samsung Galaxy Z Fold 8 s'affrontent sur le marché des pliants grand format. Le choix dépend des priorités : écran mat et stylet pour l'un, légèreté et écran externe pratique pour l'autre.",
+     "titre": "Vodafone victime d'une cyberattaque",
+     "texte": "Le fournisseur de téléphonie mobile Vodafone a annoncé avoir subi une cyberattaque le 22 décembre. Des informations limitées concernant certains clients auraient été compromises lors de cet incident.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.6,
+     "duree": 11.3,
+     "pays": "INT",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Sécurisez votre iPhone avec le DNS privé",
+     "texte": "Pour renforcer la sécurité des nouveaux iPhones, notamment lors des connexions Wi-Fi publiques, pensez à activer le DNS privé. Cette manipulation simple et gratuite prend seulement deux minutes.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 11.5,
      "pays": "INT",
      "source": "ZDNet FR"
-    },
-    {
-     "titre": "Essai camion électrique Renault Trucks T 780",
-     "texte": "La conduite du camion électrique Renault Trucks T 780 révèle ses capacités. Avec une autonomie de 660 km, ce poids lourd marque une étape importante dans l'électrification du transport de marchandises.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.4,
-     "pays": "INT",
-     "source": "Frandroid"
     }
    ]
   },
