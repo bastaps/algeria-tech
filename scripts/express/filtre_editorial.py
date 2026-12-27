@@ -232,6 +232,15 @@ def analyser(article: dict) -> dict:
     forts_titre = {k for k in th_titre if k not in THEMES_FAIBLES}
     forts = forts_titre | {k for k in th_resume if k not in THEMES_FAIBLES}
     exclus = _hits(bt, EXCLUS)
+    try:   # blocage total des accusations entre États / pays / groupes (décision de l'éditeur, 2026-12-27)
+        import sys as _sys, os as _os
+        _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "brouillons"))
+        import accusations as _ACC
+        _bloque, _raison = _ACC.accusation(titre, resume[:900])
+        if _bloque:
+            exclus.append("accusation entre pays (bloqué par l'éditeur)")
+    except Exception:  # noqa: BLE001 — le garde-fou ne doit jamais casser le filtre
+        pass
     if bt.strip().startswith(TITRES_EXCLUS_DEBUT) or TUTO_RE.match(bt):
         exclus.append("tutoriel/témoignage")
 

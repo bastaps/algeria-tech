@@ -183,6 +183,10 @@ def publier_cloud(posts, pages_par_id):
         meta = pages_par_id.get(p['page_id'])
         if not eligible(p, meta, deja, posts, aujourdhui): continue
         t = meta['type']
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'brouillons'))
+        import accusations as _ACC   # blocage total des accusations entre États / pays / groupes
+        if _ACC.accusation(p['texte'][:200], p['texte'][:900])[0]:
+            p['publie'] = 'ignoré'; print('  ignoré (accusation entre pays, bloqué) :', p['texte'][:60].replace('\n', ' ')); continue
         if EVERGREEN.search(p['texte']) or repetitif(p, posts):
             p['publie'] = 'ignoré'; print('  ignoré (pas une nouveauté) :', p['texte'][:60].replace('\n', ' ')); continue
         prompt = ("Tu es journaliste du média tech/télécoms Algeria Tech. Réécris en français, en article factuel, la publication Facebook officielle de « %s » ci-dessous "

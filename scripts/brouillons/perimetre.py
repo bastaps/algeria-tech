@@ -63,6 +63,10 @@ def hors_perimetre(titre, texte="", url=""):
     """(True, raison) si le sujet sort du périmètre (filtre déterministe), sinon (False, '')."""
     if source_exclue(url):
         return True, "source exclue par l'éditeur (Maghreb Émergent) : jamais reprise"
+    import accusations as _ACC   # blocage total des accusations entre États / pays / groupes (décision de l'éditeur, 2026-12-27)
+    _b, _r = _ACC.accusation(titre, texte)
+    if _b:
+        return True, "sujet bloqué par l'éditeur : " + _r
     t = f"{titre or ''}"
     debut = f"{t} {(texte or '')[:500]}"
     if URL_BONS_PLANS.search(url or ""):
