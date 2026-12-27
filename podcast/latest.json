@@ -1,100 +1,100 @@
 {
- "creneau": "soir",
- "date": "2026-12-26",
- "genere": "2026-12-26T20:24:40",
+ "creneau": "midi",
+ "date": "2026-12-27",
+ "genere": "2026-12-27T14:04:18",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2026-12-26T20:25:36",
+   "creneau": "midi",
+   "genere": "2026-12-27T14:05:15",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.8,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech, votre rendez-vous tech et télécoms. Voici les dix informations de votre soirée."
+    "duree": 5.0,
+    "texte": "Bonjour et bienvenue dans votre rendez-vous tech de l'après-midi, c'est Algeria Tech."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.5,
-    "texte": "C'était l'essentiel de l'actualité tech et télécoms. Retrouvez-nous demain pour un nouveau résumé."
+    "duree": 5.9,
+    "texte": "C'était Algeria Tech, votre dose d'actualités numériques. À très bientôt."
    },
    "items": [
     {
-     "titre": "Concours externes maintenance pour diplômés",
-     "texte": "Le ministère de l'Éducation nationale confirme le maintien des concours externes pour les diplômés universitaires. Cette décision vise à pallier le manque actuel de diplômés des Écoles Normales Supérieures pour satisfaire les besoins en personnel qualifié dans certaines spécialités.",
+     "titre": "SiriusXM : prix et compléments",
+     "texte": "Le coût de SiriusXM en 2020 comparé à 2026 montre une augmentation. De nombreux forfaits de base excluent désormais les contenus premium, nécessitant des compléments pour y accéder. L'application smartphone reste une option pratique.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.8,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Éteindre le logo LED du MacBook Pro",
-     "texte": "Pour désactiver le logo Apple lumineux de votre MacBook Pro, une simple commande dans le Terminal suffit. Il existe également des applications dédiées pour gérer cette option plus facilement et maintenir le logo éteint si vous le souhaitez.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 12.8,
+     "duree": 14.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Trafic bloqué vers l'aéroport de Beyrouth",
-     "texte": "Après une trêve pour Noël, des partisans du Hezbollah ont rétabli leur blocage sur les routes menant à l'aéroport de Beyrouth. Des pneus en feu et des débris jonchaient la chaussée, reprenant ainsi leur mobilisation contre le gouvernement libanais.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.1,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Nouveauté Edahabia : paiement Internet",
-     "texte": "Algérie Poste innove pour les détenteurs de la carte Edahabia. Il est désormais possible d'activer la fonctionnalité de paiement sur Internet directement depuis les distributeurs automatiques de billets, simplifiant ainsi les démarches pour les clients.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.2,
+     "titre": "Justice : réseau d'armes et psychotropes",
+     "texte": "La cour criminelle d'appel d'Alger a prononcé la réclusion à perpétuité. Cette peine vise les membres d'une filière internationale spécialisée dans la vente d'armes et de psychotropes, démantelée récemment.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 11.4,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Incendie maîtrisé au complexe Cevital",
-     "texte": "Un incendie s'est déclaré au sein du complexe agroalimentaire Cevital à Béjaïa. Les services de secours sont intervenus rapidement pour circonscrire les flammes, évitant toute propagation aux zones urbaines et industrielles avoisinantes. Aucune victime n'est à déplorer.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 15.6,
+     "titre": "Ania Timsit : jeune prodige algérienne",
+     "texte": "À seulement sept ans, la jeune Algérienne Ania Timsit a brillé en Chine. Elle a remporté la première place lors d'une compétition internationale de robotique, mettant en lumière le talent algérien à l'étranger.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.9,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "Algérie360 Tech"
     },
     {
-     "titre": "Décharger complètement sa batterie : une erreur",
-     "texte": "Évitez de laisser la batterie de votre téléphone ou ordinateur portable se décharger entièrement. Les batteries ont un nombre limité de cycles de charge, et une décharge complète peut accélérer leur détérioration, réduisant ainsi leur durée de vie.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.7,
+     "titre": "Code QR Wi-Fi sur smartphones",
+     "texte": "Une fonctionnalité méconnue sur iPhone et Android concerne les codes QR Wi-Fi. Elle permet d'accéder aux informations de connexion, évitant de les retaper, notamment avec l'application Mots de passe sur iOS 18.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Ligue 1 Mobilis : L'USMA bat le MCA",
-     "texte": "Lors de la mise à jour de la onzième journée de la Ligue 1 Mobilis, l'USM Alger s'est imposée face à son rival historique, le MC Alger, sur le score de deux buts à zéro. Les réalisations de Khaldi et Boulaya ont scellé la victoire.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 13.5,
+     "titre": "Icône satellite sur iPhone expliquée",
+     "texte": "L'icône satellite sur iPhone, visible à partir du modèle 14, indique une fonctionnalité de secours gratuite. Elle est conçue pour les situations d'urgence, mais ses capacités restent limitées, ne permettant pas de diffuser de vidéos par exemple.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 14.7,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "PlayStation Portal s'ouvre aux jeux PC",
-     "texte": "Le système Android sous-jacent de la PlayStation Portal peut désormais être exploité pour afficher des jeux PC. Un développeur a réussi à contourner les restrictions logicielle, ouvrant la porte à Steam Link, Moonlight et Chrome.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.0,
-     "pays": "INT",
-     "source": "Frandroid"
+     "titre": "Mises à jour PS5 : lutte contre la triche",
+     "texte": "Les mises à jour du firmware de la PS5 visent souvent à contrer les tentatives de piratage. Sony cherche à empêcher le jailbreak de la console, limitant ainsi l'exécution de jeux non autorisés ou de logiciels modifiés.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Le vélo à l'honneur et Xpeng en Europe",
-     "texte": "Le vélo a marqué la semaine avec Decathlon ouvrant un magasin dédié et une nouvelle technologie. Côté automobile, Xpeng envisage une deuxième usine européenne, tandis que BYD remporte un procès contre Land Rover.",
-     "mp3": "/podcast/fr/09.mp3",
+     "titre": "Bloquer données mobiles sur Android",
+     "texte": "Sur Android, il est possible de bloquer l'utilisation des données mobiles par certaines applications en arrière-plan. L'Économiseur de données permet de limiter la synchronisation et les mises à jour pour éviter de dépasser votre forfait.",
+     "mp3": "/podcast/fr/07.mp3",
      "duree": 12.8,
-     "pays": "INT",
-     "source": "Frandroid"
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Fin de support pour certains Galaxy",
-     "texte": "Samsung cessera la distribution de correctifs de sécurité pour certains modèles Galaxy en 2027, incluant les Galaxy S22. Cette information est cruciale, notamment pour l'achat d'appareils reconditionnés, affectant également les mises à jour Android.",
+     "titre": "Transfert technologique en Algérie",
+     "texte": "L'Algérie souhaite rapprocher les inventions universitaires du monde de l'entreprise. Le ministre de l'Enseignement supérieur a inauguré des infrastructures, dont l'accélérateur Connect ONE, pour faciliter le transfert de technologies.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 13.1,
+     "pays": "DZ",
+     "source": "EcomNewsMed DZ"
+    },
+    {
+     "titre": "Comparatif smartphones pliants : iPhone vs Samsung",
+     "texte": "L'iPhone Duo d'Apple et le Samsung Galaxy Z Fold 8 s'affrontent sur le marché des pliants grand format. Le choix dépend des priorités : écran mat et stylet pour l'un, légèreté et écran externe pratique pour l'autre.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.6,
+     "pays": "INT",
+     "source": "ZDNet FR"
+    },
+    {
+     "titre": "Essai camion électrique Renault Trucks T 780",
+     "texte": "La conduite du camion électrique Renault Trucks T 780 révèle ses capacités. Avec une autonomie de 660 km, ce poids lourd marque une étape importante dans l'électrification du transport de marchandises.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 14.9,
+     "duree": 12.4,
      "pays": "INT",
      "source": "Frandroid"
     }
