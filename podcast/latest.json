@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-28",
- "genere": "2026-12-28T17:32:26",
+ "genere": "2026-12-28T22:27:38",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-28T17:33:17",
+   "genere": "2026-12-28T22:28:37",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
     "duree": 7.6,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech pour votre point sur l'actualité. Nous avons 10 informations pour vous ce soir."
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Retrouvez ce soir dix informations clés du monde de la tech et des télécoms."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.8,
-    "texte": "C'est tout pour ce soir. Retrouvez-nous demain pour un nouveau résumé de l'actu tech."
+    "duree": 5.6,
+    "texte": "C'est la fin de ce bulletin. Retrouvez-nous demain pour plus d'actualités tech."
    },
    "items": [
     {
-     "titre": "ARPCE : délai appels d'offres prolongé",
-     "texte": "L'Autorité de Régulation de la Poste et des Communications Électroniques, l'ARPCE, annonce une prorogation du délai de préparation des offres pour son appel d'offres national numéro 02/DAM/ARPCE/2026. Cette décision vise à donner plus de temps aux soumissionnaires.",
+     "titre": "Amélioration du cadre de vie",
+     "texte": "Le président de la République a souligné que l'État continuera à mobiliser des moyens considérables. L'objectif est d'améliorer significativement le cadre de vie des citoyens algériens, une priorité gouvernementale.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 15.7,
+     "duree": 12.4,
      "pays": "DZ",
-     "source": "ARPCE"
+     "source": "Radio Algérie"
     },
     {
-     "titre": "Chlef : adolescent séquestré après Facebook",
-     "texte": "Un terrible fait divers à Chlef où un adolescent de 16 ans a été séquestré et torturé. Il avait contacté un réseau sur Facebook dans l'espoir de rejoindre un groupe, mais a été piégé et victime de sévices.",
+     "titre": "Priorité à l'amélioration du cadre de vie",
+     "texte": "Le président Tebboune réaffirme l'engagement de l'État à mobiliser des ressources importantes. L'amélioration du cadre de vie des citoyens reste une priorité absolue, avec des actions concrètes à venir.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.7,
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Numérique dans les hôpitaux",
+     "texte": "Le ministère de la Santé lance une transition vers le numérique. La gestion des transferts de malades dans les hôpitaux publics se fera désormais sans papier, grâce à une nouvelle instruction ministérielle.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 11.4,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "YouTube : messagerie et infos personnelles",
-     "texte": "La nouvelle fonction de messagerie de YouTube pourrait exposer vos informations personnelles. Par défaut, elle peut révéler votre chaîne lorsque vous partagez un lien. Pensez à vérifier les paramètres de visibilité de votre compte.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Smartphones 2027 : pièces reconditionnées",
-     "texte": "Votre futur smartphone en 2027 pourrait intégrer des pièces reconditionnées. Face à la hausse des prix de la RAM, les fabricants explorent l'utilisation de mémoire DRAM recyclée pour réduire les coûts de production.",
+     "titre": "iOS 27 : des nouveautés pour les anciens iPhones",
+     "texte": "iOS 27 pourrait offrir jusqu'à cinq améliorations notables pour les iPhones plus anciens. Ces nouveautés pourraient rendre la mise à jour particulièrement intéressante pour les possesseurs d'appareils moins récents.",
      "mp3": "/podcast/fr/04.mp3",
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Limites des consoles sans lecteur",
+     "texte": "L'achat de consoles PS5 et Xbox sans lecteur physique de disques présente des inconvénients majeurs. Il faut bien connaître ces limites, notamment concernant la propriété du contenu, avant de faire son choix.",
+     "mp3": "/podcast/fr/05.mp3",
      "duree": 12.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "iPhone Duo 2 : photo améliorée",
-     "texte": "Apple prépare la seconde génération de son smartphone pliable, l'iPhone Duo 2. Pour cette édition, le géant américain miserait sur un appareil photo de pointe, s'inspirant des technologies déjà présentes sur l'iPhone 18 Pro.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 13.3,
-     "pays": "INT",
-     "source": "Clubic"
-    },
-    {
-     "titre": "Échiquier robotisé en promotion",
-     "texte": "Pour les amateurs d'échecs, le SenseRobot Chess Mini est une opportunité à saisir. Cet échiquier électronique doté d'un bras robotisé est proposé à 399 euros au lieu de 559 euros.",
+     "titre": "Signification des barres de réseau",
+     "texte": "Les barres de réseau sur votre téléphone ne garantissent pas toujours une connexion internet fonctionnelle. Les fabricants interprètent les niveaux de signal de manière relative, sans indicateur universel clair.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.1,
-     "pays": "INT",
-     "source": "Frandroid"
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Code source Windows 3.1 publié",
-     "texte": "Le code source de Windows 3.1, sorti il y a 34 ans, a été publié sur Internet Archive. Découvert sur un vieux CD lié à IBM, il est désormais accessible et fonctionnel pour les passionnés.",
+     "titre": "Ooredoo soutient la lutte contre le cancer",
+     "texte": "Ooredoo Algérie s'engage aux côtés de la Protection Civile pour une opération essentielle. L'objectif est d'accompagner le dépistage précoce du cancer de la prostate.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.5,
-     "pays": "INT",
-     "source": "Numerama"
+     "duree": 9.7,
+     "pays": "DZ",
+     "source": "Algeria Tech"
     },
     {
-     "titre": "Claude : données système collectées",
-     "texte": "Anthropic a reconnu avoir collecté des données de configuration sur les ordinateurs via son intelligence artificielle Claude. Un module spécifique a été identifié et rapidement supprimé après confirmation de son utilisation.",
+     "titre": "Honor prépare un grand smartphone",
+     "texte": "Honor travaillerait sur un nouveau smartphone grand format non pliant. Ce modèle intégrerait un écran OLED de 6,39 pouces et une batterie impressionnante de neuf mille milliampères-heures.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.6,
-     "pays": "INT",
-     "source": "Next"
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "Algeria Tech"
     },
     {
-     "titre": "Startup Battlefield : 16 meilleures startups",
-     "texte": "Le concours Startup Battlefield de TechCrunch a dévoilé ses seize meilleures startups dans les secteurs de l'e-commerce, du retail, du marketing et du divertissement. Une sélection de jeunes entreprises innovantes.",
+     "titre": "Foldables : Apple vs Samsung",
+     "texte": "Apple et Samsung proposent des approches distinctes pour les smartphones pliants grand format. Les iPhone Duo et Galaxy Z Fold 8 s'affrontent sur le marché haut de gamme avec des prix élevés.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.2,
+     "duree": 10.5,
+     "pays": "DZ",
+     "source": "Algeria Tech"
+    },
+    {
+     "titre": "Un jeu pour contrôler l'IA",
+     "texte": "Perplexity, un jeu de devinettes, pourrait offrir une méthode inédite. L'objectif est de mesurer précisément les capacités des modèles d'intelligence artificielle les plus avancés.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 11.0,
      "pays": "INT",
      "source": "TechCrunch"
-    },
-    {
-     "titre": "Honor Robot Phone 2 : plus rapide",
-     "texte": "Honor semble vouloir accélérer la sortie de ses produits. Après un premier modèle sorti tardivement, le Honor Robot Phone 2 devrait arriver beaucoup plus rapidement sur le marché, selon les informations disponibles.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.1,
-     "pays": "INT",
-     "source": "Frandroid"
     }
    ]
   },
