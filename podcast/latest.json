@@ -1,100 +1,100 @@
 {
  "creneau": "soir",
- "date": "2026-12-27",
- "genere": "2026-12-27T20:41:26",
+ "date": "2026-12-28",
+ "genere": "2026-12-28T17:32:26",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-27T20:42:04",
+   "genere": "2026-12-28T17:33:17",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.3,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour éclairer votre soirée."
+    "duree": 7.6,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech pour votre point sur l'actualité. Nous avons 10 informations pour vous ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 4.4,
-    "texte": "C'était Algeria Tech, restez connectés pour plus d'informations."
+    "duree": 5.8,
+    "texte": "C'est tout pour ce soir. Retrouvez-nous demain pour un nouveau résumé de l'actu tech."
    },
    "items": [
     {
-     "titre": "Clubs interdits de recrutement",
-     "texte": "La Fédération algérienne de football a annoncé l'interdiction de recrutement pour six clubs de la Ligue 1 Mobilis lors du prochain mercato d'hiver. Cette décision fait suite à des contentieux financiers et des arriérés de salaires.",
+     "titre": "ARPCE : délai appels d'offres prolongé",
+     "texte": "L'Autorité de Régulation de la Poste et des Communications Électroniques, l'ARPCE, annonce une prorogation du délai de préparation des offres pour son appel d'offres national numéro 02/DAM/ARPCE/2026. Cette décision vise à donner plus de temps aux soumissionnaires.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.3,
+     "duree": 15.7,
      "pays": "DZ",
-     "source": "Radio Algérie"
+     "source": "ARPCE"
     },
     {
-     "titre": "Attaque sur la RN5",
-     "texte": "Un fait divers choquant sur la route nationale n°5 à hauteur de Chelghoum Laïd. Un automobiliste a été attaqué et dépouillé d'une somme d'argent dépassant les sept milliards de centimes.",
+     "titre": "Chlef : adolescent séquestré après Facebook",
+     "texte": "Un terrible fait divers à Chlef où un adolescent de 16 ans a été séquestré et torturé. Il avait contacté un réseau sur Facebook dans l'espoir de rejoindre un groupe, mais a été piégé et victime de sévices.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.6,
+     "duree": 11.7,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Claude et ChatGPT",
-     "texte": "Faut-il choisir entre Claude et ChatGPT ? Ce texte explore pourquoi il pourrait être avantageux d'utiliser ces deux intelligences artificielles simultanément, chaque modèle ayant ses propres forces.",
+     "titre": "YouTube : messagerie et infos personnelles",
+     "texte": "La nouvelle fonction de messagerie de YouTube pourrait exposer vos informations personnelles. Par défaut, elle peut révéler votre chaîne lorsque vous partagez un lien. Pensez à vérifier les paramètres de visibilité de votre compte.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 11.3,
+     "duree": 13.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Solidarité pour une R4",
-     "texte": "À Mascara, une jeune femme recherchant des pièces pour sa vieille Renault 4 a reçu une magnifique surprise. Les internautes se sont mobilisés pour lui offrir une voiture neuve.",
+     "titre": "Smartphones 2027 : pièces reconditionnées",
+     "texte": "Votre futur smartphone en 2027 pourrait intégrer des pièces reconditionnées. Face à la hausse des prix de la RAM, les fabricants explorent l'utilisation de mémoire DRAM recyclée pour réduire les coûts de production.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 10.1,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "FAF et mercato hivernal",
-     "texte": "Six clubs de la Ligue 1 Mobilis sont visés par une interdiction de recrutement pour le mercato d'hiver. La FAF a pris cette mesure en raison de litiges financiers et d'impayés.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 9.9,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Fonctionnalités iOS 27",
-     "texte": "Au-delà de l'IA de Siri, iOS 27, attendu pour 2026, promet des nouveautés intrigantes. L'une d'elles permettrait de copier-coller n'importe quel contenu en un seul geste.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.3,
+     "duree": 12.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Google et la cryptographie",
-     "texte": "Google annonce l'intégration de nouvelles protections au sein de son IA Gemini. L'objectif est d'empêcher l'affaiblissement des mécanismes de cryptographie pour renforcer la sécurité.",
+     "titre": "iPhone Duo 2 : photo améliorée",
+     "texte": "Apple prépare la seconde génération de son smartphone pliable, l'iPhone Duo 2. Pour cette édition, le géant américain miserait sur un appareil photo de pointe, s'inspirant des technologies déjà présentes sur l'iPhone 18 Pro.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 13.3,
+     "pays": "INT",
+     "source": "Clubic"
+    },
+    {
+     "titre": "Échiquier robotisé en promotion",
+     "texte": "Pour les amateurs d'échecs, le SenseRobot Chess Mini est une opportunité à saisir. Cet échiquier électronique doté d'un bras robotisé est proposé à 399 euros au lieu de 559 euros.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.1,
+     "pays": "INT",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Code source Windows 3.1 publié",
+     "texte": "Le code source de Windows 3.1, sorti il y a 34 ans, a été publié sur Internet Archive. Découvert sur un vieux CD lié à IBM, il est désormais accessible et fonctionnel pour les passionnés.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.2,
+     "duree": 12.5,
+     "pays": "INT",
+     "source": "Numerama"
+    },
+    {
+     "titre": "Claude : données système collectées",
+     "texte": "Anthropic a reconnu avoir collecté des données de configuration sur les ordinateurs via son intelligence artificielle Claude. Un module spécifique a été identifié et rapidement supprimé après confirmation de son utilisation.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 12.6,
+     "pays": "INT",
+     "source": "Next"
+    },
+    {
+     "titre": "Startup Battlefield : 16 meilleures startups",
+     "texte": "Le concours Startup Battlefield de TechCrunch a dévoilé ses seize meilleures startups dans les secteurs de l'e-commerce, du retail, du marketing et du divertissement. Une sélection de jeunes entreprises innovantes.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 12.2,
      "pays": "INT",
      "source": "TechCrunch"
     },
     {
-     "titre": "Intrusion chez Mistral AI",
-     "texte": "Mistral AI confirme une intrusion dans ses systèmes. L'entreprise française reconnaît ignorer la nature exacte des données potentiellement compromises et recommande des mesures de sécurité.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.5,
-     "pays": "INT",
-     "source": "Frandroid"
-    },
-    {
-     "titre": "Test enceinte JBL Cove P1",
-     "texte": "Nous avons testé la JBL Cove P1, une enceinte Wi-Fi nomade et étanche. Capable de passer du salon à la terrasse sans reconfiguration, elle promet une qualité sonore surprenante.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 11.2,
-     "pays": "INT",
-     "source": "Frandroid"
-    },
-    {
-     "titre": "Amendes.gouv.fr toujours hors service",
-     "texte": "Le site Amendes.gouv.fr est toujours inaccessible suite à un piratage. Trois jours après, aucun report des délais de paiement n'a été annoncé, malgré la continuité des sanctions.",
+     "titre": "Honor Robot Phone 2 : plus rapide",
+     "texte": "Honor semble vouloir accélérer la sortie de ses produits. Après un premier modèle sorti tardivement, le Honor Robot Phone 2 devrait arriver beaucoup plus rapidement sur le marché, selon les informations disponibles.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.2,
+     "duree": 12.1,
      "pays": "INT",
      "source": "Frandroid"
     }
