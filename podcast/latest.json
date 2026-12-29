@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-29",
- "genere": "2026-12-29T19:45:15",
+ "genere": "2026-12-29T22:49:08",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-29T19:46:21",
+   "genere": "2026-12-29T22:50:04",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.1,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 infos tech et télécoms à ne pas manquer ce soir."
+    "duree": 8.2,
+    "texte": "Bonsoir à toutes et à tous, bienvenue dans votre rendez-vous soir d'Algeria Tech. Voici 10 infos tech et télécoms pour vous."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.4,
-    "texte": "C'était Algeria Tech. Retrouvez-nous bientôt pour une nouvelle dose d'actualités technologiques."
+    "duree": 6.1,
+    "texte": "C'était votre rendez-vous soir d'Algeria Tech. Restez connectés pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Amélioration du cadre de vie citoyen",
-     "texte": "Le Président de la République a affirmé que l'État continuera à mobiliser des moyens importants. L'objectif est d'améliorer concrètement le cadre de vie de chaque citoyen sur le territoire national.",
+     "titre": "Experts saluent les orientations présidentielles",
+     "texte": "Des experts ont salué les orientations du président de la République visant à renforcer la synergie entre l'université, l'économie nationale et l'innovation. Ces mesures visent à dynamiser le tissu économique et à encourager la recherche appliquée.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 10.9,
-     "pays": "DZ",
-     "source": "Radio Algérie"
-    },
-    {
-     "titre": "Lien université-économie salué",
-     "texte": "Des experts ont salué les orientations du Président de la République. Elles visent à renforcer les liens entre l'université, l'économie nationale et l'innovation, un axe essentiel pour le développement.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.2,
+     "duree": 13.3,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Alternative à l'AirTag",
-     "texte": "Le Chipolo Pop est présenté comme une alternative intéressante à l'AirTag d'Apple. Il utilise le réseau Find My de l'iPhone et possède un trou pour l'attacher facilement sans accessoire.",
+     "titre": "Amélioration du cadre de vie citoyen",
+     "texte": "L'État s'engage à continuer de mobiliser des moyens considérables pour améliorer le cadre de vie des citoyens. C'est ce qu'a réaffirmé le Président de la République, soulignant l'importance du bien-être de la population.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 11.9,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Ports série vs parallèle expliqués",
+     "texte": "Découvrez la différence fondamentale entre les ports série et parallèle. Ils se distinguent par leur mode de transfert de données, et l'un d'eux a quasiment disparu de nos usages quotidiens.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.6,
+     "duree": 10.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Nouveaux LG Gram Pro avant CES",
-     "texte": "LG dévoile ses nouveaux ordinateurs portables Gram Pro avant le CES 2027. Le modèle phare de 17 pouces embarque une carte graphique NVIDIA GeForce RTX 5060 et un écran tactile WQXGA+.",
+     "titre": "Puce biométrique nationale en conception",
+     "texte": "Un projet ambitieux de conception et de développement d'une puce biométrique nationale est lancé. Il mobilise le CDTA et l'université de Boumerdès pour une avancée technologique made in Algeria.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.1,
+     "duree": 11.2,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Big Tech face au Congrès sur l'IA",
+     "texte": "Elon Musk, Mark Zuckerberg et Sam Altman témoigneront prochainement devant le Congrès américain. L'objectif est de discuter des enjeux cruciaux liés à la sécurité et à l'éthique de l'intelligence artificielle.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.9,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Démantèlement réseau faux vendeurs",
-     "texte": "À Alger, les services de sûreté ont démantelé un réseau criminel. Ces individus usurpaient l'identité de Naftal pour escroquer des citoyens en se faisant passer pour des vendeurs de pneus.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 10.9,
+     "titre": "Apple permet la personnalisation",
+     "texte": "Apple offre désormais plus de possibilités pour personnaliser ses produits. Gravez gratuitement vos AirPods, iPad ou AirTag pour une touche personnelle unique.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 9.7,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Conseils achat smartphone Samsung",
-     "texte": "Pour choisir un nouveau smartphone Samsung, il est conseillé de considérer plusieurs facteurs. L'adéquation entre la RAM, le processeur et vos applications est cruciale pour une bonne expérience.",
-     "mp3": "/podcast/fr/06.mp3",
+     "titre": "Sanctions lourdes en Ligue 1 Mobilis",
+     "texte": "La commission de discipline de la Ligue de football professionnel a sévi après le derby algérois. Six matchs de suspension ont été infligés à Chamseddine Bekouche suite aux incidents.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.4,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Primes pour l'encadrement universitaire",
+     "texte": "L'engagement scientifique des enseignants est récompensé par des primes pouvant atteindre soixante millions de centimes. Cet arrêté vise à valoriser leur rôle dans l'orientation et l'accompagnement des étudiants.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
+    },
+    {
+     "titre": "Alternative à l'AirTag",
+     "texte": "Découvrez une alternative intéressante à l'AirTag d'Apple. Le Chipolo Pop utilise le réseau Find My et intègre un trou pratique pour un attachement facile.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 9.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Nouveaux LG Gram Pro annoncés",
+     "texte": "LG dévoile ses nouveaux ordinateurs portables Gram Pro avant le CES 2027. Le modèle phare de 17 pouces embarque une carte graphique NVIDIA et un écran tactile WQXGA+.",
+     "mp3": "/podcast/fr/10.mp3",
      "duree": 11.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Lire ebooks Amazon sans Kindle",
-     "texte": "Il est possible de lire les ebooks d'Amazon même sans posséder de liseuse Kindle. L'application Kindle est disponible gratuitement sur les plateformes iOS et Android pour en profiter.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Test TV Haier H65S90GUX",
-     "texte": "Le téléviseur Haier H65S90GUX de 65 pouces QLED 144 Hz a été testé. Il offre des couleurs justes, mais son potentiel HDR plafonne sous les 300 cd/m² selon les mesures.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.9,
-     "pays": "INT",
-     "source": "Frandroid"
-    },
-    {
-     "titre": "Néoclouds sous pression",
-     "texte": "Les néoclouds, qui louent la puissance de calcul pour l'IA, sont dans le viseur de Wall Street. Leur niveau d'endettement pourrait poser problème en cas de revenus insuffisants.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.0,
-     "pays": "INT",
-     "source": "Le Figaro Tech"
-    },
-    {
-     "titre": "Sam Altman et son bunker",
-     "texte": "Sam Altman, figure clé du boom de l'IA, semble anticiper un avenir incertain. Il aurait fait construire un véritable bunker personnel pour se protéger de potentiels dangers.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 10.8,
-     "pays": "INT",
-     "source": "Clubic"
     }
    ]
   },
