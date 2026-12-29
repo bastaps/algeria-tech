@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-29",
- "genere": "2026-12-29T15:56:16",
+ "genere": "2026-12-29T19:45:15",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-29T15:57:21",
+   "genere": "2026-12-29T19:46:21",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.6,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Voici 10 informations pour éclairer votre soirée."
+    "duree": 7.1,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 infos tech et télécoms à ne pas manquer ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.1,
-    "texte": "C'est tout pour ce soir, restez connectés à Algeria Tech pour vos prochaines infos."
+    "duree": 6.4,
+    "texte": "C'était Algeria Tech. Retrouvez-nous bientôt pour une nouvelle dose d'actualités technologiques."
    },
    "items": [
     {
-     "titre": "Amélioration du cadre de vie",
-     "texte": "Le Président de la République a souligné que l'État continuera à mobiliser des moyens considérables pour améliorer le cadre de vie des citoyens algériens. C'est un engagement fort pour le bien-être de la population.",
+     "titre": "Amélioration du cadre de vie citoyen",
+     "texte": "Le Président de la République a affirmé que l'État continuera à mobiliser des moyens importants. L'objectif est d'améliorer concrètement le cadre de vie de chaque citoyen sur le territoire national.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 11.5,
+     "duree": 10.9,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Choisir un smartphone Samsung",
-     "texte": "Pour l'achat d'un nouveau smartphone Samsung, il est conseillé de faire correspondre la RAM et le processeur aux applications utilisées. La performance du processeur a un impact majeur sur l'expérience utilisateur.",
+     "titre": "Lien université-économie salué",
+     "texte": "Des experts ont salué les orientations du Président de la République. Elles visent à renforcer les liens entre l'université, l'économie nationale et l'innovation, un axe essentiel pour le développement.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.9,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Lire des ebooks Amazon",
-     "texte": "Pas besoin d'un appareil Kindle pour lire les ebooks d'Amazon. L'application Kindle est disponible gratuitement sur iOS et Android, permettant un accès facile à votre bibliothèque numérique.",
-     "mp3": "/podcast/fr/03.mp3",
      "duree": 11.2,
      "pays": "DZ",
+     "source": "APS"
+    },
+    {
+     "titre": "Alternative à l'AirTag",
+     "texte": "Le Chipolo Pop est présenté comme une alternative intéressante à l'AirTag d'Apple. Il utilise le réseau Find My de l'iPhone et possède un trou pour l'attacher facilement sans accessoire.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 10.6,
+     "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Marché des pneus en Algérie",
-     "texte": "Après l'annonce de la production de 2 millions d'unités, le marché des pneus en Algérie fait face à des défis. Trouver la bonne dimension à un prix raisonnable reste difficile pour les automobilistes et transporteurs.",
+     "titre": "Nouveaux LG Gram Pro avant CES",
+     "texte": "LG dévoile ses nouveaux ordinateurs portables Gram Pro avant le CES 2027. Le modèle phare de 17 pouces embarque une carte graphique NVIDIA GeForce RTX 5060 et un écran tactile WQXGA+.",
      "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.8,
+     "duree": 13.1,
      "pays": "DZ",
-     "source": "Algérie360"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Google et la cryptographie",
-     "texte": "Google s'engage à empêcher ses modèles d'IA Gemini de compromettre la cryptographie. Des garde-fous seront ajoutés pour interdire explicitement de telles tentatives, renforçant la sécurité des protocoles.",
+     "titre": "Démantèlement réseau faux vendeurs",
+     "texte": "À Alger, les services de sûreté ont démantelé un réseau criminel. Ces individus usurpaient l'identité de Naftal pour escroquer des citoyens en se faisant passer pour des vendeurs de pneus.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Android XR : au-delà des lunettes",
-     "texte": "Android XR propose une expérience immersive via différents appareils, pas seulement des casques ou des lunettes. Les casques fermés, comme le Samsung Galaxy XR, représentent une catégorie d'appareils distincte.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Visa nomade numérique en Europe",
-     "texte": "Pour s'installer en Europe avec un visa nomade numérique en 2027, les conditions varient. En Espagne, par exemple, les télétravailleurs devront justifier de revenus plus élevés dès le 1er janvier.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.9,
+     "duree": 10.9,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "Levée de fonds pour iSchool",
-     "texte": "La startup égyptienne iSchool, spécialisée dans l'éducation technologique, a obtenu un financement de 408 000 dollars. Cet investissement vise à soutenir son expansion dans l'éducation à l'intelligence artificielle.",
+     "titre": "Conseils achat smartphone Samsung",
+     "texte": "Pour choisir un nouveau smartphone Samsung, il est conseillé de considérer plusieurs facteurs. L'adéquation entre la RAM, le processeur et vos applications est cruciale pour une bonne expérience.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Lire ebooks Amazon sans Kindle",
+     "texte": "Il est possible de lire les ebooks d'Amazon même sans posséder de liseuse Kindle. L'application Kindle est disponible gratuitement sur les plateformes iOS et Android pour en profiter.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 10.5,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Test TV Haier H65S90GUX",
+     "texte": "Le téléviseur Haier H65S90GUX de 65 pouces QLED 144 Hz a été testé. Il offre des couleurs justes, mais son potentiel HDR plafonne sous les 300 cd/m² selon les mesures.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.0,
+     "duree": 12.9,
      "pays": "INT",
-     "source": "Wamda"
+     "source": "Frandroid"
     },
     {
-     "titre": "Wafi Health lève des fonds",
-     "texte": "La startup saoudienne Wafi Health, active dans la santé et l'IA, a conclu une première levée de fonds auprès d'investisseurs providentiels. Les détails financiers n'ont pas été dévoilés.",
+     "titre": "Néoclouds sous pression",
+     "texte": "Les néoclouds, qui louent la puissance de calcul pour l'IA, sont dans le viseur de Wall Street. Leur niveau d'endettement pourrait poser problème en cas de revenus insuffisants.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.9,
+     "duree": 10.0,
      "pays": "INT",
-     "source": "Wamda"
+     "source": "Le Figaro Tech"
     },
     {
-     "titre": "Collecteur de données Claude Desktop",
-     "texte": "Anthropic a confirmé avoir supprimé le mécanisme de collecte de données de Claude Desktop. Les données collectées durant la phase de test seront supprimées, impactant moins de 10% des utilisateurs.",
+     "titre": "Sam Altman et son bunker",
+     "texte": "Sam Altman, figure clé du boom de l'IA, semble anticiper un avenir incertain. Il aurait fait construire un véritable bunker personnel pour se protéger de potentiels dangers.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.6,
+     "duree": 10.8,
      "pays": "INT",
-     "source": "BleepingComputer"
+     "source": "Clubic"
     }
    ]
   },
