@@ -721,6 +721,24 @@
       "source_type": "rss"
     },
     {
+      "id": "030d551d719aa567",
+      "source_name": "Algérie Poste",
+      "source_short": "AP",
+      "source_color": "#F9A825",
+      "category": "Infrastructure",
+      "category_icon": "✉️",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTBNT1AySmJwNUwtdG41ZWYtV3NiRVpSZHdOcFdveEFmUFAyQnlDZXlPbVgzLTVUM1lxUXZGdkpWY1d0RHg0QU1Mdk04SEJMSl9ubW9pbTA3MDJWTmVjdkY0NlJTaHNsQXpZNnpiTS1BV0ZxeFJGNU9tY1BEODlMUWh3?oc=5",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 14:04:45 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Algérie Poste lance un appel national aux artistes plasticiens : de quoi s'agit-il ? Comment postuler ? - Algerie360 — Algérie Poste lance un appel national aux artistes plasticiens : de quoi s'agit-il ? Comment postuler ? Algerie360",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
       "id": "c5f3d633d3a4916d",
       "source_name": "Algérie Poste",
       "source_short": "AP",
@@ -1061,24 +1079,6 @@
         "en": ""
       },
       "source_type": "youtube"
-    },
-    {
-      "id": "41987beca74e3cfd",
-      "source_name": "Algérie Télécom Satellite (ATS)",
-      "source_short": "ATS",
-      "source_color": "#1A237E",
-      "category": "Infrastructure",
-      "category_icon": "🛰️",
-      "url": "https://www.facebook.com/atsofficiel",
-      "image": "",
-      "date": "2026-12-08T14:33:40+00:00",
-      "lang_source": "fr",
-      "text": {
-        "fr": "🔵 SOLUTIONS DE COMMUNICATION MARITIME À travers ses solutions de télécommunications par satellite, Algérie Télécom Satellite accom… — 🔵 SOLUTIONS DE COMMUNICATION MARITIME\nÀ travers ses solutions de télécommunications par satellite, Algérie Télécom Satellite accompagne les professionnels du secteur maritime en leur offrant une connectivité fiable et continue, même au large.\nDes communications essentielles pour assurer la continuit",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "facebook"
     },
     {
       "id": "52fcd3c4363548f4",
@@ -1441,6 +1441,168 @@
       "source_type": "web"
     },
     {
+      "id": "64d6c5301a81c0b5",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 15:28:04 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android — Après avoir désactivé un module d'inspection des postes de travail intégré à Claude Desktop, Anthropic reconnaît avoir mené une expérimentation similaire sur ses applications mobiles. Si les comptes Team et Enterprise sont exclus du test sur ordinateur, les utilisateurs de comptes personnels sur des",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "8ee8ad76d3f6806b",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 15:15:50 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300 — Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre GPU Nvidia B300, contre huit en BF16. Les essais de l'éditeur révèlent toutefois les limites de la quantification du cache KV en 4 bi",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "357521da0949b8f5",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield — While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "922bb95f3bdb3140",
+      "source_name": "Le Monde Informatique",
+      "source_short": "LMI",
+      "source_color": "#1565C0",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 14:56:49 GMT",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données — Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage d'une plateforme documentaire externe.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "8582c671debd436a",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/pratique/12-projets-que-jai-developpes-en-collaboration-avec-claude-et-codex-en-2026-dont-ma-boutique-etsy-510188.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 13:00:40 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "12 projets que j'ai développés en collaboration avec Claude et Codex en 2026, dont ma boutique Etsy — J'ai utilisé Claude Code et ChatGPT Codex pour développer plusieurs projets au cours de l'année écoulée, dont certains ont abouti à des produits ou à des mises à jour que j'ai livrés à mes clients.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "5d1291f9220752b6",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/actualites/nexpublica-instrument-souverain-de-la-caisse-des-depots-sur-lagentique-511070.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 12:53:53 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Nexpublica, instrument souverain de la Caisse des Dépôts sur l’agentique — Pour tirer l’adoption de l’IA dans les collectivités, la Caisse prend une participation dans Nexpublica aux côtés de Bain Capital Europe. L’éditeur avait été créé initialement par la Caisse des Dépôts.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "7e3514f974925859",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/29/produits-phytosanitaires-a-usage-agricole-lalgerie-interdit-12-substances-actives-a-partir-de-janvier-2027/",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 11:39:52 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Produits phytosanitaires à usage agricole : l’Algérie interdit 12 substances actives à partir de janvier 2027 — L’Algérie interdit à l’homologation, à la fabrication et à l’importation 12 substances actives utilisées dans les produits phytosanitaires à usage agricole, et ce, à compter du 1er janvier 2027. La liste des substances actives interdites a été notifiée aux opérateurs économiques importateurs et fabr",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "c36ff79b9e64f65e",
+      "source_name": "ZDNet France",
+      "source_short": "ZD",
+      "source_color": "#283593",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://www.zdnet.fr/actualites/voyage-les-compagnies-aeriennes-interdiront-les-batteries-externes-de-grande-capacite-a-compter-du-1er-janvier-511057.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 10:17:37 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Voyage : les compagnies aériennes interdiront les batteries externes de grande capacité à compter du 1er janvier — Dès le premier jour de 2027, la nouvelle réglementation n’autorise pas aux passagers de transporter de power bank d'une capacité supérieure à 100 Wh. Sachant que la valeur en mAh indiquée ne vous permet pas de savoir automatiquement si la vôtre est permise, voici quoi vérifier.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "caa3d0e530a92890",
+      "source_name": "ItMag DZ",
+      "source_short": "ITM",
+      "source_color": "#00695C",
+      "category": "Médias TIC",
+      "category_icon": "💡",
+      "url": "https://www.itmag.dz/2026/12/29/entretien-avec-mohamed-riyadh-baghdadi-accelerer-la-science-sans-perdre-la-main/",
+      "image": "",
+      "date": "Tue, 29 Dec 2026 08:50:03 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Entretien avec Mohamed Riyadh Baghdadi : Accélérer la science sans perdre la main — Spécialiste des compilateurs et de l'intelligence artificielle, Mohamed Riyadh Baghdadi nous a fait l'honneur de répondre à nos questions. Contacté sur les réseaux sociaux, il a réagi très rapidement. Découvrez d'abord son parcours, puis cet échange éclairant.",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
       "id": "2c3e9bd49bf899eb",
       "source_name": "Algérie Éco",
       "source_short": "AEC",
@@ -1531,6 +1693,24 @@
       "source_type": "rss"
     },
     {
+      "id": "3352176bbec7dfb3",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "image": "",
+      "date": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 — As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
       "id": "b4fe6d654e745257",
       "source_name": "Algérie Éco",
       "source_short": "AEC",
@@ -1543,6 +1723,60 @@
       "lang_source": "fr",
       "text": {
         "fr": "Les exportations du Brésil vers l’Algérie ont atteint 2,3 milliards de dollars à fin novembre — Les exportations du Brésil vers l’Algérie ont atteint 2,3 milliards de dollars entre janvier et novembre 2026, enregistrant une progression de 11 % par rapport à la même période de l’année précédente. Cette évolution est notamment portée par l’augmentation des ventes de soja, de maïs et de minerai d",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "dfa68437ceacf95b",
+      "source_name": "TechCrunch",
+      "source_short": "TC",
+      "source_color": "#1D8348",
+      "category": "Tech International",
+      "category_icon": "🌍",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "image": "",
+      "date": "Mon, 28 Dec 2026 19:08:14 +0000",
+      "lang_source": "en",
+      "text": {
+        "en": "How Hinge is courting an AI-wary Gen Z — Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+        "ar": "",
+        "fr": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "e905b7477a54d119",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/28/nouveau-chu-de-tizi-ouzou-la-reception-prevue-au-premier-trimestre-2027/",
+      "image": "",
+      "date": "Mon, 28 Dec 2026 18:46:46 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Nouveau CHU de Tizi-Ouzou : la réception prévue au premier trimestre 2027 — Le nouveau centre hospitalo-universitaire (CHU) de Tizi-Ouzou sera réceptionné au cours du premier trimestre 2027. L’annonce a été faite par le président de la République, Abdelmadjid Tebboune, dans un discours à la nation prononcé, ce lundi 28 décembre, devant les deux chambres du Parlement, réunie",
+        "ar": "",
+        "en": ""
+      },
+      "source_type": "rss"
+    },
+    {
+      "id": "df95efa07058733a",
+      "source_name": "Algérie Éco",
+      "source_short": "AEC",
+      "source_color": "#2E7D32",
+      "category": "Médias TIC",
+      "category_icon": "📊",
+      "url": "https://algerie-eco.com/2026/12/28/station-de-fouka-2-un-projet-de-valorisation-de-la-saumure-issue-du-dessalement-deau-de-mer/",
+      "image": "",
+      "date": "Mon, 28 Dec 2026 18:09:58 +0000",
+      "lang_source": "fr",
+      "text": {
+        "fr": "Station de Fouka 2 : un projet de valorisation de la saumure issue du dessalement d’eau de mer — La ministre de l’Environnement et de la Qualité de vie, Kaouter Krikou, a inspecté lundi à l’usine de dessalement de l’eau de mer de Fouka 2 (Tiapsa), en compagnie du président du Haut conseil de la communauté scientifique nationale à l’étranger, le professeur Elias Zerhouni, un projet de valorisati",
         "ar": "",
         "en": ""
       },
@@ -5165,250 +5399,16 @@
         "fr": ""
       },
       "source_type": "rss"
-    },
-    {
-      "id": "36a948372e011b44",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 22:30:13 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates — In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "d4585979f4441154",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 22:19:44 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension — The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "8353f3abfb49dbd7",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/12/18/alger-fermeture-du-pont-entre-baraki-et-gue-de-constantine-pendant-trois-mois/",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 21:45:17 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Alger : fermeture du pont entre Baraki et Gué de Constantine pendant trois mois — Les services de la wilaya d’Alger ont annoncé la fermeture temporaire du pont au niveau du Chemin de wilaya (CW) 14, reliant les communes de Baraki et de Gué de Constantine, pour une durée de trois (3) mois à compter de vendredi à minuit, en vue de la réalisation de travaux de maintenance, indique v",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "240bd4d259be0c72",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/12/18/transport-de-voyageurs-en-algerie-plus-de-1-500-operateurs-prives-cessent-leur-activite/",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 21:00:03 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Transport de voyageurs en Algérie : plus de 1 500 opérateurs privés cessent leur activité — Plus de 1 500 transporteurs privés ont quitté le secteur des transports en Algérie sans procéder au renouvellement de leurs bus, malgré les aides financières et les exonérations fiscales mises en place par l’État. C’est ce qu’a révélé jeudi 17 décembre le ministre des Transports, Saïd Sayoud, devant",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "0e0621b8ee3c6f2a",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. — Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "32fac7c5e1f07087",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 19:29:10 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt — In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "47841fdbf75705e6",
-      "source_name": "Silicon.fr",
-      "source_short": "SI",
-      "source_color": "#558B2F",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 17:58:16 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "5 questions pratiques que l’IA a posées en 2026 — À partir de son traitement du sujet en 2026, Slicon.fr recontextualise 5 axes de questionnement sur l'IA. The post 5 questions pratiques que l’IA a posées en 2026 appeared first on Silicon.fr .",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "edcbd85e2df451c2",
-      "source_name": "Le Monde Informatique",
-      "source_short": "LMI",
-      "source_color": "#1565C0",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 17:38:02 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents — Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le fournisseur mise sur une consommation réduite de tokens, une exécution plus rapide et une meilleure coordination des sous-agents pou",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "a0216c34cf6f0cea",
-      "source_name": "Algérie Éco",
-      "source_short": "AEC",
-      "source_color": "#2E7D32",
-      "category": "Médias TIC",
-      "category_icon": "📊",
-      "url": "https://algerie-eco.com/2026/12/18/face-a-la-crise-stellantis-reduit-ses-capacites-de-production/",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 17:36:36 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Face à la crise, Stellantis réduit ses capacités de production — Confronté à une chute de ses ventes et de ses marges, le constructeur automobile Stellantis a ralenti la production dans de nombreuses usines. L’état des finances et les flottements stratégiques du géant de l’automobile, qui inquiètent investisseurs et salariés, ont amené jeudi le groupe à démentir",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "93c3fa3eeef408ef",
-      "source_name": "ZDNet France",
-      "source_short": "ZD",
-      "source_color": "#283593",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.zdnet.fr/pratique/applications-android-oubliees-2-methodes-rapides-pour-faire-le-tri-sans-risque-et-une-alternative-510563.htm?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 17:26:30 +0000",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Applications Android oubliées : 2 méthodes rapides pour faire le tri sans risque (et une alternative) — Laisser traîner d'anciennes applications sur son smartphone Android grignote le stockage et expose parfois vos données à des failles. Voici deux méthodes natives pour faire le ménage rapidement — plus l'option d'archivage si vous hésitez à tout effacer.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "67504ac4d05c1fcc",
-      "source_name": "Le Monde Informatique",
-      "source_short": "LMI",
-      "source_color": "#1565C0",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.lemondeinformatique.fr/it-direction/qualcomm-confirme-des-suppressions-de-postes-dans-le-monde-et-chez-alphawave",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 16:51:24 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Qualcomm confirme des suppressions de postes dans le monde et chez Alphawave — Le fabricant américain de semi-conducteurs Qualcomm engage une réduction de ses effectifs à l'échelle mondiale. Environ 5 % des salariés issus d'Alphawave, société britannique acquise fin 2025, devraient également quitter l'entreprise.",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "036af853acab83db",
-      "source_name": "TechCrunch",
-      "source_short": "TC",
-      "source_color": "#1D8348",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "lang_source": "en",
-      "text": {
-        "en": "OpenAI adds live video chat to ChatGPT — This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "ar": "",
-        "fr": ""
-      },
-      "source_type": "rss"
-    },
-    {
-      "id": "442133d8668f69c1",
-      "source_name": "Le Monde Informatique",
-      "source_short": "LMI",
-      "source_color": "#1565C0",
-      "category": "Tech International",
-      "category_icon": "🌍",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
-      "image": "",
-      "date": "Fri, 18 Dec 2026 15:54:19 GMT",
-      "lang_source": "fr",
-      "text": {
-        "fr": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud — Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de conformité vise notamment à limiter les contournements des restrictio",
-        "ar": "",
-        "en": ""
-      },
-      "source_type": "rss"
     }
   ],
-  "lastUpdated": "2026-12-29T02:18:15.649040+00:00",
+  "lastUpdated": "2026-12-29T15:43:28.414769+00:00",
   "stats": {
     "Ministère": 20,
     "Opérateurs": 20,
     "Infrastructure": 20,
     "Équipementiers": 20,
-    "Médias TIC": 74,
-    "Tech International": 146
+    "Tech International": 145,
+    "Médias TIC": 75
   },
   "total": 300
 }
