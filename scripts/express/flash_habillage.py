@@ -102,6 +102,11 @@ def intro(t: float, nom: str, rubrique: str, date_txt: str) -> Image.Image:
         img.paste(logo, (W // 2 - cote // 2, cy - cote // 2), logo)
     e2 = _ease((t - 0.35) / 0.8)
     f1, f2, fx = X.police(104), X.police(40), X.police(34)
+    fa = X.police(46)
+    wa = int(fa.getlength("ALGÉRIE")) + 70
+    ya = H // 2 - 92
+    d.rounded_rectangle((W // 2 - wa // 2, ya, W // 2 + wa // 2, ya + 66), radius=14, fill=(*JAUNE, int(255 * e2)))
+    d.text((W // 2, ya + 33), "ALGÉRIE", font=fa, fill=(20, 20, 20, int(255 * e2)), anchor="mm")
     y = H // 2 + 40
     x = int(W // 2 + (1 - e2) * 260)
     d.text((x, y), nom.upper(), font=f1, fill=(255, 255, 255, int(255 * e2)), anchor="mm")
@@ -166,7 +171,11 @@ def calque(titre: str, rubrique: str, date_txt: str, marque: str) -> Image.Image
     while int(fv.getlength(arabe(rubrique.upper()))) + 36 + x + 12 > W - 30 and fv.size > 20:
         fv = X.police(fv.size - 2)
     x = _badge(d, x + 12, y0 + 20, rubrique.upper(), VERT, fv, 56)
-    d.text((xb, y0 + 100), arabe(date_txt), font=X.police(28, grasse=False), fill=(240, 240, 240), anchor="lm")
+    fa = X.police(26)
+    wa = int(fa.getlength("ALGÉRIE")) + 28
+    d.rounded_rectangle((xb, y0 + 84, xb + wa, y0 + 118), radius=8, fill=(*JAUNE, 255))
+    d.text((xb + wa // 2, y0 + 101), "ALGÉRIE", font=fa, fill=(20, 20, 20), anchor="mm")
+    d.text((xb + wa + 14, y0 + 101), arabe(date_txt), font=X.police(28, grasse=False), fill=(240, 240, 240), anchor="lm")
     ft = X.police(54)
     for i, ligne in enumerate(_lignes(ft, titre, 930)[:3]):
         yy = 210 + i * 70
