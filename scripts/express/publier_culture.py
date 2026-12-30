@@ -10,6 +10,7 @@ import os
 import shutil
 import subprocess
 import sys
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -17,6 +18,29 @@ RACINE = Path(__file__).resolve().parents[2]
 MANIFESTE = RACINE / "data" / "culture-latest.json"
 URL_PUBLIQUE = os.environ.get("VIDEOS_PUBLIC_URL", "https://bastaps.github.io/algeria-tech-videos").rstrip("/")
 GARDER = 60
+PROTEGE = RACINE / "data" / "culture-protege.json"      # vidéos déjà programmées dans la Régie : jamais effacées du dépôt vidéos
+
+
+def protegees() -> set:
+    try:
+        return set(json.loads(PROTEGE.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        return set()
+
+
+def deposer_regie(entree: dict, date: str):
+    """Dépose la fiche (Facebook, YouTube, TikTok) « à approuver » dans la Régie à la date voulue (AAAA-MM-JJTHH:MM, heure d'Alger)."""
+    cle = os.environ.get("REGIE_EXEC_KEY", "")
+    if not cle:
+        print("[publier_culture] REGIE_EXEC_KEY absent : fiche non déposée dans la Régie")
+        return
+    corps = {"date": date, "paquet": {"id": entree["id"], "titre": entree["titre"], "texte": entree["texte"], "media": entree["mp4Url"], "lien": entree.get("url", ""), "tags": ""},
+             "meta": {"rubrique": entree.get("rubrique", ""), "sensible": entree.get("sensible", False), "src": entree.get("source", ""), "srcUrl": entree.get("url", ""),
+                      "poster": entree.get("poster", ""), "langue": entree.get("langue", "fr"), "voix": ", ".join(entree.get("voix", [])) if isinstance(entree.get("voix"), list) else str(entree.get("voix", ""))}}
+    req = urllib.request.Request("https://regie-bastaps.pages.dev/api/exec/fiche", data=json.dumps(corps).encode("utf-8"),
+                                 headers={"Content-Type": "application/json", "X-Exec-Key": cle, "User-Agent": "Mozilla/5.0"}, method="POST")
+    with urllib.request.urlopen(req, timeout=60) as r:
+        print(f"[publier_culture] fiche déposée dans la Régie pour le {date} : {r.read().decode()[:80]}")
 
 
 def deposer(meta_path: Path, dossier: Path, reserve: bool) -> dict:
@@ -52,8 +76,10 @@ def main():
         entree = deposer(Path(chemin), dossier, reserve)
         liste = [entree] + [x for x in liste if x.get("id") != entree["id"]]
         print(f"[publier_culture] {entree['id']} -> {entree['mp4Url']}")
+        if os.environ.get("PLACER"):
+            deposer_regie(entree, os.environ["PLACER"])
     liste = liste[:GARDER]
-    gardes = {x["id"] for x in liste}
+    gardes = {x["id"] for x in liste} | protegees()
     for f in dossier.iterdir():
         if f.suffix in (".mp4", ".jpg") and f.stem not in gardes:
             f.unlink()
