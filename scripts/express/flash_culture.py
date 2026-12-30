@@ -268,10 +268,36 @@ def choisir_creneau(creneau: str, mmjj: str = ""):
     return (e, e["rubrique"]) if e else (None, "")
 
 
+def infos_pratiques(url: str) -> str:
+    """Date, heure et prix lus sur la page officielle de l'Opéra d'Alger (operaalger.dz) : une phrase de faits vérifiables, ou vide."""
+    if "operaalger.dz" not in url:
+        return ""
+    try:
+        h = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=30).text
+    except Exception:
+        return ""
+    texte = re.sub(r"<[^>]+>", " ", h)
+    texte = " ".join(texte.split())
+    d = re.search(r"Start Date\s*(\d{2})/(\d{2})/(\d{4})\s*(\d{2}:\d{2})", texte)
+    p = re.search(r"Price\s*(\d+)\s*DZD", texte)
+    if not d:
+        return ""
+    mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+    jour = "1er" if d.group(1) == "01" else str(int(d.group(1)))
+    heure = d.group(4).replace(":", " h ")
+    phrase = f"Rendez-vous le {jour} {mois[int(d.group(2)) - 1]} {d.group(3)} à {heure} à l'Opéra d'Alger Boualem-Bessaïh"
+    if p:
+        phrase += f", billet à {int(p.group(1))} dinars"
+    return phrase + "."
+
+
 def promotion(url: str, nom: str):
     """Vidéo de promotion d'un lieu / événement à partir d'une page officielle : TOUJOURS soumise à l'approbation."""
     corps = X.lire_article({"url": url, "summary": ""}).get("corps", "")
     phrases = [p.strip() for p in re.split(r"(?<=[.!?])\s+", corps) if len(p.strip()) > 50][:6]
+    pratique = infos_pratiques(url)
+    if pratique:
+        phrases = [pratique] + phrases[:5]
     if len(phrases) < 2:
         return None
     from urllib.parse import urlparse
