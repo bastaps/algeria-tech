@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T09:57:52.530Z",
+  "generated": "2026-12-30T14:52:18.444Z",
   "mode": "monthly",
   "period": "2026-12",
   "period_label": "Décembre 2026",
@@ -14,18 +14,18 @@
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 116,
+      "count": 114,
       "prev_count": 116,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -2,
+      "trend_pct": -2
     },
     {
       "key": "Cybersecurite",
       "emoji": "🔒",
-      "count": 34,
+      "count": 38,
       "prev_count": 34,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 4,
+      "trend_pct": 12
     },
     {
       "key": "Operateurs & Telecom",
@@ -38,10 +38,10 @@
     {
       "key": "5G & Reseaux Mobiles",
       "emoji": "📡",
-      "count": 20,
+      "count": 21,
       "prev_count": 20,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 1,
+      "trend_pct": 5
     },
     {
       "key": "Startups & Innovation",
@@ -70,10 +70,10 @@
     {
       "key": "Cloud & Data Center",
       "emoji": "☁️",
-      "count": 10,
+      "count": 9,
       "prev_count": 10,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -1,
+      "trend_pct": -10
     },
     {
       "key": "Regulation & Politique",
@@ -86,24 +86,24 @@
     {
       "key": "Satellite & Spatial",
       "emoji": "🛰️",
-      "count": 3,
+      "count": 4,
       "prev_count": 3,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 1,
+      "trend_pct": 33
     }
   ],
   "sentiment": {
-    "positive": 109,
-    "negative": 50,
-    "neutral": 303,
-    "positive_pct": 24,
+    "positive": 108,
+    "negative": 53,
+    "neutral": 301,
+    "positive_pct": 23,
     "negative_pct": 11,
-    "neutral_pct": 66
+    "neutral_pct": 65
   },
   "top_sources": [
     {
       "source": "TechCrunch",
-      "count": 64
+      "count": 63
     },
     {
       "source": "ZDNet France",
@@ -123,8 +123,9 @@
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 116 occurrences dans les publications.",
-    "Sentiment equilibre ce mois : 24% positif, 11% negatif sur 462 publications."
+    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 114 occurrences dans les publications.",
+    "\"Satellite & Spatial\" en forte hausse : +33% par rapport a le mois precedent.",
+    "Sentiment equilibre ce mois : 23% positif, 11% negatif sur 462 publications."
   ],
   "previous_period": {
     "period": "2026-12",
