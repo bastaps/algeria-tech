@@ -600,6 +600,51 @@ def clips_video(requetes, dossier: Path, n: int = 2) -> list:
     return sortie
 
 
+def commons_clips(requetes, dossier: Path, n: int = 2) -> list:
+    """Vraies vidéos libres de Wikimedia Commons (webm/ogv, CC0, domaine public, CC BY, CC BY-SA) sur l'Algérie : lieux, danses, musique.
+    Retourne [{fichier, credit, url}]. Jamais bloquant."""
+    requetes = [requetes] if isinstance(requetes, str) else list(requetes or [])
+    sortie, vues = [], set()
+    dossier.mkdir(parents=True, exist_ok=True)
+    for q in requetes:
+        if len(sortie) >= n:
+            break
+        try:
+            r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+                "action": "query", "generator": "search", "gsrsearch": q + " filetype:video", "gsrnamespace": 6, "gsrlimit": 15,
+                "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime|mediatype", "format": "json"})
+            pages = (r.json().get("query") or {}).get("pages", {})
+        except Exception as ex:
+            X.journal(f"clips Commons indisponibles ({type(ex).__name__})")
+            continue
+        for p in sorted(pages.values(), key=lambda p: p.get("index", 0)):
+            if len(sortie) >= n:
+                break
+            ii = (p.get("imageinfo") or [{}])[0]
+            meta = ii.get("extmetadata", {})
+            licence = (meta.get("LicenseShortName", {}).get("value") or "").strip()
+            if (not LICENCE_OK.search(licence) or ii.get("mediatype") != "VIDEO" or ii.get("url") in vues
+                    or TITRE_KO.search(p.get("title", "")) or ii.get("size", 0) > 30 * (1 << 20) or ii.get("size", 0) < 100_000):
+                continue
+            vues.add(ii.get("url"))
+            f = dossier / f"cc{len(sortie)}{Path(ii['url']).suffix or '.webm'}"
+            try:
+                with requests.get(ii["url"], stream=True, timeout=120, headers=UA) as rr:
+                    rr.raise_for_status()
+                    with open(f, "wb") as fh:
+                        for bloc in rr.iter_content(1 << 20):
+                            fh.write(bloc)
+                if X.duree(f) < 2.0:
+                    continue
+            except Exception as ex:
+                X.journal(f"clip Commons ignoré ({type(ex).__name__})")
+                continue
+            auteur = " ".join(re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value") or "").split())[:40] or "auteur inconnu"
+            sortie.append({"fichier": f, "url": ii.get("descriptionurl", ""), "credit": f"Vidéo : {auteur} · {licence} · Wikimedia Commons"})
+    X.journal(f"clips Commons retenus : {len(sortie)}")
+    return sortie
+
+
 def fond_photo(photo: dict) -> Image.Image:
     img = photo["img"]
     k = max(W / img.width, H / img.height)
@@ -741,6 +786,7 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     if len(photos) < 2:
         photos += pixabay_images(requetes, 3 - len(photos))
     clips = [None] * len(scenes)
+    vrais_clips = commons_clips(requetes, dossier / "cc", 2)          # vraies vidéos de l'Algérie (Commons) : une scène sur deux quand elles existent
     for i, q in enumerate((red.get("videos") or [])[:len(scenes)]):
         if i >= len(photos):                                       # clip d'ambiance seulement pour les scènes sans photo
             clips[i] = un_clip(q, dossier / f"clip{i}")
@@ -757,7 +803,12 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     for i, (sc, v) in enumerate(zip(scenes, vs)):
         f = dossier / f"plan{i}.mp4"
         a, b2 = bornes[i], bornes[i + 1]
-        if i < len(photos):
+        if i % 2 == 1 and vrais_clips:
+            vc = vrais_clips.pop(0)
+            FH.plan_clip(vc["fichier"], b2 - a, f)
+            credit = vc["credit"]
+            utilises.append(("clip", i))
+        elif i < len(photos):
             FH.plan_photo(photos[i]["img"], b2 - a, f, e["id"] + str(i))
             credit = photos[i]["credit"]
             utilises.append(("photo", i))
