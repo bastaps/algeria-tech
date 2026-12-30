@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-12-29",
- "genere": "2026-12-29T22:49:08",
+ "date": "2026-12-30",
+ "genere": "2026-12-30T15:08:36",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-29T22:50:04",
+   "genere": "2026-12-30T15:09:23",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 8.2,
-    "texte": "Bonsoir à toutes et à tous, bienvenue dans votre rendez-vous soir d'Algeria Tech. Voici 10 infos tech et télécoms pour vous."
+    "duree": 7.0,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.1,
-    "texte": "C'était votre rendez-vous soir d'Algeria Tech. Restez connectés pour plus d'actualités."
+    "duree": 6.3,
+    "texte": "Merci de nous avoir suivis. Retrouvez-nous bientôt pour une nouvelle édition d'Algeria Tech."
    },
    "items": [
     {
-     "titre": "Experts saluent les orientations présidentielles",
-     "texte": "Des experts ont salué les orientations du président de la République visant à renforcer la synergie entre l'université, l'économie nationale et l'innovation. Ces mesures visent à dynamiser le tissu économique et à encourager la recherche appliquée.",
+     "titre": "Université, économie et innovation liées",
+     "texte": "Des experts saluent les orientations présidentielles visant à renforcer les liens entre l'université, l'économie nationale et l'innovation. Ces mesures sont vues comme un levier essentiel pour le développement technologique et économique du pays.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.3,
+     "duree": 12.6,
      "pays": "DZ",
      "source": "APS"
     },
     {
-     "titre": "Amélioration du cadre de vie citoyen",
-     "texte": "L'État s'engage à continuer de mobiliser des moyens considérables pour améliorer le cadre de vie des citoyens. C'est ce qu'a réaffirmé le Président de la République, soulignant l'importance du bien-être de la population.",
+     "titre": "Amélioration du cadre de vie",
+     "texte": "Le Président de la République a réaffirmé l'engagement de l'État à mobiliser des moyens considérables. L'objectif est d'améliorer continuellement le cadre de vie des citoyens à travers divers projets et initiatives.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 11.9,
+     "duree": 11.8,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Ports série vs parallèle expliqués",
-     "texte": "Découvrez la différence fondamentale entre les ports série et parallèle. Ils se distinguent par leur mode de transfert de données, et l'un d'eux a quasiment disparu de nos usages quotidiens.",
+     "titre": "Mobilis teste la qualité réseau",
+     "texte": "Mobilis participe au concours Athar avec un reportage vidéo évaluant la qualité de son réseau sur la route Alger-Taghit. Des tests intensifs ont été menés pour vérifier la performance des connexions dans diverses conditions.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 10.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Puce biométrique nationale en conception",
-     "texte": "Un projet ambitieux de conception et de développement d'une puce biométrique nationale est lancé. Il mobilise le CDTA et l'université de Boumerdès pour une avancée technologique made in Algeria.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 11.2,
+     "duree": 12.1,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Big Tech face au Congrès sur l'IA",
-     "texte": "Elon Musk, Mark Zuckerberg et Sam Altman témoigneront prochainement devant le Congrès américain. L'objectif est de discuter des enjeux cruciaux liés à la sécurité et à l'éthique de l'intelligence artificielle.",
+     "titre": "Nouvel avantage pour retraités CNR",
+     "texte": "La Caisse nationale des retraites annonce un nouvel avantage pour les retraités et leurs ayants droit. Jusqu'à 65% de réduction seront offerts sur les contrats d'assurance automobile, un coup de pouce appréciable.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.1,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Booster la productivité sur Mac",
+     "texte": "Découvrez 5 réglages essentiels sur MacBook Pro pour booster votre productivité. Certaines fonctionnalités avancées de macOS ne sont pas activées par défaut et peuvent améliorer votre efficacité quotidienne.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.9,
+     "duree": 12.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Apple permet la personnalisation",
-     "texte": "Apple offre désormais plus de possibilités pour personnaliser ses produits. Gravez gratuitement vos AirPods, iPad ou AirTag pour une touche personnelle unique.",
+     "titre": "Prototype puce biométrique algérienne",
+     "texte": "Le premier prototype de puce biométrique « Made in Algeria » est attendu pour 2027. Cette annonce fait suite à une réunion au ministère de l'Enseignement supérieur, marquant une étape dans la souveraineté technologique.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 9.7,
+     "duree": 12.9,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie360"
     },
     {
-     "titre": "Sanctions lourdes en Ligue 1 Mobilis",
-     "texte": "La commission de discipline de la Ligue de football professionnel a sévi après le derby algérois. Six matchs de suspension ont été infligés à Chamseddine Bekouche suite aux incidents.",
+     "titre": "Voiture Fiat assemblée en Algérie",
+     "texte": "Dès 2027, une voiture Fiat assemblée à Oran sera équipée de pièces fabriquées localement à Tissemsilt ou Batna. Cette initiative renforce l'industrie automobile nationale et crée de nouvelles opportunités.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 10.4,
+     "duree": 12.3,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "Algérie360"
     },
     {
-     "titre": "Primes pour l'encadrement universitaire",
-     "texte": "L'engagement scientifique des enseignants est récompensé par des primes pouvant atteindre soixante millions de centimes. Cet arrêté vise à valoriser leur rôle dans l'orientation et l'accompagnement des étudiants.",
+     "titre": "Fonctionnalités Galaxy S24 Ultra",
+     "texte": "Le Samsung Galaxy S24 Ultra, malgré ses capacités, ne dispose pas de toutes les nouvelles fonctionnalités One UI 9. Le verrouillage horizontal et certains outils photo avancés font partie des absents.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.8,
+     "duree": 12.4,
      "pays": "DZ",
-     "source": "Le Jeune Indépendant"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Alternative à l'AirTag",
-     "texte": "Découvrez une alternative intéressante à l'AirTag d'Apple. Le Chipolo Pop utilise le réseau Find My et intègre un trou pratique pour un attachement facile.",
+     "titre": "Ooredoo présente ses vœux",
+     "texte": "À l'occasion de la nouvelle année 2027, Ooredoo Algérie adresse ses meilleurs vœux au peuple algérien. L'opérateur réaffirme son engagement envers ses clients et le développement du pays.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 9.4,
+     "duree": 10.5,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algeria Tech"
     },
     {
-     "titre": "Nouveaux LG Gram Pro annoncés",
-     "texte": "LG dévoile ses nouveaux ordinateurs portables Gram Pro avant le CES 2027. Le modèle phare de 17 pouces embarque une carte graphique NVIDIA et un écran tactile WQXGA+.",
+     "titre": "France et IA pour cyberdéfense",
+     "texte": "La France mise sur Mistral AI pour renforcer sa cyberdéfense grâce à l'intelligence artificielle. L'objectif est de traquer et corriger les failles de sécurité des logiciels publics dans un contexte sensible.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.4,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "duree": 11.9,
+     "pays": "INT",
+     "source": "Frandroid"
     }
    ]
   },
