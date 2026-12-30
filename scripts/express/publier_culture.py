@@ -25,8 +25,7 @@ def deposer(meta_path: Path, dossier: Path, reserve: bool) -> dict:
     maintenant = datetime.now(timezone.utc)
     ident = f"{maintenant:%Y%m%d}-{meta['id']}" + (f"-{meta['langue']}" if meta.get("langue", "fr") != "fr" else "")
     poster = video.with_suffix(".jpg")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.5", "-i", str(video), "-frames:v", "1",
-                    "-vf", "scale=540:-1", "-q:v", "4", str(poster)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2.0", "-i", str(video), "-frames:v", "1", "-vf", "scale=1080:-1", "-q:v", "3", str(poster)], check=True)
     shutil.copy2(video, dossier / f"{ident}.mp4")
     shutil.copy2(poster, dossier / f"{ident}.jpg")
     base = f"{URL_PUBLIQUE}/culture/{ident}"
