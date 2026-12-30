@@ -406,6 +406,23 @@ LICENCE_OK = re.compile(r"^(CC0|Public domain|PD[- ]|CC BY(-SA)? \d)", re.I)
 TITRE_KO = re.compile(r"(map|carte|plan[ _]|logo|flag|drapeau|sch[eé]ma|diagram|stamp|timbre|coat|blason|panorama\.svg|portrait|foot|match|stade|stadium|sierra|supporter|fifa|coupe[ _]du[ _]monde|\bcan[ _]?20|vs[ _])", re.I)
 
 
+def commons_get(params: dict):
+    """Appel à l'API de Wikimedia Commons avec nouvelles tentatives : sa recherche répond parfois « trop occupée » (cirrussearch-too-busy)."""
+    import time
+    r = None
+    for essai in range(6):
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params=params)
+        try:
+            err = (r.json() or {}).get("error", {}).get("code", "")
+        except Exception:
+            err = "json"
+        if not err:
+            return r
+        X.journal(f"Commons : {err}, nouvel essai {essai + 1}/6")
+        time.sleep(4 * (essai + 1))
+    return r
+
+
 def commons_images(requete, n: int = 3) -> list:
     """Accepte une requête ou une liste de requêtes, essayées dans l'ordre jusqu'à n photos."""
     requetes = [requete] if isinstance(requete, str) else list(requete or [])
@@ -426,7 +443,7 @@ def _commons_une_requete(requete: str, n: int = 3) -> list:
     if not requete:
         return []
     try:
-        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+        r = commons_get({
             "action": "query", "generator": "search", "gsrsearch": requete + " filetype:bitmap", "gsrnamespace": 6,
             "gsrlimit": 25, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1500, "format": "json"})
         pages = (r.json().get("query") or {}).get("pages", {})
@@ -610,7 +627,7 @@ def commons_clips(requetes, dossier: Path, n: int = 2) -> list:
         if len(sortie) >= n:
             break
         try:
-            r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+            r = commons_get({
                 "action": "query", "generator": "search", "gsrsearch": q + " filetype:video", "gsrnamespace": 6, "gsrlimit": 15,
                 "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime|mediatype", "format": "json"})
             pages = (r.json().get("query") or {}).get("pages", {})
