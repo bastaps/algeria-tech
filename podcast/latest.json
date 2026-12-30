@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-30",
- "genere": "2026-12-30T15:08:36",
+ "genere": "2026-12-30T19:23:50",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-30T15:09:23",
+   "genere": "2026-12-30T19:24:37",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.0,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations tech et télécoms pour votre soirée."
+    "duree": 5.3,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech, voici dix informations pour votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.3,
-    "texte": "Merci de nous avoir suivis. Retrouvez-nous bientôt pour une nouvelle édition d'Algeria Tech."
+    "duree": 5.8,
+    "texte": "C'était votre dose d'Algeria Tech. Retrouvez-nous demain pour plus d'actualités."
    },
    "items": [
     {
-     "titre": "Université, économie et innovation liées",
-     "texte": "Des experts saluent les orientations présidentielles visant à renforcer les liens entre l'université, l'économie nationale et l'innovation. Ces mesures sont vues comme un levier essentiel pour le développement technologique et économique du pays.",
+     "titre": "État pour l'amélioration du cadre de vie",
+     "texte": "Le Président de la République a affirmé que l'État continuera à mobiliser d'importants moyens financiers et humains. L'objectif est d'améliorer de manière significative la qualité de vie de tous les citoyens algériens.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 12.6,
-     "pays": "DZ",
-     "source": "APS"
-    },
-    {
-     "titre": "Amélioration du cadre de vie",
-     "texte": "Le Président de la République a réaffirmé l'engagement de l'État à mobiliser des moyens considérables. L'objectif est d'améliorer continuellement le cadre de vie des citoyens à travers divers projets et initiatives.",
-     "mp3": "/podcast/fr/02.mp3",
      "duree": 11.8,
      "pays": "DZ",
      "source": "Radio Algérie"
     },
     {
-     "titre": "Mobilis teste la qualité réseau",
-     "texte": "Mobilis participe au concours Athar avec un reportage vidéo évaluant la qualité de son réseau sur la route Alger-Taghit. Des tests intensifs ont été menés pour vérifier la performance des connexions dans diverses conditions.",
+     "titre": "LG dévoile son téléviseur innovant",
+     "texte": "LG présente son nouveau téléviseur, le Quad Color Micro RGB AI. Il intègre une technologie inédite pour des couleurs plus vives, plus pures et une précision inégalée, promettant une expérience visuelle révolutionnaire.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 12.9,
+     "pays": "DZ",
+     "source": "NTIC.dz"
+    },
+    {
+     "titre": "Comprendre le processeur milieu de gamme",
+     "texte": "Définir un processeur comme milieu de gamme peut prêter à confusion. Cela dépend de l'usage prévu, et le marketing complique les choses. Il se situe entre les modèles d'entrée et de haute performance.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.1,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Nouvel avantage pour retraités CNR",
-     "texte": "La Caisse nationale des retraites annonce un nouvel avantage pour les retraités et leurs ayants droit. Jusqu'à 65% de réduction seront offerts sur les contrats d'assurance automobile, un coup de pouce appréciable.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.1,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Booster la productivité sur Mac",
-     "texte": "Découvrez 5 réglages essentiels sur MacBook Pro pour booster votre productivité. Certaines fonctionnalités avancées de macOS ne sont pas activées par défaut et peuvent améliorer votre efficacité quotidienne.",
-     "mp3": "/podcast/fr/05.mp3",
      "duree": 12.2,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Prototype puce biométrique algérienne",
-     "texte": "Le premier prototype de puce biométrique « Made in Algeria » est attendu pour 2027. Cette annonce fait suite à une réunion au ministère de l'Enseignement supérieur, marquant une étape dans la souveraineté technologique.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.9,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Voiture Fiat assemblée en Algérie",
-     "texte": "Dès 2027, une voiture Fiat assemblée à Oran sera équipée de pièces fabriquées localement à Tissemsilt ou Batna. Cette initiative renforce l'industrie automobile nationale et crée de nouvelles opportunités.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.3,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Fonctionnalités Galaxy S24 Ultra",
-     "texte": "Le Samsung Galaxy S24 Ultra, malgré ses capacités, ne dispose pas de toutes les nouvelles fonctionnalités One UI 9. Le verrouillage horizontal et certains outils photo avancés font partie des absents.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.4,
+     "titre": "Propos controversés de Meta sur l'IA",
+     "texte": "Des commentaires attribués au chef de l'IA chez Meta ont fuité, affirmant que les humains seraient « si stupides ». Ces déclarations, si elles sont avérées, soulèvent des questions sur la perception de l'humanité par certains acteurs de l'IA.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.4,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Ooredoo présente ses vœux",
-     "texte": "À l'occasion de la nouvelle année 2027, Ooredoo Algérie adresse ses meilleurs vœux au peuple algérien. L'opérateur réaffirme son engagement envers ses clients et le développement du pays.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.5,
+     "titre": "Mobilis prolonge un concours",
+     "texte": "Suite au succès du concours « Athar de la créativité médiatique », Mobilis a décidé de prolonger les inscriptions. Les journalistes ont jusqu'au 7 janvier 2027 pour soumettre leurs travaux créatifs.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.0,
      "pays": "DZ",
-     "source": "Algeria Tech"
+     "source": "NTIC.dz"
     },
     {
-     "titre": "France et IA pour cyberdéfense",
-     "texte": "La France mise sur Mistral AI pour renforcer sa cyberdéfense grâce à l'intelligence artificielle. L'objectif est de traquer et corriger les failles de sécurité des logiciels publics dans un contexte sensible.",
+     "titre": "Batterie iPhone se déchargeant en charge",
+     "texte": "Plusieurs raisons peuvent expliquer pourquoi la batterie de votre iPhone se vide même lorsqu'il est branché. L'utilisation d'un chargeur inadapté ou d'applications trop gourmandes en énergie sont des causes fréquentes.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 11.3,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Trafic de drogue menace les États africains",
+     "texte": "Le Conseil de sécurité s'alarme de la montée du trafic de drogue en Afrique. Les réseaux criminels étendent leur influence, représentant une menace croissante pour la stabilité des États, notamment en Afrique de l'Ouest.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 12.5,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Le Soir d'Algérie participe au concours Athar",
+     "texte": "Le journal Le Soir d'Algérie participe au concours Athar de Mobilis avec un reportage vidéo. Ce travail évalue la qualité du réseau sur la route Alger-Taghit, testant téléchargements et diffusions en direct.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Réduction sur assurance automobile pour retraités",
+     "texte": "La Caisse Nationale des Retraites annonce un nouvel avantage pour les retraités. Ils peuvent désormais bénéficier d'une réduction allant jusqu'à 65 % sur leurs contrats d'assurance automobile.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Optimiser la productivité sur MacBook Pro",
+     "texte": "Certains réglages de macOS, non activés par défaut, peuvent significativement augmenter votre productivité sur MacBook Pro. L'optimisation du multitâche et l'organisation des fenêtres sont notamment recommandées.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.9,
-     "pays": "INT",
-     "source": "Frandroid"
+     "duree": 12.4,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     }
    ]
   },
