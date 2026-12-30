@@ -705,6 +705,13 @@ def un_clip(requete: str, dossier: Path):
         return None
 
 
+DATEES = ("algerie", "monde", "actualite")        # seules ces rubriques affichent une date ; les sujets permanents n'en ont pas
+
+
+def date_affichee(rubrique: str) -> str:
+    return date_du_jour() if rubrique in DATEES else ""
+
+
 def date_du_jour() -> str:
     n = aujourdhui_alger()
     return f"{n.day} {MOIS_L[LANGUE][n.month - 1]} {n.year}"
@@ -778,8 +785,8 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     X.ffmpeg("-i", dossier / "voix_brute.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", 44100, "-ac", 2, dossier / "voix.wav")
     titre = red.get("titre") or e["titre"][:55]
     corps = dossier / "corps.mp4"
-    FH.monter_corps(plans, d_corps, titre, etiquette(e["rubrique"]), date_du_jour(), "Flash Culture", scenes_mots, dossier, corps)
-    intro = X.sequence_animee(lambda t: FH.intro(t, "Flash Culture", etiquette(e["rubrique"]), date_du_jour()), X.INTRO, dossier, "intro")
+    FH.monter_corps(plans, d_corps, titre, etiquette(e["rubrique"]), date_affichee(e["rubrique"]), "Flash Culture", scenes_mots, dossier, corps)
+    intro = X.sequence_animee(lambda t: FH.intro(t, "Flash Culture", etiquette(e["rubrique"]), date_affichee(e["rubrique"])), X.INTRO, dossier, "intro")
     fin = X.sequence_animee(lambda t: FH.fin(t, TAGLINES[LANGUE], {"fr": "Abonne-toi", "en": "Subscribe", "ar": "اشترك", "dz": "اشترك"}[LANGUE]), X.FIN, dossier, "fin")
     total = round(X.INTRO + d_corps + X.FIN - 0.6, 2)
     sortie = dossier / "flash-culture.mp4"
