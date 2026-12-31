@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-31",
- "genere": "2026-12-31T15:22:47",
+ "genere": "2026-12-31T19:37:34",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-31T15:23:31",
+   "genere": "2026-12-31T19:38:10",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.5,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Retrouvez vite les 10 infos tech de votre soirée."
+    "duree": 6.7,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech, voici votre revue de l'actualité technologique avec dix informations clés."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.7,
-    "texte": "C'était le journal d'Algeria Tech. Restez connectés pour plus d'actualités !"
+    "duree": 5.6,
+    "texte": "C'était votre tour de l'actualité tech sur Algeria Tech. À très bientôt."
    },
    "items": [
     {
-     "titre": "CarPlay se déconnecte : la raison expliquée",
-     "texte": "Vous avez des déconnexions de votre Apple CarPlay ? La cause pourrait être le protocole Bluetooth. La connexion sans fil initiale dépend de ce système à faible bande passante, expliquant certaines interruptions inattendues dans certaines zones.",
+     "titre": "SpaceX et l'IA d'Anthropic",
+     "texte": "Selon le New York Times, SpaceX aurait exploité les modèles d'intelligence artificielle d'Anthropic. L'objectif était d'améliorer les performances de son chatbot nommé Grok. Cette technique, appelée distillation, a été utilisée pendant plus d'un an.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.9,
+     "duree": 15.6,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "La couleur des ports USB a un sens",
-     "texte": "Saviez-vous que la couleur des ports USB de votre ordinateur n'est pas qu'une question de design ? Ce petit détail visuel peut en réalité vous donner une indication sur le type de technologie employée.",
+     "titre": "Moniteur gamer OLED géant Samsung",
+     "texte": "Samsung dévoile au CES son nouveau moniteur gaming Odyssey OLED G8. Cet écran de 32 pouces promet une immersion visuelle impressionnante pour les joueurs. La marque présentera six nouveaux modèles de jeux au salon.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 10.9,
+     "duree": 13.0,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Elon Musk furieux contre Anthropic",
-     "texte": "Elon Musk réagit vivement. Les modèles d'intelligence artificielle d'Anthropic auraient été utilisés pour entraîner Grok, l'IA de X. Cette information, révélée par le New York Times, suscite la colère du PDG de Tesla et SpaceX.",
+     "titre": "Mobilis et Le Soir d'Algérie",
+     "texte": "Le Soir d'Algérie participe au concours Athar de l'opérateur Mobilis. Un reportage a été réalisé pour tester la qualité du réseau sur la route d'Alger à Taghit, évaluant les débits et les diffusions en direct.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 15.1,
-     "pays": "INT",
-     "source": "Clubic"
-    },
-    {
-     "titre": "Parcoursup et ANTS encore piratés",
-     "texte": "Les cyberattaques continuent en cette fin d'année. Après d'autres plateformes, ce sont Parcoursup et l'ANTS qui ont été victimes de piratage. Des données sensibles pourraient avoir été compromises suite à ces nouvelles brèches.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.1,
-     "pays": "INT",
-     "source": "Next"
-    },
-    {
-     "titre": "WhatsApp bloquera les vieux iPhone",
-     "texte": "Dès janvier 2027, WhatsApp deviendra plus exigeant sur la sécurité des iPhone. L'application de messagerie bloquera l'accès aux appareils utilisant des versions trop anciennes d'iOS, forçant une mise à jour de votre smartphone.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 13.3,
-     "pays": "INT",
-     "source": "Le Monde Informatique"
-    },
-    {
-     "titre": "Retrouver son iPhone perdu avec un SMS",
-     "texte": "Perdu votre iPhone durant les fêtes ? Pas de panique ! Avant de chercher l'application Localiser, découvrez une astuce simple qui utilise un SMS pour vous aider à le retrouver rapidement.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.9,
-     "pays": "INT",
-     "source": "ZDNet FR"
-    },
-    {
-     "titre": "Forfait data spécial Londres",
-     "texte": "Vous passez le Nouvel An à Londres ? GoMoWorld propose une offre spéciale avec 30 Go de data pour seulement 10,99 euros. Cette enveloppe est valable 30 jours pour rester connecté en toute circonstance.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 13.6,
-     "pays": "INT",
-     "source": "ZDNet FR"
-    },
-    {
-     "titre": "Gemini pourrait fonctionner hors ligne",
-     "texte": "Une analyse du code Android suggère que Gemini pourrait bientôt fonctionner hors ligne sur votre téléphone. Grâce à une version téléchargeable de Gemma 4, vos conversations pourraient continuer sans connexion internet.",
-     "mp3": "/podcast/fr/08.mp3",
      "duree": 12.3,
-     "pays": "INT",
-     "source": "Le Monde Informatique"
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Parcoursup : site inaccessible après cyberattaque",
-     "texte": "Le site d'information de Parcoursup est actuellement hors service suite à une cyberattaque. Le ministère assure qu'aucune donnée personnelle des candidats n'a été compromise. L'accès devrait être rétabli la semaine prochaine.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 12.8,
+     "titre": "IA réduit preuve théorème de Fermat",
+     "texte": "Un concours d'intelligence artificielle a permis de réduire considérablement la longueur de la preuve informatique du dernier théorème de Fermat. La démonstration est désormais bien en deçà des cinquante-sept mille lignes initiales.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "Algeria Tech"
+    },
+    {
+     "titre": "Le cimetière de l'IA",
+     "texte": "De nombreux projets et startups d'intelligence artificielle ont échoué ou n'ont pas atteint leurs objectifs. De Siri à OpenAI, l'année 2026 a vu la fin de plusieurs initiatives dans ce domaine.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.5,
+     "pays": "INT",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Un seul pirate pour les cyberattaques",
+     "texte": "Le parquet de Paris a identifié un unique acteur malveillant derrière les cyberattaques récentes. Ce pirate informatique, surnommé 0xRuby, est soupçonné d'avoir visé des sites de l'État français comme Parcoursup.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 12.7,
      "pays": "INT",
      "source": "BFM Tech"
     },
     {
-     "titre": "Entreprises stars de l'économie numérique sud-africaine",
-     "texte": "L'économie numérique en Afrique du Sud commence à porter ses fruits. Neuf entreprises, dont GoTyme et MTN, ont réalisé des profits significatifs grâce à leurs services digitaux en 2026.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.7,
+     "titre": "iPhone et menace ProRes",
+     "texte": "Une astuce circule pour libérer de l'espace sur iPhone en simulant une prise de vidéo en format ProRes. Bien que amusante et basée sur une fonction réelle, l'efficacité de cette méthode reste très limitée.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 12.0,
      "pays": "INT",
-     "source": "TechCabal"
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Cyberattaque Assemblée Nationale",
+     "texte": "La cyberattaque contre le site de l'Assemblée nationale a potentiellement compromis des données personnelles de visiteurs. Cependant, aucune information sur les députés n'a été volée, la plupart des données étant publiques.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 12.3,
+     "pays": "INT",
+     "source": "Le Monde Pixels"
+    },
+    {
+     "titre": "Année 2026 vue par Jeune Afrique",
+     "texte": "Jeune Afrique revient sur l'année 2026 à travers ses vidéos. Enquêtes, documentaires et analyses décryptent les enjeux politiques et les réseaux russes sur le continent africain.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 10.2,
+     "pays": "INT",
+     "source": "Jeune Afrique"
+    },
+    {
+     "titre": "Dépendance chinoise aux puces",
+     "texte": "La Chine demeure fortement dépendante des équipements étrangers pour sa production de puces électroniques. Les futures restrictions américaines pourraient donc avoir un impact significatif sur son industrie des semi-conducteurs.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 12.3,
+     "pays": "INT",
+     "source": "Clubic"
     }
    ]
   },
