@@ -30,9 +30,10 @@ VOIX = "fr-FR-DeniseNeural"
 # ── Outils ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 def police(taille, style="b"):
     noms = {"b": "segoeuib.ttf", "l": "segoeuil.ttf", "r": "segoeui.ttf", "k": "seguibl.ttf"}
-    for base in ("C:/Windows/Fonts/", "/usr/share/fonts/truetype/dejavu/", ""):
+    linux = {"b": "DejaVuSans-Bold.ttf", "l": "DejaVuSans.ttf", "r": "DejaVuSans.ttf", "k": "DejaVuSans-Bold.ttf"}
+    for base, table in (("C:/Windows/Fonts/", noms), ("/usr/share/fonts/truetype/dejavu/", linux), ("", noms)):
         try:
-            return ImageFont.truetype(base + noms.get(style, "segoeuib.ttf"), int(taille))
+            return ImageFont.truetype(base + table.get(style, table["b"]), int(taille))
         except OSError:
             continue
     return ImageFont.load_default()
