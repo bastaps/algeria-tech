@@ -848,6 +848,7 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
         a, b2 = bornes[i], bornes[i + 1]
         if i % 2 == 1 and vrais_clips:
             vc = vrais_clips.pop(0)
+            clips[i] = vc                                  # pour la liste des crédits (légende)
             FH.plan_clip(vc["fichier"], b2 - a, f)
             credit = vc["credit"]
             utilises.append(("clip", i))
