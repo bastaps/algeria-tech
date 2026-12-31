@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2026-12-31",
- "genere": "2026-12-31T19:37:34",
+ "genere": "2026-12-31T22:21:15",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-31T19:38:10",
+   "genere": "2026-12-31T22:21:53",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.7,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech, voici votre revue de l'actualité technologique avec dix informations clés."
+    "duree": 6.8,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations pour bien commencer votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.6,
-    "texte": "C'était votre tour de l'actualité tech sur Algeria Tech. À très bientôt."
+    "duree": 6.0,
+    "texte": "C'était l'essentiel de l'actualité tech pour ce soir. Merci de nous avoir suivis."
    },
    "items": [
     {
-     "titre": "SpaceX et l'IA d'Anthropic",
-     "texte": "Selon le New York Times, SpaceX aurait exploité les modèles d'intelligence artificielle d'Anthropic. L'objectif était d'améliorer les performances de son chatbot nommé Grok. Cette technique, appelée distillation, a été utilisée pendant plus d'un an.",
+     "titre": "Copier texte photos iPhone Android",
+     "texte": "Saviez-vous que vous pouvez copier du texte directement depuis vos photos sur iPhone et Android ? La fonction Live Text sur iPhone permet de sélectionner et copier du texte sur des images ou vidéos sans aucune application supplémentaire. C'est simple et intégré.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 15.6,
+     "duree": 15.1,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Moniteur gamer OLED géant Samsung",
-     "texte": "Samsung dévoile au CES son nouveau moniteur gaming Odyssey OLED G8. Cet écran de 32 pouces promet une immersion visuelle impressionnante pour les joueurs. La marque présentera six nouveaux modèles de jeux au salon.",
+     "titre": "Plateforme industrielle PRODNAT",
+     "texte": "Le ministère de l'Industrie annonce l'ouverture de la plateforme numérique PRODNAT dès le 1er janvier 2027. Cette initiative vise à dynamiser le secteur industriel algérien en offrant un nouvel outil aux opérateurs économiques. Une étape clé pour la production nationale.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.0,
+     "duree": 15.9,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "SpaceX et l'IA d'Anthropic",
+     "texte": "Selon le New York Times, SpaceX aurait utilisé les modèles d'intelligence artificielle d'Anthropic pour entraîner son chatbot Grok. Cette technique de 'distillation' permet d'améliorer les performances des IA en se basant sur les résultats d'autres modèles performants.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 14.8,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Mobilis et Le Soir d'Algérie",
-     "texte": "Le Soir d'Algérie participe au concours Athar de l'opérateur Mobilis. Un reportage a été réalisé pour tester la qualité du réseau sur la route d'Alger à Taghit, évaluant les débits et les diffusions en direct.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 12.3,
+     "titre": "Moniteur gaming Samsung OLED",
+     "texte": "Samsung dévoile au CES un impressionnant moniteur gaming OLED, le Odyssey OLED G8. Avec son écran de 32 pouces, il offre une expérience de jeu immersive, se rapprochant de la taille d'un téléviseur. Une nouveauté pour les amateurs de jeux vidéo.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 15.7,
      "pays": "DZ",
-     "source": "Le Soir d'Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "IA réduit preuve théorème de Fermat",
-     "texte": "Un concours d'intelligence artificielle a permis de réduire considérablement la longueur de la preuve informatique du dernier théorème de Fermat. La démonstration est désormais bien en deçà des cinquante-sept mille lignes initiales.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.0,
+     "titre": "Ooredoo présente ses vœux",
+     "texte": "L'équipe d'Ooredoo Algérie et ses relations médias vous adressent leurs meilleurs vœux pour la nouvelle année 2027. Ils souhaitent une année pleine de succès et de bonheur à tous, en particulier à la famille des médias algériens.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 12.2,
      "pays": "DZ",
      "source": "Algeria Tech"
     },
     {
-     "titre": "Le cimetière de l'IA",
-     "texte": "De nombreux projets et startups d'intelligence artificielle ont échoué ou n'ont pas atteint leurs objectifs. De Siri à OpenAI, l'année 2026 a vu la fin de plusieurs initiatives dans ce domaine.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 11.5,
+     "titre": "Actualités open source express",
+     "texte": "L'actualité du libre et open source se fait écho des dons aux associations, de Gimp, de l'intégration de logiciels libres à l'université de Tours et de l'intérêt des souverains pour la tech. Une suite bureautique libre est également mentionnée.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 13.2,
      "pays": "INT",
-     "source": "TechCrunch"
+     "source": "ZDNet FR"
     },
     {
-     "titre": "Un seul pirate pour les cyberattaques",
-     "texte": "Le parquet de Paris a identifié un unique acteur malveillant derrière les cyberattaques récentes. Ce pirate informatique, surnommé 0xRuby, est soupçonné d'avoir visé des sites de l'État français comme Parcoursup.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 12.7,
+     "titre": "Urgence cyber IA en Virginie",
+     "texte": "Face à une escalade des cyberattaques ciblées sur ses agences, la gouverneure de Virginie a déclaré l'état d'urgence. Ces menaces, amplifiées par l'intelligence artificielle, mettent en lumière les défis croissants de la cybersécurité à l'ère numérique.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 14.4,
+     "pays": "INT",
+     "source": "BleepingComputer"
+    },
+    {
+     "titre": "Redmagic 12 Pro séduit",
+     "texte": "Le nouveau Redmagic 12 Pro repousse les limites du jeu mobile. La marque prouve son savoir-faire en proposant des performances qui séduisent même les gamers les plus exigeants. Un appareil qui confirme la puissance des smartphones gaming.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 13.6,
      "pays": "INT",
      "source": "BFM Tech"
     },
     {
-     "titre": "iPhone et menace ProRes",
-     "texte": "Une astuce circule pour libérer de l'espace sur iPhone en simulant une prise de vidéo en format ProRes. Bien que amusante et basée sur une fonction réelle, l'efficacité de cette méthode reste très limitée.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.0,
-     "pays": "INT",
-     "source": "Frandroid"
-    },
-    {
-     "titre": "Cyberattaque Assemblée Nationale",
-     "texte": "La cyberattaque contre le site de l'Assemblée nationale a potentiellement compromis des données personnelles de visiteurs. Cependant, aucune information sur les députés n'a été volée, la plupart des données étant publiques.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 12.3,
-     "pays": "INT",
-     "source": "Le Monde Pixels"
-    },
-    {
-     "titre": "Année 2026 vue par Jeune Afrique",
-     "texte": "Jeune Afrique revient sur l'année 2026 à travers ses vidéos. Enquêtes, documentaires et analyses décryptent les enjeux politiques et les réseaux russes sur le continent africain.",
+     "titre": "Lire vinyles avec un iPhone",
+     "texte": "Une méthode étonnante permet désormais de lire vos vinyles sans aiguille. En utilisant la caméra d'un iPhone et un modèle GPT, il serait possible d'analyser la piste et de recréer le son. Une approche futuriste pour la musique analogique.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 10.2,
+     "duree": 14.3,
      "pays": "INT",
-     "source": "Jeune Afrique"
+     "source": "The Register"
     },
     {
-     "titre": "Dépendance chinoise aux puces",
-     "texte": "La Chine demeure fortement dépendante des équipements étrangers pour sa production de puces électroniques. Les futures restrictions américaines pourraient donc avoir un impact significatif sur son industrie des semi-conducteurs.",
+     "titre": "L'IA invente des maths étranges",
+     "texte": "L'intelligence artificielle ne cesse de nous surprendre. Elle est désormais capable de proposer de nouvelles approches mathématiques. Certaines de ces découvertes, jugées étranges par les experts, ouvrent des perspectives inédites dans le domaine scientifique.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 12.3,
+     "duree": 14.9,
      "pays": "INT",
-     "source": "Clubic"
+     "source": "TechCrunch"
     }
    ]
   },
