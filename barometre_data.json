@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T22:54:55.059Z",
+  "generated": "2026-12-31T14:53:42.064Z",
   "mode": "monthly",
   "period": "2026-12",
   "period_label": "Décembre 2026",
@@ -8,48 +8,48 @@
     "veille_articles": 150,
     "social_posts": 300,
     "presse_articles": 12,
-    "sources_count": 29
+    "sources_count": 30
   },
   "top_topics": [
     {
       "key": "Intelligence Artificielle",
       "emoji": "🤖",
-      "count": 113,
-      "prev_count": 114,
-      "trend": -1,
-      "trend_pct": -1
+      "count": 107,
+      "prev_count": 113,
+      "trend": -6,
+      "trend_pct": -5
     },
     {
       "key": "Cybersecurite",
       "emoji": "🔒",
-      "count": 42,
-      "prev_count": 38,
-      "trend": 4,
-      "trend_pct": 11
+      "count": 37,
+      "prev_count": 42,
+      "trend": -5,
+      "trend_pct": -12
     },
     {
       "key": "Operateurs & Telecom",
       "emoji": "📶",
-      "count": 32,
-      "prev_count": 30,
-      "trend": 2,
-      "trend_pct": 7
+      "count": 37,
+      "prev_count": 32,
+      "trend": 5,
+      "trend_pct": 16
     },
     {
       "key": "Startups & Innovation",
       "emoji": "🚀",
-      "count": 22,
-      "prev_count": 20,
+      "count": 24,
+      "prev_count": 22,
       "trend": 2,
-      "trend_pct": 10
+      "trend_pct": 9
     },
     {
       "key": "5G & Reseaux Mobiles",
       "emoji": "📡",
       "count": 18,
-      "prev_count": 21,
-      "trend": -3,
-      "trend_pct": -14
+      "prev_count": 18,
+      "trend": 0,
+      "trend_pct": 0
     },
     {
       "key": "E-commerce & Paiement",
@@ -62,26 +62,18 @@
     {
       "key": "Formation & Emploi TIC",
       "emoji": "🎓",
-      "count": 14,
+      "count": 13,
       "prev_count": 14,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": -1,
+      "trend_pct": -7
     },
     {
       "key": "Cloud & Data Center",
       "emoji": "☁️",
-      "count": 9,
+      "count": 11,
       "prev_count": 9,
-      "trend": 0,
-      "trend_pct": 0
-    },
-    {
-      "key": "Regulation & Politique",
-      "emoji": "⚖️",
-      "count": 5,
-      "prev_count": 5,
-      "trend": 0,
-      "trend_pct": 0
+      "trend": 2,
+      "trend_pct": 22
     },
     {
       "key": "Satellite & Spatial",
@@ -90,12 +82,20 @@
       "prev_count": 4,
       "trend": 0,
       "trend_pct": 0
+    },
+    {
+      "key": "Regulation & Politique",
+      "emoji": "⚖️",
+      "count": 4,
+      "prev_count": 5,
+      "trend": -1,
+      "trend_pct": -20
     }
   ],
   "sentiment": {
     "positive": 105,
-    "negative": 57,
-    "neutral": 300,
+    "negative": 55,
+    "neutral": 302,
     "positive_pct": 23,
     "negative_pct": 12,
     "neutral_pct": 65
@@ -103,27 +103,29 @@
   "top_sources": [
     {
       "source": "TechCrunch",
-      "count": 66
+      "count": 65
+    },
+    {
+      "source": "Algérie Éco",
+      "count": 56
     },
     {
       "source": "ZDNet France",
       "count": 56
     },
     {
-      "source": "Algérie Éco",
-      "count": 53
+      "source": "Wired",
+      "count": 50
     },
     {
       "source": "ZDNet FR",
       "count": 48
-    },
-    {
-      "source": "Wired",
-      "count": 48
     }
   ],
   "highlights": [
-    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 113 occurrences dans les publications.",
+    "\"Intelligence Artificielle\" est le sujet dominant ce mois avec 107 occurrences dans les publications.",
+    "\"Cloud & Data Center\" en forte hausse : +22% par rapport a le mois precedent.",
+    "\"Regulation & Politique\" en recul : -20% par rapport a le mois precedent.",
     "Sentiment equilibre ce mois : 23% positif, 12% negatif sur 462 publications."
   ],
   "previous_period": {
