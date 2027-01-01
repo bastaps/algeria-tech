@@ -450,7 +450,7 @@ def rediger(e: dict) -> dict:
 
 
 LICENCE_OK = re.compile(r"^(CC0|Public domain|PD[- ]|CC BY(-SA)? \d)", re.I)
-TITRE_KO = re.compile(r"(map|carte|plan[ _]|logo|flag|drapeau|sch[eé]ma|diagram|stamp|timbre|coat|blason|panorama\.svg|portrait|foot|match|stade|stadium|sierra|supporter|fifa|coupe[ _]du[ _]monde|\bcan[ _]?20|vs[ _])", re.I)
+TITRE_KO = re.compile(r"(map|carte|plan[ _]|logo|flag|drapeau|sch[eé]ma|diagram|stamp|timbre|coat|blason|panorama\.svg|portrait|foot|match|stade|stadium|sierra|supporter|fifa|coupe[ _]du[ _]monde|\bcan[ _]?20|vs[ _]|maroc|morocc?o|marocain|oujda|rabat|f[eè]s\b|fez\b|casablanca|marrakech|tanger|tangier|t[ée]touan|agadir|essaouira|ouarzazate|merzouga|chefchaouen|meknes|mekn[eè]s)", re.I)     # jamais de visuel marocain
 
 
 def commons_get(params: dict):
@@ -502,7 +502,8 @@ def _commons_une_requete(requete: str, n: int = 3) -> list:
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})
         licence = (meta.get("LicenseShortName", {}).get("value") or "").strip()
-        if not LICENCE_OK.search(licence) or ii.get("mime") != "image/jpeg" or TITRE_KO.search(p.get("title", "")):
+        desc = re.sub(r"<[^>]+>", " ", (meta.get("ImageDescription", {}).get("value") or "") + " " + (meta.get("Categories", {}).get("value") or ""))
+        if not LICENCE_OK.search(licence) or ii.get("mime") != "image/jpeg" or TITRE_KO.search(p.get("title", "")) or TITRE_KO.search(desc):
             continue
         if ii.get("width", 0) < 1200 or ii.get("height", 0) < 800 or not ii.get("thumburl"):
             continue
