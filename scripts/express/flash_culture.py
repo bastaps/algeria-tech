@@ -201,12 +201,28 @@ def _intro_wikipedia(titre: str):
         return None, None
 
 
+def _debut_article_wikipedia(titre: str) -> str:
+    """Début du corps d'un article Wikipédia (texte brut, sans titres de section) : complète une introduction trop courte."""
+    try:
+        r = requests.get("https://fr.wikipedia.org/w/api.php", headers=UA, timeout=30, params={
+            "action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": titre, "format": "json"})
+        pg = list(r.json()["query"]["pages"].values())[0]
+        brut = pg.get("extract") or ""
+        brut = re.sub(r"\n=+[^\n]*=+\n", "\n", "\n" + brut)
+        return " ".join(brut.split())[:1800]
+    except Exception:
+        return ""
+
+
 def sujet_frigo(entree: dict):
     """Entrée « frigo » (sujet permanent) : faits = phrases de l'introduction Wikipédia relue à l'instant."""
     texte, url = _intro_wikipedia(entree["wiki"])
     if not texte:
         return None
     phrases = [p.strip() for p in re.split(r"(?<=[.!?])\s+", texte) if len(p.strip()) > 40][:6]
+    if len(phrases) < 3:                                   # introduction trop courte : on complète avec le début du corps de l'article
+        plus = _debut_article_wikipedia(entree["wiki"])
+        phrases = [p.strip() for p in re.split(r"(?<=[.!?])\s+", (texte + " " + plus).strip()) if len(p.strip()) > 40][:6]
     if len(phrases) < 3:
         return None
     return dict(entree, rubrique=entree["categorie"], faits=phrases, titre=entree["nom"],
