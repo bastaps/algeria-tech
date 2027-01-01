@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2027-01-01",
- "genere": "2027-01-01T19:49:37",
+ "genere": "2027-01-01T22:41:39",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2027-01-01T19:50:21",
+   "genere": "2027-01-01T22:42:14",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.5,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations tech et télécoms de la soirée à ne pas manquer."
+    "duree": 6.5,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Voici les 5 infos tech qui ont marqué la soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.5,
-    "texte": "C'était l'essentiel de l'actualité tech. Retrouvez-nous demain pour un nouveau récapitulatif."
+    "duree": 5.7,
+    "texte": "C'était Algeria Tech. Restez connectés pour les dernières nouvelles technologiques."
    },
    "items": [
     {
-     "titre": "Plaud : violation de données",
-     "texte": "La société de prise de notes par IA, Plaud, a révélé une récente faille de cybersécurité. Des enregistrements et transcriptions d'utilisateurs auraient été consultés par un acteur non autorisé. L'incident, découvert mi-décembre, concerne un sous-ensemble limité de clients.",
+     "titre": "Pourquoi votre smartphone voit le clignotement LED",
+     "texte": "La caméra de votre smartphone capte le scintillement des lumières LED à cause de leur clignotement très rapide. Cette technologie, appelée PWM, présente à la fois des avantages et des inconvénients, impactant la façon dont nous percevons la lumière artificielle.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 16.9,
+     "duree": 14.7,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Fonctionnalités iPhone écran verrouillé",
-     "texte": "Votre iPhone offre des raccourcis pratiques sur l'écran de verrouillage, comme la lampe torche ou l'appareil photo. Il est cependant essentiel de bien configurer ces accès pour éviter que des informations ou fonctionnalités ne soient trop exposées.",
+     "titre": "Googlebooks, un potentiel remplaçant de votre PC",
+     "texte": "Les Googlebooks pourraient remplacer votre ordinateur portable au quotidien, mais cela dépend de votre usage. Leur matériel est excellent, cependant le système Android reste limité pour un travail de type bureau. Une alternative à considérer selon vos besoins.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.1,
+     "duree": 15.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Déclaration production S2 2026",
-     "texte": "Le ministère de l'Industrie lance l'opération de déclaration de la production du second semestre 2026. Les entreprises ont jusqu'au 28 février pour utiliser la plateforme numérique PRODNAT. C'est une démarche importante pour le suivi industriel national.",
+     "titre": "Violation de données chez Plaud IA",
+     "texte": "Plaud, une entreprise spécialisée dans la prise de notes par intelligence artificielle, a subi une cyberattaque. Des enregistrements, transcriptions et résumés IA de certains clients ont pu être accédés par un acteur non autorisé.",
      "mp3": "/podcast/fr/03.mp3",
-     "duree": 15.4,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "LG quitte le marché mobile",
-     "texte": "LG a officiellement quitté le marché très compétitif des smartphones en 2021. La marque a préféré se concentrer sur d'autres secteurs porteurs comme l'IA, la robotique ou les composants pour véhicules électriques.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.2,
+     "duree": 13.5,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Mobilis : concours Athar",
-     "texte": "Le Soir d'Algérie participe au concours Athar de Mobilis. Un reportage a été réalisé sur la route Alger-Taghit, évaluant la qualité du réseau en conditions réelles. Des tests de téléchargement et de diffusion ont été effectués.",
+     "titre": "Astuces iPhone sur l'écran verrouillé",
+     "texte": "Votre iPhone offre des raccourcis pratiques sur l'écran de verrouillage comme la caméra ou la lampe torche. Bien que pratique, il est utile de savoir quels éléments sont accessibles pour limiter les accès imprévus par autrui.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Déclaration production 2ème semestre 2026",
+     "texte": "Le ministère de l'Industrie lance l'opération de déclaration de production pour le second semestre 2026. Elle se déroulera via la plateforme numérique PRODNAT, à partir de ce vendredi et jusqu'au 28 février prochain.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 14.1,
+     "duree": 12.7,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Algérie généralise l'apostille",
-     "texte": "À partir du 1er janvier 2027, l'Algérie généralise l'apostille à tous les ministères. Cette mesure simplifie les démarches administratives pour les citoyens, rapprochant l'administration et facilitant la légalisation des actes publics nationaux.",
+     "titre": "LG abandonne le marché des smartphones",
+     "texte": "LG a officiellement quitté le marché des smartphones en 2021. L'entreprise a choisi de concentrer ses efforts sur des secteurs porteurs comme les composants pour véhicules électriques, l'intelligence artificielle et la robotique.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 14.4,
+     "duree": 13.0,
      "pays": "DZ",
-     "source": "TSA Algérie"
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Apostille étendue aux ministères",
-     "texte": "Le ministère des Affaires étrangères annonce la généralisation de l'apostille à tous les actes publics ministériels dès janvier 2027. Conformément aux instructions présidentielles, cette démarche vise à fluidifier les procédures administratives.",
+     "titre": "Plaud: piratage de vos conversations privées",
+     "texte": "Si vous utilisez un enregistreur vocal Plaud, un pirate pourrait avoir accès à vos conversations privées. La société a annoncé une violation de données où un hacker a accédé aux enregistrements, transcriptions et résumés IA.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 13.8,
-     "pays": "DZ",
-     "source": "Crésus"
-    },
-    {
-     "titre": "Démantèlement réseau criminel Alger",
-     "texte": "Les services de sécurité ont récemment démantelé un important réseau de trafic de drogue et de blanchiment d'argent à Alger. Plus de 11 kilogrammes de cocaïne ont été saisis lors de cette opération capitale.",
-     "mp3": "/podcast/fr/08.mp3",
-     "duree": 11.5,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Loi de finances 2027 publiée",
-     "texte": "La loi de finances 2027 est désormais publiée au Journal officiel. Elle introduit des changements notables pour les citoyens, les automobilistes et les opérateurs économiques, touchant notamment l'importation automobile, les taxes et l'immobilier.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 14.1,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Hausse des prix Google Pixel",
-     "texte": "Google augmente les prix de sa gamme Pixel 11. Cette hausse, pouvant aller jusqu'à 350 dollars pour certains modèles, concerne particulièrement les versions Pro. Le Pixel 11 Pro 256 Go voit son prix augmenter.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 14.6,
+     "duree": 12.7,
      "pays": "INT",
      "source": "The Verge"
+    },
+    {
+     "titre": "Auchan brade le Samsung Galaxy S25",
+     "texte": "Auchan propose une offre spéciale sur le Samsung Galaxy S25, tombant son prix habituel de 902,99 euros. Une occasion à saisir pour acquérir un nouveau smartphone à prix réduit pendant une durée limitée.",
+     "mp3": "/podcast/fr/08.mp3",
+     "duree": 13.3,
+     "pays": "INT",
+     "source": "BFM Tech"
+    },
+    {
+     "titre": "Robots-taxis bientôt à Londres",
+     "texte": "Les robots-taxis sans chauffeur se rapprochent des rues de Londres. Plusieurs opérateurs attendent l'approbation de l'autorité des transports. La décision attendue en début d'année pourrait accélérer leur déploiement dans la capitale.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 13.1,
+     "pays": "INT",
+     "source": "Le Figaro Tech"
+    },
+    {
+     "titre": "Jeux vidéo attendus en 2027",
+     "texte": "Après le succès de GTA VI, l'industrie du jeu vidéo se prépare pour 2027. Plusieurs titres majeurs sont attendus, incluant le retour de sagas iconiques, la conclusion d'une trilogie et des jeux très attendus.",
+     "mp3": "/podcast/fr/10.mp3",
+     "duree": 13.3,
+     "pays": "INT",
+     "source": "Hespress FR"
     }
    ]
   },
