@@ -38,6 +38,7 @@ DONNEES = X.RACINE / "data" / "culture" / "ephemerides.json"
 PATRIMOINE = X.RACINE / "data" / "culture" / "patrimoine.json"
 MUSIQUE = X.RACINE / "data" / "culture" / "musique.json"
 FRIGO = X.RACINE / "data" / "culture" / "frigo.json"
+HISTOIRE = X.RACINE / "data" / "culture" / "histoire.json"
 CRENEAU = ""            # matin | apres-midi | soir (défini par --creneau)
 HISTORIQUE = X.RACINE / "data" / "culture-latest.json"
 TAPIS = X.SONS / "tapis_info.mp3"
@@ -48,7 +49,7 @@ RUBRIQUES = {"algerie": "Ce jour-là en Algérie", "monde": "Ce jour-là dans le
               "musique": "Un titre, une histoire", "actualite": "L'actualité culturelle",
               "site": "Un site à découvrir", "musee": "Un musée en 30 secondes", "opera": "Opéra et théâtre",
               "danse": "Une danse, une tradition", "style": "Un style musical", "artiste": "Un artiste, une histoire",
-              "promotion": "À ne pas manquer"}
+              "promotion": "À ne pas manquer", "histoire": "Histoire de l'Algérie"}
 HASHTAGS = {"algerie": "#CeJourLàEnAlgérie #HistoireDeLAlgérie #Algérie #Mémoire #FlashCulture",
             "monde": "#CeJourLàDansLeMonde #Histoire #Culture #Sciences #FlashCulture",
             "patrimoine": "#PatrimoineAlgérien #Algérie #Culture #UNESCO #FlashCulture",
@@ -57,7 +58,8 @@ HASHTAGS = {"algerie": "#CeJourLàEnAlgérie #HistoireDeLAlgérie #Algérie #Mé
             "site": "#Tourisme #Algérie #Patrimoine #Découverte #FlashCulture", "musee": "#Musée #Culture #Algérie #Art #FlashCulture",
             "opera": "#Opéra #Théâtre #Culture #Algérie #FlashCulture", "danse": "#Danse #Tradition #Algérie #Patrimoine #FlashCulture",
             "style": "#Musique #Algérie #Chaâbi #Patrimoine #FlashCulture", "artiste": "#Artiste #Culture #Algérie #Mémoire #FlashCulture",
-            "promotion": "#Algérie #Culture #ÀNePasManquer #FlashCulture"}
+            "promotion": "#Algérie #Culture #ÀNePasManquer #FlashCulture",
+            "histoire": "#HistoireDeLAlgérie #Algérie #Mémoire #Histoire #FlashCulture"}
 # Grille de la semaine (0 = lundi). Les rubriques pas encore branchées retombent sur Algérie puis monde.
 GRILLE = {0: "algerie", 1: "patrimoine", 2: "monde", 3: "musique", 4: "patrimoine", 5: "patrimoine", 6: "patrimoine"}
 LANGUES = {"fr": "français", "en": "English", "ar": "arabe standard (العربية)", "dz": "darija algérienne (dialecte d'Alger), écrite en lettres arabes"}
@@ -66,10 +68,10 @@ LIBELLES = {
     "en": {"algerie": "This day in Algeria", "monde": "This day in the world", "patrimoine": "Heritage & culture",
            "musique": "A song, a story", "actualite": "Culture news", "site": "A place to discover", "musee": "A museum in 30 seconds",
            "opera": "Opera and theatre", "danse": "A dance, a tradition", "style": "A musical style", "artiste": "An artist, a story",
-           "promotion": "Don't miss"},
+           "promotion": "Don't miss", "histoire": "Algerian history"},
     "ar": {"algerie": "في مثل هذا اليوم في الجزائر", "monde": "في مثل هذا اليوم في العالم", "patrimoine": "التراث والثقافة",
            "musique": "أغنية وحكاية", "actualite": "الأخبار الثقافية", "site": "موقع للاكتشاف", "musee": "متحف في 30 ثانية",
-           "opera": "الأوبرا والمسرح", "danse": "رقصة وتقليد", "style": "لون موسيقي", "artiste": "فنان وحكاية", "promotion": "لا تفوّتوا"},
+           "opera": "الأوبرا والمسرح", "danse": "رقصة وتقليد", "style": "لون موسيقي", "artiste": "فنان وحكاية", "promotion": "لا تفوّتوا", "histoire": "تاريخ الجزائر"},
 }
 LIBELLES["dz"] = LIBELLES["ar"]
 MOIS_L = {
@@ -332,6 +334,9 @@ def choisir(ident: str = "", rubrique: str = "", mmjj: str = ""):
         e = next((x for x in json.loads(FRIGO.read_text(encoding="utf-8"))["entrees"] if x["id"] == ident), None)
         sujet = sujet_frigo(e) if e else None
         return (sujet, sujet["rubrique"]) if sujet else (None, "")
+    if ident.startswith("histoire-"):
+        e = next((x for x in json.loads(HISTOIRE.read_text(encoding="utf-8"))["entrees"] if x["id"] == ident), None)
+        return (dict(e, rubrique="histoire", sensible=True), "histoire") if e else (None, "")
     if ident.startswith("musique-"):
         e = next((x for x in musiq if x["id"] == ident), None)
         return (dict(e, rubrique="musique", sensible=False), "musique") if e else (None, "")
