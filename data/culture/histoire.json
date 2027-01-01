@@ -1,0 +1,81 @@
+{
+ "_regle": "Rubrique « Histoire de l'Algérie » (Algerian Mosaic). Faits repris UNIQUEMENT de sources algériennes officielles citées (APS, El Moudjahid, Musée national du Moudjahid, Radio Algérie). Aucun fait non sourcé ; jamais d'allusion au Maroc. Toujours soumise à l'approbation de l'utilisateur.",
+ "entrees": [
+  {
+   "id": "histoire-1er-novembre-1954",
+   "nom": "1er novembre 1954",
+   "badge": "Histoire · La Révolution",
+   "titre": "Le 1er novembre 1954, le déclenchement de la Révolution",
+   "faits": [
+    "Le 1er novembre 1954, l'Algérie entre dans la guerre de libération.",
+    "Le 23 octobre 1954, le groupe des Six avait fixé la date et décidé de la garder absolument secrète.",
+    "L'appel au peuple algérien est rédigé par Mohamed Boudiaf et Didouche Mourad.",
+    "Il est tiré sur stencil en Kabylie, à Ighil Imoula, par Ali Zamoum.",
+    "Ce texte annonce la création du Front de libération nationale et de l'Armée de libération nationale."
+   ],
+   "source": {
+    "nom": "APS ; El Moudjahid",
+    "url": "https://www.aps.dz/fr/algerie/actualite-nationale/mh3pxf3s-un-tournant-decisif-dans-l-histoire-de-la-revolution-du-1er-novembre"
+   },
+   "recherche_image": [
+    "1er novembre 1954",
+    "Guerre d'Algérie FLN",
+    "Didouche Mourad",
+    "Mohamed Boudiaf",
+    "Maqam Echahid",
+    "Révolution algérienne"
+   ],
+   "sensible": true
+  },
+  {
+   "id": "histoire-musee-national-du-moudjahid",
+   "nom": "Musée national du Moudjahid",
+   "badge": "Histoire · Mémoire",
+   "titre": "Le Musée national du Moudjahid, mémoire de l'indépendance",
+   "faits": [
+    "Le Musée national du Moudjahid se trouve sous le Maqam Echahid, à Alger.",
+    "Il a été fondé le 2 décembre 1972, avec un premier siège à El Biar.",
+    "Il a ensuite été transféré à Riadh El Feth et inauguré le 5 juillet 1982.",
+    "Son parcours présente deux grandes périodes : la résistance populaire depuis 1830, et la Révolution de novembre 1954.",
+    "Ses collections comprennent des documents, des photographies et des objets témoins de cette histoire."
+   ],
+   "source": {
+    "nom": "Musée national du Moudjahid (site officiel)",
+    "url": "https://museenat-moudjahid.dz/?p=4149"
+   },
+   "recherche_image": [
+    "Musée national du Moudjahid",
+    "Maqam Echahid",
+    "Maqam Echahid Alger",
+    "Riadh El Feth",
+    "Monument des Martyrs Alger"
+   ],
+   "sensible": true
+  },
+  {
+   "id": "histoire-emir-abdelkader",
+   "nom": "Émir Abdelkader",
+   "badge": "Histoire · Résistance",
+   "titre": "L'émir Abdelkader, chef de la résistance",
+   "faits": [
+    "L'émir Abdelkader est né en 1808 près de Mascara.",
+    "Il prend la tête de la résistance en 1832, quand l'allégeance lui est prêtée sous l'arbre de Derdara, à Ghriss.",
+    "Ses troupes remportent la bataille de la Macta en 1835.",
+    "Il organise un État doté d'une administration, d'une justice et d'une monnaie, avec la Zmala pour capitale itinérante.",
+    "Il capitule en 1847, est exilé en France puis à Damas, où il meurt en 1883."
+   ],
+   "source": {
+    "nom": "APS ; Radio Algérie",
+    "url": "https://www.aps.dz/regions/151327-mascara-le-genie-militaire-de-l-emir-abdelkader-dans-sa-resistance-contre-le-colonialiste-francais-souligne"
+   },
+   "recherche_image": [
+    "Emir Abdelkader",
+    "Emir Abdelkader portrait",
+    "Abdelkader ibn Muhieddine",
+    "Mascara",
+    "Zmala Emir Abdelkader"
+   ],
+   "sensible": true
+  }
+ ]
+}
