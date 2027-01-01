@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
- "date": "2026-12-31",
- "genere": "2026-12-31T22:21:15",
+ "date": "2027-01-01",
+ "genere": "2027-01-01T15:52:26",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2026-12-31T22:21:53",
+   "genere": "2027-01-01T15:53:12",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.8,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici 10 informations pour bien commencer votre soirée."
+    "duree": 7.8,
+    "texte": "Bonsoir à toutes et à tous, bienvenue sur Algeria Tech. Nous avons pour vous dix informations à ne pas manquer ce soir."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.0,
-    "texte": "C'était l'essentiel de l'actualité tech pour ce soir. Merci de nous avoir suivis."
+    "duree": 6.6,
+    "texte": "C'est tout pour ce soir sur Algeria Tech. Retrouvez-nous demain pour un nouveau tour de l'actualité."
    },
    "items": [
     {
-     "titre": "Copier texte photos iPhone Android",
-     "texte": "Saviez-vous que vous pouvez copier du texte directement depuis vos photos sur iPhone et Android ? La fonction Live Text sur iPhone permet de sélectionner et copier du texte sur des images ou vidéos sans aucune application supplémentaire. C'est simple et intégré.",
+     "titre": "Mobilis teste son réseau sur la route de Taghit",
+     "texte": "Le Soir d'Algérie a évalué la qualité du réseau Mobilis sur la route Alger-Taghit. Le reportage inclut des tests de débit en conditions réelles, des téléchargements et envois de fichiers, ainsi que des diffusions en direct, couvrant villes intérieures et régions isolées.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 15.1,
+     "duree": 14.9,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Plateforme industrielle PRODNAT",
-     "texte": "Le ministère de l'Industrie annonce l'ouverture de la plateforme numérique PRODNAT dès le 1er janvier 2027. Cette initiative vise à dynamiser le secteur industriel algérien en offrant un nouvel outil aux opérateurs économiques. Une étape clé pour la production nationale.",
+     "titre": "Algérie généralise l'apostille en 2027",
+     "texte": "À partir du 1er janvier 2027, l'Algérie étend l'apostille à tous les actes publics émis par les différents ministères. Cette mesure vise à simplifier les procédures administratives pour les citoyens, conformément aux instructions présidentielles.",
      "mp3": "/podcast/fr/02.mp3",
-     "duree": 15.9,
+     "duree": 14.0,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Apostille : tous les ministères concernés",
+     "texte": "Le ministère des Affaires étrangères confirme la généralisation de l'apostille pour les documents de tous les départements ministériels dès janvier 2027. Cette démarche s'inscrit dans la volonté de simplifier les démarches administratives pour les citoyens.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 13.7,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Démantèlement d'un réseau de drogue à Alger",
+     "texte": "Les forces de sécurité ont mis fin aux agissements d'un important réseau de trafic de drogue et de blanchiment d'argent à Alger. Lors de l'opération, onze kilogrammes de cocaïne ont été saisis, marquant une avancée dans la lutte contre le crime organisé.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.6,
      "pays": "DZ",
      "source": "Algérie360"
     },
     {
-     "titre": "SpaceX et l'IA d'Anthropic",
-     "texte": "Selon le New York Times, SpaceX aurait utilisé les modèles d'intelligence artificielle d'Anthropic pour entraîner son chatbot Grok. Cette technique de 'distillation' permet d'améliorer les performances des IA en se basant sur les résultats d'autres modèles performants.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 14.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Moniteur gaming Samsung OLED",
-     "texte": "Samsung dévoile au CES un impressionnant moniteur gaming OLED, le Odyssey OLED G8. Avec son écran de 32 pouces, il offre une expérience de jeu immersive, se rapprochant de la taille d'un téléviseur. Une nouveauté pour les amateurs de jeux vidéo.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 15.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Ooredoo présente ses vœux",
-     "texte": "L'équipe d'Ooredoo Algérie et ses relations médias vous adressent leurs meilleurs vœux pour la nouvelle année 2027. Ils souhaitent une année pleine de succès et de bonheur à tous, en particulier à la famille des médias algériens.",
+     "titre": "Loi de finances 2027 : points clés publiés",
+     "texte": "La loi de finances pour 2027 est désormais publiée au Journal officiel. Elle introduit plusieurs modifications notables concernant l'importation automobile, les taxes et le secteur immobilier, impactant ainsi citoyens et opérateurs économiques.",
      "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.2,
+     "duree": 14.2,
      "pays": "DZ",
-     "source": "Algeria Tech"
+     "source": "Algérie360"
     },
     {
-     "titre": "Actualités open source express",
-     "texte": "L'actualité du libre et open source se fait écho des dons aux associations, de Gimp, de l'intégration de logiciels libres à l'université de Tours et de l'intérêt des souverains pour la tech. Une suite bureautique libre est également mentionnée.",
+     "titre": "Samsung : écran OLED à 1100 Hz",
+     "texte": "Pour le CES 2027, Samsung présente un nouvel écran QD-OLED de 27 pouces. Sa caractéristique phare est un taux de rafraîchissement exceptionnel de 1100 Hz, promettant une fluidité d'image record pour les utilisateurs exigeants.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.2,
-     "pays": "INT",
-     "source": "ZDNet FR"
+     "duree": 14.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Urgence cyber IA en Virginie",
-     "texte": "Face à une escalade des cyberattaques ciblées sur ses agences, la gouverneure de Virginie a déclaré l'état d'urgence. Ces menaces, amplifiées par l'intelligence artificielle, mettent en lumière les défis croissants de la cybersécurité à l'ère numérique.",
+     "titre": "Smartphones Android similaires au Nothing Phone",
+     "texte": "Si vous cherchez une alternative au Nothing Phone 4a Pro, le Motorola Edge se présente comme une option intéressante. Ce smartphone Android offre des performances solides et un design qui rappelle le dernier modèle de Nothing.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 14.4,
-     "pays": "INT",
-     "source": "BleepingComputer"
+     "duree": 12.8,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Redmagic 12 Pro séduit",
-     "texte": "Le nouveau Redmagic 12 Pro repousse les limites du jeu mobile. La marque prouve son savoir-faire en proposant des performances qui séduisent même les gamers les plus exigeants. Un appareil qui confirme la puissance des smartphones gaming.",
+     "titre": "Apple Studio Display en promotion",
+     "texte": "L'écran Apple Studio Display, apprécié pour sa dalle 5K de 27 pouces et sa luminosité de 600 nits, bénéficie d'une remise de 20% sur Amazon. La version avec pied réglable est actuellement proposée à prix réduit.",
      "mp3": "/podcast/fr/08.mp3",
+     "duree": 13.5,
+     "pays": "INT",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Vœux de Macron : audience stable",
+     "texte": "Les derniers vœux de fin d'année d'Emmanuel Macron ont rassemblé 9,5 millions de téléspectateurs, selon Médiamétrie. Cette audience, bien que légèrement inférieure aux années précédentes, témoigne de l'intérêt du public pour ce rendez-vous annuel.",
+     "mp3": "/podcast/fr/09.mp3",
+     "duree": 14.1,
+     "pays": "INT",
+     "source": "Hespress FR"
+    },
+    {
+     "titre": "L'IA révolutionne la négociation automobile",
+     "texte": "Aux États-Unis, des agents d'intelligence artificielle négocient désormais le prix des voitures à la place des acheteurs. Cette nouvelle tendance met les concessionnaires au défi, qui cherchent des stratégies pour s'adapter à ces négociateurs infatigables.",
+     "mp3": "/podcast/fr/10.mp3",
      "duree": 13.6,
      "pays": "INT",
-     "source": "BFM Tech"
-    },
-    {
-     "titre": "Lire vinyles avec un iPhone",
-     "texte": "Une méthode étonnante permet désormais de lire vos vinyles sans aiguille. En utilisant la caméra d'un iPhone et un modèle GPT, il serait possible d'analyser la piste et de recréer le son. Une approche futuriste pour la musique analogique.",
-     "mp3": "/podcast/fr/09.mp3",
-     "duree": 14.3,
-     "pays": "INT",
-     "source": "The Register"
-    },
-    {
-     "titre": "L'IA invente des maths étranges",
-     "texte": "L'intelligence artificielle ne cesse de nous surprendre. Elle est désormais capable de proposer de nouvelles approches mathématiques. Certaines de ces découvertes, jugées étranges par les experts, ouvrent des perspectives inédites dans le domaine scientifique.",
-     "mp3": "/podcast/fr/10.mp3",
-     "duree": 14.9,
-     "pays": "INT",
-     "source": "TechCrunch"
+     "source": "Frandroid"
     }
    ]
   },
