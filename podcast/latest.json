@@ -1,102 +1,102 @@
 {
  "creneau": "soir",
  "date": "2027-01-01",
- "genere": "2027-01-01T15:52:26",
+ "genere": "2027-01-01T19:49:37",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
    "creneau": "soir",
-   "genere": "2027-01-01T15:53:12",
+   "genere": "2027-01-01T19:50:21",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 7.8,
-    "texte": "Bonsoir à toutes et à tous, bienvenue sur Algeria Tech. Nous avons pour vous dix informations à ne pas manquer ce soir."
+    "duree": 7.5,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 informations tech et télécoms de la soirée à ne pas manquer."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 6.6,
-    "texte": "C'est tout pour ce soir sur Algeria Tech. Retrouvez-nous demain pour un nouveau tour de l'actualité."
+    "duree": 6.5,
+    "texte": "C'était l'essentiel de l'actualité tech. Retrouvez-nous demain pour un nouveau récapitulatif."
    },
    "items": [
     {
-     "titre": "Mobilis teste son réseau sur la route de Taghit",
-     "texte": "Le Soir d'Algérie a évalué la qualité du réseau Mobilis sur la route Alger-Taghit. Le reportage inclut des tests de débit en conditions réelles, des téléchargements et envois de fichiers, ainsi que des diffusions en direct, couvrant villes intérieures et régions isolées.",
+     "titre": "Plaud : violation de données",
+     "texte": "La société de prise de notes par IA, Plaud, a révélé une récente faille de cybersécurité. Des enregistrements et transcriptions d'utilisateurs auraient été consultés par un acteur non autorisé. L'incident, découvert mi-décembre, concerne un sous-ensemble limité de clients.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.9,
+     "duree": 16.9,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Fonctionnalités iPhone écran verrouillé",
+     "texte": "Votre iPhone offre des raccourcis pratiques sur l'écran de verrouillage, comme la lampe torche ou l'appareil photo. Il est cependant essentiel de bien configurer ces accès pour éviter que des informations ou fonctionnalités ne soient trop exposées.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 13.1,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Déclaration production S2 2026",
+     "texte": "Le ministère de l'Industrie lance l'opération de déclaration de la production du second semestre 2026. Les entreprises ont jusqu'au 28 février pour utiliser la plateforme numérique PRODNAT. C'est une démarche importante pour le suivi industriel national.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 15.4,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "Algérie généralise l'apostille en 2027",
-     "texte": "À partir du 1er janvier 2027, l'Algérie étend l'apostille à tous les actes publics émis par les différents ministères. Cette mesure vise à simplifier les procédures administratives pour les citoyens, conformément aux instructions présidentielles.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 14.0,
+     "titre": "LG quitte le marché mobile",
+     "texte": "LG a officiellement quitté le marché très compétitif des smartphones en 2021. La marque a préféré se concentrer sur d'autres secteurs porteurs comme l'IA, la robotique ou les composants pour véhicules électriques.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.2,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
+    },
+    {
+     "titre": "Mobilis : concours Athar",
+     "texte": "Le Soir d'Algérie participe au concours Athar de Mobilis. Un reportage a été réalisé sur la route Alger-Taghit, évaluant la qualité du réseau en conditions réelles. Des tests de téléchargement et de diffusion ont été effectués.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 14.1,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Algérie généralise l'apostille",
+     "texte": "À partir du 1er janvier 2027, l'Algérie généralise l'apostille à tous les ministères. Cette mesure simplifie les démarches administratives pour les citoyens, rapprochant l'administration et facilitant la légalisation des actes publics nationaux.",
+     "mp3": "/podcast/fr/06.mp3",
+     "duree": 14.4,
      "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Apostille : tous les ministères concernés",
-     "texte": "Le ministère des Affaires étrangères confirme la généralisation de l'apostille pour les documents de tous les départements ministériels dès janvier 2027. Cette démarche s'inscrit dans la volonté de simplifier les démarches administratives pour les citoyens.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.7,
+     "titre": "Apostille étendue aux ministères",
+     "texte": "Le ministère des Affaires étrangères annonce la généralisation de l'apostille à tous les actes publics ministériels dès janvier 2027. Conformément aux instructions présidentielles, cette démarche vise à fluidifier les procédures administratives.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 13.8,
      "pays": "DZ",
      "source": "Crésus"
     },
     {
-     "titre": "Démantèlement d'un réseau de drogue à Alger",
-     "texte": "Les forces de sécurité ont mis fin aux agissements d'un important réseau de trafic de drogue et de blanchiment d'argent à Alger. Lors de l'opération, onze kilogrammes de cocaïne ont été saisis, marquant une avancée dans la lutte contre le crime organisé.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.6,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Loi de finances 2027 : points clés publiés",
-     "texte": "La loi de finances pour 2027 est désormais publiée au Journal officiel. Elle introduit plusieurs modifications notables concernant l'importation automobile, les taxes et le secteur immobilier, impactant ainsi citoyens et opérateurs économiques.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 14.2,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Samsung : écran OLED à 1100 Hz",
-     "texte": "Pour le CES 2027, Samsung présente un nouvel écran QD-OLED de 27 pouces. Sa caractéristique phare est un taux de rafraîchissement exceptionnel de 1100 Hz, promettant une fluidité d'image record pour les utilisateurs exigeants.",
-     "mp3": "/podcast/fr/06.mp3",
-     "duree": 14.2,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Smartphones Android similaires au Nothing Phone",
-     "texte": "Si vous cherchez une alternative au Nothing Phone 4a Pro, le Motorola Edge se présente comme une option intéressante. Ce smartphone Android offre des performances solides et un design qui rappelle le dernier modèle de Nothing.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.8,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Apple Studio Display en promotion",
-     "texte": "L'écran Apple Studio Display, apprécié pour sa dalle 5K de 27 pouces et sa luminosité de 600 nits, bénéficie d'une remise de 20% sur Amazon. La version avec pied réglable est actuellement proposée à prix réduit.",
+     "titre": "Démantèlement réseau criminel Alger",
+     "texte": "Les services de sécurité ont récemment démantelé un important réseau de trafic de drogue et de blanchiment d'argent à Alger. Plus de 11 kilogrammes de cocaïne ont été saisis lors de cette opération capitale.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.5,
-     "pays": "INT",
-     "source": "Frandroid"
+     "duree": 11.5,
+     "pays": "DZ",
+     "source": "Algérie360"
     },
     {
-     "titre": "Vœux de Macron : audience stable",
-     "texte": "Les derniers vœux de fin d'année d'Emmanuel Macron ont rassemblé 9,5 millions de téléspectateurs, selon Médiamétrie. Cette audience, bien que légèrement inférieure aux années précédentes, témoigne de l'intérêt du public pour ce rendez-vous annuel.",
+     "titre": "Loi de finances 2027 publiée",
+     "texte": "La loi de finances 2027 est désormais publiée au Journal officiel. Elle introduit des changements notables pour les citoyens, les automobilistes et les opérateurs économiques, touchant notamment l'importation automobile, les taxes et l'immobilier.",
      "mp3": "/podcast/fr/09.mp3",
      "duree": 14.1,
-     "pays": "INT",
-     "source": "Hespress FR"
+     "pays": "DZ",
+     "source": "Algérie360"
     },
     {
-     "titre": "L'IA révolutionne la négociation automobile",
-     "texte": "Aux États-Unis, des agents d'intelligence artificielle négocient désormais le prix des voitures à la place des acheteurs. Cette nouvelle tendance met les concessionnaires au défi, qui cherchent des stratégies pour s'adapter à ces négociateurs infatigables.",
+     "titre": "Hausse des prix Google Pixel",
+     "texte": "Google augmente les prix de sa gamme Pixel 11. Cette hausse, pouvant aller jusqu'à 350 dollars pour certains modèles, concerne particulièrement les versions Pro. Le Pixel 11 Pro 256 Go voit son prix augmenter.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 13.6,
+     "duree": 14.6,
      "pays": "INT",
-     "source": "Frandroid"
+     "source": "The Verge"
     }
    ]
   },
