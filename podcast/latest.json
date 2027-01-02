@@ -1,102 +1,102 @@
 {
- "creneau": "soir",
- "date": "2027-01-01",
- "genere": "2027-01-01T22:41:39",
+ "creneau": "midi",
+ "date": "2027-01-02",
+ "genere": "2027-01-02T14:32:14",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "soir",
-   "genere": "2027-01-01T22:42:14",
+   "creneau": "midi",
+   "genere": "2027-01-02T14:33:06",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.5,
-    "texte": "Bonsoir et bienvenue sur Algeria Tech ! Voici les 5 infos tech qui ont marqué la soirée."
+    "duree": 6.4,
+    "texte": "Bonjour, bon après-midi et bienvenue sur Algeria Tech pour votre rendez-vous du \"midi\" avec l'actualité."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.7,
-    "texte": "C'était Algeria Tech. Restez connectés pour les dernières nouvelles technologiques."
+    "duree": 5.9,
+    "texte": "C'était votre dose d'actualité tech. Retrouvez-nous plus tard pour d'autres infos."
    },
    "items": [
     {
-     "titre": "Pourquoi votre smartphone voit le clignotement LED",
-     "texte": "La caméra de votre smartphone capte le scintillement des lumières LED à cause de leur clignotement très rapide. Cette technologie, appelée PWM, présente à la fois des avantages et des inconvénients, impactant la façon dont nous percevons la lumière artificielle.",
+     "titre": "Mobilis teste son réseau sur la route de Taghit",
+     "texte": "Le Soir d'Algérie s'est engagé dans le concours Athar de Mobilis. Un reportage vidéo a évalué la qualité du réseau de l'opérateur sur la route menant de Alger à Taghit, incluant des tests en conditions réelles et des diffusions en direct.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 14.7,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Googlebooks, un potentiel remplaçant de votre PC",
-     "texte": "Les Googlebooks pourraient remplacer votre ordinateur portable au quotidien, mais cela dépend de votre usage. Leur matériel est excellent, cependant le système Android reste limité pour un travail de type bureau. Une alternative à considérer selon vos besoins.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 15.3,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Violation de données chez Plaud IA",
-     "texte": "Plaud, une entreprise spécialisée dans la prise de notes par intelligence artificielle, a subi une cyberattaque. Des enregistrements, transcriptions et résumés IA de certains clients ont pu être accédés par un acteur non autorisé.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.5,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Astuces iPhone sur l'écran verrouillé",
-     "texte": "Votre iPhone offre des raccourcis pratiques sur l'écran de verrouillage comme la caméra ou la lampe torche. Bien que pratique, il est utile de savoir quels éléments sont accessibles pour limiter les accès imprévus par autrui.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 12.1,
-     "pays": "DZ",
-     "source": "GeekyAlgeria"
-    },
-    {
-     "titre": "Déclaration production 2ème semestre 2026",
-     "texte": "Le ministère de l'Industrie lance l'opération de déclaration de production pour le second semestre 2026. Elle se déroulera via la plateforme numérique PRODNAT, à partir de ce vendredi et jusqu'au 28 février prochain.",
-     "mp3": "/podcast/fr/05.mp3",
-     "duree": 12.7,
+     "duree": 13.2,
      "pays": "DZ",
      "source": "Le Soir d'Algérie"
     },
     {
-     "titre": "LG abandonne le marché des smartphones",
-     "texte": "LG a officiellement quitté le marché des smartphones en 2021. L'entreprise a choisi de concentrer ses efforts sur des secteurs porteurs comme les composants pour véhicules électriques, l'intelligence artificielle et la robotique.",
+     "titre": "Plaques d'immatriculation : amende cet hiver",
+     "texte": "La Gendarmerie nationale, via Tariki, alerte les automobilistes sur l'importance de maintenir leurs plaques d'immatriculation propres. La négligence face à la boue ou la poussière hivernale peut entraîner une amende de 4 000 dinars.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 13.1,
+     "pays": "DZ",
+     "source": "Algérie360"
+    },
+    {
+     "titre": "Priorité au social dans la loi de finances",
+     "texte": "La loi de finances 2027 met l'accent sur les dépenses sociales. Avec plus de 17 882 milliards de dinars prévus en crédits de paiement, le budget privilégie le soutien aux citoyens, quelle que soit l'ampleur des dépenses.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 13.4,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Déclaration de production nationale Prodnat",
+     "texte": "Les entreprises algériennes ont jusqu'au 28 février pour déclarer leur production sur la plateforme Prodnat. Cette démarche est obligatoire pour le second semestre 2026 et vise à assurer des statistiques fiables pour des décisions judicieuses.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 13.5,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Recharger une ligne mobile depuis l'étranger",
+     "texte": "EasyAlgerie permet de recharger facilement des lignes Mobilis, Djezzy ou Ooredoo en Algérie depuis l'étranger, sans inscription. C'est une solution pratique pour les proches vivant hors du pays.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 11.1,
+     "pays": "DZ",
+     "source": "TSA Algérie"
+    },
+    {
+     "titre": "Vaccination contre la grippe saisonnière",
+     "texte": "Le ministère de la Santé recommande la vaccination contre la grippe saisonnière, particulièrement pour les personnes à risque. Le vaccin est disponible gratuitement dans les polycliniques et centres de santé du pays.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 13.0,
+     "duree": 11.8,
+     "pays": "DZ",
+     "source": "Crésus"
+    },
+    {
+     "titre": "Anciens smartphones Samsung Galaxy utiles",
+     "texte": "Même les anciens modèles Samsung Galaxy conservent des fonctionnalités précieuses. Avec des mises à jour de sécurité pouvant aller jusqu'à sept ans, ces appareils restent des outils pertinents et performants.",
+     "mp3": "/podcast/fr/07.mp3",
+     "duree": 11.3,
      "pays": "DZ",
      "source": "GeekyAlgeria"
     },
     {
-     "titre": "Plaud: piratage de vos conversations privées",
-     "texte": "Si vous utilisez un enregistreur vocal Plaud, un pirate pourrait avoir accès à vos conversations privées. La société a annoncé une violation de données où un hacker a accédé aux enregistrements, transcriptions et résumés IA.",
-     "mp3": "/podcast/fr/07.mp3",
-     "duree": 12.7,
-     "pays": "INT",
-     "source": "The Verge"
-    },
-    {
-     "titre": "Auchan brade le Samsung Galaxy S25",
-     "texte": "Auchan propose une offre spéciale sur le Samsung Galaxy S25, tombant son prix habituel de 902,99 euros. Une occasion à saisir pour acquérir un nouveau smartphone à prix réduit pendant une durée limitée.",
+     "titre": "Geste notifications iPhone expliqué",
+     "texte": "Pour consulter vos notifications sur iPhone, il suffit de placer votre doigt dans le coin supérieur gauche de l'écran et de glisser vers le bas. Apple simplifie ainsi l'accès à vos alertes.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 13.3,
-     "pays": "INT",
-     "source": "BFM Tech"
+     "duree": 10.6,
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Robots-taxis bientôt à Londres",
-     "texte": "Les robots-taxis sans chauffeur se rapprochent des rues de Londres. Plusieurs opérateurs attendent l'approbation de l'autorité des transports. La décision attendue en début d'année pourrait accélérer leur déploiement dans la capitale.",
+     "titre": "Téléphone jouet et programme SMS caché",
+     "texte": "Un père a découvert un programme caché d'envoi de SMS dans un téléphone jouet acheté sur Amazon. Cet incident souligne les potentiels risques de sécurité avec certains jouets connectés.",
      "mp3": "/podcast/fr/09.mp3",
-     "duree": 13.1,
+     "duree": 10.7,
      "pays": "INT",
-     "source": "Le Figaro Tech"
+     "source": "Clubic"
     },
     {
-     "titre": "Jeux vidéo attendus en 2027",
-     "texte": "Après le succès de GTA VI, l'industrie du jeu vidéo se prépare pour 2027. Plusieurs titres majeurs sont attendus, incluant le retour de sagas iconiques, la conclusion d'une trilogie et des jeux très attendus.",
+     "titre": "Apple TV 4K : faut-il changer ?",
+     "texte": "La nouvelle Apple TV 4K, équipée de la puce A19, représente une évolution par rapport au modèle 2022. Elle est particulièrement recommandée pour les adeptes de l'écosystème Apple.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 13.3,
+     "duree": 11.8,
      "pays": "INT",
-     "source": "Hespress FR"
+     "source": "ZDNet FR"
     }
    ]
   },
