@@ -1,102 +1,102 @@
 {
- "creneau": "midi",
+ "creneau": "soir",
  "date": "2027-01-02",
- "genere": "2027-01-02T14:32:14",
+ "genere": "2027-01-02T18:22:25",
  "langs": {
   "fr": {
    "voix": "fr-FR-HenriNeural",
-   "creneau": "midi",
-   "genere": "2027-01-02T14:33:06",
+   "creneau": "soir",
+   "genere": "2027-01-02T18:23:13",
    "intro": {
     "mp3": "/podcast/fr/intro.mp3",
-    "duree": 6.4,
-    "texte": "Bonjour, bon après-midi et bienvenue sur Algeria Tech pour votre rendez-vous du \"midi\" avec l'actualité."
+    "duree": 6.6,
+    "texte": "Bonsoir et bienvenue sur Algeria Tech. Voici les 10 infos tech et télécoms de votre soirée."
    },
    "outro": {
     "mp3": "/podcast/fr/outro.mp3",
-    "duree": 5.9,
-    "texte": "C'était votre dose d'actualité tech. Retrouvez-nous plus tard pour d'autres infos."
+    "duree": 6.1,
+    "texte": "C'était l'essentiel de l'actualité tech. Retrouvez-nous demain pour plus d'informations."
    },
    "items": [
     {
-     "titre": "Mobilis teste son réseau sur la route de Taghit",
-     "texte": "Le Soir d'Algérie s'est engagé dans le concours Athar de Mobilis. Un reportage vidéo a évalué la qualité du réseau de l'opérateur sur la route menant de Alger à Taghit, incluant des tests en conditions réelles et des diffusions en direct.",
+     "titre": "Ligue 1 Mobilis: L'OA prend la tête",
+     "texte": "Lors de la quatorzième journée de la Ligue 1 Mobilis, l'Olympique Akbou a battu l'US Biskra sur le score de deux buts à un. Grâce à cette victoire, l'équipe retrouve la première place du classement.",
      "mp3": "/podcast/fr/01.mp3",
-     "duree": 13.2,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Plaques d'immatriculation : amende cet hiver",
-     "texte": "La Gendarmerie nationale, via Tariki, alerte les automobilistes sur l'importance de maintenir leurs plaques d'immatriculation propres. La négligence face à la boue ou la poussière hivernale peut entraîner une amende de 4 000 dinars.",
-     "mp3": "/podcast/fr/02.mp3",
-     "duree": 13.1,
-     "pays": "DZ",
-     "source": "Algérie360"
-    },
-    {
-     "titre": "Priorité au social dans la loi de finances",
-     "texte": "La loi de finances 2027 met l'accent sur les dépenses sociales. Avec plus de 17 882 milliards de dinars prévus en crédits de paiement, le budget privilégie le soutien aux citoyens, quelle que soit l'ampleur des dépenses.",
-     "mp3": "/podcast/fr/03.mp3",
-     "duree": 13.4,
-     "pays": "DZ",
-     "source": "Le Soir d'Algérie"
-    },
-    {
-     "titre": "Déclaration de production nationale Prodnat",
-     "texte": "Les entreprises algériennes ont jusqu'au 28 février pour déclarer leur production sur la plateforme Prodnat. Cette démarche est obligatoire pour le second semestre 2026 et vise à assurer des statistiques fiables pour des décisions judicieuses.",
-     "mp3": "/podcast/fr/04.mp3",
-     "duree": 13.5,
-     "pays": "DZ",
-     "source": "TSA Algérie"
-    },
-    {
-     "titre": "Recharger une ligne mobile depuis l'étranger",
-     "texte": "EasyAlgerie permet de recharger facilement des lignes Mobilis, Djezzy ou Ooredoo en Algérie depuis l'étranger, sans inscription. C'est une solution pratique pour les proches vivant hors du pays.",
-     "mp3": "/podcast/fr/05.mp3",
      "duree": 11.1,
      "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Perturbation du réseau Internet national",
+     "texte": "Une perturbation importante a touché le réseau Internet à travers le territoire national ce samedi. Les services ont été affectés pendant plusieurs heures avant un rétablissement progressif.",
+     "mp3": "/podcast/fr/02.mp3",
+     "duree": 10.7,
+     "pays": "DZ",
+     "source": "Radio Algérie"
+    },
+    {
+     "titre": "Akbou reprend la tête du classement",
+     "texte": "L'Olympique Akbou s'est imposé à Biskra face à l'USB sur le score de deux buts à un. Cette victoire permet à l'équipe de reprendre la première place du championnat de Ligue 1 Mobilis.",
+     "mp3": "/podcast/fr/03.mp3",
+     "duree": 10.3,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Incident réseau Internet national",
+     "texte": "Le ministère de la Poste et des Télécommunications a annoncé une perturbation du réseau Internet national ce samedi 2 janvier 2027. Cet incident a impacté la connexion sur l'ensemble du territoire.",
+     "mp3": "/podcast/fr/04.mp3",
+     "duree": 12.0,
+     "pays": "DZ",
+     "source": "Le Soir d'Algérie"
+    },
+    {
+     "titre": "Panne générale Internet en Algérie",
+     "texte": "L'Algérie a connu une panne générale des réseaux Internet mobile et fixe pendant près d'une heure ce samedi après-midi. Les équipes d'Algérie Télécom sont mobilisées pour le rétablissement.",
+     "mp3": "/podcast/fr/05.mp3",
+     "duree": 10.3,
+     "pays": "DZ",
      "source": "TSA Algérie"
     },
     {
-     "titre": "Vaccination contre la grippe saisonnière",
-     "texte": "Le ministère de la Santé recommande la vaccination contre la grippe saisonnière, particulièrement pour les personnes à risque. Le vaccin est disponible gratuitement dans les polycliniques et centres de santé du pays.",
+     "titre": "Panne Internet causée par incident international",
+     "texte": "Un incident sur le réseau Internet international a provoqué des perturbations généralisées en Algérie ce samedi après-midi. Un rétablissement progressif est en cours, mais sans délai précis.",
      "mp3": "/podcast/fr/06.mp3",
-     "duree": 11.8,
+     "duree": 10.9,
      "pays": "DZ",
      "source": "Crésus"
     },
     {
-     "titre": "Anciens smartphones Samsung Galaxy utiles",
-     "texte": "Même les anciens modèles Samsung Galaxy conservent des fonctionnalités précieuses. Avec des mises à jour de sécurité pouvant aller jusqu'à sept ans, ces appareils restent des outils pertinents et performants.",
+     "titre": "Précisions du ministère sur la panne Internet",
+     "texte": "Le ministère de la Poste et des Télécommunications a apporté des précisions sur les perturbations internet subies par les internautes algériens depuis le milieu de l'après-midi ce samedi.",
      "mp3": "/podcast/fr/07.mp3",
-     "duree": 11.3,
+     "duree": 9.4,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "Algérie360"
     },
     {
-     "titre": "Geste notifications iPhone expliqué",
-     "texte": "Pour consulter vos notifications sur iPhone, il suffit de placer votre doigt dans le coin supérieur gauche de l'écran et de glisser vers le bas. Apple simplifie ainsi l'accès à vos alertes.",
+     "titre": "Panne générale Internet en Algérie",
+     "texte": "L'Algérie a connu une panne générale de connexion Internet pendant près d'une heure ce samedi 2 janvier. La connexion a été ensuite rétablie sur l'ensemble du territoire national.",
      "mp3": "/podcast/fr/08.mp3",
-     "duree": 10.6,
+     "duree": 10.3,
      "pays": "DZ",
-     "source": "GeekyAlgeria"
+     "source": "TSA Algérie"
     },
     {
-     "titre": "Téléphone jouet et programme SMS caché",
-     "texte": "Un père a découvert un programme caché d'envoi de SMS dans un téléphone jouet acheté sur Amazon. Cet incident souligne les potentiels risques de sécurité avec certains jouets connectés.",
+     "titre": "Activer les onglets verticaux Safari",
+     "texte": "Découvrez comment activer les nouveaux onglets verticaux dans Safari sur iOS. Cette fonctionnalité est disponible pour les appareils compatibles, offrant une nouvelle manière de naviguer.",
      "mp3": "/podcast/fr/09.mp3",
      "duree": 10.7,
-     "pays": "INT",
-     "source": "Clubic"
+     "pays": "DZ",
+     "source": "GeekyAlgeria"
     },
     {
-     "titre": "Apple TV 4K : faut-il changer ?",
-     "texte": "La nouvelle Apple TV 4K, équipée de la puce A19, représente une évolution par rapport au modèle 2022. Elle est particulièrement recommandée pour les adeptes de l'écosystème Apple.",
+     "titre": "Panne Internet nationale plusieurs heures",
+     "texte": "La connexion Internet a été interrompue durant plusieurs heures à travers l'Algérie ce samedi. La fibre optique et la 5G étaient notamment inaccessibles pour les particuliers et professionnels.",
      "mp3": "/podcast/fr/10.mp3",
-     "duree": 11.8,
-     "pays": "INT",
-     "source": "ZDNet FR"
+     "duree": 10.8,
+     "pays": "DZ",
+     "source": "Le Jeune Indépendant"
     }
    ]
   },
