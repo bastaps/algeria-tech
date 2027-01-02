@@ -218,13 +218,18 @@ def _debut_article_wikipedia(titre: str) -> str:
 
 def sujet_frigo(entree: dict):
     """Entrée « frigo » (sujet permanent) : faits = phrases de l'introduction Wikipédia relue à l'instant."""
+    if entree.get("faits"):                                # fiche rédigée et vérifiée à la main (faits positifs, sourcés)
+        phr = _propres(list(entree["faits"]))
+        if len(phr) < 3:
+            return None
+        return dict(entree, rubrique=entree["categorie"], faits=phr, titre=entree["nom"], source=entree["source"], sensible=False)
     texte, url = _intro_wikipedia(entree["wiki"])
     if not texte:
         return None
-    phrases = [p.strip() for p in re.split(r"(?<=[.!?])\s+", texte) if len(p.strip()) > 40][:6]
+    phrases = _propres([p.strip() for p in re.split(r"(?<=[.!?])\s+", texte) if len(p.strip()) > 40])[:6]
     if len(phrases) < 3:                                   # introduction trop courte : on complète avec le début du corps de l'article
         plus = _debut_article_wikipedia(entree["wiki"])
-        phrases = [p.strip() for p in re.split(r"(?<=[.!?])\s+", (texte + " " + plus).strip()) if len(p.strip()) > 40][:6]
+        phrases = _propres([p.strip() for p in re.split(r"(?<=[.!?])\s+", (texte + " " + plus).strip()) if len(p.strip()) > 40])[:6]
     if len(phrases) < 3:
         return None
     return dict(entree, rubrique=entree["categorie"], faits=phrases, titre=entree["nom"],
@@ -404,6 +409,20 @@ Faits :
 """
 
 
+# TON : uniquement du positif et du vérifiable. Jamais de politique, de polémique, de difficultés, de violence ni de cause de décès (date seulement).
+NEGATIF = re.compile(r"assassin\w*|\btu[ée]e?s?\b|meurtr\w*|mort (?:violente|tragique)|discriminat\w*|marginalis\w*|acculturation|répress\w*|conflit\w*|terror\w*|attentat\w*|génocide|pauvreté|chômage"
+                     r"|politi\w*|polémique|critiqu\w*|menace\w*|disparition|déclin\w*|emprison\w*|torture\w*|\bdéfis?\b|difficile\w*|difficultés|souffr\w*|oppress\w*|\bcolonis\w*|massacre\w*"
+                     r"|dictat\w*|censur\w*|persécut\w*|en péril|victime\w*|extrémis\w*|islamis\w*|extinction|tragi\w*|\bdrame\b|scandale", re.I)
+PERSONNES_KO = re.compile(r"\b(femmes?|woman|women|girls?|filles?|hommes?|men|man|people|personnes?|enfants?|children|cooks?|chefs?|cuisini\w+|vendeu\w+|vendors?|sellers?|hands?|mains|"
+                          r"preparing|making|rolling|roulage|préparation|portrait|family|famille|crowd|foule)\b", re.I)
+EXCLURE_PERSONNES = False          # activé par une fiche « sans_personnes » (ex. plat : aucune personne à l'image)
+
+
+def _propres(phrases: list) -> list:
+    """Écarte les phrases au ton négatif ou politique."""
+    return [p for p in phrases if not NEGATIF.search(p)]
+
+
 INTERDITS = re.compile(r"\b(maroc|marocain(?:e|es|s)?|mauritanie|mauritanien(?:ne|nes|s)?)\b", re.I)
 
 
@@ -417,7 +436,9 @@ def rediger(e: dict) -> dict:
     prompt += (" RÈGLES ABSOLUES : tous les lieux et sujets de ce flash sont en Algérie. N'écris JAMAIS « Maroc », « marocain » ni « marocaine », "
                "et n'attribue jamais un site ou une tradition algérienne à un autre pays. La Maurétanie est un royaume antique berbère "
                "(le Mausolée royal de Maurétanie est en Algérie) : ne la confonds pas avec le Maroc ni avec la Mauritanie actuelle. "
-               "N'ajoute aucun fait absent de la liste ci-dessus.")
+               "N'ajoute aucun fait absent de la liste ci-dessus. "
+               "TON : positif, sobre et vérifiable. Aucune politique, aucune polémique, aucune difficulté, aucune discrimination, aucune violence. "
+               "Pour une personne : naissance, œuvres, réalisations et date de décès SEULEMENT (jamais la cause ni les circonstances d'un décès).")
     for essai in range(4):
         r = appeler_gemini(prompt, json_mode=True, temperature=0.2)
         try:
@@ -504,6 +525,8 @@ def _commons_une_requete(requete: str, n: int = 3) -> list:
         licence = (meta.get("LicenseShortName", {}).get("value") or "").strip()
         desc = re.sub(r"<[^>]+>", " ", (meta.get("ImageDescription", {}).get("value") or "") + " " + (meta.get("Categories", {}).get("value") or ""))
         if not LICENCE_OK.search(licence) or ii.get("mime") != "image/jpeg" or TITRE_KO.search(p.get("title", "")) or TITRE_KO.search(desc):
+            continue
+        if EXCLURE_PERSONNES and PERSONNES_KO.search(p.get("title", "") + " " + desc):
             continue
         if ii.get("width", 0) < 1200 or ii.get("height", 0) < 800 or not ii.get("thumburl"):
             continue
@@ -831,6 +854,8 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     import flash_habillage as FH
     canal = canal_de(e["rubrique"])
     FH.CANAL["v"] = canal
+    global EXCLURE_PERSONNES
+    EXCLURE_PERSONNES = bool(e.get("sans_personnes"))
     dossier.mkdir(parents=True, exist_ok=True)
     red = rediger(e)
     if LANGUE != "fr" and e.get("nom") and red.get("nom"):      # nom et badge du sujet dans la langue de la vidéo
@@ -846,9 +871,9 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     requetes += [f"{e['nom']} Algérie", e["nom"]] if e.get("nom") else [f"{e['titre']}"]
     requetes = [q for q in dict.fromkeys(requetes) if q]
     photos = commons_images(requetes, len(scenes))               # vraies photos du lieu (Wikimedia Commons) en priorité
-    if len(photos) < 2:                                            # complément seulement si Commons est pauvre
+    if len(photos) < 2 and not EXCLURE_PERSONNES:                  # complément seulement si Commons est pauvre (jamais pour une fiche sans personnes)
         photos += pexels_images(requetes, 3 - len(photos))
-    if len(photos) < 2:
+    if len(photos) < 2 and not EXCLURE_PERSONNES:
         photos += pixabay_images(requetes, 3 - len(photos))
     clips = [None] * len(scenes)
     vrais_clips = commons_clips(requetes, dossier / "cc", 2)          # vraies vidéos de l'Algérie (Commons) : une scène sur deux quand elles existent
