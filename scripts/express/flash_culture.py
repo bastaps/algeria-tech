@@ -689,6 +689,10 @@ def clips_video(requetes, dossier: Path, n: int = 2) -> list:
     return sortie
 
 
+CLIP_OK = re.compile(r"Alg[eé]ri|Algeria|Algiers|\bAlger\b|\bOran\b|Tlemcen|Constantine|Tamanrasset|Gharda[iï]a|B[eé]ja[iï]a|Bejaia|Kabyl|Tipaza|Tassili|Sahara|Aur[eè]s|Batna|Biskra|Timimoun|Gourara|Djanet|Hoggar|Ahaggar|Mascara|Mostaganem|Tizi|Annaba|Skikda|Jijel|S[eé]tif|B[eé]char|Taghit|Touggourt|El Oued|Laghouat|M[eé]d[eé]a|Blida|Chlef|Sa[iï]da|Sidi Bel|Bouhanifia|Hamma|Chelia|Amazigh|Chaoui|Tuareg|Touareg", re.I)
+CLIP_KO = re.compile(r"film|movie|fiction|eurovision|lingua|sign language|langue des signes|prononciation|pronunciation|morocc|maroc|\bwar\b|guerre|cease|protest|manifestation|\bmarch\b|\bmarche\b|venezuel|nanotub|filtro|hepa", re.I)
+
+
 def commons_clips(requetes, dossier: Path, n: int = 2) -> list:
     """Vraies vidéos libres de Wikimedia Commons (webm/ogv, CC0, domaine public, CC BY, CC BY-SA) sur l'Algérie : lieux, danses, musique.
     Retourne [{fichier, credit, url}]. Jamais bloquant."""
@@ -712,7 +716,8 @@ def commons_clips(requetes, dossier: Path, n: int = 2) -> list:
             ii = (p.get("imageinfo") or [{}])[0]
             meta = ii.get("extmetadata", {})
             licence = (meta.get("LicenseShortName", {}).get("value") or "").strip()
-            if (not LICENCE_OK.search(licence) or ii.get("mediatype") != "VIDEO" or ii.get("url") in vues
+            ctx = " ".join([p.get("title", ""), re.sub(r"<[^>]+>", " ", meta.get("ImageDescription", {}).get("value") or ""), re.sub(r"<[^>]+>", " ", meta.get("Categories", {}).get("value") or "")])
+            if (not CLIP_OK.search(ctx) or CLIP_KO.search(ctx) or not LICENCE_OK.search(licence) or ii.get("mediatype") != "VIDEO" or ii.get("url") in vues
                     or TITRE_KO.search(p.get("title", "")) or ii.get("size", 0) > 30 * (1 << 20) or ii.get("size", 0) < 100_000):
                 continue
             vues.add(ii.get("url"))
@@ -877,7 +882,7 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     if len(photos) < 2 and not EXCLURE_PERSONNES:
         photos += pixabay_images(requetes, 3 - len(photos))
     clips = [None] * len(scenes)
-    vrais_clips = commons_clips(requetes, dossier / "cc", 2)          # vraies vidéos de l'Algérie (Commons) : une scène sur deux quand elles existent
+    vrais_clips = [] if e.get("sans_clips") else commons_clips(requetes, dossier / "cc", 2)          # vraies vidéos de l'Algérie (Commons) : une scène sur deux quand elles existent
     for i, q in enumerate((red.get("videos") or [])[:len(scenes)]):
         if i >= len(photos):                                       # clip d'ambiance seulement pour les scènes sans photo
             clips[i] = un_clip(q, dossier / f"clip{i}")
