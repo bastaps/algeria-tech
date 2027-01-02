@@ -411,7 +411,7 @@ Faits :
 
 # TON : uniquement du positif et du vérifiable. Jamais de politique, de polémique, de difficultés, de violence ni de cause de décès (date seulement).
 NEGATIF = re.compile(r"assassin\w*|\btu[ée]e?s?\b|meurtr\w*|mort (?:violente|tragique)|discriminat\w*|marginalis\w*|acculturation|répress\w*|conflit\w*|terror\w*|attentat\w*|génocide|pauvreté|chômage"
-                     r"|politi\w*|polémique|critiqu\w*|menace\w*|disparition|déclin\w*|emprison\w*|torture\w*|\bdéfis?\b|difficile\w*|difficultés|souffr\w*|oppress\w*|\bcolonis\w*|massacre\w*"
+                     r"|politi\w*|polémique|critiqu\w*|menace\w*|disparition|déclin\w*|emprison\w*|torture\w*|\bdéfis?\b|difficile\w*|difficultés|souffr\w*|oppress\w*|massacre\w*"
                      r"|dictat\w*|censur\w*|persécut\w*|en péril|victime\w*|extrémis\w*|islamis\w*|extinction|tragi\w*|\bdrame\b|scandale", re.I)
 PERSONNES_KO = re.compile(r"\b(femmes?|woman|women|girls?|filles?|hommes?|men|man|people|personnes?|enfants?|children|cooks?|chefs?|cuisini\w+|vendeu\w+|vendors?|sellers?|hands?|mains|"
                           r"preparing|making|rolling|roulage|préparation|portrait|family|famille|crowd|foule)\b", re.I)
@@ -438,7 +438,8 @@ def rediger(e: dict) -> dict:
                "(le Mausolée royal de Maurétanie est en Algérie) : ne la confonds pas avec le Maroc ni avec la Mauritanie actuelle. "
                "N'ajoute aucun fait absent de la liste ci-dessus. "
                "TON : positif, sobre et vérifiable. Aucune politique, aucune polémique, aucune difficulté, aucune discrimination, aucune violence. "
-               "Pour une personne : naissance, œuvres, réalisations et date de décès SEULEMENT (jamais la cause ni les circonstances d'un décès).")
+               "Pour une personne : naissance, œuvres, réalisations et date de décès SEULEMENT (jamais la cause ni les circonstances d'un décès). "
+               "Pour un écrivain ou un artiste : parle surtout de ses ŒUVRES, même quand elles évoquent la colonisation ; le contexte historique reste permis s'il est factuel, bref et sans jugement.")
     for essai in range(4):
         r = appeler_gemini(prompt, json_mode=True, temperature=0.2)
         try:
