@@ -926,15 +926,31 @@
    "categorie": "danse",
    "wiki": "Couscous",
    "nom": "Couscous",
-   "badge": "Danse & tradition",
-   "sensible": true,
+   "badge": "Cuisine algérienne",
+   "sensible": false,
    "recherche_image": [
     "couscous algérien",
+    "Algerian couscous",
     "couscous",
-    "cuisine algérienne",
-    "Couscous Algérie",
-    "Couscous"
-   ]
+    "mesfouf",
+    "seffa",
+    "Deglet Nour",
+    "dattes Algérie",
+    "cuisine algérienne plat"
+   ],
+   "faits": [
+    "Le couscous est un pilier de la cuisine algérienne : selon les estimations, le pays en compte de trois cents à mille variantes.",
+    "À Alger, le couscous algérois associe l'agneau ou le bœuf, des pois chiches, des carottes, de la courge et des épices.",
+    "À Jijel, on le prépare souvent au poisson, avec de la tomate et des poivrons.",
+    "En Kabylie, le seksou se cuisine avec de la viande et des légumes, et l'aghmoud se prépare aux fèves et à l'huile d'olive.",
+    "Dans le Sahara algérien, le mesfouf qsentena est un couscous sucré, parfumé uniquement par les dattes Deglet Nour et Degla.",
+    "Le mesfouf, à la semoule finement roulée, se sert aux petits pois ou en version sucrée, comme la seffa à la cannelle."
+   ],
+   "source": {
+    "nom": "Wikipédia (Algerian couscous)",
+    "url": "https://en.wikipedia.org/wiki/Algerian_couscous"
+   },
+   "sans_personnes": true
   },
   {
    "id": "frigo-danse-makroud",
@@ -1425,14 +1441,28 @@
    "wiki": "Mohammed Racim",
    "nom": "Mohammed Racim",
    "badge": "Artiste & auteur",
-   "sensible": true,
+   "sensible": false,
    "recherche_image": [
     "Mohammed Racim",
     "Racim miniature",
     "miniature algérienne",
-    "Alger Racim",
-    "Mohammed Racim Algérie"
-   ]
+    "Casbah d'Alger",
+    "Musée national des Beaux-Arts d'Alger",
+    "Alger miniature persane"
+   ],
+   "faits": [
+    "Mohammed Racim est un peintre, calligraphe et miniaturiste algérien, né le 24 juin 1896 à la Casbah d'Alger.",
+    "Il est issu d'une famille d'artistes et d'artisans : son père et son oncle tenaient à la Casbah un atelier d'enluminure et de sculpture sur bois.",
+    "Il décore et illustre une édition des Mille et une nuits, un travail qui l'occupe pendant huit ans.",
+    "Il voyage en Espagne, à Londres, au Caire, à Rome et à Vienne, et découvre la miniature persane, qui nourrit son art.",
+    "Ses œuvres sont exposées à Alger, à Paris, au Caire, à Rome et à Vienne.",
+    "Il est considéré comme le fondateur de l'école algérienne de miniature, et un timbre a été édité à son effigie.",
+    "Il s'éteint à Alger le 30 mars 1975 ; son œuvre reste une référence de l'art algérien."
+   ],
+   "source": {
+    "nom": "Wikipédia (Mohammed Racim)",
+    "url": "https://fr.wikipedia.org/wiki/Mohammed_Racim"
+   }
   },
   {
    "id": "frigo-artiste-cheb-hasni",
