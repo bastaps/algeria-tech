@@ -689,6 +689,7 @@ def clips_video(requetes, dossier: Path, n: int = 2) -> list:
     return sortie
 
 
+CLIPS_COMMONS = False      # DÉSACTIVÉ (02/01/2027) : la recherche de vidéos Commons ramène des clips hors sujet (pub, tramway, sport…) ; photos libres créditées seulement
 CLIP_OK = re.compile(r"Alg[eé]ri|Algeria|Algiers|\bAlger\b|\bOran\b|Tlemcen|Constantine|Tamanrasset|Gharda[iï]a|B[eé]ja[iï]a|Bejaia|Kabyl|Tipaza|Tassili|Sahara|Aur[eè]s|Batna|Biskra|Timimoun|Gourara|Djanet|Hoggar|Ahaggar|Mascara|Mostaganem|Tizi|Annaba|Skikda|Jijel|S[eé]tif|B[eé]char|Taghit|Touggourt|El Oued|Laghouat|M[eé]d[eé]a|Blida|Chlef|Sa[iï]da|Sidi Bel|Bouhanifia|Hamma|Chelia|Amazigh|Chaoui|Tuareg|Touareg", re.I)
 CLIP_KO = re.compile(r"film|movie|fiction|eurovision|lingua|sign language|langue des signes|prononciation|pronunciation|morocc|maroc|\bwar\b|guerre|cease|protest|manifestation|\bmarch\b|\bmarche\b|venezuel|nanotub|filtro|hepa", re.I)
 
@@ -882,7 +883,7 @@ def produire(e: dict, dossier: Path, voix: str = "") -> Path:
     if len(photos) < 2 and not EXCLURE_PERSONNES:
         photos += pixabay_images(requetes, 3 - len(photos))
     clips = [None] * len(scenes)
-    vrais_clips = [] if e.get("sans_clips") else commons_clips(requetes, dossier / "cc", 2)          # vraies vidéos de l'Algérie (Commons) : une scène sur deux quand elles existent
+    vrais_clips = [] if (e.get("sans_clips") or not CLIPS_COMMONS) else commons_clips(requetes, dossier / "cc", 2)          # vraies vidéos de l'Algérie (Commons) : une scène sur deux quand elles existent
     for i, q in enumerate((red.get("videos") or [])[:len(scenes)]):
         if i >= len(photos):                                       # clip d'ambiance seulement pour les scènes sans photo
             clips[i] = un_clip(q, dossier / f"clip{i}")
